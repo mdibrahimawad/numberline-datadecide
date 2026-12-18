@@ -1,0 +1,7 @@
+{
+ "recipe": "dclm-baseline-50p-dolma1.7-50p",
+ "windows": 4000,
+ "tokens": 1048327744,
+ "wall_s": 984.1879427433014,
+ "count_s": 843.2414753437042
+}
