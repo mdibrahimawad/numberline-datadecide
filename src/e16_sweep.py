@@ -55,18 +55,22 @@ def _fetch(w: dict) -> np.ndarray:
     tok = os.environ.get("HF_TOKEN")
     if tok:
         headers["Authorization"] = f"Bearer {tok}"
-    for attempt in range(6):
+    for attempt in range(12):
         try:
             r = requests.get(HF_DATA_URL + w["path"], headers=headers, timeout=180)
+            if r.status_code == 429:  # rate limited: wait as asked (or 30-300 s), then retry
+                time.sleep(min(300.0, float(r.headers.get("Retry-After") or 30 * (attempt + 1))))
+                continue
             r.raise_for_status()
             data = np.frombuffer(r.content, dtype=np.uint16)
             if len(data) != w["length"]:
                 raise IOError(f"short read {len(data)} != {w['length']}")
             return data
         except Exception:
-            if attempt == 5:
+            if attempt == 11:
                 raise
-            time.sleep(2 ** attempt)
+            time.sleep(min(60, 2 ** attempt))
+    raise IOError(f"still rate limited after 12 tries: {w['path']}")
 
 
 def run_batch(model_repo: str, windows: list[dict], path: str, threads: int) -> dict:
