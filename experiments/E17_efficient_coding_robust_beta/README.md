@@ -18,7 +18,7 @@ Code: `src/e17_efficient_coding.py`. Output: `results/e17/results.json`. Runs in
 | Leave-one-family-out RMSE / mean-only | 1.10 | 0.73 | 0.83 | — |
 
 **Reading.** With q = 1/2 or 1/3, the prediction tracks β across all 25 models (r ≈ 0.7), but only
-because code changes both: code-heavy recipes have flatter number counts and higher β. Controlling for
+because code share drives both: r(code share, prediction q = 1/2) = 0.82, r(code share, β) = 0.91. Controlling for
 code share, the correlation is 0.01. Among the 18 recipes without code it is slightly negative. The
 infomax version (q = 1) fails everywhere. So **frequency, even turned into a predicted number line, does
 not explain β beyond code share**. This agrees with E05 (old β), E07 (count features) and E16 (how
