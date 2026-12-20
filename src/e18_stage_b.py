@@ -300,9 +300,36 @@ def replay_tokens(n_tokens: int) -> np.ndarray:
     return np.concatenate(parts)[:n_tokens].astype(np.uint16)
 
 
-def alpha_of(tokens: np.ndarray, tok, max_tokens: int = 30_000_000) -> dict:
-    from src.sampling_validation import fit_alpha_mle, fit_alpha_ols
+def fit_alpha_ols(vec: np.ndarray) -> float:
+    """Same as modal_app.corpus_alpha_app._fit_alpha: slope of log count on log n, nonzero n = 1..10000
+    (copied so the GPU pod does not need the modal package)."""
+    n = np.arange(len(vec))
+    k = (n >= 1) & (vec > 0)
+    if k.sum() < 2:
+        return float("nan")
+    return float(np.polyfit(np.log(n[k]), np.log(vec[k]), 1)[0])
 
+
+def fit_alpha_mle(vec: np.ndarray) -> float:
+    """Same as src.sampling_validation.fit_alpha_mle: MLE of a in p(n) ∝ n^a, n = 1..10000 (Newton)."""
+    c = np.asarray(vec, float)[1:]
+    logn = np.log(np.arange(1, len(vec), dtype=float))
+    if c.sum() <= 0:
+        return float("nan")
+    s, a = float(c @ logn) / c.sum(), -1.0
+    for _ in range(100):
+        w = np.exp(a * logn - (a * logn).max())
+        p = w / w.sum()
+        mean = float(p @ logn)
+        var = float(p @ (logn - mean) ** 2)
+        a_new = float(np.clip(a + (s - mean) / var, a - 2.0, a + 2.0))
+        if abs(a_new - a) < 1e-12:
+            return a_new
+        a = a_new
+    return a
+
+
+def alpha_of(tokens: np.ndarray, tok, max_tokens: int = 30_000_000) -> dict:
     vec = np.zeros(10_001)
     step = 1_000_000
     for s in range(0, min(len(tokens), max_tokens), step):
@@ -311,7 +338,7 @@ def alpha_of(tokens: np.ndarray, tok, max_tokens: int = 30_000_000) -> dict:
             v = int(m.group(0)) if len(m.group(0)) <= 5 else 10 ** 9
             if v <= 10_000:
                 vec[v] += 1
-    return {"alpha_ols": fit_alpha_ols(vec)[0], "alpha_mle": fit_alpha_mle(vec)[0], "numbers": float(vec.sum()),
+    return {"alpha_ols": fit_alpha_ols(vec), "alpha_mle": fit_alpha_mle(vec), "numbers": float(vec.sum()),
             "share_0_1": float(vec[:2].sum() / max(vec.sum(), 1)), "tokens_counted": int(min(len(tokens), max_tokens))}
 
 
@@ -319,7 +346,8 @@ def build(arm: str, seed: int, tokens: int = TOKENS) -> Path:
     """Write <WORK>/runs/<arm>_s<seed>/train.bin: shuffled SEQ-token sequences (2/3 replay, 1/3 arm)."""
     run = WORK / "runs" / f"{arm}_s{seed}"
     out = run / "train.bin"
-    if out.exists():
+    meta = OUT / f"data_{arm}_s{seed}.json"
+    if out.exists() and meta.exists():  # complete; a bin without its json is rebuilt (windows are cached)
         return out
     run.mkdir(parents=True, exist_ok=True)
     tok = _tokenizer()
@@ -331,14 +359,14 @@ def build(arm: str, seed: int, tokens: int = TOKENS) -> Path:
     arm_t = arm_tokens(arm, n_arm, seed, tok, pool)
     seqs = np.concatenate([rep, arm_t]).reshape(-1, SEQ)
     np.random.default_rng(seed).shuffle(seqs)
-    tmp = run / "train.tmp"
-    seqs.tofile(tmp)
-    tmp.rename(out)
     info = {"arm": arm, "seed": seed, "tokens": int(seqs.size), "arm_tokens": int(n_arm), "replay_tokens": int(n_rep),
             "alpha_arm": alpha_of(arm_t, tok), "alpha_mix": alpha_of(seqs.reshape(-1), tok),
             "example_arm_text": tok.decode(arm_t[:400].tolist()), "seconds": time.time() - t}
+    tmp = run / "train.tmp"
+    seqs.tofile(tmp)
+    tmp.rename(out)
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"data_{arm}_s{seed}.json").write_text(json.dumps(info, indent=1))
+    meta.write_text(json.dumps(info, indent=1))
     print(f"[e18b] built {arm} s{seed}: {seqs.size / 1e6:.0f}M tokens, α arm {info['alpha_arm']}", flush=True)
     return out
 
