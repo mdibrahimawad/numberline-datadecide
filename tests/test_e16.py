@@ -112,7 +112,7 @@ def test_battery_finds_planted_effect():
         row["all:pmi_beta"] = row["text:pmi_beta"] = beta[i] + rng.normal(0, 0.02)
         table[f"r{i:02d}"] = row
     res = A.run_tests(table)
-    assert res["primary"]["r"] > 0.9 and res["primary"]["p_one_sided"] < 0.01
+    assert res["primary"]["all:pmi_beta"]["r"] > 0.9 and res["primary"]["all:pmi_beta"]["passes_0.025"]
     assert res["familywise"]["r_zero_code"]["p_familywise"] < 0.01
     assert res["observed"]["all:pmi_beta"]["lofo_ratio"] < 0.5
     assert np.isnan(res["observed"]["code:pmi_beta"]["r_all"])

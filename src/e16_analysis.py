@@ -119,7 +119,9 @@ def recipe_metrics(acc: dict) -> dict:
     for scope in ("all", "text", "code"):
         a = scope_acc(acc, scope)
         row = {"closeness": closeness(a["delta"]), "same_cross": same_cross(a["pairs"]),
-               "pmi_beta": pmi_beta(a["pairs"]), "pmi_beta_noyear": pmi_beta(a["pairs_noyear"]),
+               # PMI betas enter every test as log10 (a fit at its bound, e^6 = 403, would dominate r)
+               "pmi_beta": float(np.log10(pmi_beta(a["pairs"]))),
+               "pmi_beta_noyear": float(np.log10(pmi_beta(a["pairs_noyear"]))),
                **context_shares(a["context"]),
                "n_numbers": int(a["numbers"].sum()), "n_pairs": int(a["pairs"].sum() // 2),
                "tokens": int(a["tokens"])}
@@ -187,6 +189,10 @@ def run_tests(table: dict, seed: int = 16) -> dict:
     for k in keys:
         x = X[k]
         row = test_stats(x, beta, fam, code, zero)
+        ok = np.isfinite(x)
+        if ok.sum() >= 4:
+            from scipy.stats import spearmanr
+            row["spearman_all" if ok.all() else "spearman_code_recipes"] = float(spearmanr(x[ok], beta[ok])[0])
         if np.isfinite(x).all():
             row.update(lofo(x, beta, fam))
         else:  # code-only metrics: descriptive r over the code recipes only
@@ -221,11 +227,15 @@ def run_tests(table: dict, seed: int = 16) -> dict:
                       "null_q95": float(np.quantile(null[t], 0.95)),
                       "p_familywise": float((1 + (null[t] >= obs_best[t]).sum()) / (N_PERM + 1))}
 
-    # primary test: all:pmi_beta in the zero-code recipes, one-sided (r > 0), own permutation null
-    x0, b0 = X["all:pmi_beta"][zero], beta[zero]
-    r0 = _r(x0, b0)
-    perm = np.array([_r(x0, b0[rng.permutation(len(b0))]) for _ in range(10000)])
-    primary = {"r": r0, "p_one_sided": float((1 + (perm >= r0).sum()) / (len(perm) + 1)), "n": int(zero.sum())}
+    # two co-primary tests: all:pmi_beta and all:pmi_beta_noyear (log10) in the zero-code
+    # recipes, one-sided (r > 0), own permutation null; each at alpha = 0.025 (Bonferroni)
+    primary = {}
+    for key in ("all:pmi_beta", "all:pmi_beta_noyear"):
+        x0, b0 = X[key][zero], beta[zero]
+        r0 = _r(x0, b0)
+        perm = np.array([_r(x0, b0[rng.permutation(len(b0))]) for _ in range(10000)])
+        p1 = float((1 + (perm >= r0).sum()) / (len(perm) + 1))
+        primary[key] = {"r": r0, "p_one_sided": p1, "n": int(zero.sum()), "passes_0.025": p1 < 0.025}
     return {"recipes": recipes, "observed": observed, "familywise": summary, "primary": primary}
 
 

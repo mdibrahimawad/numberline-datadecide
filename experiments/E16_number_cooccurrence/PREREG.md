@@ -1,10 +1,12 @@
 # E16 pre-registration: does HOW numbers appear (not how often) drive β?
 
-Status: **DRAFT, not frozen.** One open choice (§4a) is waiting for the owner. It will be frozen before any metric is correlated with β.
+Status: **frozen before any metric was correlated with β** (the commit that adds this line). The counts for all
+25 recipes were made before freezing (`results/e16/counts/`); β was not loaded or computed before freezing.
 Before freezing, the following were done and nothing else: (i) the context rules were checked by eye on
 example occurrences from 6 code windows (dolma1_7) and 3 text windows (c4) and two rules were fixed
 (negative numbers were "arithmetic"; `$` inside identifiers was "money"); (ii) a speed pilot
-(c4 and dolma1_7, 200 windows each) measured throughput only. β was not loaded or computed
+(c4 and dolma1_7, then c4, dolma1_7, falcon, dclm-baseline; 200 windows each) measured throughput
+and showed the year problem in §4a. β was not loaded or computed
 for any of this. Code: `src/e16_cooccurrence.py` (counting), `src/e16_sweep.py` (runner),
 `src/e16_analysis.py` (metrics, target, tests), `tests/test_e16.py`.
 
@@ -76,7 +78,10 @@ except k = 10 (1468–3162, the year bin). Years co-occur with small numbers ("M
 drops to about 0 where the line predicts about +0.35. Bin 10 is one of the six fit points, so the fit is unstable:
 `pmi_beta` = 0.33, 0.40, 0.69 and **403** (= the fit bound e^6) for falcon, dclm-baseline, c4, dolma1_7.
 Without date/year occurrences the line is smooth in all four, and `pmi_beta_noyear` = 0.69–1.29.
-**Open choice (owner):** which version is the primary P1 metric. Both stay in the confirmatory family.
+**Owner's decision:** both versions are co-primary (§7). Both stay in the confirmatory family.
+
+**Scale.** `pmi_beta` and `pmi_beta_noyear` enter every test as **log10** of the fitted B, so a fit at its
+bound (e^6 = 403) cannot dominate a Pearson r. (Decided before freezing, after the pilot showed the bound hit.)
 
 ## 5. Target
 β = `fit_continuous(log10 n − 1, PC1)` over the prompts in groups {1,2,4,5,7,8} (the inside-length bands),
@@ -100,8 +105,10 @@ tests 1–4 for all 20 metrics; keep the best |r| per test and over all tests. R
 In the zero-code recipes *all* = *text*, so test 4 effectively has 11 distinct metrics.
 
 ## 7. Predictions
-- **Primary (P1).** `all:pmi_beta` correlates **positively** with β among the 18 zero-code recipes.
-  One-sided permutation p < 0.05 (10,000 permutations within the 18).
+- **Primary (P1a, P1b; co-primary).** `all:pmi_beta` (P1a) and `all:pmi_beta_noyear` (P1b), as log10,
+  correlate **positively** with β among the 18 zero-code recipes. One-sided permutation test (10,000
+  permutations within the 18), **each at p < 0.025** (Bonferroni for two primaries). P1 holds if at least
+  one passes; we report which.
 - **Secondary, directional hunches (tested two-sided, inside the family-wise null):** tighter
   co-occurrence → more log-like → lower β, so `closeness` r > 0 and `same_cross` r < 0. More
   operations on magnitudes → more linear → higher β, so `share_arithmetic`, `share_comparison`,
@@ -109,7 +116,7 @@ In the zero-code recipes *all* = *text*, so test 4 effectively has 11 distinct m
   or `share_money_unit`.
 
 ## 8. Verdict rules
-- **SUPPORTED:** P1 holds, AND the zero-code test beats chance (family-wise p < 0.05), AND the best
+- **SUPPORTED:** P1 holds (P1a or P1b), AND the zero-code test beats chance (family-wise p < 0.05), AND the best
   zero-code metric has `lofo_ratio` < 1.
 - **PARTLY:** P1 holds or the zero-code test beats chance, but not all three.
 - **NOT SUPPORTED:** neither P1 nor the zero-code family-wise test. If the overall best |r| is also
@@ -117,9 +124,9 @@ In the zero-code recipes *all* = *text*, so test 4 effectively has 11 distinct m
 - Tests 1–3 are reported with their family-wise p but do not change the verdict, because the 7 code
   recipes (all dolma/mix) dominate them.
 
-**Power.** With n = 18 and one-sided α = 0.05, a true r of 0.40 is found about half the time, and
-r ≈ 0.56 is needed for 80 % power. A null result therefore rules out only strong effects.
+**Power.** With n = 18 and one-sided α = 0.025, a true r of about 0.47 is found half the time, and
+r ≈ 0.62 is needed for 80 % power. A null result therefore rules out only strong effects.
 
 ## 9. Compute
-Runs on CPU in the Claude Code cloud container (4 cores, data over HTTPS from the Hugging Face Hub),
-no paid cloud. The pilot speed and full-run time go in RESULTS.
+Ran on CPU in the Claude Code cloud container (4 cores, data over HTTPS from the Hugging Face Hub), no paid cloud:
+26.2B tokens in about 1.5 h. One restart after a Hugging Face rate limit (finished batches were cached; resumed).
