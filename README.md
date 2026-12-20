@@ -8,7 +8,7 @@ architecture, size, tokenizer and training length, with only the pretraining dat
 differing. For each model we measure β from its hidden states, and we count every
 integer 0–10000 in **exactly the 100B tokens it was trained on**.
 
-## Where things stand (2026-10-16)
+## Where things stand (2026-12-20)
 
 | | |
 |---|---|
@@ -17,6 +17,7 @@ integer 0–10000 in **exactly the 100B tokens it was trained on**.
 | **Out of sample (E09, pre-registered)** | On the 6 Paloma baselines **no frozen formula transfers**: α is closest (MAE 0.19 vs a 0.15 bar), S overpredicts by ~0.5, **R is falsified** (predicted β ≈ 2–2.6, measured 0.8–1.0). Among the 5 Paloma models, α and β are not related at any clean layer (n = 5). |
 | **Efficient coding** | Infomax (space ∝ count) predicts the average β level (0.64 vs 0.72) but none of the differences; q = ½ ranks models (r = 0.80) at the wrong scale. |
 | **Topology of numbers (E10, E11)** | Frequent numbers sit slightly further apart at fixed size and digits in all 7 models, mainly vector length. Same tokenizer → same late-layer number topology (pre-registered, 9 models). During training the number line appears abruptly together with the copy skill (pre-registered). No holes (circles, tori) anywhere. |
+| **Code is causal (E16–E18, 2026-12-20)** | Robust β (inside-length bands, layers 5–11, median of 3 prompt seeds) tracks code share (r = 0.91); counts, α, co-occurrence, context and efficient coding add nothing beyond code (E16, E17, pre-registered). Removing code from the same recipe lowers β in 12/15 matched model pairs (E18 A1, p = 0.018). Open: which property of code (E18 Stages C, B). |
 | **Open** | Is α a cause or a correlate (content confound, e.g. math)? Training-seed noise of β. Checkpoint test (E08, pre-registered). |
 
 Details: [`docs/findings.md`](docs/findings.md).
@@ -52,6 +53,11 @@ Details: [`docs/findings.md`](docs/findings.md).
 | [E09](experiments/E09_paloma_out_of_sample/) | Paloma: do formulas frozen on DataDecide predict 6 new models? | done: no formula transfers; R falsified |
 | [E10](experiments/E10_frequency_topology/) | Frequency and topology of single numbers (9 models) | done (A–F, D2): small spacing effect, mainly vector length; same tokenizer → same number topology |
 | [E11](experiments/E11_topology_hypotheses/) | Topology hypotheses, training checkpoints, shape search | done: no holes; number line appears abruptly with the copy skill; shape search finds the last-digit code |
+| [E12](experiments/E12_one_dimensional_manifold/) | 1-D manifold test | done: no 1-D manifold detectable |
+| [E14](experiments/E14_length_vs_log/) | Length vs log | done: partly length, log compression also inside a length |
+| [E16](experiments/E16_number_cooccurrence/) | How numbers appear (co-occurrence, context) vs robust β | done (pre-registered): not supported beyond code share |
+| [E17](experiments/E17_efficient_coding_robust_beta/) | Efficient-coding β vs robust β | done (pre-registered): not supported beyond code share |
+| [E18](experiments/E18_code_causes/) | Does code cause less compression? | Stage A done: removing code lowers β (12/15 matched pairs, p = 0.018) |
 
 ## Repository layout
 

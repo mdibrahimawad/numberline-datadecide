@@ -1,0 +1,53 @@
+# E18: does code cause less number-line compression, and what about code does it?
+
+**Question.** Across the 25 DataDecide 1B models, robust β (less compression = higher β) tracks the share of
+code in the training data (r = 0.91), and nothing else about the numbers (counts, α, co-occurrence, usage
+context, efficient coding: E05, E07, E16, E17) adds anything once code share is controlled. E18 asks:
+(1) is this causal, i.e. does removing code from the *same* recipe lower β? and (2) which property of code
+does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
+
+**Status.** Stage A done (2026-12-20, RunPod A100, ~2 GPU-hours). Stage C (prompt checks) and Stage B
+(training) planned and pre-registered; see [`PLAN.md`](PLAN.md).
+
+| File | What |
+|---|---|
+| [`PLAN.md`](PLAN.md) | hypotheses H1–H8, all stages, α-in-parallel rule, costs |
+| [`PREREG_A1_A2.md`](PREREG_A1_A2.md) | A1/A2 pre-registration (frozen 86549fc) |
+| [`PREREG_A3_A4.md`](PREREG_A3_A4.md) | A3/A4 pre-registration (frozen 98bf22f) |
+| [`RESULTS_STAGE_A.md`](RESULTS_STAGE_A.md) | Stage A results, all numbers |
+
+## Stage A headline
+
+| Part | Test | Verdict |
+|---|---|---|
+| **A1** | same recipe with vs without code, 5 sizes × 3 training seeds | **REPLICATES**: β(code) > β(no code) in 12/15 pairs, p = 0.018; 3/3 seeds at 300M and 1B |
+| A2 | when during training (150M) | gap small at step 5000 (0.08), ~0.25 from 1/3 of training on |
+| A3 | one number alone, in code lines vs sentences (no copying) | gap absent (code model not higher in 2/3 seeds, both contexts) |
+| A4 | "which is larger" few-shot | uninformative: all 1B models near chance |
+| α | dolma1_7 vs no-code training data | α_OLS −1.47 vs −1.57 (moves with code); α_MLE −1.128 vs −1.112 (does not) |
+
+**Reading.** Removing code causally lowers β (matched recipes, replicated over training seeds). But the gap
+is seen with the standard β prompt `a=a,b=b,c=c,n=` (which itself looks like code) and not when a number
+is read alone. Stage C tests whether the gap survives a plain-English copy prompt and identical prompts
+(no copy filter) before the training experiments of Stage B.
+
+## How to run
+```bash
+# on a GPU (RunPod pod agent, see docs/runpod.md and runpod_jobs/queue.json)
+python -m src.e18_stage_a run --part a1 --device cuda
+python -m src.e18_stage_a run --part a2 --device cuda
+python -m src.e18_context_behaviour run --models a34 --device cuda
+python -m src.e18_context_behaviour run --models all25 --device cuda
+# reports (seconds, CPU, from committed results)
+python -m src.e18_stage_a report            # -> results/e18/report.json
+python -m src.e18_context_behaviour report  # -> results/e18/a34_report.json
+```
+
+## Outputs (`results/e18/`)
+| Path | Contents |
+|---|---|
+| `a1/<recipe>__<size>__<seed>.{npz,json}` | per-prompt targets, groups, top-5 PCA scores per layer (3 prompt seeds); copy-filter stats |
+| `a2/<recipe>__150M__default__step<N>.{npz,json}` | same, 8 training checkpoints per recipe |
+| `a34/<recipe>__1B__<seed>.json` | A3 β in code / text context, A4 accuracy per digit length |
+| `report.json`, `a34_report.json` | robust β per model, A1 pairs and sign test, A2 rows, α per recipe; A3/A4 tests |
+| `pod_logs/*.log` | full logs of the RunPod jobs |

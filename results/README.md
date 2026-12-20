@@ -31,6 +31,9 @@ access. Raw training data and model weights are **not** stored here.
 | `e11_shape_search/` | E11 shape search | `discovery.csv`, `locked.json`, `test.csv`, per-cell cache, `fig_mod_clusters.png` | `python -m src.e11_shape_search --phase discover/test` |
 | `e12_manifold/` | E12 | all tests (`tests.csv`), summary table, T1 power, verdicts, positive control, `fig_dimension_vs_k.png` | `python -m src.e12_manifold`, `src.e12_report`, `src.e12_positive_control` |
 | `beta_fine/fine_vs_data.csv` | E06 | fine β joined with exact α, numbers seen, E01 β, family | `python -m src.beta_fine_analysis` |
+| `e16/` | E16 | `counts/<recipe>.{npz,json}` (number pairs within 20 tokens, context types, code vs text), `beta_target.json` (robust β), `metrics.json`, `tests.json` | `python -m src.e16_sweep`, `src.e16_analysis` |
+| `e17/results.json` | E17 | efficient-coding β (q = 1, 1/2, 1/3) vs robust β, all tests | `python -m src.e17_efficient_coding` |
+| `e18/` | E18 | A1/A2 per-prompt PCA scores (`a1/`, `a2/`), A3/A4 per model (`a34/`), `report.json`, `a34_report.json`, RunPod logs (`pod_logs/`) | `python -m src.e18_stage_a`, `src.e18_context_behaviour` |
 
 ## Conventions
 - Recipe slugs are those in `configs/datadecide_models.json`.
