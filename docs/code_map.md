@@ -120,6 +120,8 @@ Vectors live in `mdibrahimawad/topology_number_line` (`data/<model>_vectors/`, `
 | `e17_efficient_coding.py` | E17: efficient-coding β (q = 1, 1/2, 1/3) from exact counts vs robust β |
 | `e18_stage_a.py` | E18 A1/A2: code vs no-code matched pairs across sizes/seeds/checkpoints, robust β, sign test, α per recipe |
 | `e18_context_behaviour.py` | E18 A3/A4: β for a number in code vs text context; "which is larger" accuracy |
+| `e18_stage_c.py` | E18 C: β with plain-English and arrow copy prompts and without the copy filter, A1 pairs + 25 recipes, α next to β |
+| `e18_stage_b.py` | E18 B: continued pretraining of the no-code 300M model on 10 equal-token data arms (data build from DataDecide windows, number transforms, synthetic text, training loop, β at 4 points, α of the data) |
 | `e11_shape_search.py`, `e11_shape_figure.py` | E11 shape search (discover / lock / test, resumable) and its figure |
 
 ## utils/
@@ -147,4 +149,5 @@ and the E00 counters.
 | `test_paloma_predictions.py` | E09 predictions = frozen lines applied to the corpus summaries (checked by hand), extrapolation flags |
 | `test_corpus_sample.py` | the random-sample counter on real files in every format over local HTTP: prefix + fractional last file, strata in proportion, corpus smaller than the budget, byte-range pieces count each line once |
 | `test_runpod_beta.py` | the GPU runner end to end with a fake worker and fake HF (full repo ids -> slug file names, upload, self-delete) |
+| `test_e18_stage_b.py` | E18 B number transforms (names, resample, shuffle, no powers of two), synthetic arithmetic is correct, code-line detector, document split |
 | `test_e16.py` | E16 byte decoding vs tokenizer, number regex, context rules, pair counting, PMI β on a planted line |

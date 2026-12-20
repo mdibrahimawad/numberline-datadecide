@@ -15,6 +15,8 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 | [`PREREG_A1_A2.md`](PREREG_A1_A2.md) | A1/A2 pre-registration (frozen 86549fc) |
 | [`PREREG_A3_A4.md`](PREREG_A3_A4.md) | A3/A4 pre-registration (frozen 98bf22f) |
 | [`RESULTS_STAGE_A.md`](RESULTS_STAGE_A.md) | Stage A results, all numbers |
+| [`PREREG_C.md`](PREREG_C.md) | Stage C (prompt format, no copy filter), frozen before running |
+| [`PREREG_B.md`](PREREG_B.md) | Stage B (continued pretraining, 10 arms), frozen before training |
 
 ## Stage A headline
 
@@ -38,9 +40,14 @@ python -m src.e18_stage_a run --part a1 --device cuda
 python -m src.e18_stage_a run --part a2 --device cuda
 python -m src.e18_context_behaviour run --models a34 --device cuda
 python -m src.e18_context_behaviour run --models all25 --device cuda
+python -m src.e18_stage_c run --models a1 --device cuda      # Stage C
+python -m src.e18_stage_c run --models all25 --device cuda
+python -m src.e18_stage_b train --arm control --seed 0 --device cuda   # Stage B, one run (builds its data)
 # reports (seconds, CPU, from committed results)
 python -m src.e18_stage_a report            # -> results/e18/report.json
 python -m src.e18_context_behaviour report  # -> results/e18/a34_report.json
+python -m src.e18_stage_c report            # -> results/e18/c_report.json
+python -m src.e18_stage_b report            # -> results/e18/b_report.json
 ```
 
 ## Outputs (`results/e18/`)
@@ -50,4 +57,7 @@ python -m src.e18_context_behaviour report  # -> results/e18/a34_report.json
 | `a2/<recipe>__150M__default__step<N>.{npz,json}` | same, 8 training checkpoints per recipe |
 | `a34/<recipe>__1B__<seed>.json` | A3 β in code / text context, A4 accuracy per digit length |
 | `report.json`, `a34_report.json` | robust β per model, A1 pairs and sign test, A2 rows, α per recipe; A3/A4 tests |
+| `c/<condition>/<model>.{npz,json}` | Stage C: same as `a1/` for prompts `prose`, `arrow` and `eqnf` (no copy filter) |
+| `b/<arm>_s<seed>/` | Stage B run: `eq_t*.npz`, `prose_t*.npz` (β at 0, 1/3, 2/3, all tokens), `summary.json`, `train_log.jsonl` |
+| `b/data_<arm>_s<seed>.json` | Stage B data: token counts, α (OLS, MLE) of the arm data and the mixture, sample text |
 | `pod_logs/*.log` | full logs of the RunPod jobs |

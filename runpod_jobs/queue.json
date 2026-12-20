@@ -1,9 +1,9 @@
-{
- "shutdown": false,
- "max_parallel": 3,
- "jobs": [
-  {"id": "e18-a1", "cmd": "python -m src.e18_stage_a run --part a1 --device cuda", "outputs": ["results/e18"]},
-  {"id": "e18-a2", "cmd": "python -m src.e18_stage_a run --part a2 --device cuda", "outputs": ["results/e18"]},
-  {"id": "e18-a34", "cmd": "python -m src.e18_context_behaviour run --models a34 --device cuda && python -m src.e18_context_behaviour run --models all25 --device cuda", "outputs": ["results/e18"]}
- ]
-}
+{"shutdown": false, "max_parallel": 4, "jobs": [
+ {"id": "e18-a1", "cmd": "python -m src.e18_stage_a run --part a1 --device cuda", "outputs": ["results/e18/a1"]},
+ {"id": "e18-a2", "cmd": "python -m src.e18_stage_a run --part a2 --device cuda", "outputs": ["results/e18/a2"]},
+ {"id": "e18-a34", "cmd": "python -m src.e18_context_behaviour run --models a34 --device cuda && python -m src.e18_context_behaviour run --models all25 --device cuda", "outputs": ["results/e18/a34"]},
+ {"id": "e18-c-a1", "cmd": "python -m src.e18_stage_c run --models a1 --device cuda", "outputs": ["results/e18/c"]},
+ {"id": "e18-c-all25", "cmd": "python -m src.e18_stage_c run --models all25 --device cuda", "outputs": ["results/e18/c"]},
+ {"id": "e18-b-pilot-s0", "cmd": "python -m src.e18_stage_b train --arm control --seed 0 --device cuda && python -m src.e18_stage_b train --arm code --seed 0 --device cuda", "outputs": ["results/e18/b"]},
+ {"id": "e18-b-pilot-s1", "cmd": "python -m src.e18_stage_b train --arm control --seed 1 --device cuda && python -m src.e18_stage_b train --arm code --seed 1 --device cuda", "outputs": ["results/e18/b"]}
+]}
