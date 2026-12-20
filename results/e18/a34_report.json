@@ -1,0 +1,29 @@
+{
+ "paired": {
+  "default": {
+   "delta_code_ctx": -0.10121292727728748,
+   "delta_text_ctx": -0.0899511755478688,
+   "delta_acc_4digit": 0.06333333333333335,
+   "delta_acc_all": 0.0
+  },
+  "large-aux-2": {
+   "delta_code_ctx": -0.2789004083714599,
+   "delta_text_ctx": -0.2045734567483899,
+   "delta_acc_4digit": -0.07500000000000001,
+   "delta_acc_all": -0.011666666666666659
+  },
+  "large-aux-3": {
+   "delta_code_ctx": 0.06132278681840764,
+   "delta_text_ctx": 0.11473546276561297,
+   "delta_acc_4digit": 0.04333333333333339,
+   "delta_acc_all": 0.031666666666666676
+  }
+ },
+ "a4_all25": {
+  "n": 25,
+  "spearman_beta_acc4": 0.05272273343309289,
+  "pearson_beta_acc4": 0.17583498336765765,
+  "spearman_alpha_ols_acc4": 0.15278047571487502,
+  "spearman_alpha_mle_acc4": 0.17817974875563508
+ }
+}

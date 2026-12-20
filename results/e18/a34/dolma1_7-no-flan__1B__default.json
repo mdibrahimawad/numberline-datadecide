@@ -1,0 +1,16 @@
+{
+ "name": "dolma1_7-no-flan__1B__default",
+ "repo": "allenai/DataDecide-dolma1_7-no-flan-1B",
+ "recipe": "dolma1_7-no-flan",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.4866666666666667,
+  "margin_2digit": -0.31434511257956427,
+  "acc_3digit": 0.4866666666666667,
+  "margin_3digit": -0.11569599753556152,
+  "acc_4digit": 0.5883333333333334,
+  "margin_4digit": 0.12915835980325938,
+  "acc_all": 0.5205555555555555
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "dolma1_7-no-math-code__1B__default",
+ "repo": "allenai/DataDecide-dolma1_7-no-math-code-1B",
+ "recipe": "dolma1_7-no-math-code",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.5133333333333333,
+  "margin_2digit": -0.1788142308096091,
+  "acc_3digit": 0.43833333333333335,
+  "margin_3digit": -0.3487383971735835,
+  "acc_4digit": 0.535,
+  "margin_4digit": 0.08365975690384705,
+  "acc_all": 0.4955555555555556
+ }
+}

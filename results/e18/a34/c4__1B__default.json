@@ -1,0 +1,16 @@
+{
+ "name": "c4__1B__default",
+ "repo": "allenai/DataDecide-c4-1B",
+ "recipe": "c4",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.5266666666666666,
+  "margin_2digit": 0.3934501858296183,
+  "acc_3digit": 0.5083333333333333,
+  "margin_3digit": -0.12521669321402443,
+  "acc_4digit": 0.46166666666666667,
+  "margin_4digit": -0.3429699338512728,
+  "acc_all": 0.4988888888888889
+ }
+}

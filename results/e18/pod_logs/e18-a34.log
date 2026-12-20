@@ -1,0 +1,87 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:12<00:12, 12.68s/it]Downloading shards: 100%|██████████| 2/2 [00:14<00:00,  6.28s/it]Downloading shards: 100%|██████████| 2/2 [00:14<00:00,  7.24s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.85it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.91it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.71it/s]
+[e18-a34] dolma1_7__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:13<00:13, 13.88s/it]Downloading shards: 100%|██████████| 2/2 [00:16<00:00,  7.05s/it]Downloading shards: 100%|██████████| 2/2 [00:16<00:00,  8.07s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.25it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.53it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.28it/s]
+[e18-a34] dolma1_7__1B__large-aux-2
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:17<00:17, 17.66s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  8.35s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  9.75s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.15it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.60it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.52it/s]
+[e18-a34] dolma1_7__1B__large-aux-3
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:15<00:15, 15.83s/it]Downloading shards: 100%|██████████| 2/2 [00:18<00:00,  7.99s/it]Downloading shards: 100%|██████████| 2/2 [00:18<00:00,  9.16s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.05it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.77it/s]
+[e18-a34] dolma1_7-no-code__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:17<00:17, 17.20s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  8.38s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  9.71s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.14it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.94it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.78it/s]
+[e18-a34] dolma1_7-no-code__1B__large-aux-2
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:18<00:18, 18.53s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00,  8.97s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00, 10.41s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.81it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.23it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.30it/s]
+[e18-a34] dolma1_7-no-code__1B__large-aux-3
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:11<00:11, 11.85s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  5.81s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  6.72s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.28it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.44it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.21it/s]
+[e18-a34] c4__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:11<00:11, 11.89s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  6.08s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  6.96s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.27it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.45it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.22it/s]
+[e18-a34] dclm-baseline__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:17<00:17, 17.63s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  8.53s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  9.89s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.00it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.77it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.62it/s]
+[e18-a34] dclm-baseline-25p-dolma1.7-75p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:22<00:22, 22.85s/it]Downloading shards: 100%|██████████| 2/2 [00:26<00:00, 11.34s/it]Downloading shards: 100%|██████████| 2/2 [00:26<00:00, 13.06s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.06it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.40it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.14it/s]
+[e18-a34] dclm-baseline-50p-dolma1.7-50p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:24<00:24, 24.33s/it]Downloading shards: 100%|██████████| 2/2 [00:26<00:00, 11.09s/it]Downloading shards: 100%|██████████| 2/2 [00:26<00:00, 13.08s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.11it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.89it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.74it/s]
+[e18-a34] dclm-baseline-75p-dolma1.7-25p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:21<00:21, 21.79s/it]Downloading shards: 100%|██████████| 2/2 [00:24<00:00, 10.37s/it]Downloading shards: 100%|██████████| 2/2 [00:24<00:00, 12.09s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.36it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.59it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.35it/s]
+[e18-a34] dclm-baseline-qc-10p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:22<00:22, 22.74s/it]Downloading shards: 100%|██████████| 2/2 [00:24<00:00, 10.52s/it]Downloading shards: 100%|██████████| 2/2 [00:24<00:00, 12.35s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.69it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.60it/s]
+[e18-a34] dclm-baseline-qc-20p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:15<00:15, 15.62s/it]Downloading shards: 100%|██████████| 2/2 [00:17<00:00,  7.51s/it]Downloading shards: 100%|██████████| 2/2 [00:17<00:00,  8.73s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.82it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.53it/s]
+[e18-a34] dclm-baseline-qc-7p-fw2__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:19<00:19, 19.83s/it]Downloading shards: 100%|██████████| 2/2 [00:22<00:00,  9.64s/it]Downloading shards: 100%|██████████| 2/2 [00:22<00:00, 11.17s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.50it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.35it/s]
+[e18-a34] dclm-baseline-qc-7p-fw3__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:23<00:23, 23.02s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 11.20s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 12.97s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.62it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.09it/s]
+[e18-a34] dclm-baseline-qc-fw-10p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:17<00:17, 17.86s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  8.52s/it]Downloading shards: 100%|██████████| 2/2 [00:19<00:00,  9.92s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.13it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.40it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.15it/s]
+[e18-a34] dclm-baseline-qc-fw-3p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:15<00:15, 15.49s/it]Downloading shards: 100%|██████████| 2/2 [00:17<00:00,  7.85s/it]Downloading shards: 100%|██████████| 2/2 [00:17<00:00,  9.00s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.83it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.28it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.19it/s]
+[e18-a34] dolma1_6plus__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:15<00:15, 15.52s/it]Downloading shards: 100%|██████████| 2/2 [00:17<00:00,  7.69s/it]Downloading shards: 100%|██████████| 2/2 [00:17<00:00,  8.86s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  2.76it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.85it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  3.62it/s]
+[e18-a34] dolma1_7-no-flan__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:24<00:24, 24.28s/it]Downloading shards: 100%|██████████| 2/2 [00:26<00:00, 11.33s/it]Downloading shards: 100%|██████████| 2/2 [00:26<00:00, 13.27s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.72it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.51it/s]
+[e18-a34] dolma1_7-no-math-code__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:23<00:23, 23.02s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 10.85s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 12.67s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.78it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.56it/s]
+[e18-a34] dolma1_7-no-reddit__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:19<00:19, 19.02s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00,  8.94s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00, 10.45s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.09it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.59it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.49it/s]
+[e18-a34] falcon__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:14<00:14, 14.79s/it]Downloading shards: 100%|██████████| 2/2 [00:16<00:00,  7.14s/it]Downloading shards: 100%|██████████| 2/2 [00:16<00:00,  8.29s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.24it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.50it/s]
+[e18-a34] falcon-and-cc__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:11<00:11, 11.49s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  5.89s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  6.73s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.94it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.86it/s]
+[e18-a34] falcon-and-cc-qc-10p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:18<00:18, 18.25s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00,  8.81s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00, 10.23s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.32it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.82it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.72it/s]
+[e18-a34] falcon-and-cc-qc-20p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:16<00:16, 16.05s/it]Downloading shards: 100%|██████████| 2/2 [00:18<00:00,  7.80s/it]Downloading shards: 100%|██████████| 2/2 [00:18<00:00,  9.04s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.10it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.69it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.57it/s]
+[e18-a34] falcon-and-cc-qc-orig-10p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:11<00:11, 11.97s/it]Downloading shards: 100%|██████████| 2/2 [00:14<00:00,  6.25s/it]Downloading shards: 100%|██████████| 2/2 [00:14<00:00,  7.11s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.96it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.45it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.35it/s]
+[e18-a34] falcon-and-cc-qc-tulu-10p__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:13<00:13, 13.78s/it]Downloading shards: 100%|██████████| 2/2 [00:15<00:00,  6.74s/it]Downloading shards: 100%|██████████| 2/2 [00:15<00:00,  7.80s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.18it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.09it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.91it/s]
+[e18-a34] fineweb-edu__1B__default
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:12<00:12, 12.45s/it]Downloading shards: 100%|██████████| 2/2 [00:15<00:00,  6.68s/it]Downloading shards: 100%|██████████| 2/2 [00:15<00:00,  7.55s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  4.30it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.23it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  5.04it/s]
+[e18-a34] fineweb-pro__1B__default

@@ -1,0 +1,34 @@
+{
+ "name": "dolma1_7-no-code__1B__large-aux-3",
+ "repo": "allenai/DataDecide-dolma1_7-no-code-1B",
+ "recipe": "dolma1_7-no-code",
+ "train_seed": "large-aux-3",
+ "revision": "step69369-seed-large-aux-3",
+ "a3": {
+  "code": {
+   "beta": 1.7543433169699771,
+   "per_prompt_seed": [
+    1.7543433169699771,
+    1.816818734151773,
+    1.695425051135268
+   ]
+  },
+  "text": {
+   "beta": 1.9580390035432842,
+   "per_prompt_seed": [
+    1.9580390035432842,
+    2.0106342461627658,
+    1.8949738409328674
+   ]
+  }
+ },
+ "a4": {
+  "acc_2digit": 0.475,
+  "margin_2digit": 0.1592676997681459,
+  "acc_3digit": 0.4533333333333333,
+  "margin_3digit": -0.10505163467178742,
+  "acc_4digit": 0.4633333333333333,
+  "margin_4digit": 0.05707358946402868,
+  "acc_all": 0.4638888888888889
+ }
+}
