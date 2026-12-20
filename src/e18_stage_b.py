@@ -404,6 +404,11 @@ def train(arm: str, seed: int, device: str, micro: int, accum: int, lr: float, b
     from src.geometry import GeometryConfig, _load_model, _resolve_device
 
     data = build(arm, seed, tokens)
+    import fcntl
+
+    lock = open(WORK / "gpu_train.lock", "w")  # one training run on the GPU at a time
+    print(f"[e18b] {arm}_s{seed}: waiting for the training lock", flush=True)
+    fcntl.flock(lock, fcntl.LOCK_EX)
     seqs = np.memmap(data, dtype=np.uint16, mode="r").reshape(-1, SEQ)
     run_name = f"{arm}_s{seed}"
     log_path = OUT / run_name / "train_log.jsonl"
@@ -485,8 +490,8 @@ def main(argv=None) -> int:
     ap.add_argument("--arm", default="control", choices=ARMS)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--device", default="cuda")
-    ap.add_argument("--micro", type=int, default=16)
-    ap.add_argument("--accum", type=int, default=4)
+    ap.add_argument("--micro", type=int, default=8)
+    ap.add_argument("--accum", type=int, default=8)
     ap.add_argument("--lr", type=float, default=3e-4)
     ap.add_argument("--batch", type=int, default=128, help="eval batch")
     ap.add_argument("--tokens", type=int, default=TOKENS)
