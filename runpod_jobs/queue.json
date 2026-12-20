@@ -1,0 +1,9 @@
+{
+ "shutdown": false,
+ "max_parallel": 3,
+ "jobs": [
+  {"id": "e18-a1", "cmd": "python -m src.e18_stage_a run --part a1 --device cuda", "outputs": ["results/e18"]},
+  {"id": "e18-a2", "cmd": "python -m src.e18_stage_a run --part a2 --device cuda", "outputs": ["results/e18"]},
+  {"id": "e18-a34", "cmd": "python -m src.e18_context_behaviour run --models a34 --device cuda && python -m src.e18_context_behaviour run --models all25 --device cuda", "outputs": ["results/e18"]}
+ ]
+}
