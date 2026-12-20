@@ -25,3 +25,14 @@ Continue training a no-code model (or train small models from scratch if A1 show
 equal-token arms: control, real code, code with numbers replaced by names, code with numbers shuffled,
 text with code's number mix, plain-English operations, counting lists, math only, code without special
 constants. Pilot first: control vs real code.
+
+## α in parallel (owner's request, 2026-12-20)
+Every test reports α next to β. α = power-law exponent of the training data's number counts, both
+versions (line fit OLS, maximum likelihood MLE), from exact counts.
+- Stage A: per code/no-code pair, Δα next to Δβ (α is a recipe property, the same at every size);
+  A4: the 25-recipe accuracy test is repeated with α in place of β.
+- Stage B: α of each arm's added data is measured; test whether Δα across arms predicts Δβ.
+  Arms 3 (shuffled numbers) and 4 (text with code's number mix) change α without code operations,
+  so they test "α drives β" directly.
+Already found (E17 follow-up): line-fit α rises with code share (r = 0.75) and correlates with β
+(0.67) across 25 recipes, but not within the 18 no-code recipes (−0.15); MLE α does not change with code.

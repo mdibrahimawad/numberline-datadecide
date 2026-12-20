@@ -147,8 +147,22 @@ def report() -> dict:
         res["a1_sign_test"] = {"n": int(len(allv)), "positive": int((allv > 0).sum()),
                                "p_one_sided": float(binomtest(int((allv > 0).sum()), len(allv), 0.5,
                                                               alternative="greater").pvalue)}
+    res["alpha"] = recipe_alpha()
     (OUT / "report.json").write_text(json.dumps(res, indent=1))
     return res
+
+
+def recipe_alpha() -> dict:
+    """α of each recipe's training data (exact seed-2 100B counts, E04): reported next to every β change."""
+    import csv
+
+    out = {}
+    for row in csv.DictReader(open(REPO / "results/corpus_alpha_datadecide/alpha_seed2.csv")):
+        out[row["recipe"]] = {"alpha_ols": float(row["alpha_ols"]), "alpha_mle": float(row["alpha_mle"])}
+    a, b = out.get(RECIPES[0]), out.get(RECIPES[1])
+    if a and b:
+        out["delta_code_minus_nocode"] = {k: a[k] - b[k] for k in a}
+    return out
 
 
 def main(argv=None) -> int:

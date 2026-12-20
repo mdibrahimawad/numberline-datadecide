@@ -205,6 +205,14 @@ def report() -> dict:
             b, a = np.array(xs).T
             res["a4_all25"] = {"n": len(xs), "spearman_beta_acc4": float(spearmanr(b, a)[0]),
                                "pearson_beta_acc4": float(np.corrcoef(b, a)[0, 1])}
+            # the same test with α (exact seed-2 counts) in place of β
+            import csv
+            alpha = {r["recipe"]: r for r in csv.DictReader(open(REPO / "results/corpus_alpha_datadecide/alpha_seed2.csv"))}
+            for key in ("alpha_ols", "alpha_mle"):
+                xa = [(float(alpha[r["recipe"]][key]), r["a4"]["acc_4digit"]) for r in rows.values()
+                      if r["train_seed"] == "default" and r["recipe"] in alpha and "a4" in r]
+                al, ac = np.array(xa).T
+                res["a4_all25"][f"spearman_{key}_acc4"] = float(spearmanr(al, ac)[0])
     (OUT / "a34_report.json").write_text(json.dumps(res, indent=1))
     return res
 
