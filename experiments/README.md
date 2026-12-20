@@ -22,6 +22,7 @@ number, problems met). Code lives in the shared packages (`src/`, `modal_app/`,
 | [E12](E12_one_dimensional_manifold/) | 1-D manifold test | Do number hidden states lie on a 1-D manifold? | **done (pre-registered)** | no 1-D manifold detectable (no power at real noise); not reducible to smoothness; digit-additive distances; periodic residuals; positive control failed |
 | [E14](E14_length_vs_log/) | Length vs log | Is the log number line just digit length (Prof. Hilal's one-hot argument)? | **done (pre-registered)** | partly: length jump ≈ 28 % of the decade rise in β models; log compression also inside a length; Qwen copy reading is a length staircase |
 | [E16](E16_number_cooccurrence/) | How numbers appear | Do number co-occurrence and usage context (not counts) predict β? | **done (pre-registered)** | not supported: only code markers (index/comparison share) track β; with code controlled or in the 18 no-code recipes, no better than shuffled β |
+| [E17](E17_efficient_coding_robust_beta/) | Efficient coding vs robust β | Does the β predicted from training counts (efficient coding) match robust β? | **done (pre-registered)** | not supported: r ≈ 0.75 over 25 (q = 1/2) but 0.01 with code share controlled, −0.06 in the 18 no-code recipes |
 
 ## Dependencies between experiments
 
