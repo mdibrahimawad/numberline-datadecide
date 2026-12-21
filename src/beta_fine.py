@@ -53,6 +53,12 @@ def band(g: int, rel: float = BAND) -> range:
     return range(math.ceil(c * (1 - rel)), math.floor(c * (1 + rel)) + 1)
 
 
+# digit-free contexts placed before the standard prompt (E18 C4, "context switch")
+PY_CONTEXT = ("def scale(values, factor):\n    result = []\n    for v in values:\n"
+              "        result.append(v * factor)\n    return result\n\n")
+PROSE_CONTEXT = ("The garden behind the old house was quiet in the morning. Birds moved between the trees, "
+                 "and the gardener walked slowly along the path, checking each plant before the heat of the day.\n\n")
+
 # prompt formats (E18 C1): "eq" is the protocol of every earlier experiment
 FORMATS = {
     "eq": lambda ctx, n: ",".join(f"{c}={c}" for c in ctx) + f",{n}=",
@@ -63,6 +69,12 @@ FORMATS = {
     "eqnl": lambda ctx, n: "".join(f"{c}={c}\n" for c in ctx) + f"{n}=",
     "colon": lambda ctx, n: ",".join(f"{c}:{c}" for c in ctx) + f",{n}:",
     "equals": lambda ctx, n: " ".join(f"{c} equals {c}." for c in ctx) + f" {n} equals",
+    # E18 C4: other structured formats, and the standard prompt after a code / prose context
+    "json": lambda ctx, n: "{" + ", ".join(f'"{c}": {c}' for c in ctx) + f', "{n}":',
+    "csv": lambda ctx, n: "".join(f"{c},{c}\n" for c in ctx) + f"{n},",
+    "latex": lambda ctx, n: ", ".join(f"${c}={c}$" for c in ctx) + f", ${n}=",
+    "pyctx": lambda ctx, n: PY_CONTEXT + ",".join(f"{c}={c}" for c in ctx) + f",{n}=",
+    "prosectx": lambda ctx, n: PROSE_CONTEXT + ",".join(f"{c}={c}" for c in ctx) + f",{n}=",
 }
 
 

@@ -16,8 +16,8 @@ learning sensitivity to prompt templates.
 | # | Idea | Shows | Cost | Status |
 |---|---|---|---|---|
 | F1 | C3: `5 = 5,` (spaces), `5=5⏎`, `5:5,`, `5 equals 5.` | which part of the format (the `=` sign, missing spaces, comma list) triggers compression | 2–3 GPU h | **Run** (PREREG_C3_D1_B10) |
-| F2 | number in a JSON / CSV / table row (`"a": 5`, `5,5`), Markdown table, LaTeX `$x=5$` | is it "structured data" in general? | 2 GPU h | Next |
-| F3 | in-context switch: 20 lines of Python before the `n=` prompt vs 20 lines of prose | can the no-code model be put into "code mode" by context alone? | 1 GPU h | Next |
+| F2 | number in a JSON / CSV / table row (`"a": 5`, `5,5`), Markdown table, LaTeX `$x=5$` | is it "structured data" in general? | 2 GPU h | **Run** (PREREG_C4_H1) |
+| F3 | in-context switch: 20 lines of Python before the `n=` prompt vs 20 lines of prose | can the no-code model be put into "code mode" by context alone? | 1 GPU h | **Run** (PREREG_C4_H1) |
 | F4 | β of the *same* hidden states read at the `=` token vs at the number's last token | where in the prompt the compression happens | 0.5 GPU h | Next |
 
 ## 2. Information, not just shape (probing literature)
@@ -67,7 +67,7 @@ language models" designs.
 A4 failed because 1B models answer "which is larger" at chance. Easier tasks:
 | # | Idea | Shows | Cost | Status |
 |---|---|---|---|---|
-| H1 | next-number continuation: "x=4997, x=4998, x=" (and in prose); accuracy and log-prob | does the `=` compression hurt counting in that format? | 1 GPU h | Next |
+| H1 | next-number continuation: "x=4997, x=4998, x=" (and in prose); accuracy and log-prob | does the `=` compression hurt counting in that format? | 1 GPU h | **Run** (PREREG_C4_H1) |
 | H2 | approximate copying error: how far off are wrong copies (|log error|) per band and format | compression → larger errors for big numbers | free (copy-filter logs) | Next |
 
 ## 7. Semantics of numbers ("what kind of number")

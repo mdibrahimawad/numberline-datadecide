@@ -71,6 +71,20 @@
    "outputs": [
     "results/e18/c"
    ]
+  },
+  {
+   "id": "e18-c4",
+   "cmd": "python -m src.e18_stage_c run --models c4 --device cuda",
+   "outputs": [
+    "results/e18/c"
+   ]
+  },
+  {
+   "id": "e18-h1",
+   "cmd": "python -m src.e18_h1_count run --device cuda",
+   "outputs": [
+    "results/e18/h1"
+   ]
   }
  ]
 }
