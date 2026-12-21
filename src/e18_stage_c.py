@@ -28,6 +28,9 @@ import numpy as np
 from src.e18_stage_a import OUT, PROMPT_SEEDS, jobs as a1_jobs, robust_beta
 
 CONDITIONS = {"prose": ("prose", True), "arrow": ("arrow", True), "eqnf": ("eq", False)}
+C3 = {"eqsp": ("eqsp", True), "eqnl": ("eqnl", True), "colon": ("colon", True), "equals": ("equals", True)}
+ALL_CONDITIONS = {**CONDITIONS, **C3}
+C3_SIZES = ("300M", "750M", "1B")
 FINAL_1B = "step69369-seed-default"
 BETA_DIR = Path(__file__).resolve().parent.parent / "results" / "beta_fine" / FINAL_1B
 
@@ -35,24 +38,27 @@ BETA_DIR = Path(__file__).resolve().parent.parent / "results" / "beta_fine" / FI
 def model_jobs(which: str) -> list[dict]:
     if which == "a1":
         return a1_jobs("a1")
+    if which == "c3":  # A1 pairs at 300M, 750M, 1B, then the 25 recipes
+        return [j for j in a1_jobs("a1") if j["size"] in C3_SIZES] + model_jobs("all25")
     recipes = sorted(p.stem for p in BETA_DIR.glob("*.npz"))
     return [{"name": f"{r}__1B__default", "repo": f"allenai/DataDecide-{r}-1B", "recipe": r, "size": "1B",
              "train_seed": "default", "revision": FINAL_1B, "step": 69369} for r in recipes]
 
 
-def run(which: str, device: str, batch: int) -> None:
+def run(which: str, device: str, batch: int, conditions=None) -> None:
     from src.beta_fine import run_model
     from src.geometry import GeometryConfig, _load_model, _resolve_device
 
     for i, j in enumerate(model_jobs(which)):
-        todo = [c for c in CONDITIONS if not (OUT / "c" / c / f"{j['name']}.npz").exists()]
+        conds = conditions or (C3 if which == "c3" else CONDITIONS)
+        todo = [c for c in conds if not (OUT / "c" / c / f"{j['name']}.npz").exists()]
         if not todo:
             continue
         print(f"[e18c] {i + 1} {j['name']} @ {j['revision']}: {todo}", flush=True)
         cfg = GeometryConfig(model_name=j["repo"], model_revision=j["revision"], device=device, dtype="float32")
         mt = _load_model(cfg, _resolve_device(device), None)
         for c in todo:
-            fmt, filt = CONDITIONS[c]
+            fmt, filt = ALL_CONDITIONS[c]
             folder = OUT / "c" / c
             folder.mkdir(parents=True, exist_ok=True)
             payload, arrays = run_model(j["repo"], j["revision"], seeds=list(PROMPT_SEEDS), k=100, batch=batch,
@@ -115,7 +121,9 @@ def report() -> dict:
     std_a1 = {p.stem: robust_beta(p)["beta"] for p in (OUT / "a1").glob("*.npz") if ".tmp" not in p.name}
     std_25 = {p.stem: robust_beta(p)["beta"] for p in BETA_DIR.glob("*.npz")}
     res["standard"] = {"a1_pairs": _pairs(std_a1), "a1_sign": _sign(list(_pairs(std_a1).values()))}
-    for c in CONDITIONS:
+    for c in ALL_CONDITIONS:
+        if not (OUT / "c" / c).exists():
+            continue
         rows = {p.stem: robust_beta(p)["beta"] for p in (OUT / "c" / c).glob("*.npz") if ".tmp" not in p.name}
         pairs = _pairs(rows)
         by_size: dict = {}
@@ -138,7 +146,7 @@ def report() -> dict:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=("run", "report"))
-    ap.add_argument("--models", default="a1", choices=("a1", "all25"))
+    ap.add_argument("--models", default="a1", choices=("a1", "all25", "c3"))
     ap.add_argument("--device", default="cpu")
     ap.add_argument("--batch", type=int, default=64)
     a = ap.parse_args(argv)

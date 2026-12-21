@@ -17,6 +17,8 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 | [`RESULTS_STAGE_A.md`](RESULTS_STAGE_A.md) | Stage A results, all numbers |
 | [`PREREG_C.md`](PREREG_C.md) | Stage C (prompt format, no copy filter), frozen before running |
 | [`RESULTS_STAGE_C.md`](RESULTS_STAGE_C.md) | Stage C results |
+| [`PREREG_C3_D1_B10.md`](PREREG_C3_D1_B10.md) | C3 (which part of `=`), D1 (`=` exposure in the data), arm 10, frozen before running |
+| [`IDEAS.md`](IDEAS.md) | idea bank: 30 more experiments from 7 angles (format, probing, data attribution, mixtures, natural experiments, behaviour, semantics) |
 | [`PREREG_B.md`](PREREG_B.md) | Stage B (continued pretraining, 10 arms), frozen before training |
 
 ## Stage A headline

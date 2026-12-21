@@ -58,6 +58,11 @@ FORMATS = {
     "eq": lambda ctx, n: ",".join(f"{c}={c}" for c in ctx) + f",{n}=",
     "prose": lambda ctx, n: " ".join(f"{c} is {c}." for c in ctx) + f" {n} is",
     "arrow": lambda ctx, n: "".join(f"{c} -> {c}\n" for c in ctx) + f"{n} ->",
+    # E18 C3: which part of the '=' format matters
+    "eqsp": lambda ctx, n: ", ".join(f"{c} = {c}" for c in ctx) + f", {n} =",
+    "eqnl": lambda ctx, n: "".join(f"{c}={c}\n" for c in ctx) + f"{n}=",
+    "colon": lambda ctx, n: ",".join(f"{c}:{c}" for c in ctx) + f",{n}:",
+    "equals": lambda ctx, n: " ".join(f"{c} equals {c}." for c in ctx) + f" {n} equals",
 }
 
 

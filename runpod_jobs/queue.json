@@ -64,6 +64,13 @@
    "outputs": [
     "results/e18/b"
    ]
+  },
+  {
+   "id": "e18-c3",
+   "cmd": "python -m src.e18_stage_c run --models c3 --device cuda",
+   "outputs": [
+    "results/e18/c"
+   ]
   }
  ]
 }

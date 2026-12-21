@@ -60,3 +60,8 @@ def test_window_without_complete_document_is_skipped(monkeypatch):
     monkeypatch.setattr(b, "fetch_all", lambda ws: [long_doc, good])
     out = b.arm_tokens("code", 1000, 0, tok=None, pool=None)
     assert len(out) == 1000 and b.EOS in out
+
+
+def test_text_eq_writes_numbers_after_equals():
+    out = b.text_eq("We had 12 cats in 2020.", random.Random(0))
+    assert "=12 " in out and "=2020." in out and out.count("=") == 2

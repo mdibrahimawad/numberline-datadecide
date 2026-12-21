@@ -16,6 +16,7 @@ smallest size where removing code lowered β in 3/3 training seeds). Each run tr
     7    math            proof-pile-2 documents that are not code (arxiv, web math)  H8 (math)
     8    code_nospecial  code, powers of two (and 2^k - 1) -> other numbers           H6 (constants)
     9    text_shuffle    no-code text, numbers shuffled within each document          H4 (kinds / meaning)
+    10   text_eq         no-code text, every number n written as name=n (e.g. x=17)   H7 ('=' format alone)
 
 Numbers drawn for arms 3-6 come from one pool: all integer literals (0-10^6) of the code data.
 For each run: robust β (standard prompt and plain-English prompt) at 0, 1/3, 2/3 and all of the tokens,
@@ -55,7 +56,7 @@ TOKENS = 300_000_000
 ARM_SHARE = 1 / 3
 EVAL_FRACTIONS = (0.0, 1 / 3, 2 / 3, 1.0)
 ARMS = ("control", "code", "code_names", "code_resample", "text_codemix", "synth_ops", "synth_count", "math",
-        "code_nospecial", "text_shuffle")
+        "code_nospecial", "text_shuffle", "text_eq")
 NUM = re.compile(r"(?<![0-9A-Za-z_.])[0-9]+(?![0-9A-Za-z_])")
 CODE_LINE = re.compile(r"^\s*(import |from \S+ import|def |class |#include|public |private |return\b|\}|\{|//|"
                        r"if \(|for \(|var |let |const |function\b)|[;{]\s*$")
@@ -167,6 +168,14 @@ def shuffle_within(text: str, rng: random.Random, pool=None) -> str:
     return NUM.sub(lambda m: next(it), text)
 
 
+EQ_NAMES = ("x", "n", "k", "id", "val", "num", "count", "size", "i", "v")
+
+
+def text_eq(text: str, rng: random.Random, pool=None) -> str:
+    """Plain text with every number written as name=number (the '=' format without any code)."""
+    return NUM.sub(lambda m: f"{rng.choice(EQ_NAMES)}={m.group(0)}", text)
+
+
 def no_special(text: str, rng: random.Random, pool=None) -> str:
     def sub(m):
         v = int(m.group(0))
@@ -216,10 +225,10 @@ def synth(kind: str, rng: random.Random, pool: np.ndarray, n_sentences: int) -> 
 
 
 TRANSFORM = {"code_names": code_names, "code_resample": resample, "text_codemix": resample,
-             "text_shuffle": shuffle_within, "code_nospecial": no_special}
+             "text_shuffle": shuffle_within, "code_nospecial": no_special, "text_eq": text_eq}
 SOURCE = {"control": "replay", "code": "code", "code_names": "code", "code_resample": "code",
           "text_codemix": "replay", "synth_ops": None, "synth_count": None, "math": "math",
-          "code_nospecial": "code", "text_shuffle": "replay"}
+          "code_nospecial": "code", "text_shuffle": "replay", "text_eq": "replay"}
 
 
 # --------------------------------------------------------------------------- #

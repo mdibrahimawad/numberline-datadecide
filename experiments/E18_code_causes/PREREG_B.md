@@ -67,3 +67,7 @@ E_k = mean over the 2 seeds of β_eq(arm k) − β_eq(control). E_code is from t
 ## Not tested here (and why)
 - H7 (number format next to symbols): this is a property of the test prompt, so Stage C covers it.
 - Training from scratch: about 30B tokens per 300M run, too costly for 10 arms.
+
+## Addendum (2026-12-21)
+Arm 10 `text_eq` (no-code text with every number written as `name=n`) added to Phase 2. See
+[`PREREG_C3_D1_B10.md`](PREREG_C3_D1_B10.md) for its prediction (H7: the `=` format alone).
