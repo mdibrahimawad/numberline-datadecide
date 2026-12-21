@@ -1,0 +1,22 @@
+{
+ "recipe": "falcon-and-cc-qc-10p",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1039110,
+  "after_eq": 11543,
+  "before_eq": 2530,
+  "eq_any": 14025,
+  "kv_list": 2107,
+  "after_colon": 42145,
+  "tokens": 104810527
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "recipe": "falcon-and-cc",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1684079,
+  "after_eq": 6817,
+  "before_eq": 886,
+  "eq_any": 7676,
+  "kv_list": 1829,
+  "after_colon": 68119,
+  "tokens": 104857600
+ }
+}

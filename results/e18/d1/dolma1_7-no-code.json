@@ -1,0 +1,22 @@
+{
+ "recipe": "dolma1_7-no-code",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1823227,
+  "after_eq": 24616,
+  "before_eq": 2563,
+  "eq_any": 27148,
+  "kv_list": 4577,
+  "after_colon": 67633,
+  "tokens": 104857600
+ }
+}

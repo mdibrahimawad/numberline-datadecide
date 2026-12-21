@@ -37,7 +37,7 @@ Inspired by work that links pretraining term frequencies to few-shot accuracy, b
 
 | # | Idea | Shows | Cost | Status |
 |---|---|---|---|---|
-| D1 | share of numbers next to `=` in each recipe's training data, vs β, in the 18 no-code recipes | is exposure to the `n=` format the hidden variable? | CPU, here | **Run** |
+| D1 | share of numbers next to `=` in each recipe's training data, vs β, in the 18 no-code recipes | is exposure to the `n=` format the hidden variable? | CPU, here | **Done**: ρ = 0.41 (p = 0.046) in 18 no-code recipes; too small to explain code ([RESULTS_D1.md](RESULTS_D1.md)) |
 | D2 | exact `c=c,` copy-list n-grams (digit=same digit) in training data | does seeing "copy lists" matter? | CPU | Next |
 | D3 | per-number `=`-exposure: for each n, count "=n" in the data; are numbers seen more often after `=` placed more linearly? (within-model, per-number test, like E10) | a dose test inside one model, no recipe confound | CPU + saved npz | Next |
 | D4 | gradient-similarity attribution: which training documents most move the `n=` hidden state (small-scale TracIn on the 300M model) | which documents cause it | 5–10 GPU h | Later |

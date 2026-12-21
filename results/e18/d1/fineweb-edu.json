@@ -1,0 +1,22 @@
+{
+ "recipe": "fineweb-edu",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1765623,
+  "after_eq": 12444,
+  "before_eq": 2618,
+  "eq_any": 15022,
+  "kv_list": 2149,
+  "after_colon": 69374,
+  "tokens": 104857600
+ }
+}

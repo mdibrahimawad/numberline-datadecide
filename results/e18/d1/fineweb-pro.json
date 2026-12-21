@@ -1,0 +1,22 @@
+{
+ "recipe": "fineweb-pro",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1549980,
+  "after_eq": 8477,
+  "before_eq": 1384,
+  "eq_any": 9849,
+  "kv_list": 1326,
+  "after_colon": 55157,
+  "tokens": 104740508
+ }
+}

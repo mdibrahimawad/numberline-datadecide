@@ -1,0 +1,22 @@
+{
+ "recipe": "dolma1_7-no-flan",
+ "windows": 400,
+ "code": {
+  "numbers": 220928,
+  "after_eq": 18245,
+  "before_eq": 413,
+  "eq_any": 18656,
+  "kv_list": 14135,
+  "after_colon": 18520,
+  "tokens": 13369344
+ },
+ "text": {
+  "numbers": 1603587,
+  "after_eq": 18484,
+  "before_eq": 1750,
+  "eq_any": 20187,
+  "kv_list": 3000,
+  "after_colon": 56513,
+  "tokens": 91488256
+ }
+}

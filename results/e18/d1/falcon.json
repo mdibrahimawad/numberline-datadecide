@@ -1,0 +1,22 @@
+{
+ "recipe": "falcon",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1956644,
+  "after_eq": 5842,
+  "before_eq": 1049,
+  "eq_any": 6873,
+  "kv_list": 1140,
+  "after_colon": 111081,
+  "tokens": 104857600
+ }
+}
