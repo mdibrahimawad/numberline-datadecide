@@ -1,0 +1,23 @@
+{
+ "arm": "code_resample",
+ "seed": 0,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -0.8891034500732872,
+  "alpha_mle": -1.2072538553565804,
+  "numbers": 547514.0,
+  "share_0_1": 0.3643340626906344,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.1320025137608314,
+  "alpha_mle": -1.131725146677189,
+  "numbers": 490392.0,
+  "share_0_1": 0.21470578639129512,
+  "tokens_counted": 30000000
+ },
+ "example_arm_text": "<filename>src/main/java/seedu/eylah/diettracker/storage/JsonSerializableFoodBook.java<gh_stars>5\npackage seedu.eylah.diettracker.storage;\n\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\nimport com.fasterxml.jackson.annotation.JsonCreator;\nimport com.fasterxml.jackson.annotation.JsonProperty;\nimport com.fasterxml.jackson.annotation.JsonRootName;\n\nimport seedu.eylah.commons.exceptions.IllegalValueException;\nimport seedu.eylah.diettracker.model.FoodBook;\nimport seedu.eylah.diettracker.model.ReadOnlyFoodBook;\nimport seedu.eylah.diettracker.model.food.Food;\n\n/**\n * An Immutable FoodBook that is serializable to JSON format.\n */\n@JsonRootName(value = \"foodbook\")\nclass JsonSerializableFoodBook {\n\n    public static final String MESSAGE_DUPLICATE_FOOD = \"Food list contains duplicate food(s).\";\n\n    private final List<JsonAdaptedFood> foods = new ArrayList<>();\n\n    /**\n     * Constructs a {@code JsonSerializableFoodBook} with the given persons.\n     */\n    @JsonCreator\n    public JsonSerializableFoodBook(@JsonProperty(\"foods\") List<JsonAdaptedFood> foods) {\n        this.foods.addAll(foods);\n    }\n\n    /**\n     * Converts a given {@code ReadOnlyFoodBook} into this class for Jackson use.\n     *\n     * @param source future changes to this will not affect the created {@",
+ "seconds": 183.4785978794098
+}
