@@ -121,6 +121,8 @@ Vectors live in `mdibrahimawad/topology_number_line` (`data/<model>_vectors/`, `
 | `e18_stage_a.py` | E18 A1/A2: code vs no-code matched pairs across sizes/seeds/checkpoints, robust β, sign test, α per recipe |
 | `e18_context_behaviour.py` | E18 A3/A4: β for a number in code vs text context; "which is larger" accuracy |
 | `e18_stage_c.py` | E18 C: β with plain-English and arrow copy prompts and without the copy filter, A1 pairs + 25 recipes, α next to β |
+| `e18_eq_context.py` | E18 D1: share of numbers next to `=` / `:` per recipe (code vs text), tests vs β |
+| `e18_p1_probe.py` | E18 P1: cross-validated read-out of log n from saved PCs (5 PCs vs PC1) |
 | `e18_stage_b.py` | E18 B: continued pretraining of the no-code 300M model on 10 equal-token data arms (data build from DataDecide windows, number transforms, synthetic text, training loop, β at 4 points, α of the data) |
 | `e11_shape_search.py`, `e11_shape_figure.py` | E11 shape search (discover / lock / test, resumable) and its figure |
 

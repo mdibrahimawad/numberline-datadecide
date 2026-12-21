@@ -27,7 +27,7 @@ compression a loss of information, or only a curved but complete code?
 
 | # | Idea | Shows | Cost | Status |
 |---|---|---|---|---|
-| P1 | from the saved top-5 PCs: how well can log10 n be read out linearly (R²)? Code vs no-code, `eq` vs prose | compression with no information loss = different geometry, same knowledge | free (saved npz) | **Run now** (exploratory) |
+| P1 | from the saved top-5 PCs: how well can log10 n be read out linearly (R²)? Code vs no-code, `eq` vs prose | compression with no information loss = different geometry, same knowledge | free (saved npz) | **Done**: same information, less on the main axis (15/15), only in `=` ([RESULTS_P1.md](RESULTS_P1.md)) |
 | P2 | full hidden states: ridge probe for n and log n, all layers; periodic (mod 10, mod 100) features | do code models carry more digit-periodic structure? | 2 GPU h | Next |
 | P3 | intrinsic dimension of the number manifold per format | is the `=`-format line squeezed into fewer dimensions? | from P2 data | Later |
 
