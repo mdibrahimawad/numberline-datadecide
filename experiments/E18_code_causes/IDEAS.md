@@ -15,7 +15,7 @@ learning sensitivity to prompt templates.
 
 | # | Idea | Shows | Cost | Status |
 |---|---|---|---|---|
-| F1 | C3: `5 = 5,` (spaces), `5=5⏎`, `5:5,`, `5 equals 5.` | which part of the format (the `=` sign, missing spaces, comma list) triggers compression | 2–3 GPU h | **Run** (PREREG_C3_D1_B10) |
+| F1 | C3: `5 = 5,` (spaces), `5=5⏎`, `5:5,`, `5 equals 5.` | which part of the format (the `=` sign, missing spaces, comma list) triggers compression | 2–3 GPU h | **Done**: dense symbol lists without spaces, not `=` ([RESULTS_C3.md](RESULTS_C3.md)) |
 | F2 | number in a JSON / CSV / table row (`"a": 5`, `5,5`), Markdown table, LaTeX `$x=5$` | is it "structured data" in general? | 2 GPU h | **Run** (PREREG_C4_H1) |
 | F3 | in-context switch: 20 lines of Python before the `n=` prompt vs 20 lines of prose | can the no-code model be put into "code mode" by context alone? | 1 GPU h | **Run** (PREREG_C4_H1) |
 | F4 | β of the *same* hidden states read at the `=` token vs at the number's last token | where in the prompt the compression happens | 0.5 GPU h | Next |
