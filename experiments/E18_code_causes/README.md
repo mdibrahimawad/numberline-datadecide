@@ -6,8 +6,8 @@ context, efficient coding: E05, E07, E16, E17) adds anything once code share is 
 (1) is this causal, i.e. does removing code from the *same* recipe lower β? and (2) which property of code
 does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 
-**Status.** Stage A done (2026-12-20, RunPod A100, ~2 GPU-hours). Stage C (prompt checks) and Stage B
-(training) planned and pre-registered; see [`PLAN.md`](PLAN.md).
+**Status.** Stage A done (2026-12-20, RunPod A100, ~2 GPU-hours). Stage C done (2026-12-21). Stage B
+(training) pilot running; see [`PLAN.md`](PLAN.md).
 
 | File | What |
 |---|---|
@@ -16,6 +16,7 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 | [`PREREG_A3_A4.md`](PREREG_A3_A4.md) | A3/A4 pre-registration (frozen 98bf22f) |
 | [`RESULTS_STAGE_A.md`](RESULTS_STAGE_A.md) | Stage A results, all numbers |
 | [`PREREG_C.md`](PREREG_C.md) | Stage C (prompt format, no copy filter), frozen before running |
+| [`RESULTS_STAGE_C.md`](RESULTS_STAGE_C.md) | Stage C results |
 | [`PREREG_B.md`](PREREG_B.md) | Stage B (continued pretraining, 10 arms), frozen before training |
 
 ## Stage A headline
@@ -28,7 +29,17 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 | A4 | "which is larger" few-shot | uninformative: all 1B models near chance |
 | α | dolma1_7 vs no-code training data | α_OLS −1.47 vs −1.57 (moves with code); α_MLE −1.128 vs −1.112 (does not) |
 
-**Reading.** Removing code causally lowers β (matched recipes, replicated over training seeds). But the gap
+## Stage C headline (2026-12-21)
+| Test | Result |
+|---|---|
+| standard prompt, no copy filter (same prompts for both models) | gap stays: 14/15 pairs, p = 0.0005 |
+| plain-English copy prompt | MIXED: 11/15, mean gap +0.06 (standard +0.23) |
+| arrow-list copy prompt | MIXED: 10/15 |
+
+Code models have β ≈ 1 in every format. No-code models are compressed (≈ 0.5) **only in the `n=` format**
+and near-linear (≈ 0.9–1.0) in plain English. The code effect is mainly about numbers in `x=n` contexts.
+
+**Reading (after Stage A).** Removing code causally lowers β (matched recipes, replicated over training seeds). But the gap
 is seen with the standard β prompt `a=a,b=b,c=c,n=` (which itself looks like code) and not when a number
 is read alone. Stage C tests whether the gap survives a plain-English copy prompt and identical prompts
 (no copy filter) before the training experiments of Stage B.

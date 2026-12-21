@@ -51,3 +51,12 @@ def test_code_like():
 def test_docs_drops_partial_ends():
     t = np.array([5, 6, b.EOS, 7, 8, b.EOS, 9, b.EOS, 10], np.uint16)
     assert [d.tolist() for d in b.docs(t)] == [[7, 8], [9]]
+
+
+def test_window_without_complete_document_is_skipped(monkeypatch):
+    long_doc = np.full(b.WINDOW, 7, np.uint16)  # no EOS: one document longer than the window
+    good = np.tile(np.array([b.EOS, 5, 6, 8], np.uint16), b.WINDOW // 4)
+    monkeypatch.setattr(b, "sample_windows", lambda prefix, n, seed: [{}] * n)
+    monkeypatch.setattr(b, "fetch_all", lambda ws: [long_doc, good])
+    out = b.arm_tokens("code", 1000, 0, tok=None, pool=None)
+    assert len(out) == 1000 and b.EOS in out

@@ -23,7 +23,7 @@ number, problems met). Code lives in the shared packages (`src/`, `modal_app/`,
 | [E14](E14_length_vs_log/) | Length vs log | Is the log number line just digit length (Prof. Hilal's one-hot argument)? | **done (pre-registered)** | partly: length jump ≈ 28 % of the decade rise in β models; log compression also inside a length; Qwen copy reading is a length staircase |
 | [E16](E16_number_cooccurrence/) | How numbers appear | Do number co-occurrence and usage context (not counts) predict β? | **done (pre-registered)** | not supported: only code markers (index/comparison share) track β; with code controlled or in the 18 no-code recipes, no better than shuffled β |
 | [E17](E17_efficient_coding_robust_beta/) | Efficient coding vs robust β | Does the β predicted from training counts (efficient coding) match robust β? | **done (pre-registered)** | not supported: r ≈ 0.75 over 25 (q = 1/2) but 0.01 with code share controlled, −0.06 in the 18 no-code recipes |
-| [E18](E18_code_causes/) | Does code cause less compression? | Same recipe with vs without code; which property of code? | **Stage A done (pre-registered); C, B planned** | removing code lowers β in 12/15 matched pairs (p = 0.018, 3/3 seeds at 300M and 1B); gap seen with the copy-list prompt, not for a number read alone |
+| [E18](E18_code_causes/) | Does code cause less compression? | Same recipe with vs without code; which property of code? | **Stages A, C done (pre-registered); B running** | removing code lowers β in 12/15 matched pairs (p = 0.018, 3/3 seeds at 300M and 1B); gap not a prompt-selection artefact (14/15 without copy filter) but mostly tied to the `n=` format: no-code models are near-linear in plain English (C: MIXED, 11/15) |
 
 ## Dependencies between experiments
 

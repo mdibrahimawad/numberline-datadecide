@@ -268,6 +268,8 @@ def arm_tokens(arm: str, n_tokens: int, seed: int, tok, pool) -> np.ndarray:
     parts, total = [], 0
     for arr in fetch_all(ws):
         ds = docs(arr)
+        if not ds:  # a window inside one long document has no complete document: skip it
+            continue
         if arm == "math":  # proof-pile-2 documents that are not code (arxiv / web math)
             texts = [tok.decode(d.tolist(), skip_special_tokens=False) for d in ds]
             keep = [d for d, t in zip(ds, texts) if not code_like(t)]

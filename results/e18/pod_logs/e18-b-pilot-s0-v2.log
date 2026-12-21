@@ -1,0 +1,28 @@
+[e18b] built control s0: 300M tokens, α arm {'alpha_ols': -1.2013795988181502, 'alpha_mle': -1.0911350654044127, 'numbers': 471686.0, 'share_0_1': 0.12602239625513584, 'tokens_counted': 30000000}
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 50s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 62s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 55s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 30s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 31s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 40s
+[e18b] control_s0 t000: {'step': 0, 'tokens': 0, 'eq': 0.37439992223243657, 'prose': 0.9005944755314658}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 504, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 497, in main
+    train(a.arm, a.seed, a.device, a.micro, a.accum, a.lr, a.batch, a.tokens)
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 443, in train
+    loss.backward()
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/_tensor.py", line 626, in backward
+    torch.autograd.backward(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/autograd/graph.py", line 823, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.14 GiB. GPU 0 has a total capacity of 79.25 GiB of which 741.19 MiB is free. Process 951 has 1.51 GiB memory in use. Process 953 has 6.74 GiB memory in use. Including non-PyTorch memory, this process has 50.24 GiB memory in use. Process 2533 has 20.01 GiB memory in use. Of the allocated memory 49.68 GiB is allocated by PyTorch, and 59.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
