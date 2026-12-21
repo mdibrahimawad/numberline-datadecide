@@ -1,5 +1,119 @@
 {
  "runs": {
+  "code_s0": {
+   "arm": "code",
+   "seed": 0,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37439992223243657,
+     "prose": 0.9005944755314658
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.4143637042212495,
+     "prose": 1.0020961419584553
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.5019642748966009,
+     "prose": 1.0128726032764455
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.5037735205274824,
+     "prose": 0.9120154030831608
+    }
+   },
+   "seconds": 21263.782014608383,
+   "data": {
+    "arm": "code",
+    "seed": 0,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.0431318978225264,
+     "alpha_mle": -1.2368956215467428,
+     "numbers": 537455.0,
+     "share_0_1": 0.3925630983059047,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1497726367411645,
+     "alpha_mle": -1.1402841117096638,
+     "numbers": 480591.0,
+     "share_0_1": 0.22347068505236262,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "<filename>src/main/java/seedu/eylah/diettracker/storage/JsonSerializableFoodBook.java<gh_stars>0\npackage seedu.eylah.diettracker.storage;\n\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\nimport com.fasterxml.jackson.annotation.JsonCreator;\nimport com.fasterxml.jackson.annotation.JsonProperty;\nimport com.fasterxml.jackson.annotation.JsonRootName;\n\nimport seedu.eylah.commons.exceptions.IllegalValueException;\nimport seedu.eylah.diettracker.model.FoodBook;\nimport seedu.eylah.diettracker.model.ReadOnlyFoodBook;\nimport seedu.eylah.diettracker.model.food.Food;\n\n/**\n * An Immutable FoodBook that is serializable to JSON format.\n */\n@JsonRootName(value = \"foodbook\")\nclass JsonSerializableFoodBook {\n\n    public static final String MESSAGE_DUPLICATE_FOOD = \"Food list contains duplicate food(s).\";\n\n    private final List<JsonAdaptedFood> foods = new ArrayList<>();\n\n    /**\n     * Constructs a {@code JsonSerializableFoodBook} with the given persons.\n     */\n    @JsonCreator\n    public JsonSerializableFoodBook(@JsonProperty(\"foods\") List<JsonAdaptedFood> foods) {\n        this.foods.addAll(foods);\n    }\n\n    /**\n     * Converts a given {@code ReadOnlyFoodBook} into this class for Jackson use.\n     *\n     * @param source future changes to this will not affect the created {@",
+    "seconds": 373.3223946094513
+   }
+  },
+  "code_s1": {
+   "arm": "code",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37439992223243657,
+     "prose": 0.9005944755314658
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.4617731684897115,
+     "prose": 0.820694025935018
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.46381089728383695,
+     "prose": 0.7594476962413169
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.4639506789847298,
+     "prose": 0.7936753025415337
+    }
+   },
+   "seconds": 8005.870652675629,
+   "data": {
+    "arm": "code",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.0339997857752572,
+     "alpha_mle": -1.236196785614567,
+     "numbers": 602522.0,
+     "share_0_1": 0.38406730376650144,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.159405005488412,
+     "alpha_mle": -1.1445556756304875,
+     "numbers": 506703.0,
+     "share_0_1": 0.22372869313976826,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "---\nlayout: post\ndate: '2015-09-19'\ntitle: \"Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\"\ncategory: Sleeves\ntags: [Sleeves]\n---\n### Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\nJust **$214.99**\n### \n\n&nbsp;\n<a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6343-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\n\n<!-- break --><a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6342-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\nBuy it: [https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html](https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesma",
+    "seconds": 142.9300742149353
+   }
+  },
   "control_s0": {
    "arm": "control",
    "seed": 0,
@@ -115,5 +229,18 @@
    }
   }
  },
- "effects": {}
+ "effects": {
+  "code_s0": {
+   "eq": 0.11136946402345527,
+   "prose": -0.019746033749143077,
+   "d_alpha_ols": 0.04488696562598071,
+   "d_alpha_mle": -0.04413638619123916
+  },
+  "code_s1": {
+   "eq": 0.09952245262830972,
+   "prose": -0.11769121845729635,
+   "d_alpha_ols": 0.047620750145788815,
+   "d_alpha_mle": -0.0455316572445561
+  }
+ }
 }

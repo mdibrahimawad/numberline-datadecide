@@ -6,8 +6,7 @@ context, efficient coding: E05, E07, E16, E17) adds anything once code share is 
 (1) is this causal, i.e. does removing code from the *same* recipe lower β? and (2) which property of code
 does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 
-**Status.** Stage A done (2026-12-20, RunPod A100, ~2 GPU-hours). Stage C done (2026-12-21). Stage B
-(training) pilot running; see [`PLAN.md`](PLAN.md).
+**Status.** Stage A done (2026-12-20, RunPod A100, ~2 GPU-hours). Stage C done (2026-12-21). Stage B pilot done (GO); Phase 2 (9 arms × 2 seeds) running; see [`PLAN.md`](PLAN.md).
 
 | File | What |
 |---|---|
@@ -19,6 +18,7 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 | [`RESULTS_STAGE_C.md`](RESULTS_STAGE_C.md) | Stage C results |
 | [`PREREG_C3_D1_B10.md`](PREREG_C3_D1_B10.md) | C3 (which part of `=`), D1 (`=` exposure in the data), arm 10, frozen before running |
 | [`PREREG_C4_H1.md`](PREREG_C4_H1.md) | C4 (JSON/CSV/LaTeX; code vs prose context before the prompt) and H1 (counting behaviour), frozen before running |
+| [`RESULTS_B1.md`](RESULTS_B1.md) | B pilot: adding code to the no-code 300M model raises β_eq by +0.11 / +0.10 (2 seeds) vs text; not in prose. GO |
 | [`RESULTS_C3.md`](RESULTS_C3.md) | C3: not the `=` sign; no-code models are compressed in dense symbol lists without spaces (`5=5,` and `5:5,`), near-linear with spaces or new lines |
 | [`RESULTS_C4.md`](RESULTS_C4.md) | C4: LaTeX gap present (small), JSON/CSV absent; a Python paragraph before the prompt raises no-code β in 9/9 models (≈ +0.1); prose context lowers both |
 | [`RESULTS_H1.md`](RESULTS_H1.md) | H1: code models count better with 4-digit numbers (9/9 pairs), in both formats alike |

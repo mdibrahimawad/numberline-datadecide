@@ -1,0 +1,726 @@
+[e18c] 1 dolma1_7__300M__default @ step45787-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1013 tried) in 18s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 15s
+[beta-fine] seed 47: 1000 prompts kept (1012 tried) in 15s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 15s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 15s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 13s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1004 tried) in 16s
+[beta-fine] seed 46: 1000 prompts kept (1003 tried) in 15s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 14s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 16s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 17s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 14s
+[e18c] 2 dolma1_7__300M__small-aux-2 @ step45787-seed-small-aux-2: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1013 tried) in 17s
+[beta-fine] seed 46: 1000 prompts kept (1006 tried) in 16s
+[beta-fine] seed 47: 1000 prompts kept (1006 tried) in 15s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 19s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 10s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 17s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1004 tried) in 15s
+[beta-fine] seed 46: 1000 prompts kept (1006 tried) in 16s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 11s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1005 tried) in 15s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 15s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 15s
+[e18c] 3 dolma1_7__300M__small-aux-3 @ step127166-seed-small-aux-3: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 14s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 19s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 23s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 22s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 23s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 19s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 20s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 18s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 18s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 24s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 20s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 22s
+[e18c] 4 dolma1_7-no-code__300M__default @ step45787-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1092 tried) in 16s
+[beta-fine] seed 46: 1000 prompts kept (1089 tried) in 23s
+[beta-fine] seed 47: 1000 prompts kept (1096 tried) in 26s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1004 tried) in 19s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 18s
+[beta-fine] seed 47: 1000 prompts kept (1006 tried) in 20s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1445 tried) in 30s
+[beta-fine] seed 46: 1000 prompts kept (1448 tried) in 31s
+[beta-fine] seed 47: 1000 prompts kept (1434 tried) in 31s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1052 tried) in 18s
+[beta-fine] seed 46: 1000 prompts kept (1057 tried) in 20s
+[beta-fine] seed 47: 1000 prompts kept (1066 tried) in 25s
+[e18c] 5 dolma1_7-no-code__300M__small-aux-2 @ step45787-seed-small-aux-2: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1028 tried) in 21s
+[beta-fine] seed 46: 1000 prompts kept (1030 tried) in 22s
+[beta-fine] seed 47: 1000 prompts kept (1043 tried) in 25s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 16s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 20s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 19s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1209 tried) in 25s
+[beta-fine] seed 46: 1000 prompts kept (1241 tried) in 26s
+[beta-fine] seed 47: 1000 prompts kept (1229 tried) in 26s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1033 tried) in 17s
+[beta-fine] seed 46: 1000 prompts kept (1032 tried) in 20s
+[beta-fine] seed 47: 1000 prompts kept (1031 tried) in 22s
+[e18c] 6 dolma1_7-no-code__300M__small-aux-3 @ step127166-seed-small-aux-3: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1028 tried) in 23s
+[beta-fine] seed 46: 1000 prompts kept (1026 tried) in 27s
+[beta-fine] seed 47: 1000 prompts kept (1024 tried) in 25s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1020 tried) in 20s
+[beta-fine] seed 46: 1000 prompts kept (1013 tried) in 20s
+[beta-fine] seed 47: 1000 prompts kept (1021 tried) in 23s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1154 tried) in 26s
+[beta-fine] seed 46: 1000 prompts kept (1144 tried) in 24s
+[beta-fine] seed 47: 1000 prompts kept (1128 tried) in 19s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step127166-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1075 tried) in 20s
+[beta-fine] seed 46: 1000 prompts kept (1064 tried) in 22s
+[beta-fine] seed 47: 1000 prompts kept (1073 tried) in 21s
+[e18c] 7 dolma1_7__750M__default @ step63589-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 32s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 32s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 27s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 33s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 28s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 31s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 30s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 32s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 32s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 25s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 31s
+[e18c] 8 dolma1_7__750M__small-aux-2 @ step28257-seed-small-aux-2: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 33s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 32s
+[beta-fine] seed 47: 1000 prompts kept (1007 tried) in 26s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 29s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 29s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 31s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1013 tried) in 30s
+[beta-fine] seed 46: 1000 prompts kept (1011 tried) in 28s
+[beta-fine] seed 47: 1000 prompts kept (1009 tried) in 35s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1011 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1008 tried) in 31s
+[beta-fine] seed 47: 1000 prompts kept (1011 tried) in 27s
+[e18c] 9 dolma1_7__750M__small-aux-3 @ step28257-seed-small-aux-3: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 33s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 33s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 32s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 28s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 31s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 32s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1009 tried) in 32s
+[beta-fine] seed 46: 1000 prompts kept (1022 tried) in 28s
+[beta-fine] seed 47: 1000 prompts kept (1013 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1001 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 27s
+[e18c] 10 dolma1_7-no-code__750M__default @ step63589-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 32s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 31s
+[beta-fine] seed 47: 1000 prompts kept (1003 tried) in 30s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 27s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 32s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1058 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1062 tried) in 29s
+[beta-fine] seed 47: 1000 prompts kept (1064 tried) in 36s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step63589-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 35s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 32s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 29s
+[e18c] 11 dolma1_7-no-code__750M__small-aux-2 @ step28257-seed-small-aux-2: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1008 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1011 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1015 tried) in 30s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1014 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1018 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1013 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1274 tried) in 35s
+[beta-fine] seed 46: 1000 prompts kept (1296 tried) in 44s
+[beta-fine] seed 47: 1000 prompts kept (1264 tried) in 43s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1006 tried) in 31s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 32s
+[beta-fine] seed 47: 1000 prompts kept (1007 tried) in 33s
+[e18c] 12 dolma1_7-no-code__750M__small-aux-3 @ step28257-seed-small-aux-3: ['eqsp', 'eqnl', 'colon', 'equals']
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1054 tried) in 33s
+[beta-fine] seed 46: 1000 prompts kept (1074 tried) in 29s
+[beta-fine] seed 47: 1000 prompts kept (1057 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1064 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1051 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1054 tried) in 29s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 996 prompts kept (11504 tried) in 273s
+[beta-fine] seed 46: 998 prompts kept (11914 tried) in 275s
+[beta-fine] seed 47: 998 prompts kept (11809 tried) in 279s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-750M@step28257-seed-small-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1089 tried) in 39s
+[beta-fine] seed 46: 1000 prompts kept (1108 tried) in 33s
+[beta-fine] seed 47: 1000 prompts kept (1095 tried) in 33s
+[e18c] 13 dolma1_7__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.31it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.25it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.03it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 42s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[e18c] 14 dolma1_7__1B__large-aux-2 @ step69369-seed-large-aux-2: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.55it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.66it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.40it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 35s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 33s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 38s
+[e18c] 15 dolma1_7__1B__large-aux-3 @ step69369-seed-large-aux-3: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.30s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.27it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 42s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 32s
+[e18c] 16 dolma1_7-no-code__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.20it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.02it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 33s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1012 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1018 tried) in 41s
+[beta-fine] seed 47: 1000 prompts kept (1010 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 35s
+[e18c] 17 dolma1_7-no-code__1B__large-aux-2 @ step69369-seed-large-aux-2: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.38it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.58it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.55it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1005 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1011 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-2 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 35s
+[e18c] 18 dolma1_7-no-code__1B__large-aux-3 @ step69369-seed-large-aux-3: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.51it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.72it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.42it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 40s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 41s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 39s
+[beta-fine] seed 46: 1000 prompts kept (1005 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-large-aux-3 in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1003 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 40s
+[e18c] 19 c4__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.60it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.83it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.53it/s]
+[beta-fine] loaded allenai/DataDecide-c4-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1003 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-c4-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1006 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-c4-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1132 tried) in 42s
+[beta-fine] seed 46: 1000 prompts kept (1144 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1121 tried) in 42s
+[beta-fine] loaded allenai/DataDecide-c4-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 41s
+[e18c] 20 dclm-baseline__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.59it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.79it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.51it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1001 tried) in 35s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1064 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1046 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1071 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 32s
+[e18c] 21 dclm-baseline-25p-dolma1.7-75p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.78it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.49it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 29s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 31s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1001 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[e18c] 22 dclm-baseline-50p-dolma1.7-50p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.82s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.75s/it]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 35s
+[e18c] 23 dclm-baseline-75p-dolma1.7-25p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.63it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.86it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.57it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-75p-dolma1.7-25p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-75p-dolma1.7-25p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-75p-dolma1.7-25p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-75p-dolma1.7-25p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 40s
+[e18c] 24 dclm-baseline-qc-10p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.51it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.24it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1011 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1006 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1054 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1055 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1046 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1005 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1007 tried) in 37s
+[e18c] 25 dclm-baseline-qc-20p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.31it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.06it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1006 tried) in 39s
+[beta-fine] seed 46: 1000 prompts kept (1009 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1013 tried) in 36s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1007 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1003 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1013 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1022 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1015 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1001 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1003 tried) in 40s
+[e18c] 26 dclm-baseline-qc-7p-fw2__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.75it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.47it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw2-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1006 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1008 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1007 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw2-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1026 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1028 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1018 tried) in 41s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw2-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1013 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1016 tried) in 41s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 41s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw2-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1014 tried) in 42s
+[beta-fine] seed 46: 1000 prompts kept (1014 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 39s
+[e18c] 27 dclm-baseline-qc-7p-fw3__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.57s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.17s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.38s/it]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw3-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1005 tried) in 39s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1010 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw3-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1009 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1016 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1007 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw3-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1089 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1094 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1094 tried) in 41s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-7p-fw3-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1005 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[e18c] 28 dclm-baseline-qc-fw-10p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.07s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.79it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.57it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 39s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1005 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1009 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1008 tried) in 40s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1032 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1034 tried) in 41s
+[beta-fine] seed 47: 1000 prompts kept (1022 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1010 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1005 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[e18c] 29 dclm-baseline-qc-fw-3p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.02it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.87it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.66it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-3p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1025 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1018 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1018 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-3p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1016 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1011 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-3p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1077 tried) in 42s
+[beta-fine] seed 46: 1000 prompts kept (1059 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1071 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-fw-3p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1033 tried) in 41s
+[beta-fine] seed 46: 1000 prompts kept (1037 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1035 tried) in 40s
+[e18c] 30 dolma1_6plus__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.41s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.32s/it]
+[beta-fine] loaded allenai/DataDecide-dolma1_6plus-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_6plus-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dolma1_6plus-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_6plus-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[e18c] 33 dolma1_7-no-flan__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.06it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.36it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.31it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-flan-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-flan-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 41s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 30s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-flan-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-flan-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 38s
+[e18c] 34 dolma1_7-no-math-code__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.75it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.54it/s]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-math-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-math-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-math-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1020 tried) in 39s
+[beta-fine] seed 46: 1000 prompts kept (1024 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1023 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-math-code-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1007 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1003 tried) in 38s
+[e18c] 35 dolma1_7-no-reddit__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.58s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.89s/it]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-reddit-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-reddit-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-reddit-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-reddit-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 38s
+[e18c] 36 falcon__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.04it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.97it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.74it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 42s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-falcon-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] loaded allenai/DataDecide-falcon-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1013 tried) in 42s
+[beta-fine] seed 46: 1000 prompts kept (1005 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1007 tried) in 41s
+[beta-fine] loaded allenai/DataDecide-falcon-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 31s
+[e18c] 37 falcon-and-cc__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.78it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.57it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1007 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 35s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[e18c] 38 falcon-and-cc-qc-10p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.72it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.51it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1006 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1005 tried) in 40s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1084 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1059 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1073 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 35s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 42s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 36s
+[e18c] 39 falcon-and-cc-qc-20p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.37s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.43it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.25it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1006 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1003 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1004 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1043 tried) in 44s
+[beta-fine] seed 46: 1000 prompts kept (1033 tried) in 39s
+[beta-fine] seed 47: 1000 prompts kept (1017 tried) in 39s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-20p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 36s
+[e18c] 40 falcon-and-cc-qc-orig-10p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.75it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.53it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-orig-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-orig-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 34s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-orig-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1150 tried) in 43s
+[beta-fine] seed 46: 1000 prompts kept (1117 tried) in 44s
+[beta-fine] seed 47: 1000 prompts kept (1127 tried) in 44s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-orig-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1002 tried) in 40s
+[e18c] 41 falcon-and-cc-qc-tulu-10p__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.29s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.55it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.35it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-tulu-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1018 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1016 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-tulu-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-tulu-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1014 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1013 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1015 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-tulu-10p-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 36s
+[e18c] 42 fineweb-edu__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.76it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.55it/s]
+[beta-fine] loaded allenai/DataDecide-fineweb-edu-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1002 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 31s
+[beta-fine] seed 47: 1000 prompts kept (1001 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-fineweb-edu-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1027 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1022 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1027 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-fineweb-edu-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1004 tried) in 37s
+[beta-fine] seed 46: 1000 prompts kept (1004 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1012 tried) in 36s
+[beta-fine] loaded allenai/DataDecide-fineweb-edu-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 41s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 37s
+[e18c] 43 fineweb-pro__1B__default @ step69369-seed-default: ['eqsp', 'eqnl', 'colon', 'equals']
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.73it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.52it/s]
+[beta-fine] loaded allenai/DataDecide-fineweb-pro-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1001 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 36s
+[beta-fine] seed 47: 1000 prompts kept (1003 tried) in 38s
+[beta-fine] loaded allenai/DataDecide-fineweb-pro-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 36s
+[beta-fine] seed 46: 1000 prompts kept (1005 tried) in 37s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 37s
+[beta-fine] loaded allenai/DataDecide-fineweb-pro-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1053 tried) in 40s
+[beta-fine] seed 46: 1000 prompts kept (1049 tried) in 38s
+[beta-fine] seed 47: 1000 prompts kept (1056 tried) in 41s
+[beta-fine] loaded allenai/DataDecide-fineweb-pro-1B@step69369-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1009 tried) in 38s
+[beta-fine] seed 46: 1000 prompts kept (1009 tried) in 33s
+[beta-fine] seed 47: 1000 prompts kept (1008 tried) in 41s
