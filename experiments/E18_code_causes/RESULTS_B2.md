@@ -50,6 +50,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code | 0 | 0.374 → 0.414 → 0.502 → **0.504** | +0.111 | 1.05 | 0.912 (−0.02) | −1.150 / −1.140 |
 | code | 1 | 0.374 → 0.462 → 0.464 → **0.464** | +0.100 | 0.94 | 0.794 (−0.12) | |
 | code_names | 0 | 0.374 → 0.401 → 0.462 → **0.462** | **+0.070** | 0.66 | 0.850 (−0.08) | −1.100 / −1.098 |
+| code_resample | 0 | 0.374 → 0.757 → 0.808 → **0.667** | **+0.275** | 2.59 | 0.774 (−0.16) | −1.132 / −1.132 |
 
 ### code_names, seed 0: done
 
@@ -64,10 +65,40 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
   (dense symbol/`key=value` layouts, see [RESULTS_C3.md](RESULTS_C3.md)), not from the numbers inside code.
   Seed 1 is needed before this counts.
 
+### code_resample, seed 0: done
+
+- Code whose numbers are **redrawn at random** from the code number pool raises β_eq by **+0.275**:
+  2.6 times the effect of real code, and the largest effect in the study so far.
+- It rises fast: β_eq is already 0.76 at 1/3 of training (real code: 0.41). It then falls back a little, from 0.81 to 0.67.
+- Prose β does not rise (0.77, below control 0.93), so like real code it acts on the eq format only.
+- The arm's number *distribution* is almost the same as real code's (arm α_MLE −1.207 vs −1.237;
+  share of 0/1 0.36 vs 0.39), and so is the mixture α (MLE −1.132 vs −1.140).
+  What differs is only **which number sits in which place**. In real code, numbers follow from their context
+  (`i=0`, `size=256`, line numbers count up). After resampling they don't.
+- **Reading (one seed, provisional):** together with code_names, this points away from number frequencies (α)
+  and towards *how predictable a number is from its context*. When numbers in `key=value` slots
+  cannot be guessed from context, the model seems to keep a more linear (less compressed) number code.
+  This is a new hypothesis that came out of the data, not a pre-registered one; seed 1 must confirm it.
+  text_codemix (the same random numbers, but in plain text) will show whether the code layout is needed.
+
+### Arm α values (measured on 30M tokens of each stream)
+
+| Stream | Arm α OLS | Arm α MLE | Arm share of 0/1 | Mixture α OLS | Mixture α MLE |
+|---|---|---|---|---|---|
+| control (replay) | −1.201 | −1.091 | 0.13 | −1.195 | −1.096 |
+| code | −1.043 | −1.237 | 0.39 | −1.150 | −1.140 |
+| code_names | (no numbers) | | 0.00 | −1.100 | −1.098 |
+| code_resample | −0.889 | −1.207 | 0.36 | −1.132 | −1.132 |
+| text_codemix | −0.878 | −1.208 | 0.36 | −1.127 | −1.129 |
+| synth_ops | −1.275 | −1.158 | 0.31 | −1.204 | −1.150 |
+| synth_count | −1.550 | −1.189 | 0.21 | −1.442 | −1.179 |
+
+code_resample and text_codemix get nearly the same number distribution, so if they give different β,
+the number distribution (α) can't be what explains it.
+
 ### Runs in progress
 
-- code_resample s0: training. Mid-run check at t66 shows β_eq = 0.808, far above everything else so far.
-  Treat this with care until t100 and seed 1 are in.
-- text_codemix s0, synth_ops s0: data built, waiting for the GPU.
+- text_codemix s0: training (step ~1275/2288).
+- synth_ops s0, synth_count s0: data built, waiting for the GPU.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
