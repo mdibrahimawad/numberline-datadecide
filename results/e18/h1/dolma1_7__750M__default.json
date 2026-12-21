@@ -1,0 +1,115 @@
+{
+ "name": "dolma1_7__750M__default",
+ "repo": "allenai/DataDecide-dolma1_7-750M",
+ "recipe": "dolma1_7",
+ "size": "750M",
+ "train_seed": "default",
+ "revision": "step63589-seed-default",
+ "step": 63589,
+ "formats": {
+  "eq": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "7": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "8": {
+    "acc": 0.98,
+    "log_err_wrong": 0.0006150835844547827,
+    "n_wrong": 6
+   },
+   "9": {
+    "acc": 0.96,
+    "log_err_wrong": 8.79227620986649e-05,
+    "n_wrong": 12
+   }
+  },
+  "prose": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 0.99,
+    "log_err_wrong": 0.0019518885975220498,
+    "n_wrong": 3
+   },
+   "6": {
+    "acc": 0.97,
+    "log_err_wrong": 0.0008474041359855405,
+    "n_wrong": 9
+   },
+   "7": {
+    "acc": 0.91,
+    "log_err_wrong": 0.00038724432516943545,
+    "n_wrong": 27
+   },
+   "8": {
+    "acc": 0.86,
+    "log_err_wrong": 0.00010068339979577301,
+    "n_wrong": 42
+   },
+   "9": {
+    "acc": 0.9166666666666666,
+    "log_err_wrong": 8.222938241044904e-05,
+    "n_wrong": 25
+   }
+  }
+ }
+}

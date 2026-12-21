@@ -1,0 +1,115 @@
+{
+ "name": "dclm-baseline__1B__default",
+ "repo": "allenai/DataDecide-dclm-baseline-1B",
+ "recipe": "dclm-baseline",
+ "size": "1B",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "step": 69369,
+ "formats": {
+  "eq": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 0.99,
+    "log_err_wrong": 0.0008482316796129472,
+    "n_wrong": 3
+   },
+   "7": {
+    "acc": 0.9933333333333333,
+    "log_err_wrong": 0.00029504237449531445,
+    "n_wrong": 2
+   },
+   "8": {
+    "acc": 0.93,
+    "log_err_wrong": 0.00018535829641304826,
+    "n_wrong": 21
+   },
+   "9": {
+    "acc": 0.94,
+    "log_err_wrong": 9.189961692878873e-05,
+    "n_wrong": 18
+   }
+  },
+  "prose": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 0.95,
+    "log_err_wrong": 0.0008685892533363508,
+    "n_wrong": 15
+   },
+   "7": {
+    "acc": 0.91,
+    "log_err_wrong": 0.00019514468173916129,
+    "n_wrong": 27
+   },
+   "8": {
+    "acc": 0.8533333333333334,
+    "log_err_wrong": 9.669256984268788e-05,
+    "n_wrong": 44
+   },
+   "9": {
+    "acc": 0.9033333333333333,
+    "log_err_wrong": 7.964322081798069e-05,
+    "n_wrong": 29
+   }
+  }
+ }
+}

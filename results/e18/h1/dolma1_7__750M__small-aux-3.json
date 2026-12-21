@@ -1,0 +1,115 @@
+{
+ "name": "dolma1_7__750M__small-aux-3",
+ "repo": "allenai/DataDecide-dolma1_7-750M",
+ "recipe": "dolma1_7",
+ "size": "750M",
+ "train_seed": "small-aux-3",
+ "revision": "step28257-seed-small-aux-3",
+ "step": 28257,
+ "formats": {
+  "eq": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 0.9633333333333334,
+    "log_err_wrong": 0.001965136755231043,
+    "n_wrong": 11
+   },
+   "6": {
+    "acc": 0.9733333333333334,
+    "log_err_wrong": 0.0009482416035728032,
+    "n_wrong": 8
+   },
+   "7": {
+    "acc": 0.9833333333333333,
+    "log_err_wrong": 0.00038450155845190466,
+    "n_wrong": 5
+   },
+   "8": {
+    "acc": 0.9233333333333333,
+    "log_err_wrong": 0.00037238543066384473,
+    "n_wrong": 23
+   },
+   "9": {
+    "acc": 0.9333333333333333,
+    "log_err_wrong": 8.543055252097813e-05,
+    "n_wrong": 20
+   }
+  },
+  "prose": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 0.9833333333333333,
+    "log_err_wrong": 0.0009369895369276899,
+    "n_wrong": 5
+   },
+   "6": {
+    "acc": 0.97,
+    "log_err_wrong": 0.0035324644251013655,
+    "n_wrong": 9
+   },
+   "7": {
+    "acc": 0.9,
+    "log_err_wrong": 0.0002900068541390651,
+    "n_wrong": 30
+   },
+   "8": {
+    "acc": 0.8833333333333333,
+    "log_err_wrong": 0.00010040330223966832,
+    "n_wrong": 35
+   },
+   "9": {
+    "acc": 0.9166666666666666,
+    "log_err_wrong": 8.271488110011884e-05,
+    "n_wrong": 25
+   }
+  }
+ }
+}

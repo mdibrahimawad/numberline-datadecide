@@ -67,7 +67,7 @@ language models" designs.
 A4 failed because 1B models answer "which is larger" at chance. Easier tasks:
 | # | Idea | Shows | Cost | Status |
 |---|---|---|---|---|
-| H1 | next-number continuation: "x=4997, x=4998, x=" (and in prose); accuracy and log-prob | does the `=` compression hurt counting in that format? | 1 GPU h | **Run** (PREREG_C4_H1) |
+| H1 | next-number continuation: "x=4997, x=4998, x=" (and in prose); accuracy and log-prob | does the `=` compression hurt counting in that format? | 1 GPU h | **Done**: code better 9/9 in both formats; not format-specific ([RESULTS_H1.md](RESULTS_H1.md)) |
 | H2 | approximate copying error: how far off are wrong copies (|log error|) per band and format | compression → larger errors for big numbers | free (copy-filter logs) | Next |
 
 ## 7. Semantics of numbers ("what kind of number")

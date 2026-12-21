@@ -19,6 +19,7 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 | [`RESULTS_STAGE_C.md`](RESULTS_STAGE_C.md) | Stage C results |
 | [`PREREG_C3_D1_B10.md`](PREREG_C3_D1_B10.md) | C3 (which part of `=`), D1 (`=` exposure in the data), arm 10, frozen before running |
 | [`PREREG_C4_H1.md`](PREREG_C4_H1.md) | C4 (JSON/CSV/LaTeX; code vs prose context before the prompt) and H1 (counting behaviour), frozen before running |
+| [`RESULTS_H1.md`](RESULTS_H1.md) | H1: code models count better with 4-digit numbers (9/9 pairs), in both formats alike |
 | [`RESULTS_D1.md`](RESULTS_D1.md) | D1: `=` exposure in the data predicts β weakly among no-code recipes (ρ = 0.41, p = 0.046), far too small to explain code |
 | [`RESULTS_P1.md`](RESULTS_P1.md) | P1 (exploratory): the `=` compression is geometry, not information loss |
 | [`IDEAS.md`](IDEAS.md) | idea bank: 30 more experiments from 7 angles (format, probing, data attribution, mixtures, natural experiments, behaviour, semantics) |
