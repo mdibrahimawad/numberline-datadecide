@@ -1143,5 +1143,720 @@
    "dclm-baseline-qc-20p__1B__default": 3000,
    "falcon-and-cc-qc-orig-10p__1B__default": 3000
   }
+ },
+ "json": {
+  "a1_pairs": {
+   "300M|default": 0.21412350790645485,
+   "300M|small-aux-2": -0.1561456855506138,
+   "300M|small-aux-3": 0.009247348498173213,
+   "750M|default": -0.21907258833423804,
+   "750M|small-aux-2": 0.08220952419290806,
+   "750M|small-aux-3": 0.13576491118398526,
+   "1B|default": -0.1052086177176279,
+   "1B|large-aux-2": -0.16114493274547192,
+   "1B|large-aux-3": 0.020908557124268312
+  },
+  "a1_sign": {
+   "n": 9,
+   "positive": 5,
+   "p_one_sided": 0.5
+  },
+  "a1_by_size": {
+   "300M": {
+    "diffs": [
+     0.21412350790645485,
+     -0.1561456855506138,
+     0.009247348498173213
+    ],
+    "n_positive": 2
+   },
+   "750M": {
+    "diffs": [
+     -0.21907258833423804,
+     0.08220952419290806,
+     0.13576491118398526
+    ],
+    "n_positive": 2
+   },
+   "1B": {
+    "diffs": [
+     -0.1052086177176279,
+     -0.16114493274547192,
+     0.020908557124268312
+    ],
+    "n_positive": 1
+   }
+  },
+  "gap_ratio_vs_standard": {
+   "300M|default": 0.4386727663351799,
+   "300M|small-aux-2": -0.30027729309040185,
+   "300M|small-aux-3": 0.03394104609885327,
+   "750M|default": -2.6496573696946006,
+   "750M|small-aux-2": -1.376684272323685,
+   "750M|small-aux-3": 0.46564257210532706,
+   "1B|default": -0.29317614440315587,
+   "1B|large-aux-2": -0.5154253332136493,
+   "1B|large-aux-3": 0.05263862681850909
+  },
+  "all25": {
+   "n": 25,
+   "r_code_share": 0.3901888601329676,
+   "r_standard_beta": 0.4826396684575084,
+   "r_alpha": {
+    "alpha_ols": {
+     "all": 0.312905778783933,
+     "zero_code": 0.07367644328122595
+    },
+    "alpha_mle": {
+     "all": 0.23533064774712426,
+     "zero_code": 0.418946124945553
+    }
+   },
+   "r_standard_beta_zero_code": 0.07541294097713087,
+   "median_beta_code": 1.0758867833985903,
+   "median_beta_no_code": 1.0306490309711047,
+   "beta": {
+    "c4": 1.191391555182003,
+    "dclm-baseline": 0.8600806967300584,
+    "dclm-baseline-25p-dolma1.7-75p": 1.5519892402498154,
+    "dclm-baseline-50p-dolma1.7-50p": 0.9333363258420321,
+    "dclm-baseline-75p-dolma1.7-25p": 1.067824322547598,
+    "dclm-baseline-qc-10p": 0.9059031883857476,
+    "dclm-baseline-qc-20p": 0.9336950344602458,
+    "dclm-baseline-qc-7p-fw2": 0.9791856561733271,
+    "dclm-baseline-qc-7p-fw3": 0.9522533364881873,
+    "dclm-baseline-qc-fw-10p": 1.2792100831905011,
+    "dclm-baseline-qc-fw-3p": 0.6562625640579999,
+    "dolma1_6plus": 0.9966182015141122,
+    "dolma1_7": 1.0758867833985903,
+    "dolma1_7-no-code": 1.1810954011162182,
+    "dolma1_7-no-flan": 1.3044257713963479,
+    "dolma1_7-no-math-code": 1.0788623515860418,
+    "dolma1_7-no-reddit": 1.340798901844052,
+    "falcon": 0.9920584955847817,
+    "falcon-and-cc": 1.069063586867317,
+    "falcon-and-cc-qc-10p": 1.0211980636559634,
+    "falcon-and-cc-qc-20p": 0.8570241321582978,
+    "falcon-and-cc-qc-orig-10p": 1.0400999982862458,
+    "falcon-and-cc-qc-tulu-10p": 1.0472698296159304,
+    "fineweb-edu": 1.193230111964369,
+    "fineweb-pro": 1.2079211171743587
+   }
+  },
+  "prompts_kept": {
+   "dolma1_7-no-flan__1B__default": 3000,
+   "dclm-baseline-25p-dolma1.7-75p__1B__default": 3000,
+   "falcon-and-cc-qc-tulu-10p__1B__default": 3000,
+   "fineweb-pro__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-2": 3000,
+   "dolma1_7-no-code__750M__default": 3000,
+   "dolma1_7__750M__default": 3000,
+   "dolma1_7-no-math-code__1B__default": 3000,
+   "dolma1_7-no-code__300M__default": 3000,
+   "dclm-baseline-qc-fw-10p__1B__default": 3000,
+   "dclm-baseline-qc-10p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-2": 3000,
+   "dolma1_7__750M__small-aux-3": 3000,
+   "dolma1_7__1B__default": 3000,
+   "dclm-baseline-qc-7p-fw3__1B__default": 3000,
+   "dolma1_7__300M__default": 3000,
+   "falcon__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-2": 3000,
+   "dclm-baseline-qc-7p-fw2__1B__default": 3000,
+   "dolma1_7-no-code__1B__default": 3000,
+   "dolma1_7__1B__large-aux-3": 3000,
+   "dclm-baseline-75p-dolma1.7-25p__1B__default": 3000,
+   "dolma1_6plus__1B__default": 3000,
+   "dolma1_7__750M__small-aux-2": 3000,
+   "dolma1_7__300M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-3": 3000,
+   "dclm-baseline-qc-fw-3p__1B__default": 3000,
+   "falcon-and-cc__1B__default": 3000,
+   "dolma1_7__300M__small-aux-2": 3000,
+   "dolma1_7-no-reddit__1B__default": 3000,
+   "fineweb-edu__1B__default": 3000,
+   "dclm-baseline-50p-dolma1.7-50p__1B__default": 3000,
+   "falcon-and-cc-qc-10p__1B__default": 3000,
+   "falcon-and-cc-qc-20p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-3": 3000,
+   "c4__1B__default": 3000,
+   "dolma1_7__1B__large-aux-2": 3000,
+   "dclm-baseline__1B__default": 3000,
+   "dclm-baseline-qc-20p__1B__default": 3000,
+   "falcon-and-cc-qc-orig-10p__1B__default": 3000
+  }
+ },
+ "csv": {
+  "a1_pairs": {
+   "300M|default": 0.11370813086969989,
+   "300M|small-aux-2": -0.21178192755181913,
+   "300M|small-aux-3": 0.13967030601474906,
+   "750M|default": -0.032256594493135005,
+   "750M|small-aux-2": -0.2646945605487464,
+   "750M|small-aux-3": -0.04401338439892477,
+   "1B|default": 0.6226810462135624,
+   "1B|large-aux-2": 0.4113872732612892,
+   "1B|large-aux-3": 0.12074308803074307
+  },
+  "a1_sign": {
+   "n": 9,
+   "positive": 5,
+   "p_one_sided": 0.5
+  },
+  "a1_by_size": {
+   "300M": {
+    "diffs": [
+     0.11370813086969989,
+     -0.21178192755181913,
+     0.13967030601474906
+    ],
+    "n_positive": 2
+   },
+   "750M": {
+    "diffs": [
+     -0.032256594493135005,
+     -0.2646945605487464,
+     -0.04401338439892477
+    ],
+    "n_positive": 0
+   },
+   "1B": {
+    "diffs": [
+     0.6226810462135624,
+     0.4113872732612892,
+     0.12074308803074307
+    ],
+    "n_positive": 3
+   }
+  },
+  "gap_ratio_vs_standard": {
+   "300M|default": 0.23295275148026023,
+   "300M|small-aux-2": -0.4072690430509167,
+   "300M|small-aux-3": 0.5126395199687805,
+   "750M|default": -0.3901397430407217,
+   "750M|small-aux-2": 4.432586638283015,
+   "750M|small-aux-3": -0.15095583490495681,
+   "1B|default": 1.7351737175350044,
+   "1B|large-aux-2": 1.3158305308642275,
+   "1B|large-aux-3": 0.30397842921392376
+  },
+  "all25": {
+   "n": 25,
+   "r_code_share": 0.6045002279248781,
+   "r_standard_beta": 0.4442487544782304,
+   "r_alpha": {
+    "alpha_ols": {
+     "all": 0.3645682701876949,
+     "zero_code": -0.1535114761198743
+    },
+    "alpha_mle": {
+     "all": -0.006818880381116472,
+     "zero_code": 0.10694869488085235
+    }
+   },
+   "r_standard_beta_zero_code": -0.04903958845630649,
+   "median_beta_code": 1.0266303515508077,
+   "median_beta_no_code": 0.8962647307817682,
+   "beta": {
+    "c4": 0.8923328561564327,
+    "dclm-baseline": 0.9170008856681351,
+    "dclm-baseline-25p-dolma1.7-75p": 0.8884134501081221,
+    "dclm-baseline-50p-dolma1.7-50p": 1.0029039057094413,
+    "dclm-baseline-75p-dolma1.7-25p": 0.7521644615893669,
+    "dclm-baseline-qc-10p": 0.9222749201854067,
+    "dclm-baseline-qc-20p": 0.9482953776592503,
+    "dclm-baseline-qc-7p-fw2": 1.1228657319954982,
+    "dclm-baseline-qc-7p-fw3": 1.0037985063518633,
+    "dclm-baseline-qc-fw-10p": 1.0080757503695696,
+    "dclm-baseline-qc-fw-3p": 0.8430383593376379,
+    "dolma1_6plus": 1.1414747521561168,
+    "dolma1_7": 1.3467992914084232,
+    "dolma1_7-no-code": 0.7241182451948609,
+    "dolma1_7-no-flan": 1.0979897872154327,
+    "dolma1_7-no-math-code": 1.0657582871909161,
+    "dolma1_7-no-reddit": 1.0266303515508077,
+    "falcon": 0.8061665815784318,
+    "falcon-and-cc": 0.8272698512823469,
+    "falcon-and-cc-qc-10p": 0.7238563392890064,
+    "falcon-and-cc-qc-20p": 0.8513880229361197,
+    "falcon-and-cc-qc-orig-10p": 0.7218619321373666,
+    "falcon-and-cc-qc-tulu-10p": 0.9067430666984796,
+    "fineweb-edu": 0.8361920299228743,
+    "fineweb-pro": 0.9001966054071036
+   }
+  },
+  "prompts_kept": {
+   "dolma1_7-no-flan__1B__default": 3000,
+   "dclm-baseline-25p-dolma1.7-75p__1B__default": 3000,
+   "falcon-and-cc-qc-tulu-10p__1B__default": 3000,
+   "fineweb-pro__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-2": 3000,
+   "dolma1_7-no-code__750M__default": 3000,
+   "dolma1_7__750M__default": 3000,
+   "dolma1_7-no-math-code__1B__default": 3000,
+   "dolma1_7-no-code__300M__default": 3000,
+   "dclm-baseline-qc-fw-10p__1B__default": 3000,
+   "dclm-baseline-qc-10p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-2": 3000,
+   "dolma1_7__750M__small-aux-3": 3000,
+   "dolma1_7__1B__default": 3000,
+   "dclm-baseline-qc-7p-fw3__1B__default": 3000,
+   "dolma1_7__300M__default": 3000,
+   "falcon__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-2": 3000,
+   "dclm-baseline-qc-7p-fw2__1B__default": 3000,
+   "dolma1_7-no-code__1B__default": 3000,
+   "dolma1_7__1B__large-aux-3": 3000,
+   "dclm-baseline-75p-dolma1.7-25p__1B__default": 3000,
+   "dolma1_6plus__1B__default": 3000,
+   "dolma1_7__750M__small-aux-2": 3000,
+   "dolma1_7__300M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-3": 3000,
+   "dclm-baseline-qc-fw-3p__1B__default": 3000,
+   "falcon-and-cc__1B__default": 3000,
+   "dolma1_7__300M__small-aux-2": 3000,
+   "dolma1_7-no-reddit__1B__default": 3000,
+   "fineweb-edu__1B__default": 3000,
+   "dclm-baseline-50p-dolma1.7-50p__1B__default": 3000,
+   "falcon-and-cc-qc-10p__1B__default": 3000,
+   "falcon-and-cc-qc-20p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-3": 3000,
+   "c4__1B__default": 3000,
+   "dolma1_7__1B__large-aux-2": 3000,
+   "dclm-baseline__1B__default": 3000,
+   "dclm-baseline-qc-20p__1B__default": 3000,
+   "falcon-and-cc-qc-orig-10p__1B__default": 3000
+  }
+ },
+ "latex": {
+  "a1_pairs": {
+   "300M|default": 0.21632083855507067,
+   "300M|small-aux-2": 0.09429986908671661,
+   "300M|small-aux-3": 0.12600190124363564,
+   "750M|default": 0.07701675105157169,
+   "750M|small-aux-2": 0.15391970848241965,
+   "750M|small-aux-3": -0.2246998427745126,
+   "1B|default": 0.09535745770749626,
+   "1B|large-aux-2": 0.4633542913159714,
+   "1B|large-aux-3": 0.00390751953638091
+  },
+  "a1_sign": {
+   "n": 9,
+   "positive": 8,
+   "p_one_sided": 0.01953125
+  },
+  "a1_by_size": {
+   "300M": {
+    "diffs": [
+     0.21632083855507067,
+     0.09429986908671661,
+     0.12600190124363564
+    ],
+    "n_positive": 3
+   },
+   "750M": {
+    "diffs": [
+     0.07701675105157169,
+     0.15391970848241965,
+     -0.2246998427745126
+    ],
+    "n_positive": 2
+   },
+   "1B": {
+    "diffs": [
+     0.09535745770749626,
+     0.4633542913159714,
+     0.00390751953638091
+    ],
+    "n_positive": 3
+   }
+  },
+  "gap_ratio_vs_standard": {
+   "300M|default": 0.44317441645106764,
+   "300M|small-aux-2": 0.18134416796908556,
+   "300M|small-aux-3": 0.4624716305974876,
+   "750M|default": 0.9315086089291358,
+   "750M|small-aux-2": -2.577546141383378,
+   "750M|small-aux-3": -0.7706690324379537,
+   "1B|default": 0.2657247324150195,
+   "1B|large-aux-2": 1.4820480912963716,
+   "1B|large-aux-3": 0.00983742978719706
+  },
+  "all25": {
+   "n": 25,
+   "r_code_share": 0.6204990275320474,
+   "r_standard_beta": 0.6754715795880362,
+   "r_alpha": {
+    "alpha_ols": {
+     "all": 0.4579081070213079,
+     "zero_code": 0.08617916472126556
+    },
+    "alpha_mle": {
+     "all": -0.03905557970790667,
+     "zero_code": 0.041104498359915885
+    }
+   },
+   "r_standard_beta_zero_code": 0.40648527345724095,
+   "median_beta_code": 1.2053552032755577,
+   "median_beta_no_code": 0.9362149743085975,
+   "beta": {
+    "c4": 1.0395230067510246,
+    "dclm-baseline": 0.9362261326330802,
+    "dclm-baseline-25p-dolma1.7-75p": 1.3335928040203373,
+    "dclm-baseline-50p-dolma1.7-50p": 0.9286393466724642,
+    "dclm-baseline-75p-dolma1.7-25p": 0.6275696729898934,
+    "dclm-baseline-qc-10p": 0.9294802688738997,
+    "dclm-baseline-qc-20p": 1.008654329975519,
+    "dclm-baseline-qc-7p-fw2": 0.9936275301809465,
+    "dclm-baseline-qc-7p-fw3": 0.933497309098651,
+    "dclm-baseline-qc-fw-10p": 0.9362038159841146,
+    "dclm-baseline-qc-fw-3p": 0.8541733960853078,
+    "dolma1_6plus": 1.3232984351490635,
+    "dolma1_7": 1.1379427760777996,
+    "dolma1_7-no-code": 1.0425853183703033,
+    "dolma1_7-no-flan": 1.2053552032755577,
+    "dolma1_7-no-math-code": 1.1791043776311922,
+    "dolma1_7-no-reddit": 1.4615566140671574,
+    "falcon": 0.86036389560946,
+    "falcon-and-cc": 0.761265096651741,
+    "falcon-and-cc-qc-10p": 1.0297772873349436,
+    "falcon-and-cc-qc-20p": 0.7682994340562249,
+    "falcon-and-cc-qc-orig-10p": 0.893901259406227,
+    "falcon-and-cc-qc-tulu-10p": 1.1808277844773472,
+    "fineweb-edu": 1.067834201241704,
+    "fineweb-pro": 0.8681437627841188
+   }
+  },
+  "prompts_kept": {
+   "dolma1_7-no-flan__1B__default": 3000,
+   "dclm-baseline-25p-dolma1.7-75p__1B__default": 3000,
+   "falcon-and-cc-qc-tulu-10p__1B__default": 3000,
+   "fineweb-pro__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-2": 3000,
+   "dolma1_7-no-code__750M__default": 3000,
+   "dolma1_7__750M__default": 3000,
+   "dolma1_7-no-math-code__1B__default": 3000,
+   "dolma1_7-no-code__300M__default": 3000,
+   "dclm-baseline-qc-fw-10p__1B__default": 3000,
+   "dclm-baseline-qc-10p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-2": 3000,
+   "dolma1_7__750M__small-aux-3": 3000,
+   "dolma1_7__1B__default": 3000,
+   "dclm-baseline-qc-7p-fw3__1B__default": 3000,
+   "dolma1_7__300M__default": 3000,
+   "falcon__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-2": 3000,
+   "dclm-baseline-qc-7p-fw2__1B__default": 3000,
+   "dolma1_7-no-code__1B__default": 3000,
+   "dolma1_7__1B__large-aux-3": 3000,
+   "dclm-baseline-75p-dolma1.7-25p__1B__default": 3000,
+   "dolma1_6plus__1B__default": 3000,
+   "dolma1_7__750M__small-aux-2": 3000,
+   "dolma1_7__300M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-3": 3000,
+   "dclm-baseline-qc-fw-3p__1B__default": 3000,
+   "falcon-and-cc__1B__default": 3000,
+   "dolma1_7__300M__small-aux-2": 3000,
+   "dolma1_7-no-reddit__1B__default": 3000,
+   "fineweb-edu__1B__default": 3000,
+   "dclm-baseline-50p-dolma1.7-50p__1B__default": 3000,
+   "falcon-and-cc-qc-10p__1B__default": 3000,
+   "falcon-and-cc-qc-20p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-3": 3000,
+   "c4__1B__default": 3000,
+   "dolma1_7__1B__large-aux-2": 3000,
+   "dclm-baseline__1B__default": 3000,
+   "dclm-baseline-qc-20p__1B__default": 3000,
+   "falcon-and-cc-qc-orig-10p__1B__default": 3000
+  }
+ },
+ "pyctx": {
+  "a1_pairs": {
+   "300M|default": 0.3844451137030794,
+   "300M|small-aux-2": 0.3615308022914675,
+   "300M|small-aux-3": 0.18638428893525827,
+   "750M|default": -0.014916252723424561,
+   "750M|small-aux-2": -0.03364492540645181,
+   "750M|small-aux-3": 0.07538803739773592,
+   "1B|default": 0.296585008908262,
+   "1B|large-aux-2": 0.3573717045379553,
+   "1B|large-aux-3": 0.2146804703463846
+  },
+  "a1_sign": {
+   "n": 9,
+   "positive": 7,
+   "p_one_sided": 0.08984375
+  },
+  "a1_by_size": {
+   "300M": {
+    "diffs": [
+     0.3844451137030794,
+     0.3615308022914675,
+     0.18638428893525827
+    ],
+    "n_positive": 3
+   },
+   "750M": {
+    "diffs": [
+     -0.014916252723424561,
+     -0.03364492540645181,
+     0.07538803739773592
+    ],
+    "n_positive": 1
+   },
+   "1B": {
+    "diffs": [
+     0.296585008908262,
+     0.3573717045379553,
+     0.2146804703463846
+    ],
+    "n_positive": 3
+   }
+  },
+  "gap_ratio_vs_standard": {
+   "300M|default": 0.7876089981014585,
+   "300M|small-aux-2": 0.6952448945231606,
+   "300M|small-aux-3": 0.6840963919661172,
+   "750M|default": -0.18041033457161262,
+   "750M|small-aux-2": 0.5634193860784017,
+   "750M|small-aux-3": 0.2585637138029165,
+   "1B|default": 0.8264688890112751,
+   "1B|large-aux-2": 1.1430606396016587,
+   "1B|large-aux-3": 0.5404717837114168
+  },
+  "all25": {
+   "n": 25,
+   "r_code_share": 0.9059818849970535,
+   "r_standard_beta": 0.9422720516449233,
+   "r_alpha": {
+    "alpha_ols": {
+     "all": 0.7367068289395143,
+     "zero_code": 0.14101160333288518
+    },
+    "alpha_mle": {
+     "all": -0.08800413806139018,
+     "zero_code": 0.22849811188687594
+    }
+   },
+   "r_standard_beta_zero_code": 0.6345369149847032,
+   "median_beta_code": 0.9883268202578342,
+   "median_beta_no_code": 0.5205201525481302,
+   "beta": {
+    "c4": 0.5192473202752749,
+    "dclm-baseline": 0.4996315854495439,
+    "dclm-baseline-25p-dolma1.7-75p": 0.9883268202578342,
+    "dclm-baseline-50p-dolma1.7-50p": 0.7295495111864417,
+    "dclm-baseline-75p-dolma1.7-25p": 0.645264994859829,
+    "dclm-baseline-qc-10p": 0.5081160486358253,
+    "dclm-baseline-qc-20p": 0.46597271384296074,
+    "dclm-baseline-qc-7p-fw2": 0.5287157562180697,
+    "dclm-baseline-qc-7p-fw3": 0.406994342409476,
+    "dclm-baseline-qc-fw-10p": 0.5052214358604665,
+    "dclm-baseline-qc-fw-3p": 0.5008346798373611,
+    "dolma1_6plus": 1.175420406497208,
+    "dolma1_7": 0.8946859332413419,
+    "dolma1_7-no-code": 0.5981009243330799,
+    "dolma1_7-no-flan": 1.1923535121231126,
+    "dolma1_7-no-math-code": 0.5464416812860765,
+    "dolma1_7-no-reddit": 1.1424208473428827,
+    "falcon": 0.5690172165639321,
+    "falcon-and-cc": 0.49728891113503587,
+    "falcon-and-cc-qc-10p": 0.5428588884563456,
+    "falcon-and-cc-qc-20p": 0.5217929848209856,
+    "falcon-and-cc-qc-orig-10p": 0.5728197788186773,
+    "falcon-and-cc-qc-tulu-10p": 0.5940329953313063,
+    "fineweb-edu": 0.7678194214944305,
+    "fineweb-pro": 0.47242380744344625
+   }
+  },
+  "prompts_kept": {
+   "dolma1_7-no-flan__1B__default": 3000,
+   "dclm-baseline-25p-dolma1.7-75p__1B__default": 3000,
+   "falcon-and-cc-qc-tulu-10p__1B__default": 3000,
+   "fineweb-pro__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-2": 3000,
+   "dolma1_7-no-code__750M__default": 3000,
+   "dolma1_7__750M__default": 3000,
+   "dolma1_7-no-math-code__1B__default": 3000,
+   "dolma1_7-no-code__300M__default": 3000,
+   "dclm-baseline-qc-fw-10p__1B__default": 3000,
+   "dclm-baseline-qc-10p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-2": 3000,
+   "dolma1_7__750M__small-aux-3": 3000,
+   "dolma1_7__1B__default": 3000,
+   "dclm-baseline-qc-7p-fw3__1B__default": 3000,
+   "dolma1_7__300M__default": 3000,
+   "falcon__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-2": 3000,
+   "dclm-baseline-qc-7p-fw2__1B__default": 3000,
+   "dolma1_7-no-code__1B__default": 3000,
+   "dolma1_7__1B__large-aux-3": 3000,
+   "dclm-baseline-75p-dolma1.7-25p__1B__default": 3000,
+   "dolma1_6plus__1B__default": 3000,
+   "dolma1_7__750M__small-aux-2": 3000,
+   "dolma1_7__300M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-3": 3000,
+   "dclm-baseline-qc-fw-3p__1B__default": 3000,
+   "falcon-and-cc__1B__default": 3000,
+   "dolma1_7__300M__small-aux-2": 3000,
+   "dolma1_7-no-reddit__1B__default": 3000,
+   "fineweb-edu__1B__default": 3000,
+   "dclm-baseline-50p-dolma1.7-50p__1B__default": 3000,
+   "falcon-and-cc-qc-10p__1B__default": 3000,
+   "falcon-and-cc-qc-20p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-3": 3000,
+   "c4__1B__default": 3000,
+   "dolma1_7__1B__large-aux-2": 3000,
+   "dclm-baseline__1B__default": 3000,
+   "dclm-baseline-qc-20p__1B__default": 3000,
+   "falcon-and-cc-qc-orig-10p__1B__default": 3000
+  }
+ },
+ "prosectx": {
+  "a1_pairs": {
+   "300M|default": 0.3765965558551534,
+   "300M|small-aux-2": 0.11326115007107684,
+   "300M|small-aux-3": 0.25128569724818073,
+   "750M|default": 0.016606558122458814,
+   "750M|small-aux-2": -0.08793026986477576,
+   "750M|small-aux-3": 0.18501185953055277,
+   "1B|default": 0.18295936852666522,
+   "1B|large-aux-2": 0.28841645435708574,
+   "1B|large-aux-3": 0.27036297665573883
+  },
+  "a1_sign": {
+   "n": 9,
+   "positive": 8,
+   "p_one_sided": 0.01953125
+  },
+  "a1_by_size": {
+   "300M": {
+    "diffs": [
+     0.3765965558551534,
+     0.11326115007107684,
+     0.25128569724818073
+    ],
+    "n_positive": 3
+   },
+   "750M": {
+    "diffs": [
+     0.016606558122458814,
+     -0.08793026986477576,
+     0.18501185953055277
+    ],
+    "n_positive": 2
+   },
+   "1B": {
+    "diffs": [
+     0.18295936852666522,
+     0.28841645435708574,
+     0.27036297665573883
+    ],
+    "n_positive": 3
+   }
+  },
+  "gap_ratio_vs_standard": {
+   "300M|default": 0.7715297333044538,
+   "300M|small-aux-2": 0.21780782117495423,
+   "300M|small-aux-3": 0.922307560482645,
+   "750M|default": 0.20085438095660582,
+   "750M|small-aux-2": 1.4724841284807828,
+   "750M|small-aux-3": 0.6345483335163716,
+   "1B|default": 0.5098377244252724,
+   "1B|large-aux-2": 0.9225058744236396,
+   "1B|large-aux-3": 0.6806560466673403
+  },
+  "all25": {
+   "n": 25,
+   "r_code_share": 0.762457183116772,
+   "r_standard_beta": 0.8627019713829341,
+   "r_alpha": {
+    "alpha_ols": {
+     "all": 0.48674554793145747,
+     "zero_code": -0.2363432114202069
+    },
+    "alpha_mle": {
+     "all": -0.10897484542906696,
+     "zero_code": 0.039394874725796766
+    }
+   },
+   "r_standard_beta_zero_code": 0.7148381586381437,
+   "median_beta_code": 0.6801774534136236,
+   "median_beta_no_code": 0.48347831089175175,
+   "beta": {
+    "c4": 0.4279956860838729,
+    "dclm-baseline": 0.44176252804356236,
+    "dclm-baseline-25p-dolma1.7-75p": 0.6801774534136236,
+    "dclm-baseline-50p-dolma1.7-50p": 0.6005386015317996,
+    "dclm-baseline-75p-dolma1.7-25p": 0.5597782813983054,
+    "dclm-baseline-qc-10p": 0.4861429704780669,
+    "dclm-baseline-qc-20p": 0.5873954541222661,
+    "dclm-baseline-qc-7p-fw2": 0.5946055268230769,
+    "dclm-baseline-qc-7p-fw3": 0.395991391163046,
+    "dclm-baseline-qc-fw-10p": 0.5113293894017451,
+    "dclm-baseline-qc-fw-3p": 0.4435783803755446,
+    "dolma1_6plus": 0.8506617546769599,
+    "dolma1_7": 0.6548456949674478,
+    "dolma1_7-no-code": 0.4718863264407826,
+    "dolma1_7-no-flan": 0.9536818158904724,
+    "dolma1_7-no-math-code": 0.4504654209905516,
+    "dolma1_7-no-reddit": 0.9095153553452029,
+    "falcon": 0.49050475880927386,
+    "falcon-and-cc": 0.430178764785483,
+    "falcon-and-cc-qc-10p": 0.5760143564570906,
+    "falcon-and-cc-qc-20p": 0.48081365130543663,
+    "falcon-and-cc-qc-orig-10p": 0.4868810238059766,
+    "falcon-and-cc-qc-tulu-10p": 0.6219796879638964,
+    "fineweb-edu": 0.8426622255426831,
+    "fineweb-pro": 0.4785806503029955
+   }
+  },
+  "prompts_kept": {
+   "dolma1_7-no-flan__1B__default": 3000,
+   "dclm-baseline-25p-dolma1.7-75p__1B__default": 3000,
+   "falcon-and-cc-qc-tulu-10p__1B__default": 3000,
+   "fineweb-pro__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-2": 3000,
+   "dolma1_7-no-code__750M__default": 3000,
+   "dolma1_7__750M__default": 3000,
+   "dolma1_7-no-math-code__1B__default": 3000,
+   "dolma1_7-no-code__300M__default": 3000,
+   "dclm-baseline-qc-fw-10p__1B__default": 3000,
+   "dclm-baseline-qc-10p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-2": 3000,
+   "dolma1_7__750M__small-aux-3": 3000,
+   "dolma1_7__1B__default": 3000,
+   "dclm-baseline-qc-7p-fw3__1B__default": 3000,
+   "dolma1_7__300M__default": 3000,
+   "falcon__1B__default": 3000,
+   "dolma1_7-no-code__750M__small-aux-2": 3000,
+   "dclm-baseline-qc-7p-fw2__1B__default": 3000,
+   "dolma1_7-no-code__1B__default": 3000,
+   "dolma1_7__1B__large-aux-3": 3000,
+   "dclm-baseline-75p-dolma1.7-25p__1B__default": 3000,
+   "dolma1_6plus__1B__default": 3000,
+   "dolma1_7__750M__small-aux-2": 3000,
+   "dolma1_7__300M__small-aux-3": 3000,
+   "dolma1_7-no-code__300M__small-aux-3": 3000,
+   "dclm-baseline-qc-fw-3p__1B__default": 3000,
+   "falcon-and-cc__1B__default": 3000,
+   "dolma1_7__300M__small-aux-2": 3000,
+   "dolma1_7-no-reddit__1B__default": 3000,
+   "fineweb-edu__1B__default": 3000,
+   "dclm-baseline-50p-dolma1.7-50p__1B__default": 3000,
+   "falcon-and-cc-qc-10p__1B__default": 3000,
+   "falcon-and-cc-qc-20p__1B__default": 3000,
+   "dolma1_7-no-code__1B__large-aux-3": 3000,
+   "c4__1B__default": 3000,
+   "dolma1_7__1B__large-aux-2": 3000,
+   "dclm-baseline__1B__default": 3000,
+   "dclm-baseline-qc-20p__1B__default": 3000,
+   "falcon-and-cc-qc-orig-10p__1B__default": 3000
+  }
  }
 }
