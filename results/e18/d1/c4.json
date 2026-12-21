@@ -1,0 +1,22 @@
+{
+ "recipe": "c4",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1466670,
+  "after_eq": 3527,
+  "before_eq": 619,
+  "eq_any": 4143,
+  "kv_list": 449,
+  "after_colon": 42032,
+  "tokens": 104815254
+ }
+}

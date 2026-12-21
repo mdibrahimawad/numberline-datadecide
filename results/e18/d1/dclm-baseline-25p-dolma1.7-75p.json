@@ -1,0 +1,22 @@
+{
+ "recipe": "dclm-baseline-25p-dolma1.7-75p",
+ "windows": 400,
+ "code": {
+  "numbers": 194293,
+  "after_eq": 10441,
+  "before_eq": 325,
+  "eq_any": 10761,
+  "kv_list": 7653,
+  "after_colon": 13394,
+  "tokens": 9437184
+ },
+ "text": {
+  "numbers": 1492684,
+  "after_eq": 13347,
+  "before_eq": 2046,
+  "eq_any": 15369,
+  "kv_list": 3392,
+  "after_colon": 70330,
+  "tokens": 95420416
+ }
+}
