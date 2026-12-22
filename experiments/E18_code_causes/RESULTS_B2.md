@@ -151,7 +151,7 @@ filter (`prose_nf`), so the run never crashes. The run was restarted from scratc
 
 ### Runs in progress
 
-- code_nospecial s0: training (step ~1075/2288).
-- synth_ops s0 (v2), text_shuffle s0: waiting for the GPU.
+- synth_ops s0 (v2): training (step ~750/2288).
+- text_shuffle s0, text_eq s0: waiting for the GPU. Then all nine arms again with seed 1.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
