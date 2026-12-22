@@ -61,6 +61,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code_nospecial | 0 | 0.374 → 0.422 → 0.464 → **0.499** | **+0.107** | 1.01 | 0.856 (−0.08) | −1.151 / −1.137 |
 | code_nospecial | 1 | 0.374 → 0.345 → 0.496 → **0.485** | **+0.121** | 1.14 | 0.866 (−0.05) | |
 | synth_ops | 0 | 0.374 → 0.368 → 0.415 → **0.394** | **+0.001** | 0.01 | NaN (no-filter: 1.22) | −1.204 / −1.150 |
+| synth_ops | 1 | 0.374 → 0.318 → 0.350 → **0.378** | **+0.014** | 0.13 | NaN (no-filter: 1.23) | |
 | text_shuffle | 0 | 0.374 → 0.443 → 0.517 → **0.480** | **+0.088** | 0.83 | **1.137 (+0.21)** | −1.202 / −1.096 |
 | text_shuffle | 1 | 0.374 → 0.322 → 0.446 → **0.440** | **+0.076** | 0.72 | **1.059 (+0.15)** | |
 | text_eq | 0 | 0.374 → 0.587 → 0.455 → **0.394** | **+0.001** | 0.01 | 0.965 (+0.03) | −1.205 / −1.094 |
@@ -141,6 +142,12 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
   which no code arm does. α is unchanged (Δα_OLS +0.003, Δα_MLE −0.001).
 - So the surprise holds: there are two routes to a less compressed number line, code layout (eq format only) and
   numbers that do not fit their context (both formats).
+
+### synth_ops, seed 1: done — verdict: **removes (both seeds)**
+
+- E = +0.014 (seed 0: +0.001). Both seeds are under the 0.027 bar: arithmetic sentences in English do not raise
+  eq β. As in seed 0 the model stops copying in prose (copy-filtered prose β is NaN; without the filter 1.23).
+  The evaluation fallback added after the seed-0 crash worked as intended.
 
 ### Arm α values (measured on 30M tokens of each stream)
 
@@ -225,6 +232,6 @@ the number distribution (α) can't be what explains it.
 
 - Main A100: code_names s1 (training).
 - H100 h1: done (idle; the pod deletes itself after 1 hour idle).
-- H100 h2: synth_ops s1, text_eq s1.
+- H100 h2: text_eq s1 (training).
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
