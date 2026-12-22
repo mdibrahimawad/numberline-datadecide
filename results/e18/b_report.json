@@ -57,6 +57,63 @@
     "seconds": 178.73720932006836
    }
   },
+  "code_names_s1": {
+   "arm": "code_names",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37439992223243657,
+     "prose": 0.9005944755314658
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.3785411129342,
+     "prose": 0.8316662268226865
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.40486366723125755,
+     "prose": 0.8043449360483412
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.4083697508945322,
+     "prose": 0.8791492936163474
+    }
+   },
+   "seconds": 6187.2457864284515,
+   "data": {
+    "arm": "code_names",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": NaN,
+     "alpha_mle": NaN,
+     "numbers": 0.0,
+     "share_0_1": 0.0,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1074527964450895,
+     "alpha_mle": -1.1049075960976342,
+     "numbers": 316313.0,
+     "share_0_1": 0.13629221688643844,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "---\nlayout: post\ndate: 'kxbp-kcdz-kxcx'\ntitle: \"Sleeves After Six Lux Chiffon Bridesmaids Dress khzc\"\ncategory: Sleeves\ntags: [Sleeves]\n---\n### Sleeves After Six Lux Chiffon Bridesmaids Dress khzc\nJust **$klsg.99**\n### \n\n&nbsp;\n<a href=\"https://www.eudances.com/en/sleeves/kdrd-after-six-lux-chiffon-bridesmaids-dress-khzc.html\"><img src=\"//www.eudances.com/kphr-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-khzc.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress khzc\" style=\"width:ktpm%;\" /></a>\n\n<!-- break --><a href=\"https://www.eudances.com/en/sleeves/kdrd-after-six-lux-chiffon-bridesmaids-dress-khzc.html\"><img src=\"//www.eudances.com/kqrh-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-khzc.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress khzc\" style=\"width:ktpm%;\" /></a>\nBuy it: [https://www.eudances.com/en/sleeves/kdrd-after-six-lux-chiffon-bridesmaids-dress-khzc.html](https://www.eudances.com/en/sleeves/k",
+    "seconds": 179.98389792442322
+   }
+  },
   "code_nospecial_s0": {
    "arm": "code_nospecial",
    "seed": 0,
@@ -1165,6 +1222,12 @@
    "prose": -0.08212804560504605,
    "d_alpha_ols": 0.09471542281469558,
    "d_alpha_mle": -0.0023443783548284802
+  },
+  "code_names_s1": {
+   "eq": 0.04394152453811212,
+   "prose": -0.03221722738248267,
+   "d_alpha_ols": 0.09957295918911124,
+   "d_alpha_mle": -0.005883577711702781
   },
   "code_resample_s0": {
    "eq": 0.2746212028484164,

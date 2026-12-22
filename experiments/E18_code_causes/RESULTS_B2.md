@@ -50,6 +50,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code | 0 | 0.374 → 0.414 → 0.502 → **0.504** | +0.111 | 1.05 | 0.912 (−0.02) | −1.150 / −1.140 |
 | code | 1 | 0.374 → 0.462 → 0.464 → **0.464** | +0.100 | 0.94 | 0.794 (−0.12) | |
 | code_names | 0 | 0.374 → 0.401 → 0.462 → **0.462** | **+0.070** | 0.66 | 0.850 (−0.08) | −1.100 / −1.098 |
+| code_names | 1 | 0.374 → 0.379 → 0.405 → **0.408** | **+0.044** | 0.42 | 0.879 (−0.03) | |
 | code_resample | 0 | 0.374 → 0.757 → 0.808 → **0.667** | **+0.275** | 2.59 | 0.774 (−0.16) | −1.132 / −1.132 |
 | code_resample | 1 | 0.374 → 0.692 → 0.846 → **0.807** | **+0.443** | 4.18 | 0.871 (−0.04) | |
 | text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
@@ -149,6 +150,14 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
   eq β. As in seed 0 the model stops copying in prose (copy-filtered prose β is NaN; without the filter 1.23).
   The evaluation fallback added after the seed-0 crash worked as intended.
 
+### code_names, seed 1: done — verdict: **partial (about half the code effect)**
+
+- E = +0.044 (seed 0: +0.070). Seed 1 is between the "removes" (0.027) and "reproduces" (0.053) bars, so by the
+  pre-registered rule the arm is **partial**. Mean over seeds +0.057, about 54% of the code effect (0.106).
+- So code with no numbers at all keeps about half of what code does. The other half needs numbers inside the code
+  layout, and code_resample shows that unpredictable numbers there make it much larger.
+- Δα_MLE ≈ 0 again (−0.006): β moves with α unchanged.
+
 ### Arm α values (measured on 30M tokens of each stream)
 
 | Stream | Arm α OLS | Arm α MLE | Arm share of 0/1 | Mixture α OLS | Mixture α MLE |
@@ -230,7 +239,7 @@ the number distribution (α) can't be what explains it.
 
 ### Runs in progress
 
-- Main A100: code_names s1 (training).
+- Main A100: done.
 - H100 h1: done (idle; the pod deletes itself after 1 hour idle).
 - H100 h2: text_eq s1 (training).
 
