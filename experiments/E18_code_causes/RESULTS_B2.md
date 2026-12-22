@@ -68,7 +68,8 @@ most and β not at all; text with code's numbers has code's α shift and no β e
      without its special constants, and much more when its numbers are made random (code_resample). It acts on
      the packed `x=n` format only; prose β does not rise in any code arm.
    - *Numbers that do not fit their context*: plain text with its own numbers shuffled raises β in **both** formats.
-3. **What the reproducing arms share:** numbers that cannot be predicted from their context (random in code,
+3. **What the reproducing arms share** (later tested directly in S1, which did **not** support it, see
+   [RESULTS_S1.md](RESULTS_S1.md)): numbers that cannot be predicted from their context (random in code,
    shuffled in text). The arms whose numbers stay predictable (counting, arithmetic, math, `name=n` text) do nothing.
    Working hypothesis: when a number cannot be guessed from context, the model must read its exact value, which
    keeps the number line linear. The open puzzle is text_codemix, also unpredictable but with code's mostly small

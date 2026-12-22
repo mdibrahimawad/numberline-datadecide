@@ -12,6 +12,7 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 |---|---|
 | [`SUMMARY.md`](SUMMARY.md) | **the answer**: all stages in one page, B2 verdicts, what it means for the α–β result |
 | [`RESULTS_B2.md`](RESULTS_B2.md) | B2: 9 arms × 2 seeds, final verdicts, hypothesis table, α across arms, every run |
+| [`PREREG_S1.md`](PREREG_S1.md), [`RESULTS_S1.md`](RESULTS_S1.md) | S1: number surprise of every arm vs its β effect: against (ρ = −0.33) |
 | [`PLAN.md`](PLAN.md) | hypotheses H1–H8, all stages, α-in-parallel rule, costs |
 | [`PREREG_A1_A2.md`](PREREG_A1_A2.md) | A1/A2 pre-registration (frozen 86549fc) |
 | [`PREREG_A3_A4.md`](PREREG_A3_A4.md) | A3/A4 pre-registration (frozen 98bf22f) |

@@ -1,0 +1,32 @@
+{
+ "arm": "synth_count",
+ "docs": 187,
+ "tokens": 60037,
+ "numbers": 17794,
+ "numbers_per_1k_tokens": 296.38389659709844,
+ "mean_number_bits": 5.143302058234222,
+ "median_number_bits": 3.4564034938812256,
+ "mean_number_token_bits": 4.751566212772948,
+ "mean_bits_3plus_digits": 10.01204111200702,
+ "share_0_or_1": 0.202933573114533,
+ "mean_other_token_bits": 2.7206215858459473,
+ "by_digits": {
+  "1": {
+   "n": 9322,
+   "mean_bits": 2.8123273763235566
+  },
+  "2": {
+   "n": 4020,
+   "mean_bits": 5.1566651720090295
+  },
+  "3": {
+   "n": 2588,
+   "mean_bits": 8.618663824092843
+  },
+  "4": {
+   "n": 1864,
+   "mean_bits": 11.94662288299516
+  }
+ },
+ "sample": "Page 3 of 189. Number 9 is followed by number 10. Floor 10, floor 11, floor 12. Number 5 is followed by number 6. Lap 18 of 23 is done. Step 0: check the stones. Seat 2 is next to seat 3. Row 92 comes before row 93. 4, 5, 6, 7, 8. Seat 15 is next to seat 16. Box 4 holds the coins. Box 10 holds the cars. Number 442 is followed by number 443. 1, 2, 3, 4, 5. Seat 195 is next to seat 196. Seat 3 is ne"
+}

@@ -11,9 +11,11 @@ together. α (OLS and MLE) is the number-frequency slope of the training data, r
 2. **Only in packed symbol formats.** No-code models are compressed when numbers sit in dense lists like `x=123,y=45`,
    and near-linear in plain English or with spaces between items.
 3. **Not through α.** Interventions that change α do not move β, and β moves when α does not.
-4. **The working mechanism is predictability.** What raises β in training is numbers that cannot be guessed from their
-   context: code's layout (about half the effect even with no numbers), random numbers in code (3.4× the code
-   effect), and text with its numbers shuffled (also in prose).
+4. **What in code does it: layout plus something about its numbers, mechanism open.** Code's layout gives about half
+   the effect even with no numbers; moving code's numbers to random places gives 3.4× the code effect; text with its
+   own numbers shuffled also works (in prose too). B2 suggested "numbers that cannot be guessed from context", but a
+   direct measurement (S1) does not support it: how surprising an arm's numbers are does not predict its effect
+   (ρ = −0.33; normal code's numbers are *less* surprising than text's, and the most surprising arm does nothing).
 
 ## Evidence, stage by stage
 
@@ -30,6 +32,7 @@ together. α (OLS and MLE) is the number-frequency slope of the training data, r
 | H1 | Does it show in behaviour? | code models continue 4-digit counts better (9/9 pairs), but in both formats alike | [RESULTS_H1.md](RESULTS_H1.md) |
 | B1 | Does adding code cause higher β? (continued pretraining, no-code 300M, 300M tokens) | yes: +0.111 / +0.100 on β_eq vs control, seed noise ≈ 0.03; no rise in prose | [RESULTS_B1.md](RESULTS_B1.md) |
 | B2 | Which part of code? (9 arms × 2 seeds) | see below | [RESULTS_B2.md](RESULTS_B2.md) |
+| S1 | Are the numbers that raised β the surprising ones? (start model's surprisal on every arm, no training) | no: moving numbers makes them more surprising (+5 bits), but surprise does not predict the effect (ρ = −0.33, pre-registered rule: against) | [RESULTS_S1.md](RESULTS_S1.md) |
 
 ## B2 in one table (effect on β_eq vs control; verdict needs both seeds)
 
@@ -39,7 +42,7 @@ Recompute with `python -m src.e18_b2_analysis` (CPU, seconds; reads only committ
 
 | Arm | Mean effect | Verdict | What it rules in or out |
 |---|---|---|---|
-| code with random numbers | +0.359 | reproduces | unpredictable numbers in code make the effect much larger |
+| code with numbers moved to random places | +0.359 | reproduces | random placement of code's numbers makes the effect much larger |
 | code without powers of 2 | +0.114 | reproduces | special constants are not the cause |
 | text with shuffled numbers | +0.082 | reproduces (prose too) | a route without code: numbers that do not fit their context |
 | code with no numbers | +0.057 | partial (≈ half) | about half of the code effect is the layout alone |
@@ -62,8 +65,9 @@ text, code with no numbers). α is a marker of code here, not a cause.
 ## Limits and next steps
 
 - Causal runs use one base model (no-code 300M), 300M tokens, 2 seeds.
-- Next, in order of value: a third seed for the five key arms; the key arms on the 1B model; a dose test of number
-  predictability (code numbers made gradually more random); a behavioural test of reading values from packed formats
+- Next, in order of value: a third seed for the five key arms; the key arms on the 1B model; a dose test (code numbers
+  moved gradually more); a test of the S1 idea that numbers fetched from the same document matter (text with
+  numbers swapped *between* documents vs *within* one); a behavioural test of reading values from packed formats
   (JSON, tables). See [IDEAS.md](IDEAS.md).
 
 ## Cost
