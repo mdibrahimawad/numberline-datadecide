@@ -55,6 +55,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | synth_count | 0 | 0.374 → 0.334 → 0.384 → **0.383** | **−0.010** | −0.09 | 0.965 (+0.03) | −1.442 / −1.179 |
 | math | 0 | 0.374 → 0.374 → 0.415 → **0.371** | **−0.021** | −0.20 | 0.890 (−0.04) | −1.210 / −1.214 |
 | code_nospecial | 0 | 0.374 → 0.422 → 0.464 → **0.499** | **+0.107** | 1.01 | 0.856 (−0.08) | −1.151 / −1.137 |
+| synth_ops | 0 | 0.374 → 0.368 → 0.415 → **0.394** | **+0.001** | 0.01 | NaN (no-filter: 1.22) | −1.204 / −1.150 |
 
 ### code_names, seed 0: done
 
@@ -141,17 +142,19 @@ the number distribution (α) can't be what explains it.
 - **Reading (one seed, provisional):** math text, full of numbers and equations, does not act like code.
   So "more numbers" or "more `=` signs" is not enough. This fits C3, where the plain `=` sign was not what mattered.
 
-### synth_ops, seed 0: crashed, rerunning
+### synth_ops, seed 0: done (second try)
 
-The first try crashed at 2/3 of training. The arithmetic sentences taught the model to answer
-"107 is" with "not equal to 0. Is 0 bigger" instead of copying the number, so the prose copy filter kept 0 of 3000
-prompts and the β code failed on an empty list. Its eq β up to then was fine (0.374 → 0.361 → 0.426).
-Fix: when the copy filter keeps almost nothing, the format is recorded as NaN and is also measured without the copy
-filter (`prose_nf`), so the run never crashes. The run was restarted from scratch as job `e18-b2-synth_ops-s0-v2`.
+- Synthetic English arithmetic sentences give **no rise**: β_eq 0.394 vs control 0.392 (E = +0.001).
+- The model stops copying numbers in prose after this training (it answers "107 is" with "not equal to 0..."),
+  so the copy-filtered prose β can't be measured (NaN). Without the copy filter, prose β is 1.22.
+- The first try crashed at 2/3 of training for exactly this reason (0 of 3000 prose prompts kept, then the β code
+  failed on an empty list). Fix: when the copy filter keeps almost nothing, the format is recorded as NaN and also
+  measured without the copy filter (`prose_nf`). The run was restarted from scratch as job `e18-b2-synth_ops-s0-v2`.
+- **Reading (one seed, provisional):** doing arithmetic on numbers in English does not raise eq β either.
 
 ### Runs in progress
 
-- synth_ops s0 (v2): training (step ~750/2288).
-- text_shuffle s0, text_eq s0: waiting for the GPU. Then all nine arms again with seed 1.
+- text_shuffle s0: training. text_eq s0 and code_names s1 (first seed-1 run): waiting for the GPU.
+- Then the other eight arms with seed 1.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.

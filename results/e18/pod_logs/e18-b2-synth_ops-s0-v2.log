@@ -1,0 +1,137 @@
+[e18b] synth_ops_s0: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 11s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 9s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 8s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 7s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 7s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 7s
+[e18b] synth_ops_s0 t000: {'step': 0, 'tokens': 0, 'eq': 0.37439992223243657, 'prose': 0.9005944755314658}
+[e18b] synth_ops_s0 step 0/2288 loss 2.747 3k tok/s
+[e18b] synth_ops_s0 step 25/2288 loss 2.412 29k tok/s
+[e18b] synth_ops_s0 step 50/2288 loss 2.332 37k tok/s
+[e18b] synth_ops_s0 step 75/2288 loss 2.275 40k tok/s
+[e18b] synth_ops_s0 step 100/2288 loss 2.279 42k tok/s
+[e18b] synth_ops_s0 step 125/2288 loss 2.598 44k tok/s
+[e18b] synth_ops_s0 step 150/2288 loss 2.397 45k tok/s
+[e18b] synth_ops_s0 step 175/2288 loss 2.489 45k tok/s
+[e18b] synth_ops_s0 step 200/2288 loss 2.541 46k tok/s
+[e18b] synth_ops_s0 step 225/2288 loss 2.487 46k tok/s
+[e18b] synth_ops_s0 step 250/2288 loss 2.554 47k tok/s
+[e18b] synth_ops_s0 step 275/2288 loss 2.270 47k tok/s
+[e18b] synth_ops_s0 step 300/2288 loss 2.334 47k tok/s
+[e18b] synth_ops_s0 step 325/2288 loss 2.598 47k tok/s
+[e18b] synth_ops_s0 step 350/2288 loss 2.524 48k tok/s
+[e18b] synth_ops_s0 step 375/2288 loss 2.457 48k tok/s
+[e18b] synth_ops_s0 step 400/2288 loss 2.487 48k tok/s
+[e18b] synth_ops_s0 step 425/2288 loss 2.379 48k tok/s
+[e18b] synth_ops_s0 step 450/2288 loss 2.485 48k tok/s
+[e18b] synth_ops_s0 step 475/2288 loss 2.393 48k tok/s
+[e18b] synth_ops_s0 step 500/2288 loss 2.527 48k tok/s
+[e18b] synth_ops_s0 step 525/2288 loss 2.398 48k tok/s
+[e18b] synth_ops_s0 step 550/2288 loss 2.354 48k tok/s
+[e18b] synth_ops_s0 step 575/2288 loss 2.470 49k tok/s
+[e18b] synth_ops_s0 step 600/2288 loss 2.310 49k tok/s
+[e18b] synth_ops_s0 step 625/2288 loss 2.433 49k tok/s
+[e18b] synth_ops_s0 step 650/2288 loss 2.373 49k tok/s
+[e18b] synth_ops_s0 step 675/2288 loss 2.134 49k tok/s
+[e18b] synth_ops_s0 step 700/2288 loss 2.342 49k tok/s
+[e18b] synth_ops_s0 step 725/2288 loss 2.354 49k tok/s
+[e18b] synth_ops_s0 step 750/2288 loss 2.184 49k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 953 prompts kept (11454 tried) in 49s
+[beta-fine] seed 46: 953 prompts kept (11191 tried) in 49s
+[beta-fine] seed 47: 946 prompts kept (11009 tried) in 49s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 4 prompts kept (99851 tried) in 209s
+[beta-fine] seed 46: 4 prompts kept (99845 tried) in 209s
+[beta-fine] seed 47: 2 prompts kept (99868 tried) in 209s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 5s
+[e18b] synth_ops_s0 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.3684605725794664, 'prose': nan, 'prose_nf': 1.1804678767712444}
+[e18b] synth_ops_s0 step 775/2288 loss 2.652 35k tok/s
+[e18b] synth_ops_s0 step 800/2288 loss 2.286 36k tok/s
+[e18b] synth_ops_s0 step 825/2288 loss 2.460 36k tok/s
+[e18b] synth_ops_s0 step 850/2288 loss 2.368 36k tok/s
+[e18b] synth_ops_s0 step 875/2288 loss 2.328 37k tok/s
+[e18b] synth_ops_s0 step 900/2288 loss 2.642 37k tok/s
+[e18b] synth_ops_s0 step 925/2288 loss 2.442 37k tok/s
+[e18b] synth_ops_s0 step 950/2288 loss 2.516 38k tok/s
+[e18b] synth_ops_s0 step 975/2288 loss 2.350 38k tok/s
+[e18b] synth_ops_s0 step 1000/2288 loss 2.433 38k tok/s
+[e18b] synth_ops_s0 step 1025/2288 loss 2.429 38k tok/s
+[e18b] synth_ops_s0 step 1050/2288 loss 2.379 38k tok/s
+[e18b] synth_ops_s0 step 1075/2288 loss 2.386 39k tok/s
+[e18b] synth_ops_s0 step 1100/2288 loss 2.332 39k tok/s
+[e18b] synth_ops_s0 step 1125/2288 loss 2.445 39k tok/s
+[e18b] synth_ops_s0 step 1150/2288 loss 2.541 39k tok/s
+[e18b] synth_ops_s0 step 1175/2288 loss 2.220 39k tok/s
+[e18b] synth_ops_s0 step 1200/2288 loss 2.445 40k tok/s
+[e18b] synth_ops_s0 step 1225/2288 loss 2.519 40k tok/s
+[e18b] synth_ops_s0 step 1250/2288 loss 2.342 40k tok/s
+[e18b] synth_ops_s0 step 1275/2288 loss 2.367 40k tok/s
+[e18b] synth_ops_s0 step 1300/2288 loss 2.401 40k tok/s
+[e18b] synth_ops_s0 step 1325/2288 loss 2.352 40k tok/s
+[e18b] synth_ops_s0 step 1350/2288 loss 2.542 41k tok/s
+[e18b] synth_ops_s0 step 1375/2288 loss 2.603 41k tok/s
+[e18b] synth_ops_s0 step 1400/2288 loss 2.417 41k tok/s
+[e18b] synth_ops_s0 step 1425/2288 loss 2.461 41k tok/s
+[e18b] synth_ops_s0 step 1450/2288 loss 2.338 41k tok/s
+[e18b] synth_ops_s0 step 1475/2288 loss 2.547 41k tok/s
+[e18b] synth_ops_s0 step 1500/2288 loss 2.439 41k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (2639 tried) in 22s
+[beta-fine] seed 46: 1000 prompts kept (2633 tried) in 21s
+[beta-fine] seed 47: 1000 prompts kept (2506 tried) in 21s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[e18b] synth_ops_s0 prose t066: copy-filtered beta failed (AttributeError: 'NoneType' object has no attribute 'shape')
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 6s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 6s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 6s
+[e18b] synth_ops_s0 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.41476581880055025, 'prose': nan, 'prose_nf': 1.244150538363662}
+[e18b] synth_ops_s0 step 1525/2288 loss 2.203 39k tok/s
+[e18b] synth_ops_s0 step 1550/2288 loss 2.397 39k tok/s
+[e18b] synth_ops_s0 step 1575/2288 loss 2.542 39k tok/s
+[e18b] synth_ops_s0 step 1600/2288 loss 2.461 39k tok/s
+[e18b] synth_ops_s0 step 1625/2288 loss 2.226 40k tok/s
+[e18b] synth_ops_s0 step 1650/2288 loss 2.262 40k tok/s
+[e18b] synth_ops_s0 step 1675/2288 loss 2.406 40k tok/s
+[e18b] synth_ops_s0 step 1700/2288 loss 2.496 40k tok/s
+[e18b] synth_ops_s0 step 1725/2288 loss 2.410 40k tok/s
+[e18b] synth_ops_s0 step 1750/2288 loss 2.562 40k tok/s
+[e18b] synth_ops_s0 step 1775/2288 loss 2.299 40k tok/s
+[e18b] synth_ops_s0 step 1800/2288 loss 2.491 40k tok/s
+[e18b] synth_ops_s0 step 1825/2288 loss 2.384 40k tok/s
+[e18b] synth_ops_s0 step 1850/2288 loss 2.410 41k tok/s
+[e18b] synth_ops_s0 step 1875/2288 loss 2.338 41k tok/s
+[e18b] synth_ops_s0 step 1900/2288 loss 2.350 41k tok/s
+[e18b] synth_ops_s0 step 1925/2288 loss 2.200 41k tok/s
+[e18b] synth_ops_s0 step 1950/2288 loss 2.288 41k tok/s
+[e18b] synth_ops_s0 step 1975/2288 loss 2.495 41k tok/s
+[e18b] synth_ops_s0 step 2000/2288 loss 2.444 41k tok/s
+[e18b] synth_ops_s0 step 2025/2288 loss 2.515 41k tok/s
+[e18b] synth_ops_s0 step 2050/2288 loss 2.342 41k tok/s
+[e18b] synth_ops_s0 step 2075/2288 loss 2.385 41k tok/s
+[e18b] synth_ops_s0 step 2100/2288 loss 2.352 42k tok/s
+[e18b] synth_ops_s0 step 2125/2288 loss 2.319 42k tok/s
+[e18b] synth_ops_s0 step 2150/2288 loss 2.641 42k tok/s
+[e18b] synth_ops_s0 step 2175/2288 loss 2.212 42k tok/s
+[e18b] synth_ops_s0 step 2200/2288 loss 2.250 42k tok/s
+[e18b] synth_ops_s0 step 2225/2288 loss 2.339 42k tok/s
+[e18b] synth_ops_s0 step 2250/2288 loss 2.377 42k tok/s
+[e18b] synth_ops_s0 step 2275/2288 loss 2.244 42k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1935 tried) in 14s
+[beta-fine] seed 46: 1000 prompts kept (1978 tried) in 15s
+[beta-fine] seed 47: 1000 prompts kept (1844 tried) in 15s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[e18b] synth_ops_s0 prose t100: copy-filtered beta failed (AttributeError: 'NoneType' object has no attribute 'shape')
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 6s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 6s
+[e18b] synth_ops_s0 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.39365639836475486, 'prose': nan, 'prose_nf': 1.2218877862753819}

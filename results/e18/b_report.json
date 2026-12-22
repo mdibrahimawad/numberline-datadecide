@@ -513,6 +513,66 @@
     "seconds": 175.76076674461365
    }
   },
+  "synth_ops_s0": {
+   "arm": "synth_ops",
+   "seed": 0,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37439992223243657,
+     "prose": 0.9005944755314658
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.3684605725794664,
+     "prose": NaN,
+     "prose_nf": 1.1804678767712444
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.41476581880055025,
+     "prose": NaN,
+     "prose_nf": 1.244150538363662
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.39365639836475486,
+     "prose": NaN,
+     "prose_nf": 1.2218877862753819
+    }
+   },
+   "seconds": 7391.442061185837,
+   "data": {
+    "arm": "synth_ops",
+    "seed": 0,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.2749063541834165,
+     "alpha_mle": -1.1579004702650426,
+     "numbers": 8520807.0,
+     "share_0_1": 0.30799383203961783,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.2037084340231339,
+     "alpha_mle": -1.1504686852389778,
+     "numbers": 3156886.0,
+     "share_0_1": 0.28980362293728695,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "Half of 1816 is 908. We had 9 rows, gave away 2, and kept 7. 2021 plus 6 equals 2027. 301 is larger than 2. 655 and 16 together make 671. 130 plus 0 equals 130. 13 boxes is more than 12 boxes. 7 is larger than 0. Is 3 bigger than 2019? No, 3 is smaller. Is 21 bigger than 14? Yes, 21 is bigger. 1980 minus 1 is 1979. 17 and 0 together make 17. Between 0 and 120 there are 119 whole numbers. If you add 2 to 10 you get 12. The difference between 6 and 1 is 5. There were 12 apples and then 4 more, so 16 apples in total. Is 1 bigger than 0? Yes, 1 is bigger. 641 plus 3 equals 644. Take 1 away from 2 and 1 are left. We had 26 points, gave away 2, and kept 24. We had 50 trees, gave away 0, and kept 50. Half of 8158 is 4079. 50 and 0 together make 50. 7 plus 2 equals 9. 1 is smaller than 20. The difference between 16 and 15 is 1. 64 people is more than 33 people. Between 2 and 3 there are 0 whole numbers. There were 1940 points and then 3 more, so 1943 points in total. Is 7 bigger than 3? Yes, 7 is bigger. Between 0 and 4751 there are 4750 whole numbers. Is 500 bigger than 77359? No, 500 is smaller. If you add 2 to 158 you get 160. The difference between 2484 and 2019 is 465.2010 and 4 together make 2014. Between 0 and 1 there are 0 whole numbers. If you add 257 to 4395 you get 4652. 124 is not equal to 1. Is 1093 bigger than 30? Yes, 1093 is bigger. If you add 8 to 16 you get 24. 1 and 0 together make 1. 0 is smaller than 35. If",
+    "seconds": 202.62447476387024
+   }
+  },
   "text_codemix_s0": {
    "arm": "text_codemix",
    "seed": 0,
@@ -601,6 +661,12 @@
    "prose": 0.06519754603038552,
    "d_alpha_ols": 0.06789181825946256,
    "d_alpha_mle": -0.03323686557442285
+  },
+  "synth_ops_s0": {
+   "eq": 0.001252341860727757,
+   "prose": NaN,
+   "d_alpha_ols": -0.009048831655988687,
+   "d_alpha_mle": -0.054320959720553175
   },
   "synth_count_s0": {
    "eq": -0.009592367448659933,
