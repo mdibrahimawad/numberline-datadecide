@@ -386,24 +386,39 @@ def build(arm: str, seed: int, tokens: int = TOKENS) -> Path:
 # train + evaluate
 # --------------------------------------------------------------------------- #
 
-def evaluate(model, tokenizer, device, tag: str, run_name: str, batch: int) -> dict:
+def _eval_one(model, tokenizer, device, folder: Path, name: str, fmt: str, copy_filter: bool,
+              batch: int) -> float:
     from src.beta_fine import run_model
     from src.e18_stage_a import robust_beta
 
+    npz = folder / f"{name}.npz"
+    if not npz.exists():
+        payload, arrays = run_model(BASE_REPO, BASE_REV, seeds=[45, 46, 47], k=int(os.environ.get("E18B_EVAL_K", 100)),
+                                    batch=batch, max_new=8, max_candidates=100, device=str(device), dtype="float32",
+                                    old_layer=None, fmt=fmt, copy_filter=copy_filter,
+                                    model_and_tokenizer=(model, tokenizer))
+        np.savez_compressed(folder / f"{name}.tmp.npz", **arrays)
+        (folder / f"{name}.json").write_text(json.dumps({"filter": payload["filter"], "copy_filter": copy_filter}))
+        (folder / f"{name}.tmp.npz").rename(npz)
+    return float(robust_beta(npz)["beta"])
+
+
+def evaluate(model, tokenizer, device, tag: str, run_name: str, batch: int) -> dict:
+    """eq and prose beta with the copy filter. Some arms (synth_ops) teach the model to stop
+    copying in one format; when the copy filter keeps (almost) nothing, beta is NaN and the
+    same format is also measured without the copy filter ('<fmt>_nf'), so the run never crashes."""
     model.eval()
+    folder = OUT / run_name
+    folder.mkdir(parents=True, exist_ok=True)
     res = {}
-    for cond, fmt in (("eq", "eq"), ("prose", "prose")):
-        folder = OUT / run_name
-        folder.mkdir(parents=True, exist_ok=True)
-        npz = folder / f"{cond}_{tag}.npz"
-        if not npz.exists():
-            payload, arrays = run_model(BASE_REPO, BASE_REV, seeds=[45, 46, 47], k=int(os.environ.get("E18B_EVAL_K", 100)), batch=batch, max_new=8,
-                                        max_candidates=100, device=str(device), dtype="float32", old_layer=None,
-                                        fmt=fmt, copy_filter=True, model_and_tokenizer=(model, tokenizer))
-            np.savez_compressed(folder / f"{cond}_{tag}.tmp.npz", **arrays)
-            (folder / f"{cond}_{tag}.json").write_text(json.dumps({"filter": payload["filter"]}))
-            (folder / f"{cond}_{tag}.tmp.npz").rename(npz)
-        res[cond] = robust_beta(npz)["beta"]
+    for cond in ("eq", "prose"):
+        try:
+            res[cond] = _eval_one(model, tokenizer, device, folder, f"{cond}_{tag}", cond, True, batch)
+        except Exception as e:  # no prompt survived the copy filter
+            print(f"[e18b] {run_name} {cond} {tag}: copy-filtered beta failed ({type(e).__name__}: {e})", flush=True)
+            res[cond] = float("nan")
+        if not np.isfinite(res[cond]):
+            res[f"{cond}_nf"] = _eval_one(model, tokenizer, device, folder, f"{cond}nf_{tag}", cond, False, batch)
     model.train()
     return res
 

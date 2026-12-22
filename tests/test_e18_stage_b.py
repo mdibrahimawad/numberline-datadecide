@@ -65,3 +65,28 @@ def test_window_without_complete_document_is_skipped(monkeypatch):
 def test_text_eq_writes_numbers_after_equals():
     out = b.text_eq("We had 12 cats in 2020.", random.Random(0))
     assert "=12 " in out and "=2020." in out and out.count("=") == 2
+
+
+def test_evaluate_falls_back_when_copy_filter_keeps_nothing(monkeypatch, tmp_path):
+    import math
+
+    from src import e18_stage_b as b
+
+    calls = []
+
+    def fake(model, tok, dev, folder, name, fmt, copy_filter, batch):
+        calls.append((name, copy_filter))
+        if fmt == "prose" and copy_filter:
+            raise AttributeError("'NoneType' object has no attribute 'shape'")
+        return 0.5
+
+    class M:
+        def eval(self): pass
+        def train(self): pass
+
+    monkeypatch.setattr(b, "_eval_one", fake)
+    monkeypatch.setattr(b, "OUT", tmp_path)
+    res = b.evaluate(M(), None, "cpu", "t066", "x_s0", 8)
+    assert res["eq"] == 0.5 and "eq_nf" not in res
+    assert math.isnan(res["prose"]) and res["prose_nf"] == 0.5
+    assert ("pronenf_t066", False) not in calls and ("prosenf_t066", False) in calls

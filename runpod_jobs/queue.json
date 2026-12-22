@@ -122,6 +122,13 @@
    ]
   },
   {
+   "id": "e18-b2-synth_ops-s0-v2",
+   "cmd": "rm -rf results/e18/b/synth_ops_s0 && python -m src.e18_stage_b train --arm synth_ops --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
    "id": "e18-b2-math-s0",
    "cmd": "python -m src.e18_stage_b train --arm math --seed 0 --device cuda",
    "outputs": [
