@@ -124,6 +124,7 @@ Vectors live in `mdibrahimawad/topology_number_line` (`data/<model>_vectors/`, `
 | `e18_eq_context.py` | E18 D1: share of numbers next to `=` / `:` per recipe (code vs text), tests vs β |
 | `e18_h1_count.py` | E18 H1: next-number continuation accuracy in `x=` vs prose format |
 | `e18_p1_probe.py` | E18 P1: cross-validated read-out of log n from saved PCs (5 PCs vs PC1) |
+| `e18_b2_analysis.py` | E18 B2 final analysis from committed runs: per-arm effect per seed, pre-registered verdict, α-vs-effect Spearman, seed bootstrap, 4 figures -> `results/e18/b2_final.json`, `results/e18/figures/` |
 | `e18_stage_b.py` | E18 B: continued pretraining of the no-code 300M model on 10 equal-token data arms (data build from DataDecide windows, number transforms, synthetic text, training loop, β at 4 points with a no-copy-filter fallback, α of the data; `report` gives effects vs control and Δα) |
 | `e11_shape_search.py`, `e11_shape_figure.py` | E11 shape search (discover / lock / test, resumable) and its figure |
 
@@ -152,5 +153,6 @@ and the E00 counters.
 | `test_paloma_predictions.py` | E09 predictions = frozen lines applied to the corpus summaries (checked by hand), extrapolation flags |
 | `test_corpus_sample.py` | the random-sample counter on real files in every format over local HTTP: prefix + fractional last file, strata in proportion, corpus smaller than the budget, byte-range pieces count each line once |
 | `test_runpod_beta.py` | the GPU runner end to end with a fake worker and fake HF (full repo ids -> slug file names, upload, self-delete) |
+| `test_e18_b2_analysis.py` | E18 B2 verdict rule on both seeds, and a re-run that reproduces the committed verdicts and α test |
 | `test_e18_stage_b.py` | E18 B number transforms (names, resample, shuffle, no powers of two), synthetic arithmetic is correct, code-line detector, document split, empty-window skip, `text_eq`, evaluation fallback when the copy filter keeps nothing |
 | `test_e16.py` | E16 byte decoding vs tokenizer, number regex, context rules, pair counting, PMI β on a planted line |

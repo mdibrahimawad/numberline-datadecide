@@ -3,6 +3,15 @@
 **Status: done (2026-12-22).** 9 arms × 2 seeds of continued pretraining, plus the pilot's control and code runs.
 GPUs: one A100 80GB (pilot, seed 0, three seed-1 runs) and two H100 80GB (eight seed-1 runs), RunPod.
 
+All numbers on this page are recomputed from the committed runs by
+`python -m src.e18_b2_analysis` (writes [`results/e18/b2_final.json`](../../results/e18/b2_final.json) and the four
+figures below; tested in `tests/test_e18_b2_analysis.py`).
+
+![Effect of each arm on β](../../results/e18/figures/fig_b2_effects.png)
+
+*Change in β_eq vs the same seed's control at the end of training. Bar = mean of 2 seeds, dots = each seed;
+blue = code layout. Dashed line = the pre-registered "reproduces" bar (half the code effect).*
+
 ## Final verdicts
 
 E = β_eq(arm) − β_eq(control) of the same seed, at the end of training. Pre-registered rule (both seeds):
@@ -45,6 +54,11 @@ The pre-registered α criterion was: Spearman ρ(Δα, E) ≥ 0.6 across arms **
 Both fail. Over the 10 arms, ρ(E, Δα_OLS) = 0.24 (p = 0.51) and ρ(E, Δα_MLE) = 0.24 (p = 0.51); over the 9 Phase-2
 arms 0.18 and 0.30. The arms that move α the most (synth_count Δα_OLS −0.245, math Δα_MLE −0.119) have no effect,
 and text_codemix has code's α and no effect. text_shuffle and code_names raise β with Δα_MLE ≈ 0.
+
+![α change vs β change](../../results/e18/figures/fig_b2_alpha_vs_effect.png)
+
+*Each dot is an arm: change in the training mix's α (x) against the change in β (y). Counting sentences move α the
+most and β not at all; text with code's numbers has code's α shift and no β effect.*
 
 ### Reading
 
@@ -130,6 +144,17 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | text_shuffle | 1 | 0.374 → 0.322 → 0.446 → **0.440** | **+0.076** | 0.72 | **1.059 (+0.15)** | |
 | text_eq | 0 | 0.374 → 0.587 → 0.455 → **0.394** | **+0.001** | 0.01 | 0.965 (+0.03) | −1.205 / −1.094 |
 | text_eq | 1 | 0.374 → 0.362 → 0.408 → **0.406** | **+0.041** | 0.39 | 0.887 (−0.02) | |
+
+![β over training](../../results/e18/figures/fig_b2_trajectories.png)
+
+*β_eq at 0, 1/3, 2/3 and all of the 300M tokens. Blue = arm, grey = control; solid = seed 0, dashed = seed 1.
+Code with random numbers separates from control within the first 100M tokens. text_eq seed 0 jumps at 1/3 and falls
+back, which is why one checkpoint alone would mislead.*
+
+![eq vs prose effect](../../results/e18/figures/fig_b2_eq_vs_prose.png)
+
+*Effect on the packed `x=n` prompt (x) vs the plain-English prompt (y). The code arms raise β only in the packed
+format (and lower it slightly in prose); text with shuffled numbers raises it in both.*
 
 ## Run notes (in the order the runs finished)
 

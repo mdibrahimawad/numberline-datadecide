@@ -33,6 +33,10 @@ together. α (OLS and MLE) is the number-frequency slope of the training data, r
 
 ## B2 in one table (effect on β_eq vs control; verdict needs both seeds)
 
+![Effect of each arm on β](../../results/e18/figures/fig_b2_effects.png)
+
+Recompute with `python -m src.e18_b2_analysis` (CPU, seconds; reads only committed results).
+
 | Arm | Mean effect | Verdict | What it rules in or out |
 |---|---|---|---|
 | code with random numbers | +0.359 | reproduces | unpredictable numbers in code make the effect much larger |
