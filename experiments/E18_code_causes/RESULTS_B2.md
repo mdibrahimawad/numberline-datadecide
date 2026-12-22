@@ -52,6 +52,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code_names | 0 | 0.374 → 0.401 → 0.462 → **0.462** | **+0.070** | 0.66 | 0.850 (−0.08) | −1.100 / −1.098 |
 | code_resample | 0 | 0.374 → 0.757 → 0.808 → **0.667** | **+0.275** | 2.59 | 0.774 (−0.16) | −1.132 / −1.132 |
 | text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
+| synth_count | 0 | 0.374 → 0.334 → 0.384 → **0.383** | **−0.010** | −0.09 | 0.965 (+0.03) | −1.442 / −1.179 |
 
 ### code_names, seed 0: done
 
@@ -108,9 +109,27 @@ the number distribution (α) can't be what explains it.
   **code layout around the numbers**. Taken with code_names (code with no numbers: +0.07), the picture so far is:
   the code layout is the active ingredient, and unpredictable numbers inside that layout make it much stronger.
 
+### synth_count, seed 0: done
+
+- Synthetic English counting sentences ("Number 9 is followed by number 10. Floor 10, floor 11, ...")
+  give **no rise**: β_eq 0.383 vs control 0.392 (E = −0.010, below the "removes" bar).
+- This arm changes the number statistics the most of any arm: the mixture α_OLS moves from −1.195 to −1.442
+  (Δ = −0.25, five times the change real code makes), and α_MLE from −1.096 to −1.179. Yet β does not move.
+- **Reading (one seed, provisional):** a big change in α with no change in β. This is a second case,
+  after text_codemix, where α and β come apart under intervention. Seeing many ordered number sequences
+  in English does not do what code does.
+
+### synth_ops, seed 0: crashed, rerunning
+
+The first try crashed at 2/3 of training. The arithmetic sentences taught the model to answer
+"107 is" with "not equal to 0. Is 0 bigger" instead of copying the number, so the prose copy filter kept 0 of 3000
+prompts and the β code failed on an empty list. Its eq β up to then was fine (0.374 → 0.361 → 0.426).
+Fix: when the copy filter keeps almost nothing, the format is recorded as NaN and is also measured without the copy
+filter (`prose_nf`), so the run never crashes. The run was restarted from scratch as job `e18-b2-synth_ops-s0-v2`.
+
 ### Runs in progress
 
-- synth_ops s0: training (step ~750/2288).
-- synth_count s0, math s0: data built, waiting for the GPU.
+- math s0: training (step ~1075/2288).
+- synth_ops s0 (v2), code_nospecial s0: waiting for the GPU.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
