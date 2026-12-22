@@ -1,0 +1,130 @@
+[e18b] built synth_count s1: 300M tokens, α arm {'alpha_ols': -1.554568348965248, 'alpha_mle': -1.1889782628472885, 'numbers': 8692721.0, 'share_0_1': 0.20815001424755264, 'tokens_counted': 30000000}
+[e18b] synth_count_s1: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 6s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 6s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 4s
+[e18b] synth_count_s1 t000: {'step': 0, 'tokens': 0, 'eq': 0.37440025084370004, 'prose': 0.9005979083856382}
+[e18b] synth_count_s1 step 0/2288 loss 2.680 4k tok/s
+[e18b] synth_count_s1 step 25/2288 loss 2.565 51k tok/s
+[e18b] synth_count_s1 step 50/2288 loss 2.312 67k tok/s
+[e18b] synth_count_s1 step 75/2288 loss 2.471 75k tok/s
+[e18b] synth_count_s1 step 100/2288 loss 2.455 79k tok/s
+[e18b] synth_count_s1 step 125/2288 loss 2.327 82k tok/s
+[e18b] synth_count_s1 step 150/2288 loss 2.318 84k tok/s
+[e18b] synth_count_s1 step 175/2288 loss 2.430 86k tok/s
+[e18b] synth_count_s1 step 200/2288 loss 2.385 87k tok/s
+[e18b] synth_count_s1 step 225/2288 loss 2.562 88k tok/s
+[e18b] synth_count_s1 step 250/2288 loss 2.345 89k tok/s
+[e18b] synth_count_s1 step 275/2288 loss 2.412 90k tok/s
+[e18b] synth_count_s1 step 300/2288 loss 2.509 90k tok/s
+[e18b] synth_count_s1 step 325/2288 loss 2.525 91k tok/s
+[e18b] synth_count_s1 step 350/2288 loss 2.587 91k tok/s
+[e18b] synth_count_s1 step 375/2288 loss 2.243 92k tok/s
+[e18b] synth_count_s1 step 400/2288 loss 2.451 92k tok/s
+[e18b] synth_count_s1 step 425/2288 loss 2.308 92k tok/s
+[e18b] synth_count_s1 step 450/2288 loss 2.440 92k tok/s
+[e18b] synth_count_s1 step 475/2288 loss 2.357 93k tok/s
+[e18b] synth_count_s1 step 500/2288 loss 2.357 93k tok/s
+[e18b] synth_count_s1 step 525/2288 loss 2.445 93k tok/s
+[e18b] synth_count_s1 step 550/2288 loss 2.556 93k tok/s
+[e18b] synth_count_s1 step 575/2288 loss 2.553 93k tok/s
+[e18b] synth_count_s1 step 600/2288 loss 2.338 94k tok/s
+[e18b] synth_count_s1 step 625/2288 loss 2.506 94k tok/s
+[e18b] synth_count_s1 step 650/2288 loss 2.396 94k tok/s
+[e18b] synth_count_s1 step 675/2288 loss 2.143 94k tok/s
+[e18b] synth_count_s1 step 700/2288 loss 2.541 94k tok/s
+[e18b] synth_count_s1 step 725/2288 loss 2.656 94k tok/s
+[e18b] synth_count_s1 step 750/2288 loss 2.264 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1322 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1300 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1301 tried) in 6s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1575 tried) in 7s
+[beta-fine] seed 46: 1000 prompts kept (1601 tried) in 7s
+[beta-fine] seed 47: 1000 prompts kept (1611 tried) in 8s
+[e18b] synth_count_s1 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.3348981932566578, 'prose': 0.7615480053686452}
+[e18b] synth_count_s1 step 775/2288 loss 2.484 91k tok/s
+[e18b] synth_count_s1 step 800/2288 loss 2.318 91k tok/s
+[e18b] synth_count_s1 step 825/2288 loss 2.492 91k tok/s
+[e18b] synth_count_s1 step 850/2288 loss 2.406 92k tok/s
+[e18b] synth_count_s1 step 875/2288 loss 2.293 92k tok/s
+[e18b] synth_count_s1 step 900/2288 loss 2.389 92k tok/s
+[e18b] synth_count_s1 step 925/2288 loss 2.103 92k tok/s
+[e18b] synth_count_s1 step 950/2288 loss 2.298 92k tok/s
+[e18b] synth_count_s1 step 975/2288 loss 2.365 92k tok/s
+[e18b] synth_count_s1 step 1000/2288 loss 2.335 92k tok/s
+[e18b] synth_count_s1 step 1025/2288 loss 2.488 93k tok/s
+[e18b] synth_count_s1 step 1050/2288 loss 2.450 93k tok/s
+[e18b] synth_count_s1 step 1075/2288 loss 2.363 93k tok/s
+[e18b] synth_count_s1 step 1100/2288 loss 2.345 93k tok/s
+[e18b] synth_count_s1 step 1125/2288 loss 2.297 93k tok/s
+[e18b] synth_count_s1 step 1150/2288 loss 2.353 93k tok/s
+[e18b] synth_count_s1 step 1175/2288 loss 2.335 93k tok/s
+[e18b] synth_count_s1 step 1200/2288 loss 2.487 93k tok/s
+[e18b] synth_count_s1 step 1225/2288 loss 2.614 93k tok/s
+[e18b] synth_count_s1 step 1250/2288 loss 2.223 93k tok/s
+[e18b] synth_count_s1 step 1275/2288 loss 2.372 93k tok/s
+[e18b] synth_count_s1 step 1300/2288 loss 2.252 93k tok/s
+[e18b] synth_count_s1 step 1325/2288 loss 2.353 94k tok/s
+[e18b] synth_count_s1 step 1350/2288 loss 2.491 94k tok/s
+[e18b] synth_count_s1 step 1375/2288 loss 2.259 94k tok/s
+[e18b] synth_count_s1 step 1400/2288 loss 2.417 94k tok/s
+[e18b] synth_count_s1 step 1425/2288 loss 2.227 94k tok/s
+[e18b] synth_count_s1 step 1450/2288 loss 2.429 94k tok/s
+[e18b] synth_count_s1 step 1475/2288 loss 2.441 94k tok/s
+[e18b] synth_count_s1 step 1500/2288 loss 2.385 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1240 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1253 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1258 tried) in 5s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1111 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1127 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1116 tried) in 5s
+[e18b] synth_count_s1 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.37570603541614805, 'prose': 0.8489040298232515}
+[e18b] synth_count_s1 step 1525/2288 loss 2.160 93k tok/s
+[e18b] synth_count_s1 step 1550/2288 loss 2.404 93k tok/s
+[e18b] synth_count_s1 step 1575/2288 loss 2.237 93k tok/s
+[e18b] synth_count_s1 step 1600/2288 loss 2.143 93k tok/s
+[e18b] synth_count_s1 step 1625/2288 loss 2.327 93k tok/s
+[e18b] synth_count_s1 step 1650/2288 loss 2.326 93k tok/s
+[e18b] synth_count_s1 step 1675/2288 loss 2.658 93k tok/s
+[e18b] synth_count_s1 step 1700/2288 loss 2.254 93k tok/s
+[e18b] synth_count_s1 step 1725/2288 loss 2.355 93k tok/s
+[e18b] synth_count_s1 step 1750/2288 loss 2.356 93k tok/s
+[e18b] synth_count_s1 step 1775/2288 loss 2.365 93k tok/s
+[e18b] synth_count_s1 step 1800/2288 loss 2.400 93k tok/s
+[e18b] synth_count_s1 step 1825/2288 loss 2.209 93k tok/s
+[e18b] synth_count_s1 step 1850/2288 loss 2.647 93k tok/s
+[e18b] synth_count_s1 step 1875/2288 loss 2.433 93k tok/s
+[e18b] synth_count_s1 step 1900/2288 loss 2.129 94k tok/s
+[e18b] synth_count_s1 step 1925/2288 loss 2.195 94k tok/s
+[e18b] synth_count_s1 step 1950/2288 loss 2.159 94k tok/s
+[e18b] synth_count_s1 step 1975/2288 loss 2.455 94k tok/s
+[e18b] synth_count_s1 step 2000/2288 loss 2.377 94k tok/s
+[e18b] synth_count_s1 step 2025/2288 loss 2.405 94k tok/s
+[e18b] synth_count_s1 step 2050/2288 loss 2.449 94k tok/s
+[e18b] synth_count_s1 step 2075/2288 loss 2.423 94k tok/s
+[e18b] synth_count_s1 step 2100/2288 loss 2.587 94k tok/s
+[e18b] synth_count_s1 step 2125/2288 loss 2.249 94k tok/s
+[e18b] synth_count_s1 step 2150/2288 loss 2.235 94k tok/s
+[e18b] synth_count_s1 step 2175/2288 loss 2.297 94k tok/s
+[e18b] synth_count_s1 step 2200/2288 loss 2.386 94k tok/s
+[e18b] synth_count_s1 step 2225/2288 loss 2.627 94k tok/s
+[e18b] synth_count_s1 step 2250/2288 loss 2.273 94k tok/s
+[e18b] synth_count_s1 step 2275/2288 loss 2.130 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1186 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1191 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1195 tried) in 5s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1120 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1119 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1114 tried) in 5s
+[e18b] synth_count_s1 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.39947308272745957, 'prose': 0.9034528689324199}

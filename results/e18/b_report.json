@@ -684,6 +684,63 @@
     "seconds": 175.76076674461365
    }
   },
+  "synth_count_s1": {
+   "arm": "synth_count",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.3348981932566578,
+     "prose": 0.7615480053686452
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.37570603541614805,
+     "prose": 0.8489040298232515
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.39947308272745957,
+     "prose": 0.9034528689324199
+    }
+   },
+   "seconds": 3215.894103050232,
+   "data": {
+    "arm": "synth_count",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.554568348965248,
+     "alpha_mle": -1.1889782628472885,
+     "numbers": 8692721.0,
+     "share_0_1": 0.20815001424755264,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.4486009791431473,
+     "alpha_mle": -1.179939042938549,
+     "numbers": 3184103.0,
+     "share_0_1": 0.20099412613222625,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "Floor 0, floor 1, floor 2. Floor 2, floor 3, floor 4. 6, 7, 8, 9, 10. Seat 0 is next to seat 1. Page 3 of 169. Seat 0 is next to seat 1. Number 15 is followed by number 16. Seat 5 is next to seat 6. Step 8: check the stones. Count: 10, 11, 12. Seat 40 is next to seat 41. Floor 1, floor 2, floor 3. 4, 5, 6, 7, 8. Page 1 of 123. Number 4 is followed by number 5. 2101, 2102, 2103, 2104, 2105. Step 176: check the rows. Row 0 comes before row 1. Box 252 holds the items. Row 0 comes before row 1. Box 2 holds the people. Row 30 comes before row 31. Chapter 1, then chapter 2, then chapter 3. Box 0 holds the coins. Chapter 8, then chapter 9, then chapter 10. Chapter 1, then chapter 2, then chapter 3. 1972, 1973, 1974, 1975, 1976. Lap 13 of 95 is done. Floor 0, floor 1, floor 2. Count: 1980, 1981, 1982. Box 10 holds the cars. Step 23: check the lines. Count: 223, 224, 225. Lap 1 of 50 is done. Page 0 of 18. Number 5 is followed by number 6. Count: 393, 394, 395. Row 115 comes before row 116. Number 325 is followed by number 326. 80, 81, 82, 83, 84. Row 2012 comes before row 2013.Chapter 2, then chapter 3, then chapter 4. Row 0 comes before row 1. Seat 1 is next to seat 2. Number 0 is followed by number 1. Count: 0, 1, 2. Box 10 holds the tickets. Chapter 260, then chapter 261, then chapter 262. Box 0 holds the items",
+    "seconds": 157.88113045692444
+   }
+  },
   "synth_ops_s0": {
    "arm": "synth_ops",
    "seed": 0,
@@ -801,6 +858,120 @@
     "seconds": 357.4497528076172
    }
   },
+  "text_codemix_s1": {
+   "arm": "text_codemix",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.29261902204291274,
+     "prose": 0.8498842825760031
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.34816535156959993,
+     "prose": 0.9113214595796847
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.3602667901494704,
+     "prose": 0.9783203483025696
+    }
+   },
+   "seconds": 3282.7142691612244,
+   "data": {
+    "arm": "text_codemix",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -0.8811757046644961,
+     "alpha_mle": -1.2078303029879323,
+     "numbers": 466465.0,
+     "share_0_1": 0.36389868478878373,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1351891354665051,
+     "alpha_mle": -1.1337994239418032,
+     "numbers": 471775.0,
+     "share_0_1": 0.21087170791161042,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "An Internet-of-Things (IoT) and M2M professional services & technology consultancy, and hardware and software development company. We have specialist skills in working with IoT Application Enablement Platform\u2019s (AEP\u2019s), analytics, and many different types of embedded hardware, sensor, and wireless solutions. We also advise businesses in M2M & IoT verticals on new products and services strategies, as well as corporate, enterprise, and government entities looking for real-time sensor information to power advanced analytics insights and decision making capabilities.\nWe specialise as an Internet-of-Things (IoT) & M2M professional services consultancy, and in IoT software & hardware development guidance. We\u2019ll help with the high-level strategy, and the detailed technical views - and yes, the details are important!\nAssistance with the development of rapid M2M & IoT Proof-of-Concepts (PoC\u2019s) \u2014 lower business risks by testing the validity of ideas, before production run commitments. This is end-to-end solutions also, not just connecting devices.\nWe can provide professional software development for Libelium\u2019s WaspMote based Plug & Sense sensors and Meshlium embedded Linux OS gateway hubs. There are cost-effective wireless Smart-City, Smart-Ag, Smart-Water, Smart-Metering, Smart-Parking, Smart-Security, and Smart-Environment sensors.\nProviding consulting and software API integration development skills for customers using the global Jasper Wireless IoT platform. Jasper\u2019s API\u2019s allow detailed cellular M2M device and plan management. M2M DevKits are available also.\nWe provide full-spectrum M2M & IoT consultancy and professional services to businesses and start-ups seeking guidance and advice on their IoT product development and transition strategies. We show how to enable real-time connected smart products and services.\nNeed to submit your",
+    "seconds": 533.8516263961792
+   }
+  },
+  "text_eq_s0": {
+   "arm": "text_eq",
+   "seed": 0,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37439992223243657,
+     "prose": 0.9005944755314658
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.5869629662999284,
+     "prose": 0.9653720341007396
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.4551033956784873,
+     "prose": 1.0250659033948288
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.39368403504520294,
+     "prose": 0.9650671902951932
+    }
+   },
+   "seconds": 6440.466677904129,
+   "data": {
+    "arm": "text_eq",
+    "seed": 0,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.1926334675888945,
+     "alpha_mle": -1.0925337684984906,
+     "numbers": 458298.0,
+     "share_0_1": 0.12740618549502725,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.2050770277495693,
+     "alpha_mle": -1.0939568660660075,
+     "numbers": 468233.0,
+     "share_0_1": 0.12848517725149658,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "An Internet-of-Things (IoT) and M2M professional services & technology consultancy, and hardware and software development company. We have specialist skills in working with IoT Application Enablement Platform\u2019s (AEP\u2019s), analytics, and many different types of embedded hardware, sensor, and wireless solutions. We also advise businesses in M2M & IoT verticals on new products and services strategies, as well as corporate, enterprise, and government entities looking for real-time sensor information to power advanced analytics insights and decision making capabilities.\nWe specialise as an Internet-of-Things (IoT) & M2M professional services consultancy, and in IoT software & hardware development guidance. We\u2019ll help with the high-level strategy, and the detailed technical views - and yes, the details are important!\nAssistance with the development of rapid M2M & IoT Proof-of-Concepts (PoC\u2019s) \u2014 lower business risks by testing the validity of ideas, before production run commitments. This is end-to-end solutions also, not just connecting devices.\nWe can provide professional software development for Libelium\u2019s WaspMote based Plug & Sense sensors and Meshlium embedded Linux OS gateway hubs. There are cost-effective wireless Smart-City, Smart-Ag, Smart-Water, Smart-Metering, Smart-Parking, Smart-Security, and Smart-Environment sensors.\nProviding consulting and software API integration development skills for customers using the global Jasper Wireless IoT platform. Jasper\u2019s API\u2019s allow detailed cellular M2M device and plan management. M2M DevKits are available also.\nWe provide full-spectrum M2M & IoT consultancy and professional services to businesses and start-ups seeking guidance and advice on their IoT product development and transition strategies. We show how to enable real-time connected smart products and services.\nNeed to submit your",
+    "seconds": 215.16898655891418
+   }
+  },
   "text_shuffle_s0": {
    "arm": "text_shuffle",
    "seed": 0,
@@ -896,6 +1067,12 @@
    "d_alpha_ols": 0.06789181825946256,
    "d_alpha_mle": -0.03323686557442285
   },
+  "text_codemix_s1": {
+   "eq": -0.004161436206949698,
+   "prose": 0.06695382730373955,
+   "d_alpha_ols": 0.07183662016769565,
+   "d_alpha_mle": -0.034775405555871775
+  },
   "synth_ops_s0": {
    "eq": 0.001252341860727757,
    "prose": NaN,
@@ -907,6 +1084,12 @@
    "prose": 0.03362352783867262,
    "d_alpha_ols": -0.2477094402832518,
    "d_alpha_mle": -0.08239987988824016
+  },
+  "synth_count_s1": {
+   "eq": 0.03504485637103949,
+   "prose": -0.007913652066410148,
+   "d_alpha_ols": -0.24157522350894656,
+   "d_alpha_mle": -0.08091502455261756
   },
   "math_s0": {
    "eq": -0.021194380495175136,
@@ -937,6 +1120,12 @@
    "prose": 0.2052588524957787,
    "d_alpha_ols": -0.00715711214575343,
    "d_alpha_mle": 0.00010363101801758035
+  },
+  "text_eq_s0": {
+   "eq": 0.0012799785411758413,
+   "prose": 0.03330575346288933,
+   "d_alpha_ols": -0.010417425382424073,
+   "d_alpha_mle": 0.0021908594524171487
   }
  }
 }

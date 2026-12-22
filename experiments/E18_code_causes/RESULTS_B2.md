@@ -53,13 +53,16 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code_resample | 0 | 0.374 → 0.757 → 0.808 → **0.667** | **+0.275** | 2.59 | 0.774 (−0.16) | −1.132 / −1.132 |
 | code_resample | 1 | 0.374 → 0.692 → 0.846 → **0.807** | **+0.443** | 4.18 | 0.871 (−0.04) | |
 | text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
+| text_codemix | 1 | 0.374 → 0.293 → 0.348 → **0.360** | **−0.004** | −0.04 | 0.978 (+0.07) | |
 | synth_count | 0 | 0.374 → 0.334 → 0.384 → **0.383** | **−0.010** | −0.09 | 0.965 (+0.03) | −1.442 / −1.179 |
+| synth_count | 1 | 0.374 → 0.335 → 0.376 → **0.399** | **+0.035** | 0.33 | 0.903 (−0.01) | |
 | math | 0 | 0.374 → 0.374 → 0.415 → **0.371** | **−0.021** | −0.20 | 0.890 (−0.04) | −1.210 / −1.214 |
 | math | 1 | 0.374 → 0.365 → 0.387 → **0.401** | **+0.037** | 0.35 | 0.982 (+0.07) | |
 | code_nospecial | 0 | 0.374 → 0.422 → 0.464 → **0.499** | **+0.107** | 1.01 | 0.856 (−0.08) | −1.151 / −1.137 |
 | code_nospecial | 1 | 0.374 → 0.345 → 0.496 → **0.485** | **+0.121** | 1.14 | 0.866 (−0.05) | |
 | synth_ops | 0 | 0.374 → 0.368 → 0.415 → **0.394** | **+0.001** | 0.01 | NaN (no-filter: 1.22) | −1.204 / −1.150 |
 | text_shuffle | 0 | 0.374 → 0.443 → 0.517 → **0.480** | **+0.088** | 0.83 | **1.137 (+0.21)** | −1.202 / −1.096 |
+| text_eq | 0 | 0.374 → 0.587 → 0.455 → **0.394** | **+0.001** | 0.01 | 0.965 (+0.03) | −1.205 / −1.094 |
 
 ### code_names, seed 0: done
 
@@ -109,6 +112,26 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 - E = +0.037 (seed 0: −0.021). Seed 1 sits between the "removes" bar (0.027) and the "reproduces" bar (0.053),
   so by the pre-registered rule the arm is *partial*, not *removes*. The mean over seeds is +0.008, a third of the
   seed noise, and neither seed reproduces. Math text does not act like code.
+
+### text_codemix, seed 1: done — verdict: **removes (both seeds)**
+
+- E = −0.004 (seed 0: −0.056). Both seeds are under the 0.027 bar. Code's own number distribution, put into
+  plain text, does nothing to β. This is the cleanest α-without-β result: the arm has code's α and no effect.
+
+### synth_count, seed 1: done — verdict: **partial by the rule; effectively no effect**
+
+- E = +0.035 (seed 0: −0.010); mean +0.012. Seed 1 sits just above the 0.027 "removes" bar, so the rule says
+  *partial*, but neither seed is near the 0.053 "reproduces" bar. This arm moves α the most of any arm
+  (mixture α_OLS −0.24 in both seeds) with no real change in β.
+
+### text_eq, seed 0: done — the `key=value` layout alone does not do it
+
+- Plain text where every number n is written as `name=n` gives **no rise** at the end: β_eq 0.394, E = +0.001.
+- It spikes early (0.587 at 1/3 of training) and then falls back to control level. So the `=` layout in text gives
+  a short-lived change that does not last, unlike code (whose rise holds to the end).
+- **Reading (one seed):** surrounding numbers with `name=` is not enough. What code adds must be more than the
+  `=` sign next to a number. One candidate is the dense, symbol-packed context *around* the numbers (brackets,
+  commas, operators); another is that code's numbers are less predictable from their context than text's.
 
 ### Arm α values (measured on 30M tokens of each stream)
 
@@ -191,8 +214,8 @@ the number distribution (α) can't be what explains it.
 
 ### Runs in progress
 
-- Main A100: text_eq s0 (training), code_names s1.
-- H100 h1: code_resample s1 (almost done), code_nospecial s1, then synth_count s1, text_shuffle s1.
-- H100 h2: text_codemix s1, math s1, then synth_ops s1, text_eq s1.
+- Main A100: code_names s1 (training).
+- H100 h1: text_shuffle s1 (training).
+- H100 h2: synth_ops s1, text_eq s1.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
