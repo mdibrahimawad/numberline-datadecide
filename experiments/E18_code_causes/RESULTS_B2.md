@@ -56,6 +56,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | math | 0 | 0.374 → 0.374 → 0.415 → **0.371** | **−0.021** | −0.20 | 0.890 (−0.04) | −1.210 / −1.214 |
 | code_nospecial | 0 | 0.374 → 0.422 → 0.464 → **0.499** | **+0.107** | 1.01 | 0.856 (−0.08) | −1.151 / −1.137 |
 | synth_ops | 0 | 0.374 → 0.368 → 0.415 → **0.394** | **+0.001** | 0.01 | NaN (no-filter: 1.22) | −1.204 / −1.150 |
+| text_shuffle | 0 | 0.374 → 0.443 → 0.517 → **0.480** | **+0.088** | 0.83 | **1.137 (+0.21)** | −1.202 / −1.096 |
 
 ### code_names, seed 0: done
 
@@ -99,7 +100,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | synth_count | −1.550 | −1.189 | 0.21 | −1.442 | −1.179 |
 | math | −1.183 | −1.401 | 0.42 | −1.210 | −1.214 |
 | code_nospecial | −1.085 | −1.230 | 0.40 | −1.151 | −1.137 |
-| text_shuffle | −1.201 | −1.091 | 0.13 | | |
+| text_shuffle | −1.201 | −1.091 | 0.13 | −1.202 | −1.096 |
 
 code_resample and text_codemix get nearly the same number distribution, so if they give different β,
 the number distribution (α) can't be what explains it.
@@ -152,9 +153,23 @@ the number distribution (α) can't be what explains it.
   measured without the copy filter (`prose_nf`). The run was restarted from scratch as job `e18-b2-synth_ops-s0-v2`.
 - **Reading (one seed, provisional):** doing arithmetic on numbers in English does not raise eq β either.
 
+### text_shuffle, seed 0: done — an exception to the code-layout pattern
+
+- Plain text (no code) whose numbers are **shuffled within each document** raises β_eq by **+0.088**
+  (0.83 of the code effect, above the 0.053 "reproduces" bar). It is the only non-code arm to do so.
+- Unlike every code arm, it also raises **prose β strongly** (1.137 vs control 0.932, +0.21).
+- α is unchanged (mixture α OLS −1.202 / MLE −1.096 vs control −1.195 / −1.096): the same numbers, in new places.
+- **Reading (one seed, provisional):** code layout is not the only route. Text whose numbers no longer fit their
+  context also lowers compression, in both formats. This fits the predictability idea from code_resample:
+  when a number cannot be guessed from its context, the model keeps a more linear number line.
+  It sits badly with text_codemix (random code-pool numbers in text: −0.056). One difference: shuffling keeps each
+  document's own numbers (their size and spread), while text_codemix swaps in code's mostly small numbers
+  (36% are 0 or 1). The seed-1 runs of both arms decide whether this difference is real.
+
 ### Runs in progress
 
-- text_shuffle s0: training. text_eq s0 and code_names s1 (first seed-1 run): waiting for the GPU.
-- Then the other eight arms with seed 1.
+- Main A100: text_eq s0 (training), code_names s1.
+- H100 h1: code_resample s1 (almost done), code_nospecial s1, then synth_count s1, text_shuffle s1.
+- H100 h2: text_codemix s1, math s1, then synth_ops s1, text_eq s1.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
