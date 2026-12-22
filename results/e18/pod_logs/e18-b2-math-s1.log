@@ -1,0 +1,130 @@
+[e18b] built math s1: 300M tokens, α arm {'alpha_ols': -1.1340163200803994, 'alpha_mle': -1.4002208255111024, 'numbers': 1010470.0, 'share_0_1': 0.4166110819717557, 'tokens_counted': 30000000}
+[e18b] math_s1: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 4s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 4s
+[e18b] math_s1 t000: {'step': 0, 'tokens': 0, 'eq': 0.37440025084370004, 'prose': 0.9005979083856382}
+[e18b] math_s1 step 0/2288 loss 2.732 4k tok/s
+[e18b] math_s1 step 25/2288 loss 2.722 49k tok/s
+[e18b] math_s1 step 50/2288 loss 2.597 65k tok/s
+[e18b] math_s1 step 75/2288 loss 2.751 73k tok/s
+[e18b] math_s1 step 100/2288 loss 2.594 77k tok/s
+[e18b] math_s1 step 125/2288 loss 2.522 81k tok/s
+[e18b] math_s1 step 150/2288 loss 2.595 83k tok/s
+[e18b] math_s1 step 175/2288 loss 2.712 85k tok/s
+[e18b] math_s1 step 200/2288 loss 2.703 86k tok/s
+[e18b] math_s1 step 225/2288 loss 2.751 87k tok/s
+[e18b] math_s1 step 250/2288 loss 2.606 88k tok/s
+[e18b] math_s1 step 275/2288 loss 2.633 89k tok/s
+[e18b] math_s1 step 300/2288 loss 2.759 89k tok/s
+[e18b] math_s1 step 325/2288 loss 2.699 90k tok/s
+[e18b] math_s1 step 350/2288 loss 2.771 90k tok/s
+[e18b] math_s1 step 375/2288 loss 2.575 91k tok/s
+[e18b] math_s1 step 400/2288 loss 2.658 91k tok/s
+[e18b] math_s1 step 425/2288 loss 2.582 91k tok/s
+[e18b] math_s1 step 450/2288 loss 2.636 92k tok/s
+[e18b] math_s1 step 475/2288 loss 2.640 92k tok/s
+[e18b] math_s1 step 500/2288 loss 2.673 92k tok/s
+[e18b] math_s1 step 525/2288 loss 2.699 92k tok/s
+[e18b] math_s1 step 550/2288 loss 2.743 93k tok/s
+[e18b] math_s1 step 575/2288 loss 2.754 93k tok/s
+[e18b] math_s1 step 600/2288 loss 2.644 93k tok/s
+[e18b] math_s1 step 625/2288 loss 2.789 93k tok/s
+[e18b] math_s1 step 650/2288 loss 2.711 93k tok/s
+[e18b] math_s1 step 675/2288 loss 2.491 93k tok/s
+[e18b] math_s1 step 700/2288 loss 2.690 93k tok/s
+[e18b] math_s1 step 725/2288 loss 2.809 94k tok/s
+[e18b] math_s1 step 750/2288 loss 2.484 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1207 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1230 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1220 tried) in 5s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1030 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1033 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1041 tried) in 4s
+[e18b] math_s1 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.36527874689640394, 'prose': 0.963930472140275}
+[e18b] math_s1 step 775/2288 loss 2.767 91k tok/s
+[e18b] math_s1 step 800/2288 loss 2.599 92k tok/s
+[e18b] math_s1 step 825/2288 loss 2.705 92k tok/s
+[e18b] math_s1 step 850/2288 loss 2.707 92k tok/s
+[e18b] math_s1 step 875/2288 loss 2.628 92k tok/s
+[e18b] math_s1 step 900/2288 loss 2.628 92k tok/s
+[e18b] math_s1 step 925/2288 loss 2.396 92k tok/s
+[e18b] math_s1 step 950/2288 loss 2.528 92k tok/s
+[e18b] math_s1 step 975/2288 loss 2.664 92k tok/s
+[e18b] math_s1 step 1000/2288 loss 2.538 93k tok/s
+[e18b] math_s1 step 1025/2288 loss 2.756 93k tok/s
+[e18b] math_s1 step 1050/2288 loss 2.779 93k tok/s
+[e18b] math_s1 step 1075/2288 loss 2.678 93k tok/s
+[e18b] math_s1 step 1100/2288 loss 2.534 93k tok/s
+[e18b] math_s1 step 1125/2288 loss 2.581 93k tok/s
+[e18b] math_s1 step 1150/2288 loss 2.576 93k tok/s
+[e18b] math_s1 step 1175/2288 loss 2.568 93k tok/s
+[e18b] math_s1 step 1200/2288 loss 2.673 93k tok/s
+[e18b] math_s1 step 1225/2288 loss 2.870 93k tok/s
+[e18b] math_s1 step 1250/2288 loss 2.469 93k tok/s
+[e18b] math_s1 step 1275/2288 loss 2.644 93k tok/s
+[e18b] math_s1 step 1300/2288 loss 2.595 93k tok/s
+[e18b] math_s1 step 1325/2288 loss 2.529 94k tok/s
+[e18b] math_s1 step 1350/2288 loss 2.602 94k tok/s
+[e18b] math_s1 step 1375/2288 loss 2.523 94k tok/s
+[e18b] math_s1 step 1400/2288 loss 2.582 94k tok/s
+[e18b] math_s1 step 1425/2288 loss 2.480 94k tok/s
+[e18b] math_s1 step 1450/2288 loss 2.644 94k tok/s
+[e18b] math_s1 step 1475/2288 loss 2.615 94k tok/s
+[e18b] math_s1 step 1500/2288 loss 2.548 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1103 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1107 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1113 tried) in 4s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1027 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1032 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1037 tried) in 4s
+[e18b] math_s1 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.38726973523179503, 'prose': 0.9268169332799615}
+[e18b] math_s1 step 1525/2288 loss 2.493 93k tok/s
+[e18b] math_s1 step 1550/2288 loss 2.644 93k tok/s
+[e18b] math_s1 step 1575/2288 loss 2.568 93k tok/s
+[e18b] math_s1 step 1600/2288 loss 2.466 93k tok/s
+[e18b] math_s1 step 1625/2288 loss 2.549 93k tok/s
+[e18b] math_s1 step 1650/2288 loss 2.543 93k tok/s
+[e18b] math_s1 step 1675/2288 loss 2.796 93k tok/s
+[e18b] math_s1 step 1700/2288 loss 2.483 93k tok/s
+[e18b] math_s1 step 1725/2288 loss 2.546 93k tok/s
+[e18b] math_s1 step 1750/2288 loss 2.581 93k tok/s
+[e18b] math_s1 step 1775/2288 loss 2.586 93k tok/s
+[e18b] math_s1 step 1800/2288 loss 2.666 93k tok/s
+[e18b] math_s1 step 1825/2288 loss 2.578 93k tok/s
+[e18b] math_s1 step 1850/2288 loss 2.740 94k tok/s
+[e18b] math_s1 step 1875/2288 loss 2.664 94k tok/s
+[e18b] math_s1 step 1900/2288 loss 2.351 94k tok/s
+[e18b] math_s1 step 1925/2288 loss 2.498 94k tok/s
+[e18b] math_s1 step 1950/2288 loss 2.508 94k tok/s
+[e18b] math_s1 step 1975/2288 loss 2.688 94k tok/s
+[e18b] math_s1 step 2000/2288 loss 2.753 94k tok/s
+[e18b] math_s1 step 2025/2288 loss 2.675 94k tok/s
+[e18b] math_s1 step 2050/2288 loss 2.673 94k tok/s
+[e18b] math_s1 step 2075/2288 loss 2.677 94k tok/s
+[e18b] math_s1 step 2100/2288 loss 2.732 94k tok/s
+[e18b] math_s1 step 2125/2288 loss 2.612 94k tok/s
+[e18b] math_s1 step 2150/2288 loss 2.526 94k tok/s
+[e18b] math_s1 step 2175/2288 loss 2.600 94k tok/s
+[e18b] math_s1 step 2200/2288 loss 2.686 94k tok/s
+[e18b] math_s1 step 2225/2288 loss 2.754 94k tok/s
+[e18b] math_s1 step 2250/2288 loss 2.568 94k tok/s
+[e18b] math_s1 step 2275/2288 loss 2.439 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1052 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1042 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1047 tried) in 4s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1017 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1016 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1016 tried) in 4s
+[e18b] math_s1 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.40133041524292945, 'prose': 0.9823292324097606}

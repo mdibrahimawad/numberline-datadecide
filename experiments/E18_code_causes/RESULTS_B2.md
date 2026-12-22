@@ -55,7 +55,9 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
 | synth_count | 0 | 0.374 → 0.334 → 0.384 → **0.383** | **−0.010** | −0.09 | 0.965 (+0.03) | −1.442 / −1.179 |
 | math | 0 | 0.374 → 0.374 → 0.415 → **0.371** | **−0.021** | −0.20 | 0.890 (−0.04) | −1.210 / −1.214 |
+| math | 1 | 0.374 → 0.365 → 0.387 → **0.401** | **+0.037** | 0.35 | 0.982 (+0.07) | |
 | code_nospecial | 0 | 0.374 → 0.422 → 0.464 → **0.499** | **+0.107** | 1.01 | 0.856 (−0.08) | −1.151 / −1.137 |
+| code_nospecial | 1 | 0.374 → 0.345 → 0.496 → **0.485** | **+0.121** | 1.14 | 0.866 (−0.05) | |
 | synth_ops | 0 | 0.374 → 0.368 → 0.415 → **0.394** | **+0.001** | 0.01 | NaN (no-filter: 1.22) | −1.204 / −1.150 |
 | text_shuffle | 0 | 0.374 → 0.443 → 0.517 → **0.480** | **+0.088** | 0.83 | **1.137 (+0.21)** | −1.202 / −1.096 |
 
@@ -96,6 +98,17 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 - Prose β again does not rise (0.87 vs control 0.91).
 - Note: this seed-1 run trained on an H100 (pod h1), while the controls trained on the A100. The training code,
   data, seed and bf16 settings are the same; small numerical differences between GPUs are far below a +0.44 effect.
+
+### code_nospecial, seed 1: done — verdict: **reproduces (both seeds)**
+
+- E = +0.121 (seed 0: +0.107). Both seeds clear the 0.053 bar. Code without powers of 2 and 2^k−1 gives the full
+  code effect: the familiar programmer numbers are not the cause. Prose β does not rise (0.87).
+
+### math, seed 1: done — verdict: **partial by the rule; effectively no effect**
+
+- E = +0.037 (seed 0: −0.021). Seed 1 sits between the "removes" bar (0.027) and the "reproduces" bar (0.053),
+  so by the pre-registered rule the arm is *partial*, not *removes*. The mean over seeds is +0.008, a third of the
+  seed noise, and neither seed reproduces. Math text does not act like code.
 
 ### Arm α values (measured on 30M tokens of each stream)
 

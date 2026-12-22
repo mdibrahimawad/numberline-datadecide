@@ -114,6 +114,63 @@
     "seconds": 198.15915822982788
    }
   },
+  "code_nospecial_s1": {
+   "arm": "code_nospecial",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.3452886102531557,
+     "prose": 0.8050350220873236
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.4956235257914631,
+     "prose": 0.8041493239395531
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.48531444400145524,
+     "prose": 0.8660639141516324
+    }
+   },
+   "seconds": 3197.5053465366364,
+   "data": {
+    "arm": "code_nospecial",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.071137755518198,
+     "alpha_mle": -1.2317820095925742,
+     "numbers": 602498.0,
+     "share_0_1": 0.39260711238875484,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1765126303477993,
+     "alpha_mle": -1.1432470704709856,
+     "numbers": 508459.0,
+     "share_0_1": 0.22765060703026202,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "---\nlayout: post\ndate: '2015-09-19'\ntitle: \"Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\"\ncategory: Sleeves\ntags: [Sleeves]\n---\n### Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\nJust **$214.99**\n### \n\n&nbsp;\n<a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6343-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\n\n<!-- break --><a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6342-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\nBuy it: [https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html](https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesma",
+    "seconds": 615.6854836940765
+   }
+  },
   "code_resample_s0": {
    "arm": "code_resample",
    "seed": 0,
@@ -513,6 +570,63 @@
     "seconds": 178.027850151062
    }
   },
+  "math_s1": {
+   "arm": "math",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.36527874689640394,
+     "prose": 0.963930472140275
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.38726973523179503,
+     "prose": 0.9268169332799615
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.40133041524292945,
+     "prose": 0.9823292324097606
+    }
+   },
+   "seconds": 3210.2647356987,
+   "data": {
+    "arm": "math",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.1340163200803994,
+     "alpha_mle": -1.4002208255111024,
+     "numbers": 1010470.0,
+     "share_0_1": 0.4166110819717557,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.2204429695943788,
+     "alpha_mle": -1.2192398832629094,
+     "numbers": 647749.0,
+     "share_0_1": 0.27567005120810684,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "[STATEMENT]\nlemma subst_mono: \"mono (subst \\<sigma>)\"\n[PROOF STATE]\nproof (prove)\ngoal (1 subgoal):\n 1. mono ((\\<dagger>) \\<sigma>)\n[PROOF STEP]\nby (simp add: less_eq_uexpr.rep_eq mono_def subst.rep_eq)[STATEMENT]\nlemma ListSum1_bound:\n \"a \\<in> set F \\<Longrightarrow> (d a::nat)\\<le> (\\<Sum>\\<^bsub>f \\<in> F\\<^esub> d f)\"\n[PROOF STATE]\nproof (prove)\ngoal (1 subgoal):\n 1. a \\<in> set F \\<Longrightarrow> d a \\<le> ListSum F d\n[PROOF STEP]\nby (induct F) auto[STATEMENT]\nlemma stutstep_notempty_notempty: \n  assumes h1: \"emptyseq (s |\\<^sub>s Suc n)\" (is \"emptyseq ?sn\")\n      and h2: \"stutstep s n\" \n  shows \"emptyseq (s |\\<^sub>s n)\" (is \"emptyseq ?s\")\n[PROOF STATE]\nproof (prove)\ngoal (1 subgoal):\n 1. emptyseq (s |\\<^sub>s n)\n[PROOF STEP]\nproof (auto simp: emptyseq_def)\n[PROOF STATE]\nproof (state)\ngoal (1 subgoal):\n 1. \\<And>i. (s |\\<^sub>s n) i = (s |\\<^sub>s n) 0\n[PROOF STEP]\nfix k",
+    "seconds": 386.755366563797
+   }
+  },
   "synth_count_s0": {
    "arm": "synth_count",
    "seed": 0,
@@ -800,11 +914,23 @@
    "d_alpha_ols": -0.015443045735345606,
    "d_alpha_mle": -0.11749940045182705
   },
+  "math_s1": {
+   "eq": 0.03690218888650937,
+   "prose": 0.07096271141093047,
+   "d_alpha_ols": -0.013417213960178032,
+   "d_alpha_mle": -0.120215864876978
+  },
   "code_nospecial_s0": {
    "eq": 0.10675737155260312,
    "prose": -0.07542422849479824,
    "d_alpha_ols": 0.04338067201872797,
    "d_alpha_mle": -0.041176836153334895
+  },
+  "code_nospecial_s1": {
+   "eq": 0.12088621764503515,
+   "prose": -0.04530260684719767,
+   "d_alpha_ols": 0.030513125286401488,
+   "d_alpha_mle": -0.04422305208505417
   },
   "text_shuffle_s0": {
    "eq": 0.08793713265086922,
