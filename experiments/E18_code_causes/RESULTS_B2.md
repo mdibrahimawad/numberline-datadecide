@@ -51,6 +51,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code | 1 | 0.374 → 0.462 → 0.464 → **0.464** | +0.100 | 0.94 | 0.794 (−0.12) | |
 | code_names | 0 | 0.374 → 0.401 → 0.462 → **0.462** | **+0.070** | 0.66 | 0.850 (−0.08) | −1.100 / −1.098 |
 | code_resample | 0 | 0.374 → 0.757 → 0.808 → **0.667** | **+0.275** | 2.59 | 0.774 (−0.16) | −1.132 / −1.132 |
+| text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
 
 ### code_names, seed 0: done
 
@@ -96,9 +97,20 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 code_resample and text_codemix get nearly the same number distribution, so if they give different β,
 the number distribution (α) can't be what explains it.
 
+### text_codemix, seed 0: done
+
+- Plain text with the **same random code-pool numbers** swapped in gives **no rise**: β_eq ends at 0.337,
+  0.056 *below* control (−0.53 of the code effect, under the 0.027 "removes" bar).
+- Prose β is a little higher than control (+0.07), the opposite of the code arms.
+- This arm and code_resample have almost the same number distribution (arm α_MLE −1.208 vs −1.207,
+  mixture α_MLE −1.129 vs −1.132). One gives +0.275 and the other −0.056.
+- **Reading (one seed, provisional):** the number distribution (α) alone does nothing. The rise needs the
+  **code layout around the numbers**. Taken with code_names (code with no numbers: +0.07), the picture so far is:
+  the code layout is the active ingredient, and unpredictable numbers inside that layout make it much stronger.
+
 ### Runs in progress
 
-- text_codemix s0: training (step ~1275/2288).
-- synth_ops s0, synth_count s0: data built, waiting for the GPU.
+- synth_ops s0: training (step ~750/2288).
+- synth_count s0, math s0: data built, waiting for the GPU.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
