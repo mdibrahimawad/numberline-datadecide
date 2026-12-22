@@ -281,3 +281,14 @@ DEBIAN_FRONTEND=noninteractive bash runpod_jobs/setup.sh gpu
 ```bash
 source /workspace/venv-gpu/bin/activate && export HF_HOME=/workspace/hf_cache && nohup python -m runpod_jobs.agent --upload-hf numberline-pod-results --idle-hours 1 --max-hours 72 > /workspace/agent.log 2>&1 &
 ```
+
+**Several pods at once.** Each extra pod gets a name and its own job list `runpod_jobs/queue_<name>.json`
+(for example `h1`, `h2`). Start its agent with `--pod <name>` in the last command:
+
+```bash
+source /workspace/venv-gpu/bin/activate && export HF_HOME=/workspace/hf_cache && nohup python -m runpod_jobs.agent --upload-hf numberline-pod-results --idle-hours 1 --max-hours 72 --pod h1 > /workspace/agent.log 2>&1 &
+```
+
+Such a pod writes `pod/status_<name>.json` and never starts a job that another pod has already finished.
+Training locks are per pod, so each pod runs one training at a time.
+

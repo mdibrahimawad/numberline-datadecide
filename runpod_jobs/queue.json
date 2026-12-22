@@ -162,62 +162,6 @@
    "outputs": [
     "results/e18/b"
    ]
-  },
-  {
-   "id": "e18-b2-code_resample-s1",
-   "cmd": "python -m src.e18_stage_b train --arm code_resample --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
-  },
-  {
-   "id": "e18-b2-text_codemix-s1",
-   "cmd": "python -m src.e18_stage_b train --arm text_codemix --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
-  },
-  {
-   "id": "e18-b2-synth_ops-s1",
-   "cmd": "python -m src.e18_stage_b train --arm synth_ops --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
-  },
-  {
-   "id": "e18-b2-synth_count-s1",
-   "cmd": "python -m src.e18_stage_b train --arm synth_count --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
-  },
-  {
-   "id": "e18-b2-math-s1",
-   "cmd": "python -m src.e18_stage_b train --arm math --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
-  },
-  {
-   "id": "e18-b2-code_nospecial-s1",
-   "cmd": "python -m src.e18_stage_b train --arm code_nospecial --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
-  },
-  {
-   "id": "e18-b2-text_shuffle-s1",
-   "cmd": "python -m src.e18_stage_b train --arm text_shuffle --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
-  },
-  {
-   "id": "e18-b2-text_eq-s1",
-   "cmd": "python -m src.e18_stage_b train --arm text_eq --seed 1 --device cuda",
-   "outputs": [
-    "results/e18/b"
-   ]
   }
  ]
 }
