@@ -53,6 +53,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code_resample | 0 | 0.374 → 0.757 → 0.808 → **0.667** | **+0.275** | 2.59 | 0.774 (−0.16) | −1.132 / −1.132 |
 | text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
 | synth_count | 0 | 0.374 → 0.334 → 0.384 → **0.383** | **−0.010** | −0.09 | 0.965 (+0.03) | −1.442 / −1.179 |
+| math | 0 | 0.374 → 0.374 → 0.415 → **0.371** | **−0.021** | −0.20 | 0.890 (−0.04) | −1.210 / −1.214 |
 
 ### code_names, seed 0: done
 
@@ -94,6 +95,9 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | text_codemix | −0.878 | −1.208 | 0.36 | −1.127 | −1.129 |
 | synth_ops | −1.275 | −1.158 | 0.31 | −1.204 | −1.150 |
 | synth_count | −1.550 | −1.189 | 0.21 | −1.442 | −1.179 |
+| math | −1.183 | −1.401 | 0.42 | −1.210 | −1.214 |
+| code_nospecial | −1.085 | −1.230 | 0.40 | | |
+| text_shuffle | −1.201 | −1.091 | 0.13 | | |
 
 code_resample and text_codemix get nearly the same number distribution, so if they give different β,
 the number distribution (α) can't be what explains it.
@@ -119,6 +123,14 @@ the number distribution (α) can't be what explains it.
   after text_codemix, where α and β come apart under intervention. Seeing many ordered number sequences
   in English does not do what code does.
 
+### math, seed 0: done
+
+- Math web pages and papers (proof-pile-2 with code-like documents removed) give **no rise**:
+  β_eq 0.371 vs control 0.392 (E = −0.021, below the "removes" bar). Prose β is also flat (0.89).
+- Math moves the mixture α_MLE more than code does (−1.214 vs control −1.096; code −1.140), yet β stays put.
+- **Reading (one seed, provisional):** math text, full of numbers and equations, does not act like code.
+  So "more numbers" or "more `=` signs" is not enough. This fits C3, where the plain `=` sign was not what mattered.
+
 ### synth_ops, seed 0: crashed, rerunning
 
 The first try crashed at 2/3 of training. The arithmetic sentences taught the model to answer
@@ -129,7 +141,7 @@ filter (`prose_nf`), so the run never crashes. The run was restarted from scratc
 
 ### Runs in progress
 
-- math s0: training (step ~1075/2288).
-- synth_ops s0 (v2), code_nospecial s0: waiting for the GPU.
+- code_nospecial s0: training (step ~1075/2288).
+- synth_ops s0 (v2), text_shuffle s0: waiting for the GPU.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.
