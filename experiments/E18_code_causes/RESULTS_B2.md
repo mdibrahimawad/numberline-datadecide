@@ -51,6 +51,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | code | 1 | 0.374 → 0.462 → 0.464 → **0.464** | +0.100 | 0.94 | 0.794 (−0.12) | |
 | code_names | 0 | 0.374 → 0.401 → 0.462 → **0.462** | **+0.070** | 0.66 | 0.850 (−0.08) | −1.100 / −1.098 |
 | code_resample | 0 | 0.374 → 0.757 → 0.808 → **0.667** | **+0.275** | 2.59 | 0.774 (−0.16) | −1.132 / −1.132 |
+| code_resample | 1 | 0.374 → 0.692 → 0.846 → **0.807** | **+0.443** | 4.18 | 0.871 (−0.04) | |
 | text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
 | synth_count | 0 | 0.374 → 0.334 → 0.384 → **0.383** | **−0.010** | −0.09 | 0.965 (+0.03) | −1.442 / −1.179 |
 | math | 0 | 0.374 → 0.374 → 0.415 → **0.371** | **−0.021** | −0.20 | 0.890 (−0.04) | −1.210 / −1.214 |
@@ -86,6 +87,15 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
   cannot be guessed from context, the model seems to keep a more linear (less compressed) number code.
   This is a new hypothesis that came out of the data, not a pre-registered one; seed 1 must confirm it.
   text_codemix (the same random numbers, but in plain text) will show whether the code layout is needed.
+
+### code_resample, seed 1: done — verdict: **reproduces (both seeds)**
+
+- Seed 1 confirms seed 0 and is even larger: β_eq 0.807 vs control 0.364, E = **+0.443** (seed 0: +0.275).
+  Both seeds are far above the 0.053 bar, so by the pre-registered rule the arm **reproduces** the code effect,
+  and is the strongest arm in the study.
+- Prose β again does not rise (0.87 vs control 0.91).
+- Note: this seed-1 run trained on an H100 (pod h1), while the controls trained on the A100. The training code,
+  data, seed and bf16 settings are the same; small numerical differences between GPUs are far below a +0.44 effect.
 
 ### Arm α values (measured on 30M tokens of each stream)
 

@@ -1,0 +1,23 @@
+{
+ "arm": "math",
+ "seed": 1,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.1340163200803994,
+  "alpha_mle": -1.4002208255111024,
+  "numbers": 1010470.0,
+  "share_0_1": 0.4166110819717557,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.2204429695943788,
+  "alpha_mle": -1.2192398832629094,
+  "numbers": 647749.0,
+  "share_0_1": 0.27567005120810684,
+  "tokens_counted": 30000000
+ },
+ "example_arm_text": "[STATEMENT]\nlemma subst_mono: \"mono (subst \\<sigma>)\"\n[PROOF STATE]\nproof (prove)\ngoal (1 subgoal):\n 1. mono ((\\<dagger>) \\<sigma>)\n[PROOF STEP]\nby (simp add: less_eq_uexpr.rep_eq mono_def subst.rep_eq)[STATEMENT]\nlemma ListSum1_bound:\n \"a \\<in> set F \\<Longrightarrow> (d a::nat)\\<le> (\\<Sum>\\<^bsub>f \\<in> F\\<^esub> d f)\"\n[PROOF STATE]\nproof (prove)\ngoal (1 subgoal):\n 1. a \\<in> set F \\<Longrightarrow> d a \\<le> ListSum F d\n[PROOF STEP]\nby (induct F) auto[STATEMENT]\nlemma stutstep_notempty_notempty: \n  assumes h1: \"emptyseq (s |\\<^sub>s Suc n)\" (is \"emptyseq ?sn\")\n      and h2: \"stutstep s n\" \n  shows \"emptyseq (s |\\<^sub>s n)\" (is \"emptyseq ?s\")\n[PROOF STATE]\nproof (prove)\ngoal (1 subgoal):\n 1. emptyseq (s |\\<^sub>s n)\n[PROOF STEP]\nproof (auto simp: emptyseq_def)\n[PROOF STATE]\nproof (state)\ngoal (1 subgoal):\n 1. \\<And>i. (s |\\<^sub>s n) i = (s |\\<^sub>s n) 0\n[PROOF STEP]\nfix k",
+ "seconds": 386.755366563797
+}

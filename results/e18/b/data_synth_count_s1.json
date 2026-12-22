@@ -1,0 +1,23 @@
+{
+ "arm": "synth_count",
+ "seed": 1,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.554568348965248,
+  "alpha_mle": -1.1889782628472885,
+  "numbers": 8692721.0,
+  "share_0_1": 0.20815001424755264,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.4486009791431473,
+  "alpha_mle": -1.179939042938549,
+  "numbers": 3184103.0,
+  "share_0_1": 0.20099412613222625,
+  "tokens_counted": 30000000
+ },
+ "example_arm_text": "Floor 0, floor 1, floor 2. Floor 2, floor 3, floor 4. 6, 7, 8, 9, 10. Seat 0 is next to seat 1. Page 3 of 169. Seat 0 is next to seat 1. Number 15 is followed by number 16. Seat 5 is next to seat 6. Step 8: check the stones. Count: 10, 11, 12. Seat 40 is next to seat 41. Floor 1, floor 2, floor 3. 4, 5, 6, 7, 8. Page 1 of 123. Number 4 is followed by number 5. 2101, 2102, 2103, 2104, 2105. Step 176: check the rows. Row 0 comes before row 1. Box 252 holds the items. Row 0 comes before row 1. Box 2 holds the people. Row 30 comes before row 31. Chapter 1, then chapter 2, then chapter 3. Box 0 holds the coins. Chapter 8, then chapter 9, then chapter 10. Chapter 1, then chapter 2, then chapter 3. 1972, 1973, 1974, 1975, 1976. Lap 13 of 95 is done. Floor 0, floor 1, floor 2. Count: 1980, 1981, 1982. Box 10 holds the cars. Step 23: check the lines. Count: 223, 224, 225. Lap 1 of 50 is done. Page 0 of 18. Number 5 is followed by number 6. Count: 393, 394, 395. Row 115 comes before row 116. Number 325 is followed by number 326. 80, 81, 82, 83, 84. Row 2012 comes before row 2013.Chapter 2, then chapter 3, then chapter 4. Row 0 comes before row 1. Seat 1 is next to seat 2. Number 0 is followed by number 1. Count: 0, 1, 2. Box 10 holds the tickets. Chapter 260, then chapter 261, then chapter 262. Box 0 holds the items",
+ "seconds": 157.88113045692444
+}
