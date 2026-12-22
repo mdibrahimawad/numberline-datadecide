@@ -94,7 +94,7 @@ every documented `python -m …` / `modal run …` command and every import keep
 | `check_beta.py` | passes a β result only if the model has a clear number line at layers 6-11 and a plausible β at layer 8 | E09 |
 | `fetch_results.py` | download pod results from the private HF datasets to `results/` (`--kind paloma` also adds Dolma's 8 parts up) | E04, E06, E09 |
 | `pod.py` | stop / terminate the current pod safely | E04, E06 |
-| `agent.py` + `queue.json` | long-running GPU pod agent: polls this branch every 2 min, runs the jobs listed in `queue.json` (up to `max_parallel`), uploads outputs and logs to the HF dataset `numberline-pod-results`, deletes the pod when idle 1 h / at max hours / on `shutdown` | E18 |
+| `agent.py` + `queue.json` (+ `queue_<pod>.json`) | long-running GPU pod agent (`--pod NAME` for several pods at once: own queue and `pod/status_NAME.json`, skips jobs finished on any pod): polls this branch every 2 min, runs the jobs listed in `queue.json` (up to `max_parallel`), uploads outputs and logs to the HF dataset `numberline-pod-results`, deletes the pod when idle 1 h / at max hours / on `shutdown` | E18 |
 | `e18.py` | first single-job E18 runner (superseded by `agent.py`) | E18 |
 
 ## src/: topology of numbers (E10, E11)
@@ -124,7 +124,7 @@ Vectors live in `mdibrahimawad/topology_number_line` (`data/<model>_vectors/`, `
 | `e18_eq_context.py` | E18 D1: share of numbers next to `=` / `:` per recipe (code vs text), tests vs β |
 | `e18_h1_count.py` | E18 H1: next-number continuation accuracy in `x=` vs prose format |
 | `e18_p1_probe.py` | E18 P1: cross-validated read-out of log n from saved PCs (5 PCs vs PC1) |
-| `e18_stage_b.py` | E18 B: continued pretraining of the no-code 300M model on 10 equal-token data arms (data build from DataDecide windows, number transforms, synthetic text, training loop, β at 4 points, α of the data) |
+| `e18_stage_b.py` | E18 B: continued pretraining of the no-code 300M model on 10 equal-token data arms (data build from DataDecide windows, number transforms, synthetic text, training loop, β at 4 points with a no-copy-filter fallback, α of the data; `report` gives effects vs control and Δα) |
 | `e11_shape_search.py`, `e11_shape_figure.py` | E11 shape search (discover / lock / test, resumable) and its figure |
 
 ## utils/
@@ -152,5 +152,5 @@ and the E00 counters.
 | `test_paloma_predictions.py` | E09 predictions = frozen lines applied to the corpus summaries (checked by hand), extrapolation flags |
 | `test_corpus_sample.py` | the random-sample counter on real files in every format over local HTTP: prefix + fractional last file, strata in proportion, corpus smaller than the budget, byte-range pieces count each line once |
 | `test_runpod_beta.py` | the GPU runner end to end with a fake worker and fake HF (full repo ids -> slug file names, upload, self-delete) |
-| `test_e18_stage_b.py` | E18 B number transforms (names, resample, shuffle, no powers of two), synthetic arithmetic is correct, code-line detector, document split |
+| `test_e18_stage_b.py` | E18 B number transforms (names, resample, shuffle, no powers of two), synthetic arithmetic is correct, code-line detector, document split, empty-window skip, `text_eq`, evaluation fallback when the copy filter keeps nothing |
 | `test_e16.py` | E16 byte decoding vs tokenizer, number regex, context rules, pair counting, PMI β on a planted line |

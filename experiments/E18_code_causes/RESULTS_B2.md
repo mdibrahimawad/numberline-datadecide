@@ -1,7 +1,70 @@
-# E18 Stage B, Phase 2: which part of code raises β? (running write-up)
+# E18 Stage B, Phase 2: which part of code raises β?
 
-**Status: in progress.** This file is updated as each Phase-2 run finishes on the pod.
-The final verdicts are applied only when both seeds of an arm are in.
+**Status: done (2026-12-22).** 9 arms × 2 seeds of continued pretraining, plus the pilot's control and code runs.
+GPUs: one A100 80GB (pilot, seed 0, three seed-1 runs) and two H100 80GB (eight seed-1 runs), RunPod.
+
+## Final verdicts
+
+E = β_eq(arm) − β_eq(control) of the same seed, at the end of training. Pre-registered rule (both seeds):
+**reproduces** if E ≥ 0.053 (half the code effect, 0.106) in both; **removes** if E ≤ 0.027 in both; else **partial**.
+Δα = mixture α of the arm run minus the control's (mean of the two seeds' data).
+
+| Arm (what the 1/3 of new data is) | E seed 0 | E seed 1 | Mean | Verdict | Prose E (s0 / s1) | Δα_OLS | Δα_MLE |
+|---|---|---|---|---|---|---|---|
+| code (pilot) | +0.111 | +0.100 | +0.105 | **reproduces** | −0.02 / −0.12 | +0.046 | −0.045 |
+| code_resample: code, numbers redrawn at random from code's numbers | +0.275 | +0.443 | **+0.359** | **reproduces** (3.4×) | −0.16 / −0.04 | +0.066 | −0.037 |
+| code_nospecial: code, powers of 2 and 2^k−1 replaced | +0.107 | +0.121 | +0.114 | **reproduces** | −0.08 / −0.05 | +0.037 | −0.043 |
+| text_shuffle: text, numbers shuffled within each document | +0.088 | +0.076 | +0.082 | **reproduces** | **+0.21 / +0.15** | −0.002 | −0.000 |
+| code_names: code, every number replaced by a name | +0.070 | +0.044 | +0.057 | partial (≈ half) | −0.08 / −0.03 | +0.097 | −0.004 |
+| text_eq: text, every number n written `name=n` | +0.001 | +0.041 | +0.021 | partial (≈ none) | +0.03 / −0.02 | −0.002 | +0.000 |
+| synth_count: English counting sentences | −0.010 | +0.035 | +0.013 | partial (≈ none) | +0.03 / −0.01 | **−0.245** | −0.082 |
+| math: proof-pile-2, code-like docs removed | −0.021 | +0.037 | +0.008 | partial (≈ none) | −0.04 / +0.07 | −0.014 | **−0.119** |
+| synth_ops: English arithmetic sentences | +0.001 | +0.014 | +0.007 | **removes** | (no copying in prose) | −0.002 | −0.054 |
+| text_codemix: text, numbers redrawn from code's numbers | −0.056 | −0.004 | −0.030 | **removes** | +0.07 / +0.07 | +0.070 | −0.034 |
+
+Seed noise is about 0.03, so "partial (≈ none)" arms (means +0.008 … +0.021) are indistinguishable from no effect;
+they miss "removes" only because one seed lands at +0.035 … +0.041.
+
+### Pre-registered hypotheses ([PREREG_B.md](PREREG_B.md), [PREREG_C3_D1_B10.md](PREREG_C3_D1_B10.md))
+
+| Hypothesis | Pre-registered test | Outcome | Verdict |
+|---|---|---|---|
+| H1 number frequencies / α | text_codemix reproduces and text_shuffle does not | the opposite: text_codemix removes, text_shuffle reproduces | **rejected** |
+| H2 operations on numbers | synth_ops reproduces | removes | **rejected** |
+| H3 counting order | synth_count reproduces | partial, mean +0.013 | **not supported** |
+| H2/H3 inside code (relations between numbers) | code_resample does *not* reproduce | reproduces, 3.4× larger | **rejected**, and reversed: breaking the relations makes the effect larger |
+| H4 number kinds / meaning | text_shuffle reproduces | reproduces (+0.088 / +0.076), and in prose too | **supported** |
+| H5 code in general, not its numbers | code_names reproduces | partial, mean +0.057 (≈ half) | **partly supported** |
+| H6 special constants | code_nospecial does not reproduce | reproduces fully | **rejected** |
+| H7 the `=` format alone | text_eq reproduces | partial, mean +0.021 (≈ none) | **not supported** |
+| H8 math, not code | math reproduces | partial, mean +0.008 (≈ none) | **not supported** |
+
+### α across arms (pre-registered α-in-parallel test)
+
+The pre-registered α criterion was: Spearman ρ(Δα, E) ≥ 0.6 across arms **and** text_codemix reproduces.
+Both fail. Over the 10 arms, ρ(E, Δα_OLS) = 0.24 (p = 0.51) and ρ(E, Δα_MLE) = 0.24 (p = 0.51); over the 9 Phase-2
+arms 0.18 and 0.30. The arms that move α the most (synth_count Δα_OLS −0.245, math Δα_MLE −0.119) have no effect,
+and text_codemix has code's α and no effect. text_shuffle and code_names raise β with Δα_MLE ≈ 0.
+
+### Reading
+
+1. **Not the numbers' statistics.** Changing which numbers appear and how often (α) neither causes nor blocks the effect.
+2. **Two routes to a less compressed number line, both confirmed on two seeds.**
+   - *Code layout*: code raises β_eq; it keeps about half of that with no numbers at all (code_names), all of it
+     without its special constants, and much more when its numbers are made random (code_resample). It acts on
+     the packed `x=n` format only; prose β does not rise in any code arm.
+   - *Numbers that do not fit their context*: plain text with its own numbers shuffled raises β in **both** formats.
+3. **What the reproducing arms share:** numbers that cannot be predicted from their context (random in code,
+   shuffled in text). The arms whose numbers stay predictable (counting, arithmetic, math, `name=n` text) do nothing.
+   Working hypothesis: when a number cannot be guessed from context, the model must read its exact value, which
+   keeps the number line linear. The open puzzle is text_codemix, also unpredictable but with code's mostly small
+   numbers (36% are 0 or 1): replacing a text's numbers with tiny ones may remove the large numbers the line is
+   measured on. A dose test (code numbers made gradually more random) would test the hypothesis directly.
+4. **The `=` sign is not enough.** text_eq rises briefly early (0.59 at 1/3 of training, seed 0) and falls back.
+
+### Limits
+One base model (DataDecide no-code 300M), 300M tokens, 2 seeds; seed-1 runs of 8 arms trained on H100s while
+the controls trained on an A100 (same code, data, seeds and bf16 settings).
 
 ## What this experiment is
 
@@ -39,7 +102,7 @@ The robust β is the mean over the middle layers and the median over 3 prompt se
 | text_shuffle | Plain text with numbers shuffled within each document | Is it number context in text? |
 | text_eq | Plain text where each number n is written `name=n` | Is it the `key=value` layout around numbers? |
 
-## Results so far (β_eq at end of training)
+## All runs (β_eq at 0, 1/3, 2/3 and all of training)
 
 Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 
@@ -66,6 +129,9 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | text_shuffle | 0 | 0.374 → 0.443 → 0.517 → **0.480** | **+0.088** | 0.83 | **1.137 (+0.21)** | −1.202 / −1.096 |
 | text_shuffle | 1 | 0.374 → 0.322 → 0.446 → **0.440** | **+0.076** | 0.72 | **1.059 (+0.15)** | |
 | text_eq | 0 | 0.374 → 0.587 → 0.455 → **0.394** | **+0.001** | 0.01 | 0.965 (+0.03) | −1.205 / −1.094 |
+| text_eq | 1 | 0.374 → 0.362 → 0.408 → **0.406** | **+0.041** | 0.39 | 0.887 (−0.02) | |
+
+## Run notes (in the order the runs finished)
 
 ### code_names, seed 0: done
 
@@ -237,10 +303,9 @@ the number distribution (α) can't be what explains it.
   document's own numbers (their size and spread), while text_codemix swaps in code's mostly small numbers
   (36% are 0 or 1). The seed-1 runs of both arms decide whether this difference is real.
 
-### Runs in progress
+### text_eq, seed 1: done — verdict: **partial by the rule; effectively no effect**
 
-- Main A100: done.
-- H100 h1: done (idle; the pod deletes itself after 1 hour idle).
-- H100 h2: text_eq s1 (training).
+- E = +0.041 (seed 0: +0.001); mean +0.021. Seed 1 has no early spike (0.362 at 1/3 of training). Neither seed
+  reaches the 0.053 bar, so H7 (the `=` format alone) is not supported.
 
 The data files for every arm (`results/e18/b/data_<arm>_s<seed>.json`) record the arm and mixture α and a text sample.

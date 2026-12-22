@@ -6,10 +6,12 @@ context, efficient coding: E05, E07, E16, E17) adds anything once code share is 
 (1) is this causal, i.e. does removing code from the *same* recipe lower β? and (2) which property of code
 does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 
-**Status.** Stage A done (2026-12-20, RunPod A100, ~2 GPU-hours). Stage C done (2026-12-21). Stage B pilot done (GO); Phase 2 (9 arms × 2 seeds) running; see [`PLAN.md`](PLAN.md).
+**Status: done (2026-12-22).** Start with [`SUMMARY.md`](SUMMARY.md). Stage A (2026-12-20), Stage C, C3, C4, D1, H1, P1 (2026-12-21), Stage B pilot and Phase 2 (9 arms × 2 seeds, 2026-12-22).
 
 | File | What |
 |---|---|
+| [`SUMMARY.md`](SUMMARY.md) | **the answer**: all stages in one page, B2 verdicts, what it means for the α–β result |
+| [`RESULTS_B2.md`](RESULTS_B2.md) | B2: 9 arms × 2 seeds, final verdicts, hypothesis table, α across arms, every run |
 | [`PLAN.md`](PLAN.md) | hypotheses H1–H8, all stages, α-in-parallel rule, costs |
 | [`PREREG_A1_A2.md`](PREREG_A1_A2.md) | A1/A2 pre-registration (frozen 86549fc) |
 | [`PREREG_A3_A4.md`](PREREG_A3_A4.md) | A3/A4 pre-registration (frozen 98bf22f) |
@@ -26,6 +28,19 @@ does it (hypotheses H1–H8 in [`PLAN.md`](PLAN.md))?
 | [`RESULTS_P1.md`](RESULTS_P1.md) | P1 (exploratory): the `=` compression is geometry, not information loss |
 | [`IDEAS.md`](IDEAS.md) | idea bank: 30 more experiments from 7 angles (format, probing, data attribution, mixtures, natural experiments, behaviour, semantics) |
 | [`PREREG_B.md`](PREREG_B.md) | Stage B (continued pretraining, 10 arms), frozen before training |
+
+## Stage B headline (2026-12-22)
+| Arm (1/3 of 300M training tokens) | Effect on β_eq (seed 0 / seed 1) | Verdict |
+|---|---|---|
+| code (pilot) | +0.111 / +0.100 | reproduces |
+| code, numbers random | +0.275 / +0.443 | reproduces (3.4×) |
+| code, no powers of 2 | +0.107 / +0.121 | reproduces |
+| text, numbers shuffled | +0.088 / +0.076 | reproduces (prose too) |
+| code, no numbers | +0.070 / +0.044 | partial (≈ half) |
+| text `name=n`, counting, math | ≤ +0.041 each, means +0.008 … +0.021 | partial (≈ none) |
+| arithmetic sentences, text with code's numbers | +0.001 / +0.014; −0.056 / −0.004 | removes |
+
+α does not track the effect across arms (ρ = 0.24); H1 (α), H2, H6 rejected; H4 supported; H5 partly.
 
 ## Stage A headline
 
