@@ -57,6 +57,63 @@
     "seconds": 178.73720932006836
    }
   },
+  "code_nospecial_s0": {
+   "arm": "code_nospecial",
+   "seed": 0,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37439992223243657,
+     "prose": 0.9005944755314658
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.42197675530626083,
+     "prose": 0.8857132579287839
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.46390300906180665,
+     "prose": 0.9028302642199024
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.4991614280566302,
+     "prose": 0.8563372083375056
+    }
+   },
+   "seconds": 6178.702577590942,
+   "data": {
+    "arm": "code_nospecial",
+    "seed": 0,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.0850783463346518,
+     "alpha_mle": -1.229840910032618,
+     "numbers": 537436.0,
+     "share_0_1": 0.39900564904472346,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1512789303484172,
+     "alpha_mle": -1.1373245616717595,
+     "numbers": 477636.0,
+     "share_0_1": 0.22541014496394743,
+     "tokens_counted": 30000000
+    },
+    "example_arm_text": "<filename>src/main/java/seedu/eylah/diettracker/storage/JsonSerializableFoodBook.java<gh_stars>0\npackage seedu.eylah.diettracker.storage;\n\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\nimport com.fasterxml.jackson.annotation.JsonCreator;\nimport com.fasterxml.jackson.annotation.JsonProperty;\nimport com.fasterxml.jackson.annotation.JsonRootName;\n\nimport seedu.eylah.commons.exceptions.IllegalValueException;\nimport seedu.eylah.diettracker.model.FoodBook;\nimport seedu.eylah.diettracker.model.ReadOnlyFoodBook;\nimport seedu.eylah.diettracker.model.food.Food;\n\n/**\n * An Immutable FoodBook that is serializable to JSON format.\n */\n@JsonRootName(value = \"foodbook\")\nclass JsonSerializableFoodBook {\n\n    public static final String MESSAGE_DUPLICATE_FOOD = \"Food list contains duplicate food(s).\";\n\n    private final List<JsonAdaptedFood> foods = new ArrayList<>();\n\n    /**\n     * Constructs a {@code JsonSerializableFoodBook} with the given persons.\n     */\n    @JsonCreator\n    public JsonSerializableFoodBook(@JsonProperty(\"foods\") List<JsonAdaptedFood> foods) {\n        this.foods.addAll(foods);\n    }\n\n    /**\n     * Converts a given {@code ReadOnlyFoodBook} into this class for Jackson use.\n     *\n     * @param source future changes to this will not affect the created {@",
+    "seconds": 198.15915822982788
+   }
+  },
   "code_resample_s0": {
    "arm": "code_resample",
    "seed": 0,
@@ -556,6 +613,12 @@
    "prose": -0.04192002049970933,
    "d_alpha_ols": -0.015443045735345606,
    "d_alpha_mle": -0.11749940045182705
+  },
+  "code_nospecial_s0": {
+   "eq": 0.10675737155260312,
+   "prose": -0.07542422849479824,
+   "d_alpha_ols": 0.04338067201872797,
+   "d_alpha_mle": -0.041176836153334895
   }
  }
 }

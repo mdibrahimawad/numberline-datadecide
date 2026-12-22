@@ -54,6 +54,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | text_codemix | 0 | 0.374 → 0.404 → 0.371 → **0.337** | **−0.056** | −0.53 | 0.997 (+0.07) | −1.127 / −1.129 |
 | synth_count | 0 | 0.374 → 0.334 → 0.384 → **0.383** | **−0.010** | −0.09 | 0.965 (+0.03) | −1.442 / −1.179 |
 | math | 0 | 0.374 → 0.374 → 0.415 → **0.371** | **−0.021** | −0.20 | 0.890 (−0.04) | −1.210 / −1.214 |
+| code_nospecial | 0 | 0.374 → 0.422 → 0.464 → **0.499** | **+0.107** | 1.01 | 0.856 (−0.08) | −1.151 / −1.137 |
 
 ### code_names, seed 0: done
 
@@ -96,7 +97,7 @@ Controls: seed 0 = 0.392, seed 1 = 0.364. Code: seed 0 = 0.504, seed 1 = 0.464.
 | synth_ops | −1.275 | −1.158 | 0.31 | −1.204 | −1.150 |
 | synth_count | −1.550 | −1.189 | 0.21 | −1.442 | −1.179 |
 | math | −1.183 | −1.401 | 0.42 | −1.210 | −1.214 |
-| code_nospecial | −1.085 | −1.230 | 0.40 | | |
+| code_nospecial | −1.085 | −1.230 | 0.40 | −1.151 | −1.137 |
 | text_shuffle | −1.201 | −1.091 | 0.13 | | |
 
 code_resample and text_codemix get nearly the same number distribution, so if they give different β,
@@ -122,6 +123,15 @@ the number distribution (α) can't be what explains it.
 - **Reading (one seed, provisional):** a big change in α with no change in β. This is a second case,
   after text_codemix, where α and β come apart under intervention. Seeing many ordered number sequences
   in English does not do what code does.
+
+### code_nospecial, seed 0: done
+
+- Code with the "special" numbers (powers of 2 like 256 and 1024, and 2^k−1 like 255 and 1023) replaced by other
+  numbers of the same length gives the **full code effect**: β_eq 0.499 vs control 0.392 (E = +0.107, 1.01 × E_code).
+- Prose β does not rise (0.86), the same as real code. The mixture α is the same as real code's.
+- **Reading (one seed, provisional):** the familiar programmer numbers are not what raises β. Together with
+  code_names (no numbers: +0.07) and code_resample (random numbers: +0.275), this rules out "special code numbers"
+  as the cause.
 
 ### math, seed 0: done
 
