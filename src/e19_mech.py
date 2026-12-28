@@ -30,6 +30,7 @@ REPO = Path(__file__).resolve().parent.parent
 OUT = REPO / "results" / "e19"
 BASE = ("allenai/DataDecide-dolma1_7-no-code-300M", "step45787-seed-default")
 DD_CODE = ("allenai/DataDecide-dolma1_7-300M", "step45787-seed-default")
+BASE_1B = ("allenai/DataDecide-dolma1_7-no-code-1B", "step69369-seed-default")
 CKPT = Path("/workspace/e18b/ckpt")
 SEEDS = (45, 46, 47)
 K = 150  # prompts per inside group per seed
@@ -57,7 +58,8 @@ def load(spec: str, device: str):
     dev = _resolve_device(device)
     if spec.startswith("ckpt:"):  # name:tag, default tag t100
         name, _, tag = spec[5:].partition("/")
-        cfg = GeometryConfig(model_name=BASE[0], model_revision=BASE[1], device=device, dtype="float32")
+        base = BASE_1B if name.endswith("_1B") else BASE  # 1B runs continue the no-code 1B model
+        cfg = GeometryConfig(model_name=base[0], model_revision=base[1], device=device, dtype="float32")
         model, tok = _load_model(cfg, dev, None)
         from safetensors.torch import load_file
 
@@ -135,7 +137,7 @@ def fixeddir_one(model, tok, dev, fmt: str = "eq", ref: str = "prose", batch: in
     return {k: float(np.median([r[k] for r in out])) for k in out[0]}
 
 
-def cmd_leak(models: list[str], fmts: list[str], device: str, tag: str = "") -> dict:
+def cmd_leak(models: list[str], fmts: list[str], device: str, tag: str = "", fixed_fmts: tuple = ("eq",)) -> dict:
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"leak{tag}.json"
     res = json.loads(path.read_text()) if path.exists() else {}
@@ -145,8 +147,9 @@ def cmd_leak(models: list[str], fmts: list[str], device: str, tag: str = "") -> 
         for f in fmts:
             res[m][f] = leak_one(model, tok, dev, f)
             print(f"[e19] leak {m} {f}: {res[m][f]}", flush=True)
-        res[m]["fixeddir_eq_from_prose"] = fixeddir_one(model, tok, dev)
-        print(f"[e19] fixeddir {m}: {res[m]['fixeddir_eq_from_prose']}", flush=True)
+        for f in fixed_fmts:  # same prose probe, read out on each format: stable at 7B+ where PC1 fits blow up
+            res[m][f"fixeddir_{f}_from_prose"] = fixeddir_one(model, tok, dev, fmt=f)
+            print(f"[e19] fixeddir {m} {f}: {res[m][f'fixeddir_{f}_from_prose']}", flush=True)
         path.write_text(json.dumps(res, indent=1))
         del model
     return res
@@ -280,10 +283,11 @@ def main(argv=None) -> int:
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--tag", default="", help="suffix of the leak output file (parallel jobs)")
     ap.add_argument("--donor-format", default="eqsemi")
+    ap.add_argument("--fixed-formats", default="eq", help="formats read out along the prose probe")
     a = ap.parse_args(argv)
     fmts = a.formats.split(",")
     if a.step == "leak":
-        cmd_leak(a.models.split(","), fmts, a.device, a.tag)
+        cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
     elif a.step == "patch":
         cmd_patch(a.models.split(","), a.device, a.donor_format, a.tag)
     else:
