@@ -61,7 +61,7 @@ All four conditions are code; only the layout differs.
 | pretty-printed | +0.04 |
 
 - Adding one space after each comma removes about **80%** of the effect. This held in **5 of 5 seeds** (pre-registered); the mean gap is 0.08.
-- The same contrast at **1B**: joined +0.18 vs spaced +0.05 (1 seed, pre-registered direction).
+- The same contrast at **1B** is larger: joined +0.31 vs spaced +0.04 on average, a gap of +0.27 that is positive in **3 of 3 seeds** (pre-registered).
 - Among untrained models with no code, the joined comma is the most compressing separator of all those tested.
 
 **5. The mechanism sits in the first transformer blocks.**
@@ -81,11 +81,11 @@ All four conditions are code; only the layout differs.
 | Co-occurrence / usage context / efficient coding predict β | **Not supported** | all pre-registered; nothing beyond code share |
 | Code in training data causes less compression | **Supported (causal)** | matched recipes 12/15; continued pretraining, 3 seeds |
 | The joined comma is the main causal feature | **Supported (pre-registered, 5/5 seeds at 300M)** | spacing removes ~80% of the effect |
-| The same holds at 1B | **Consistent (1 seed)** | gap +0.13 in the predicted direction |
+| The same holds at 1B | **Supported (pre-registered, 3/3 seeds)** | gaps +0.13, +0.35, +0.32; mean +0.27 |
 | A smooth dose-response in the share of joined commas | **Weak** | pre-registered rule passes (ρ = 0.25; E(0.75) > E(0.25)), but the effect saturates at 25% joined; not monotonic |
 | The effect lives in blocks 0–3, mostly MLPs | **Supported (2 seeds, 2 donors)** | transplant + activation patching |
-| The comma gate exists in models outside our training | **Supported up to ~3B** | 9 of 11 public models (Qwen is the exception); 9 of 9 Pythia checkpoints with stable fits |
-| The comma gate is visible in β of 7–72B models | **Not shown** | β fits become unstable at this scale (values 2–5, some blow up); direction is mixed |
+| The comma gate exists in models outside our training | **Supported below 7B** | stable fixed-direction β: joined more compressed than comma + space in 11 of 11 models below 7B, 19 of 23 overall (p = 0.003); 9 of 9 Pythia checkpoints |
+| The comma gate holds at 7–72B | **Weak** | 8 of 12 models (not significant), median effect +0.04 vs +0.16 below 7B; both Llama-3.1 models (8B, 70B) and OLMo-2 32B reverse it |
 | The joined format hurts number behaviour | **Partly** | in all 8 large models above chance, comparing `max(a,b)` is worse than `max(a, b)`. Counting saturates at 1.0 at 7B+ and is uninformative there |
 | Code-trained models count better | **Supported** | 9/9 matched DataDecide pairs; trained arms show the same direction |
 | Compression is information loss | **Not supported (exploratory)** | probes still decode the number; it is geometry, not lost information |
@@ -100,8 +100,8 @@ All four conditions are code; only the layout differs.
 |---|---|---|
 | DataDecide 1B recipes | 25 | β vs α, code share, all correlational tests |
 | DataDecide matched pairs (5 sizes × 3 seeds × with/without code) | 30 | causal test of code |
-| Our continued-pretraining runs (300M and 1B) | 51 | which part of code; seeds; dose; 1B |
-| Public models (Pythia 160M–12B, Qwen2.5 0.5–72B, Llama 3.x 1–70B, OLMo / OLMo-2 1–32B, Gemma-2 9B, SmolLM2, GPT-2) | 24 | does the comma gate generalise; behaviour |
+| Our continued-pretraining runs (300M and 1B) | 57 | which part of code; seeds; dose; 1B |
+| Public models (Pythia 160M–12B, Qwen2.5 0.5–72B, Llama 3.x 1–70B, OLMo / OLMo-2 1–32B, Gemma-2 9B, SmolLM2, GPT-2) | 24 | does the comma gate generalise (23 read with the fixed-direction β, 0.1–72B); behaviour |
 | Pythia training checkpoints | 10 | does the gate appear in natural pretraining |
 | Paloma baselines | 6 | out-of-sample test of frequency formulas |
 
@@ -109,23 +109,26 @@ All four conditions are code; only the layout differs.
 
 ## Limitations and open questions
 
-1. **Scale.** The causal training runs stop at 1B, and the 1B result rests on one seed. Above ~7B,
-   PC1 β is not a reliable measure, so the comma gate cannot be checked there with β. Only the
-   behavioural signature (worse comparison in the joined format) carries to 72B.
+1. **Scale.** The causal training runs stop at 1B (3 seeds). Above ~7B, PC1 β is not reliable, so
+   large models are read with the fixed-direction β instead. On that measure the gate weakens at
+   7–72B and reverses in the Llama-3.1 family. The behavioural signature (worse comparison in the
+   joined format) does carry to 72B.
 2. **Dose.** Joining 25% of the commas already gives most of the effect. The shape between 25% and
    100% is flat or slightly falling (2 seeds), so we can't claim a smooth dose-response.
 3. **Prompt dependence.** No-code models are compressed mainly in dense, code-like number lists.
    In plain English the gap between code and no-code models is much smaller. The effect is about
    how numbers are read in code-like contexts, not a global change in the model's number sense.
 4. **Behaviour.** The link between β and task accuracy is shown for counting in small models and for
-   comparison in large ones. The counting test on our newest 1B and dose checkpoints did not run.
+   comparison in large ones. At 1B, counting is near ceiling in every arm (no difference between arms)
+   and comparison is at chance, so the large β shift at 1B has no measured behavioural effect yet.
 5. **Exploratory parts.** Patching, the separator and context sweeps, Pythia checkpoints and all
    models above 3B were not pre-registered.
 
 ### Next experiments that would most strengthen the claim
-- A second (and third) 1B seed for control, spaced and joined.
-- A scale-stable β (fixed-direction probe per separator) for 7–72B models.
-- Counting and comparison on every trained checkpoint, to tie β changes to behaviour directly.
+- Causal training at a scale where comparison is above chance (≥ 7B), or a behaviour task that is
+  sensitive at 1B, to tie the β shift to behaviour.
+- Why the Llama-3.1 family (and OLMo-2 32B) reverse the gate; untested.
+- The dose curve with more seeds.
 
 ---
 

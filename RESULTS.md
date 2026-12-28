@@ -149,15 +149,19 @@ All arms use the same code. Only whitespace differs.
 
 The joined layouts (0.84–0.97) separate cleanly from the spaced layouts and the control (0.69–0.82).
 
-### 5.3 1B (pre-registered, 1 seed)
+### 5.3 1B (pre-registered, 3 seeds)
 
-| Arm | β at end | Effect |
-|---|---|---|
-| control | 0.473 | — |
-| commas spaced | 0.519 | +0.046 |
-| **commas joined** | **0.652** | **+0.180** |
+β at the end of continued pretraining (effect = arm − control, same seed):
 
-The gap is +0.133, in the predicted direction: **consistent**.
+| Seed | control | commas spaced | commas joined | joined − spaced |
+|---|---|---|---|---|
+| 0 | 0.473 | 0.519 (+0.046) | 0.652 (+0.180) | +0.133 |
+| 1 | 0.520 | 0.521 (+0.001) | 0.872 (+0.352) | +0.351 |
+| 2 | 0.490 | 0.567 (+0.077) | 0.887 (+0.397) | +0.320 |
+| **mean** | 0.494 | +0.041 | **+0.310** | **+0.268 (sd 0.118)** |
+
+- The gap is positive in **3 of 3 seeds**, larger than at 300M (+0.08 averaged over 5 seeds).
+- Joined commas move β about 7× as much as the same code with spaced commas.
 
 ### 5.4 Dose (pre-registered, 2 seeds)
 
@@ -264,12 +268,53 @@ queried number's digits, and later blocks carry it to the output. Code-trained m
 - Joined is more compressed at **9 of 9 checkpoints with a stable fit**. The 1.4B @ 100k fit diverged.
 - The gate is present from the first checkpoint onward.
 
-### 7.3 Large models, 7–72B (exploratory): β is not reliable here
+### 7.3 Stable measure across 23 models, 0.1–72B (exploratory)
 
-- At this scale, PC1 β fits give values of 2–5, and some diverge.
-- The joined-vs-spaced contrast goes both ways. Llama-3.1-8B and Llama-3.1-70B show the reverse.
-- The fixed-direction β is stable here (0.8–1.25), but it was only measured on the joined prompt, so it cannot test the comma contrast yet.
-- **Conclusion: the comma gate is not shown above ~3B with this measure.**
+At 7B and above, PC1 β fits give values of 2–5 and some diverge. We therefore read every model along one
+fixed direction: a probe for log n trained on plain-English prompts, then applied unchanged to the copy prompt
+written with each separator. It transfers well in every model (R² 0.86–0.98), and β stays in 0.67–1.41.
+
+| Model | `,` joined | `, ` comma + space | space before n | `;` |
+|---|---|---|---|---|
+| DataDecide no-code 300M | **0.74** | 1.20 | 1.18 | 1.22 |
+| DataDecide code 300M | **0.92** | 1.04 | 1.09 | 1.10 |
+| DataDecide no-code 1B | **0.85** | 1.06 | 1.05 | 0.90 |
+| DataDecide code 1B | **0.99** | 1.10 | 1.17 | 1.07 |
+| Pythia-410M | 0.70 | 0.95 | 0.90 | 0.68 |
+| GPT-2 medium | **0.91** | 1.07 | 1.00 | 1.17 |
+| Llama-3.2-1B | **1.07** | 1.17 | 1.11 | 1.41 |
+| Pythia-1.4B | **0.92** | 1.13 | 1.16 | 1.07 |
+| Qwen2.5-1.5B | 1.03 | 1.06 | 1.09 | 0.95 |
+| OLMo-2 1B | **0.85** | 1.09 | 1.14 | 1.08 |
+| Llama-3.2-3B | 1.01 | 1.14 | 0.97 | 1.20 |
+| Qwen2.5-7B | **0.89** | 0.98 | 1.06 | 0.94 |
+| Pythia-6.9B | **0.85** | 1.00 | 0.91 | 0.95 |
+| OLMo-2 7B | **1.02** | 1.11 | 1.10 | 1.14 |
+| Llama-3.1-8B | 1.27 | 1.08 | 1.02 | 1.14 |
+| Gemma-2 9B | **0.87** | 1.00 | 1.05 | 0.99 |
+| Pythia-12B | **0.87** | 1.16 | 1.00 | 0.93 |
+| OLMo-2 13B | 0.87 | 0.87 | 0.90 | 0.93 |
+| Qwen2.5-14B | 0.82 | 0.81 | 0.89 | 0.83 |
+| Qwen2.5-32B | **0.77** | 0.79 | 0.86 | 0.83 |
+| OLMo-2 32B | 1.10 | 1.01 | 0.99 | 0.78 |
+| Qwen2.5-72B | **0.67** | 0.74 | 0.69 | 0.69 |
+| Llama-3.1-70B | 1.18 | 1.04 | 0.92 | 1.19 |
+
+Bold: joined is the lowest of the four formats.
+
+Joined more compressed than each spaced format (sign test, two-sided):
+
+| Models | vs comma + space | vs space before n | vs `;` |
+|---|---|---|---|
+| all 23 | **19/23, p = 0.003** (median +0.11) | **19/23, p = 0.003** | **19/23, p = 0.003** |
+| below 7B (11) | **11/11** | 10/11 | 9/11 |
+| 7B and above (12) | 8/12, p = 0.39 (median +0.04) | 9/12, p = 0.15 | 10/12, p = 0.04 |
+
+- **Below 7B the gate is clear and consistent on the stable measure.**
+- **At 7–72B it weakens.** It is still present in most models: Qwen2.5-7B/32B/72B, Pythia-6.9B/12B, OLMo-2 7B, Gemma-2 9B. But the median difference shrinks from +0.16 (below 7B) to +0.04, and it is not significant against comma + space.
+- **Both Llama-3.1 models (8B, 70B) reverse it**, as do OLMo-2 32B and (by 0.01) Qwen2.5-14B.
+- PC1 β puts joined lowest in 22/23 models, but PC1 is not trustworthy above ~3B, so we do not lean on it.
+- Mistral-7B could not be loaded (tokenizer) and is missing. The models share families and are not independent samples.
 
 ---
 
@@ -286,9 +331,11 @@ queried number's digits, and later blocks carry it to the output. Code-trained m
 | our spaced-comma arm (s2) | 0.893 | 0.897 |
 | our joined-comma arm (s2) | **0.937** | 0.908 |
 | all public models ≥ 400M | 0.99–1.00 | 0.99–1.00 |
+| our 1B arms (control / spaced / joined, 3 seeds each) | 0.958–0.980 | 0.943–0.967 |
 
 - The prompt format barely matters.
-- Training that raises β also improves counting.
+- At 300M, training that raises β also improves counting.
+- At 1B, counting is near ceiling and **does not differ between arms**, so the large β shift at 1B comes with no measurable counting change. Comparison at 1B is at chance (0.50–0.52) in every arm and is uninformative.
 - Matched DataDecide pairs agree: code models count 4-digit numbers better in 9 of 9 pairs.
 - At 7B and above, counting is at ceiling.
 
@@ -319,9 +366,9 @@ queried number's digits, and later blocks carry it to the output. Code-trained m
 | Rarely-seen count R | **Falsified** out of sample |
 | Co-occurrence, usage context, efficient coding | **Not supported** (pre-registered) |
 | Code causes less compression | **Supported, causal** (matched recipes + continued pretraining) |
-| Joined commas are the main causal feature | **Supported, pre-registered, 5/5 seeds**; consistent at 1B (1 seed) |
+| Joined commas are the main causal feature | **Supported, pre-registered**: 5/5 seeds at 300M, 3/3 seeds at 1B (mean gap +0.27) |
 | Smooth dose-response | **Weak**: criteria pass, curve saturates early |
 | Effect located in blocks 0–3 (mainly MLPs), read at the comma in block 0 | **Supported** (transplant: 2 seeds, 2 donors; patching: 4 models) |
 | Present in public models and natural pretraining | **Supported up to ~3B** (9/11 models; 9/9 Pythia checkpoints) |
-| Visible in β of 7–72B models | **Not shown** (measure unreliable at that scale) |
+| Visible in 7–72B models | **Weak**: on the stable fixed-direction measure, 8/12 vs comma + space (not significant), with a small median effect; reversed in both Llama-3.1 models. Clear in 11/11 models below 7B. |
 | Behavioural consequence | **Partly**: β-raising training improves counting in small models; the joined format hurts comparison in 8/8 large models |

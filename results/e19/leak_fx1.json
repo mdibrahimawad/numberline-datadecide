@@ -1,0 +1,234 @@
+{
+ "EleutherAI/pythia-410m": {
+  "eq": {
+   "beta": 0.7916408222810607,
+   "r2_n": 0.8493274541673361,
+   "dr2_c3": 0.011453674697128744,
+   "dr2_c1": 0.0020517881656392355,
+   "r2_c3_alone": 0.015956214043197567
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.6960652735137353,
+   "r2_transfer": 0.9181224930493433,
+   "beta_pc1": 0.7916405519793204
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 0.9019289324161781,
+   "r2_transfer": 0.9463152208919552,
+   "beta_pc1": 1.3955403752024766
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 0.9453365601318607,
+   "r2_transfer": 0.944263193983073,
+   "beta_pc1": 1.2045624049680286
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 0.677805299974848,
+   "r2_transfer": 0.921747443266604,
+   "beta_pc1": 0.5788516865706607
+  }
+ },
+ "gpt2-medium": {
+  "eq": {
+   "beta": 0.4524944648557696,
+   "r2_n": 0.7510078644228286,
+   "dr2_c3": 0.0020418414282622477,
+   "dr2_c1": 0.00019549746755609387,
+   "r2_c3_alone": 0.004964081521380491
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.9071427686864957,
+   "r2_transfer": 0.9482554998399705,
+   "beta_pc1": 0.45249456462011545
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.0041118002708567,
+   "r2_transfer": 0.9742867227387811,
+   "beta_pc1": 0.5741158016677702
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.0736884238496607,
+   "r2_transfer": 0.9711567563732237,
+   "beta_pc1": 0.6097590780114432
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.1723716930000299,
+   "r2_transfer": 0.9602997556305843,
+   "beta_pc1": 0.6805888214561732
+  }
+ },
+ "meta-llama/Llama-3.2-1B": {
+  "eq": {
+   "beta": 1.6386192761859506,
+   "r2_n": 0.7950473718948972,
+   "dr2_c3": 0.019133720704423936,
+   "dr2_c1": 0.007243710055240842,
+   "r2_c3_alone": 0.021576186339411923
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 1.0709915723190029,
+   "r2_transfer": 0.9121030859515997,
+   "beta_pc1": 1.6386186856350478
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.1127914407303285,
+   "r2_transfer": 0.9649783715337896,
+   "beta_pc1": 2.0236653420098434
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.174539366600195,
+   "r2_transfer": 0.9644046930073754,
+   "beta_pc1": 3.229901887009873
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.4095933925088675,
+   "r2_transfer": 0.9537063109868397,
+   "beta_pc1": 3.4663887733498444
+  }
+ },
+ "EleutherAI/pythia-1.4b": {
+  "eq": {
+   "beta": 1.434855668443763,
+   "r2_n": 0.8657369588062094,
+   "dr2_c3": 0.009718813529439596,
+   "dr2_c1": 0.0003527485430943796,
+   "r2_c3_alone": 0.01575513616079686
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.9167447681732143,
+   "r2_transfer": 0.9638935820599319,
+   "beta_pc1": 1.4348555259605043
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.1616487467179102,
+   "r2_transfer": 0.9735569536306856,
+   "beta_pc1": 1.559806155269094
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.1274476895947176,
+   "r2_transfer": 0.9714786151684756,
+   "beta_pc1": 1.6637436318492602
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.0660572745541115,
+   "r2_transfer": 0.969907269111125,
+   "beta_pc1": 1.6067826459586678
+  }
+ },
+ "Qwen/Qwen2.5-1.5B": {
+  "eq": {
+   "beta": 1.3569767754923003,
+   "r2_n": 0.8567654375370893,
+   "dr2_c3": 0.036645971920413994,
+   "dr2_c1": 0.0003468230012864115,
+   "r2_c3_alone": 0.04725626611708084
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 1.0258609940936347,
+   "r2_transfer": 0.9569799561288107,
+   "beta_pc1": 1.3569766429326342
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.08565586509621,
+   "r2_transfer": 0.9618767586282296,
+   "beta_pc1": 1.2738737371629036
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.0597915996272436,
+   "r2_transfer": 0.9662605268388621,
+   "beta_pc1": 1.4373435619103292
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 0.952011961014458,
+   "r2_transfer": 0.961399666800189,
+   "beta_pc1": 1.2938010065540184
+  }
+ },
+ "allenai/OLMo-2-0425-1B": {
+  "eq": {
+   "beta": 1.2568953462588617,
+   "r2_n": 0.8967637522508775,
+   "dr2_c3": 0.023842618761182544,
+   "dr2_c1": 0.0017231583843306491,
+   "r2_c3_alone": 0.02949267288131111
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.851639462707071,
+   "r2_transfer": 0.910803400297123,
+   "beta_pc1": 1.256895691683893
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.137918186230736,
+   "r2_transfer": 0.9670162054425934,
+   "beta_pc1": 1.5908232851106612
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.0886820066911143,
+   "r2_transfer": 0.976803408026166,
+   "beta_pc1": 1.677248031500948
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.0807099103106066,
+   "r2_transfer": 0.9642455648183107,
+   "beta_pc1": 1.3141236879097768
+  }
+ },
+ "meta-llama/Llama-3.2-3B": {
+  "eq": {
+   "beta": 2.3344727496303026,
+   "r2_n": 0.7797507355624004,
+   "dr2_c3": 0.018383368910379717,
+   "dr2_c1": 0.006377785046073922,
+   "r2_c3_alone": 0.02311341167592124
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 1.008137907636581,
+   "r2_transfer": 0.9499930981252401,
+   "beta_pc1": 2.334473052296899
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 0.9659239219454124,
+   "r2_transfer": 0.9645701794943634,
+   "beta_pc1": 2.3450588993352333
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.1390578367881405,
+   "r2_transfer": 0.9693997885046346,
+   "beta_pc1": 3.138858990829626
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.1992257739642778,
+   "r2_transfer": 0.9550887202535258,
+   "beta_pc1": 3.591535904134501
+  }
+ },
+ "Qwen/Qwen2.5-7B": {
+  "eq": {
+   "beta": 2.2181648574556827,
+   "r2_n": 0.8217104280830472,
+   "dr2_c3": 0.021201954078791177,
+   "dr2_c1": 0.00038816248575687407,
+   "r2_c3_alone": 0.02656042381865292
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.8873739639794977,
+   "r2_transfer": 0.9767785200633717,
+   "beta_pc1": 2.2181660538613204
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.0560643526767777,
+   "r2_transfer": 0.9791900448599407,
+   "beta_pc1": 2.2168184508662194
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 0.9776057358882663,
+   "r2_transfer": 0.9828990602979264,
+   "beta_pc1": 2.3752831942989054
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 0.9373002865849284,
+   "r2_transfer": 0.9804340515120433,
+   "beta_pc1": 2.123520086566785
+  }
+ }
+}

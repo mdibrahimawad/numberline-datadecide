@@ -1,0 +1,147 @@
+{
+ "base": {
+  "eq": {
+   "beta": 0.3400866333034202,
+   "r2_n": 0.7414397988596171,
+   "dr2_c3": 0.003752594262152385,
+   "dr2_c1": 0.00046519075039835086,
+   "r2_c3_alone": 0.008353767841085229
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.7363037240315339,
+   "r2_transfer": 0.8876710177914512,
+   "beta_pc1": 0.3400866976148376
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.1757240232488961,
+   "r2_transfer": 0.9503932391511716,
+   "beta_pc1": 0.5857420982618053
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.2024688484615866,
+   "r2_transfer": 0.947395635989685,
+   "beta_pc1": 0.5639524996892453
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.2226454794396613,
+   "r2_transfer": 0.9027935524847387,
+   "beta_pc1": 0.6568635905821051
+  }
+ },
+ "dd_code": {
+  "eq": {
+   "beta": 0.8618553037483059,
+   "r2_n": 0.9291408686544684,
+   "dr2_c3": 0.016594460842969068,
+   "dr2_c1": 0.0003729632308145777,
+   "r2_c3_alone": 0.025193973754613724
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.9217392573663695,
+   "r2_transfer": 0.9544324496143064,
+   "beta_pc1": 0.8618551802847924
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.085839654103385,
+   "r2_transfer": 0.9683044631813924,
+   "beta_pc1": 1.217861849062329
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.039436605120158,
+   "r2_transfer": 0.9683517526635346,
+   "beta_pc1": 1.0638341425303524
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.0980168177413878,
+   "r2_transfer": 0.9439162205237661,
+   "beta_pc1": 1.0005380122367689
+  }
+ },
+ "allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-default": {
+  "eq": {
+   "beta": 0.5417240499624042,
+   "r2_n": 0.8750068061223255,
+   "dr2_c3": 0.01791640057091583,
+   "dr2_c1": 0.00030963687084067145,
+   "r2_c3_alone": 0.026580758279763108
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.8542168748906401,
+   "r2_transfer": 0.9565279238473241,
+   "beta_pc1": 0.5417243485520167
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.0508476134785956,
+   "r2_transfer": 0.9820413679534182,
+   "beta_pc1": 1.0508774833550056
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.0612440845234763,
+   "r2_transfer": 0.9820057705211009,
+   "beta_pc1": 1.0142948577448165
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 0.8965976793194672,
+   "r2_transfer": 0.9629819321438785,
+   "beta_pc1": 0.8087115434811624
+  }
+ },
+ "allenai/DataDecide-dolma1_7-1B@step69369-seed-default": {
+  "eq": {
+   "beta": 0.9221942819565206,
+   "r2_n": 0.9007861282143674,
+   "dr2_c3": 0.03084185860948834,
+   "dr2_c1": 0.0006024508968123232,
+   "r2_c3_alone": 0.041870777614804476
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 0.9903199931778255,
+   "r2_transfer": 0.9731766675995138,
+   "beta_pc1": 0.9221942308812717
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.1726807445836536,
+   "r2_transfer": 0.9774581189071707,
+   "beta_pc1": 1.1683349167809143
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.0990941137279822,
+   "r2_transfer": 0.9794810681001973,
+   "beta_pc1": 1.090181222330558
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.0706819984390017,
+   "r2_transfer": 0.9745961892896341,
+   "beta_pc1": 0.9354705928228997
+  }
+ },
+ "meta-llama/Llama-3.1-8B": {
+  "eq": {
+   "beta": 3.747442057929601,
+   "r2_n": 0.6711296897663099,
+   "dr2_c3": 0.011473348248453866,
+   "dr2_c1": 0.000747671379498818,
+   "r2_c3_alone": 0.014502108207605838
+  },
+  "fixeddir_eq_from_prose": {
+   "beta_fixed": 1.2670629564824765,
+   "r2_transfer": 0.9447076511148631,
+   "beta_pc1": 3.7474396544149373
+  },
+  "fixeddir_eqlastsp_from_prose": {
+   "beta_fixed": 1.0196651393445313,
+   "r2_transfer": 0.9585259366548365,
+   "beta_pc1": 2.90201463863031
+  },
+  "fixeddir_eqcsp_from_prose": {
+   "beta_fixed": 1.0782105481244233,
+   "r2_transfer": 0.9392098273864143,
+   "beta_pc1": 3.965055006731529
+  },
+  "fixeddir_eqsemi_from_prose": {
+   "beta_fixed": 1.138236714784079,
+   "r2_transfer": 0.9419525140901922,
+   "beta_pc1": 3.981584583950276
+  }
+ }
+}
