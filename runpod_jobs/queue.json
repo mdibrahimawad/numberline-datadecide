@@ -1,0 +1,167 @@
+{
+ "shutdown": false,
+ "max_parallel": 3,
+ "jobs": [
+  {
+   "id": "e18-a1",
+   "cmd": "python -m src.e18_stage_a run --part a1 --device cuda",
+   "outputs": [
+    "results/e18/a1"
+   ]
+  },
+  {
+   "id": "e18-a2",
+   "cmd": "python -m src.e18_stage_a run --part a2 --device cuda",
+   "outputs": [
+    "results/e18/a2"
+   ]
+  },
+  {
+   "id": "e18-a34",
+   "cmd": "python -m src.e18_context_behaviour run --models a34 --device cuda && python -m src.e18_context_behaviour run --models all25 --device cuda",
+   "outputs": [
+    "results/e18/a34"
+   ]
+  },
+  {
+   "id": "e18-c-a1",
+   "cmd": "python -m src.e18_stage_c run --models a1 --device cuda",
+   "outputs": [
+    "results/e18/c"
+   ]
+  },
+  {
+   "id": "e18-c-all25",
+   "cmd": "python -m src.e18_stage_c run --models all25 --device cuda",
+   "outputs": [
+    "results/e18/c"
+   ]
+  },
+  {
+   "id": "e18-b-pilot-s0-v2",
+   "cmd": "python -m src.e18_stage_b train --arm control --seed 0 --device cuda && python -m src.e18_stage_b train --arm code --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b-pilot-s1-v2",
+   "cmd": "python -m src.e18_stage_b train --arm control --seed 1 --device cuda && python -m src.e18_stage_b train --arm code --seed 1 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b-pilot-s0-v3",
+   "cmd": "while pgrep -f 'e18_stage_b train --arm [a-z]* --seed 1' >/dev/null; do sleep 120; done; python -m src.e18_stage_b train --arm control --seed 0 --device cuda && python -m src.e18_stage_b train --arm code --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b-pilot-code-v4",
+   "cmd": "python -m src.e18_stage_b train --arm code --seed 0 --device cuda && python -m src.e18_stage_b train --arm code --seed 1 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-c3",
+   "cmd": "python -m src.e18_stage_c run --models c3 --device cuda",
+   "outputs": [
+    "results/e18/c"
+   ]
+  },
+  {
+   "id": "e18-c4",
+   "cmd": "python -m src.e18_stage_c run --models c4 --device cuda",
+   "outputs": [
+    "results/e18/c"
+   ]
+  },
+  {
+   "id": "e18-h1",
+   "cmd": "python -m src.e18_h1_count run --device cuda",
+   "outputs": [
+    "results/e18/h1"
+   ]
+  },
+  {
+   "id": "e18-b2-code_names-s0",
+   "cmd": "python -m src.e18_stage_b train --arm code_names --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-code_resample-s0",
+   "cmd": "python -m src.e18_stage_b train --arm code_resample --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-text_codemix-s0",
+   "cmd": "python -m src.e18_stage_b train --arm text_codemix --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-synth_ops-s0",
+   "cmd": "python -m src.e18_stage_b train --arm synth_ops --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-synth_count-s0",
+   "cmd": "python -m src.e18_stage_b train --arm synth_count --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-synth_ops-s0-v2",
+   "cmd": "rm -rf results/e18/b/synth_ops_s0 && python -m src.e18_stage_b train --arm synth_ops --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-math-s0",
+   "cmd": "python -m src.e18_stage_b train --arm math --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-code_nospecial-s0",
+   "cmd": "python -m src.e18_stage_b train --arm code_nospecial --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-text_shuffle-s0",
+   "cmd": "python -m src.e18_stage_b train --arm text_shuffle --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-text_eq-s0",
+   "cmd": "python -m src.e18_stage_b train --arm text_eq --seed 0 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-code_names-s1",
+   "cmd": "python -m src.e18_stage_b train --arm code_names --seed 1 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  }
+ ]
+}

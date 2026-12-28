@@ -1,0 +1,32 @@
+{
+ "arm": "math",
+ "docs": 76,
+ "tokens": 60128,
+ "numbers": 1450,
+ "numbers_per_1k_tokens": 24.115220862160722,
+ "mean_number_bits": 5.1363530168528335,
+ "median_number_bits": 3.1925958395004272,
+ "mean_number_token_bits": 4.357935561402345,
+ "mean_bits_3plus_digits": 12.22781013683554,
+ "share_0_or_1": 0.27379310344827584,
+ "mean_other_token_bits": 3.5924713611602783,
+ "by_digits": {
+  "1": {
+   "n": 843,
+   "mean_bits": 2.629267169393934
+  },
+  "2": {
+   "n": 316,
+   "mean_bits": 5.294135762083482
+  },
+  "3": {
+   "n": 112,
+   "mean_bits": 8.350702917606602
+  },
+  "4": {
+   "n": 179,
+   "mean_bits": 14.653709625962025
+  }
+ },
+ "sample": "\\section{Introduction}\nGiven a probability distribution $\\rwD$ on $\\mathbb Z^d\\,(d\\ge 3)$, the \\emph{capacity} of a finite set $A\\subset\\mathbb Z^d$ (with respect to $\\rwD$) is defined as\n\\[\n\\capa A{:=}\\sum_{x\\in A}\\rwP{\\rwD}{x}(\\tau^+_A=\\infty),\n\\]\nwhere $\\rwP{\\rwD}{x}$ {refers to} the law of a (discrete) random walk $(\\rwS{n})$ started at $x$ with transition probability $\\rwD$, and $\\tau^+_A:=\\i"
+}

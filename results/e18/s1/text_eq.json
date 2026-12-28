@@ -1,0 +1,32 @@
+{
+ "arm": "text_eq",
+ "docs": 153,
+ "tokens": 61671,
+ "numbers": 852,
+ "numbers_per_1k_tokens": 13.815245415187041,
+ "mean_number_bits": 7.120496593302055,
+ "median_number_bits": 6.165988206863403,
+ "mean_number_token_bits": 6.878302831625114,
+ "mean_bits_3plus_digits": 9.701918946655006,
+ "share_0_or_1": 0.08450704225352113,
+ "mean_other_token_bits": 4.302493572235107,
+ "by_digits": {
+  "1": {
+   "n": 242,
+   "mean_bits": 4.538539739371824
+  },
+  "2": {
+   "n": 291,
+   "mean_bits": 6.437884318152654
+  },
+  "3": {
+   "n": 147,
+   "mean_bits": 10.021977086253719
+  },
+  "4": {
+   "n": 172,
+   "mean_bits": 9.42838088548634
+  }
+ },
+ "sample": "An Internet-of-Things (IoT) and M2M professional services & technology consultancy, and hardware and software development company. We have specialist skills in working with IoT Application Enablement Platform\u2019s (AEP\u2019s), analytics, and many different types of embedded hardware, sensor, and wireless solutions. We also advise businesses in M2M & IoT verticals on new products and services strategies, "
+}

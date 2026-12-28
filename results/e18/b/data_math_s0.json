@@ -1,0 +1,23 @@
+{
+ "arm": "math",
+ "seed": 0,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.182639586809971,
+  "alpha_mle": -1.401365046764536,
+  "numbers": 961931.0,
+  "share_0_1": 0.4221945233078048,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.2101026481024908,
+  "alpha_mle": -1.2136471259702517,
+  "numbers": 637748.0,
+  "share_0_1": 0.26886168204369126,
+  "tokens_counted": 30000000
+ },
+ "example_arm_text": "\\section{Scaling Law Fitting Details}\n\n\\subsection{Separate Fits and Variance}\n\\label{app:separate-fits}\nIn Section \\ref{sec:basic-scaling}, we showed that a single common exponent $p$ gives a reasonable fits to the experimental observations for different model sizes. We now examine the difference in the coefficients for each of these models. To do so, we fit a separate power law from Equation \\ref{eg:basic-scaling-law} to each model as shown in Figure \\ref{fig:variance}A. While the scaling exponents have minor differences, they are in the same range. \n\nSome of these variations can be attributed to the sensitivity of these scaling parameters to randomness in the training procedure. There are multiple sources of randomness in training --- initial random seed, randomness over sampling of the training set, randomness in SGD training such as batch order. To understand the effect of these, we sample 5 different versions of the training set for dataset sizes $\\{250K, 500K, 1M \\}$ (we choose these as they require low compute to train to convergence) and train networks on these datasets from scratch. Figure \\ref{fig:variance}B shows the standard deviation observed in the test loss for the 6L6L and 6L28L models. As we can see, the variance is up to 2\\% of the loss. The variance in larger datasets is expected to be lower than those for smaller datasets.\n\n\\begin{figure}[h]\n    \\centering\n    \\includegraphics[width=\\linewidth]{figures/variance.png}\n    \\caption{(A) Separate power law fits from Equation \\ref{eg:basic-scaling-law} to different model sizes. We observe small differences in the scaling coefficients (B) Standard deviation in the loss due to randomness in training.",
+ "seconds": 178.027850151062
+}

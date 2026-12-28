@@ -1,0 +1,32 @@
+{
+ "arm": "synth_ops",
+ "docs": 162,
+ "tokens": 60266,
+ "numbers": 17577,
+ "numbers_per_1k_tokens": 291.6569873560548,
+ "mean_number_bits": 7.554943211681465,
+ "median_number_bits": 5.9618377685546875,
+ "mean_number_token_bits": 6.752427378812423,
+ "mean_bits_3plus_digits": 13.905812121900228,
+ "share_0_or_1": 0.293110314615691,
+ "mean_other_token_bits": 2.5777463912963867,
+ "by_digits": {
+  "1": {
+   "n": 9297,
+   "mean_bits": 4.497830147591275
+  },
+  "2": {
+   "n": 3676,
+   "mean_bits": 7.332576425555056
+  },
+  "3": {
+   "n": 1929,
+   "mean_bits": 11.07495181877002
+  },
+  "4": {
+   "n": 2675,
+   "mean_bits": 15.947206336755618
+  }
+ },
+ "sample": "Half of 1816 is 908. We had 9 rows, gave away 2, and kept 7. 2021 plus 6 equals 2027. 301 is larger than 2. 655 and 16 together make 671. 130 plus 0 equals 130. 13 boxes is more than 12 boxes. 7 is larger than 0. Is 3 bigger than 2019? No, 3 is smaller. Is 21 bigger than 14? Yes, 21 is bigger. 1980 minus 1 is 1979. 17 and 0 together make 17. Between 0 and 120 there are 119 whole numbers. If you ad"
+}

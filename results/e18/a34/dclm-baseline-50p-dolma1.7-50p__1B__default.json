@@ -1,0 +1,16 @@
+{
+ "name": "dclm-baseline-50p-dolma1.7-50p__1B__default",
+ "repo": "allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B",
+ "recipe": "dclm-baseline-50p-dolma1.7-50p",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.65,
+  "margin_2digit": 0.2775485457976659,
+  "acc_3digit": 0.4866666666666667,
+  "margin_3digit": 0.013329577123125394,
+  "acc_4digit": 0.5416666666666666,
+  "margin_4digit": 0.24083972958226998,
+  "acc_all": 0.5594444444444444
+ }
+}

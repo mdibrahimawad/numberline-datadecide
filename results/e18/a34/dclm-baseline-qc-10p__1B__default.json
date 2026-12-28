@@ -1,0 +1,16 @@
+{
+ "name": "dclm-baseline-qc-10p__1B__default",
+ "repo": "allenai/DataDecide-dclm-baseline-qc-10p-1B",
+ "recipe": "dclm-baseline-qc-10p",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.6033333333333334,
+  "margin_2digit": 0.22430646650493144,
+  "acc_3digit": 0.5133333333333333,
+  "margin_3digit": 0.12221986278891564,
+  "acc_4digit": 0.5383333333333333,
+  "margin_4digit": 0.1388045099625985,
+  "acc_all": 0.5516666666666666
+ }
+}

@@ -1,96 +1,132 @@
-# Number-line compression in LLMs vs the numbers in their training data
+# What compresses the number line in language models?
 
-Language models place numbers on an internal "number line" that is **compressed**:
-large numbers sit closer together than small ones. This project asks whether the
-amount of compression (**β**) is set by the statistics of the numbers a model was
-trained on. To test it cleanly, we use the **25 DataDecide 1B models** (Ai2): same
-architecture, size, tokenizer and training length, with only the pretraining data
-differing. For each model we measure β from its hidden states, and we count every
-integer 0–10000 in **exactly the 100B tokens it was trained on**.
+Language models place integers along an internal "number line" in their hidden states. Larger
+numbers sit closer together than smaller ones, so the line is **compressed**. This project
+measures how compressed it is, and asks what in the training data decides that.
 
-## Where things stand (2026-10-16)
+The original hypothesis was that compression follows **how often each number appears in the
+training data** (the frequency slope α). After 19 experiments, most of them pre-registered,
+the answer is different:
 
-| | |
+> **Number frequency does not cause compression. Code in the training data does, and the part of code
+> that matters most is a layout detail: commas directly touching digits (`3,14,15`). Early transformer
+> blocks learn to read that comma, and they compress the number that follows it.**
+
+Detailed numbers for every claim below are in [RESULTS.md](RESULTS.md).
+
+---
+
+## Key terms
+
+| Term | Meaning |
 |---|---|
-| **Established** | β is real and reproducible (±0.015) and varies 0.52–1.18 across the 25 models (10-group β_cont at fixed layer 8; 0.55–1.38 with the paper-protocol β at each model's own layer). The exact training-stream counts are reproducible. |
-| **Within DataDecide** | At one common layer (8), α_OLS correlates with β: r = +0.75, p = 1.8 × 10⁻⁵ (significant at layers 6–11). R and S do about as well (r ≈ 0.6–0.7). α_MLE does not (p = 0.32). Models with the same α can still differ by up to 0.4 in β, mostly when Dolma's math/code is involved. |
-| **Out of sample (E09, pre-registered)** | On the 6 Paloma baselines **no frozen formula transfers**: α is closest (MAE 0.19 vs a 0.15 bar), S overpredicts by ~0.5, **R is falsified** (predicted β ≈ 2–2.6, measured 0.8–1.0). Among the 5 Paloma models, α and β are not related at any clean layer (n = 5). |
-| **Efficient coding** | Infomax (space ∝ count) predicts the average β level (0.64 vs 0.72) but none of the differences; q = ½ ranks models (r = 0.80) at the wrong scale. |
-| **Topology of numbers (E10, E11)** | Frequent numbers sit slightly further apart at fixed size and digits in all 7 models, mainly vector length. Same tokenizer → same late-layer number topology (pre-registered, 9 models). During training the number line appears abruptly together with the copy skill (pre-registered). No holes (circles, tori) anywhere. |
-| **Open** | Is α a cause or a correlate (content confound, e.g. math)? Training-seed noise of β. Checkpoint test (E08, pre-registered). |
+| **β** | Compression of the number line. Fitted as y = a + s·β^log10(n) on the first principal component of the hidden state. **β = 1 is a logarithmic line**, **β < 1 is compressed beyond logarithmic**, and β > 1 is closer to linear (β = 10 would be fully linear). Higher β means less compression. |
+| **Robust β** | β averaged over the middle layers, three prompt seeds and number-length bands, with prompts the model fails to copy removed. This is the main outcome measure. |
+| **Fixed-direction β** | β read along a direction learned from plain-English prompts, then applied to other formats. It checks that a change in β is not just PC1 rotating. |
+| **α** | Slope of the number-frequency curve in the exact tokens a model was trained on. |
+| **Copy prompt** | `5155=5155,812=812,…,4821=`: the model reads the queried number after a list of `n=n` pairs. |
+| **Joined vs spaced comma** | `…,812=812,4821=` (comma touching the digits) vs `…, 812=812, 4821=` (comma followed by a space). |
+| **Effect E** | β of a trained arm minus β of its matched control (same seed, same token budget). |
 
-Details: [`docs/findings.md`](docs/findings.md).
+---
 
-## Start here
+## The answer in five steps
 
-| If you want to… | Read |
+**1. β is real, reproducible and varies a lot.**
+The 25 DataDecide 1B models share architecture, size, tokenizer and token budget, and differ only
+in training data. Their β runs from 0.52 to 1.18, with ±0.015 noise across measurement seeds.
+
+**2. Number frequency correlates with β, but only through code.**
+- α correlates with β across the 25 recipes (r ≈ +0.56 to +0.75, depending on layer).
+- The correlation disappears once the share of code is controlled.
+- No α-based formula frozen on DataDecide predicted six new models (Paloma).
+- None of these explains anything beyond code share: counts, rarely-seen numbers, co-occurrence, usage context, or efficient-coding predictions.
+- Code share alone tracks robust β at r = 0.91.
+
+**3. Code causes less compression.**
+- *Matched recipes:* removing code from the same recipe lowers β in 12 of 15 pairs (p = 0.018). The pairs cover 5 sizes × 3 training seeds.
+- *Continued pretraining:* we continued training a no-code 300M model with one third of its tokens replaced by code. β rose by +0.12 on average (3 seeds). Text with the same numbers did not raise it.
+- *α is not the route:* across 17 training arms, the change in α does not track the change in β (ρ = 0.24).
+
+**4. The part of code that matters is the joined comma.**
+
+All four conditions are code; only the layout differs.
+
+| Code layout | Mean effect on β (3 seeds) |
 |---|---|
-| understand the project and its definitions (α, β, R) | [`docs/project_overview.md`](docs/project_overview.md) |
-| know what has been found, what failed, and what is open | [`docs/findings.md`](docs/findings.md) |
-| see every experiment (summary + full write-up) | [`experiments/README.md`](experiments/README.md) |
-| check what a result rests on | [`docs/assumptions_and_caveats.md`](docs/assumptions_and_caveats.md) |
-| find accounts, cloud storage, costs, or set up a new machine | [`docs/infrastructure.md`](docs/infrastructure.md) |
-| continue the project from zero (new person or new AI session) | [`docs/handover.md`](docs/handover.md) |
-| find which file does what | [`docs/code_map.md`](docs/code_map.md) |
-| see what happened when | [`docs/timeline.md`](docs/timeline.md) |
-| run jobs on RunPod (beginner guide) | [`docs/runpod.md`](docs/runpod.md) |
-| understand how DataDecide fed data to its models | [`docs/datadecide_sampling.md`](docs/datadecide_sampling.md) |
+| code as is | +0.12 |
+| minified | +0.12 |
+| commas joined (`a,b`) | +0.10 |
+| commas spaced (`a, b`) | +0.02 |
+| pretty-printed | +0.04 |
 
-## Experiments
+- Adding one space after each comma removes about **80%** of the effect. This held in **5 of 5 seeds** (pre-registered); the mean gap is 0.08.
+- The same contrast at **1B**: joined +0.18 vs spaced +0.05 (1 seed, pre-registered direction).
+- Among untrained models with no code, the joined comma is the most compressing separator of all those tested.
 
-| ID | Experiment | Status |
+**5. The mechanism sits in the first transformer blocks.**
+- *Weight transplant:* copying only blocks 0–3 from a code-trained model into the untrained model gives 96–100% of the full effect. MLPs give 73–92%; attention gives 7–17%.
+- *Activation patching:* the comma is read at its own position in block 0. By blocks 1–2 the information has moved into the queried number's digit positions, and it fades in later blocks (by block 3–5 in the 1B model, by block 9 in the 300M model).
+- *Natural pretraining:* the same signature appears in public Pythia checkpoints from step 1k onward. The joined-comma prompt gives a lower β than the spaced prompt at every checkpoint with a stable fit.
+
+---
+
+## What is currently supported
+
+| Claim | Status | Evidence |
 |---|---|---|
-| [E00](experiments/E00_prior_work/) | Prior work: corpus frequencies, geometry probe on public LLMs | done |
-| [E01](experiments/E01_datadecide_beta_paper_protocol/) | β of the 25 DataDecide models (paper protocol) | done |
-| [E02](experiments/E02_sampling_validation/) | Does a random sample give the full-corpus α? | done |
-| [E03](experiments/E03_datadecide_training_sampling/) | DataDecide training-data reproduction + cheap window α | done |
-| [E04](experiments/E04_exact_100b_alpha/) | Exact α of each model's 100B training stream | done |
-| [E05](experiments/E05_alpha_vs_beta/) | α vs β, confounders, decade metrics | done |
-| [E06](experiments/E06_fine_beta/) | Fine β: 10 groups, reproducible, per-prompt data saved | done |
-| [E07](experiments/E07_count_features_rarely_seen/) | Count features: the rarely-seen count R | done (exploratory) |
-| [E08](experiments/E08_checkpoint_test/) | Checkpoint test: does β follow R during training? | planned, pre-registered |
-| [E09](experiments/E09_paloma_out_of_sample/) | Paloma: do formulas frozen on DataDecide predict 6 new models? | done: no formula transfers; R falsified |
-| [E10](experiments/E10_frequency_topology/) | Frequency and topology of single numbers (9 models) | done (A–F, D2): small spacing effect, mainly vector length; same tokenizer → same number topology |
-| [E11](experiments/E11_topology_hypotheses/) | Topology hypotheses, training checkpoints, shape search | done: no holes; number line appears abruptly with the copy skill; shape search finds the last-digit code |
+| β is a stable, reproducible property of a model | **Supported** | ±0.015 across measurement seeds; 25 + 30 DataDecide models |
+| Number frequency (α) causes compression | **Not supported** | correlation vanishes once code is controlled; no out-of-sample transfer; α change does not track β change in training |
+| Rarely-seen-number count (R) predicts β | **Falsified** | predicted β ≈ 2–2.6 on Paloma, measured 0.8–1.0 |
+| Co-occurrence / usage context / efficient coding predict β | **Not supported** | all pre-registered; nothing beyond code share |
+| Code in training data causes less compression | **Supported (causal)** | matched recipes 12/15; continued pretraining, 3 seeds |
+| The joined comma is the main causal feature | **Supported (pre-registered, 5/5 seeds at 300M)** | spacing removes ~80% of the effect |
+| The same holds at 1B | **Consistent (1 seed)** | gap +0.13 in the predicted direction |
+| A smooth dose-response in the share of joined commas | **Weak** | pre-registered rule passes (ρ = 0.25; E(0.75) > E(0.25)), but the effect saturates at 25% joined; not monotonic |
+| The effect lives in blocks 0–3, mostly MLPs | **Supported (2 seeds, 2 donors)** | transplant + activation patching |
+| The comma gate exists in models outside our training | **Supported up to ~3B** | 9 of 11 public models (Qwen is the exception); 9 of 9 Pythia checkpoints with stable fits |
+| The comma gate is visible in β of 7–72B models | **Not shown** | β fits become unstable at this scale (values 2–5, some blow up); direction is mixed |
+| The joined format hurts number behaviour | **Partly** | in all 8 large models above chance, comparing `max(a,b)` is worse than `max(a, b)`. Counting saturates at 1.0 at 7B+ and is uninformative there |
+| Code-trained models count better | **Supported** | 9/9 matched DataDecide pairs; trained arms show the same direction |
+| Compression is information loss | **Not supported (exploratory)** | probes still decode the number; it is geometry, not lost information |
+| Numbers lie on a 1-D manifold / contain holes (circles, tori) | **Not supported** | no 1-D manifold detectable; no holes in any model |
+| The log line is only digit length | **Partly** | digit-length jumps explain ~28% of the decade rise; compression also exists within one length |
 
-## Repository layout
+---
 
-```
-docs/          project-wide documentation
-experiments/   one folder per experiment: README.md (summary) + DETAILS.md (full write-up)
-results/       committed outputs, one subfolder per experiment (results/README.md)
-configs/       DataDecide model list; recipe -> training-file map
-src/           analysis code, the geometry probe, samplers (python -m src.<module>)
-modal_app/     Modal cloud entrypoints (modal run modal_app/<file>.py)
-runpod_jobs/   RunPod runners (exact α on CPU pods, β on a GPU pod)
-utils/         small helpers used by src/
-tests/         offline tests
-reference/     the original paper's code (unchanged copies)
-paper/         LaTeX appendix + figures from the prior-work write-up
-```
+## Scale of the evidence
 
-## Quick start
+| Model group | Count | Used for |
+|---|---|---|
+| DataDecide 1B recipes | 25 | β vs α, code share, all correlational tests |
+| DataDecide matched pairs (5 sizes × 3 seeds × with/without code) | 30 | causal test of code |
+| Our continued-pretraining runs (300M and 1B) | 51 | which part of code; seeds; dose; 1B |
+| Public models (Pythia 160M–12B, Qwen2.5 0.5–72B, Llama 3.x 1–70B, OLMo / OLMo-2 1–32B, Gemma-2 9B, SmolLM2, GPT-2) | 24 | does the comma gate generalise; behaviour |
+| Pythia training checkpoints | 10 | does the gate appear in natural pretraining |
+| Paloma baselines | 6 | out-of-sample test of frequency formulas |
 
-```bash
-git clone https://github.com/mdibrahimawad/numberline-datadecide.git
-cd numberline-datadecide
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+---
 
-python -m pytest -q tests          # offline tests (test_datadecide_smoke needs Hugging Face access)
+## Limitations and open questions
 
-# re-derive the main tables from committed results (seconds, no cloud)
-python -m src.join_alpha_beta      # E05: α vs β
-python -m src.decade_metrics       # E05: decade metrics
-python -m src.beta_fine_analysis   # E06: fine β vs α
-python -m src.count_features       # E07: count features and R
-```
-Cloud jobs (Modal, RunPod) and their costs are described in each experiment's README and in
-[`docs/infrastructure.md`](docs/infrastructure.md).
+1. **Scale.** The causal training runs stop at 1B, and the 1B result rests on one seed. Above ~7B,
+   PC1 β is not a reliable measure, so the comma gate cannot be checked there with β. Only the
+   behavioural signature (worse comparison in the joined format) carries to 72B.
+2. **Dose.** Joining 25% of the commas already gives most of the effect. The shape between 25% and
+   100% is flat or slightly falling (2 seeds), so we can't claim a smooth dose-response.
+3. **Prompt dependence.** No-code models are compressed mainly in dense, code-like number lists.
+   In plain English the gap between code and no-code models is much smaller. The effect is about
+   how numbers are read in code-like contexts, not a global change in the model's number sense.
+4. **Behaviour.** The link between β and task accuracy is shown for counting in small models and for
+   comparison in large ones. The counting test on our newest 1B and dose checkpoints did not run.
+5. **Exploratory parts.** Patching, the separator and context sweeps, Pythia checkpoints and all
+   models above 3B were not pre-registered.
 
-## Ground rules
-- Work on branch `main` (the only branch). Each new experiment gets an `experiments/E##_*` folder,
-  and every new result updates `docs/findings.md` in the same commit.
-- Lock definitions and predictions before testing a hypothesis; never cherry-pick models,
-  layers or subsets.
-- Never commit tokens (Hugging Face, Modal, RunPod).
+### Next experiments that would most strengthen the claim
+- A second (and third) 1B seed for control, spaced and joined.
+- A scale-stable β (fixed-direction probe per separator) for 7–72B models.
+- Counting and comparison on every trained checkpoint, to tie β changes to behaviour directly.
+
+---
+
+*Navigation of the code and data in this repository: [docs/repository_guide.md](docs/repository_guide.md).*

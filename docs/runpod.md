@@ -260,3 +260,35 @@ What each pod does (`runpod_jobs/paloma_counts.sh <job>`):
    written to disk the moment it is done).
 8. Don't rent a big GPU (A100/H100) for this project: a 1B model doesn't need it, and the
    cheapest 24 GB card does the same job.
+
+## One pod for everything: the job agent (E18 onwards)
+
+One GPU pod runs every job listed in `runpod_jobs/queue.json` on branch `numberline-comma-results`.
+Results and logs go to the private HF dataset `mdibrahimawad/numberline-pod-results`. The pod deletes
+itself after 1 hour with nothing to do. To add work, commit a new job to `queue.json`: the agent pulls the
+branch every 2 minutes. Jobs already finished (listed in the dataset's `pod/status.json`) are not run again.
+
+Deploy: A100 80GB or H100, "Runpod PyTorch" template, 300 GB volume, environment variable
+`HF_TOKEN = {{ RUNPOD_SECRET_hf_token }}`. Then, in the web terminal:
+
+```bash
+cd /workspace && git clone -b numberline-comma-results https://github.com/mdibrahimawad/numberline-datadecide.git && cd numberline-datadecide
+```
+```bash
+DEBIAN_FRONTEND=noninteractive bash runpod_jobs/setup.sh gpu
+```
+(wait for `[setup] done`, about 5–10 minutes; run it in the foreground, not with `&`)
+```bash
+source /workspace/venv-gpu/bin/activate && export HF_HOME=/workspace/hf_cache && nohup python -m runpod_jobs.agent --upload-hf numberline-pod-results --idle-hours 1 --max-hours 72 > /workspace/agent.log 2>&1 &
+```
+
+**Several pods at once.** Each extra pod gets a name and its own job list `runpod_jobs/queue_<name>.json`
+(for example `h1`, `h2`). Start its agent with `--pod <name>` in the last command:
+
+```bash
+source /workspace/venv-gpu/bin/activate && export HF_HOME=/workspace/hf_cache && nohup python -m runpod_jobs.agent --upload-hf numberline-pod-results --idle-hours 1 --max-hours 72 --pod h1 > /workspace/agent.log 2>&1 &
+```
+
+Such a pod writes `pod/status_<name>.json` and never starts a job that another pod has already finished.
+Training locks are per pod, so each pod runs one training at a time.
+

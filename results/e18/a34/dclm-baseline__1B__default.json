@@ -1,0 +1,16 @@
+{
+ "name": "dclm-baseline__1B__default",
+ "repo": "allenai/DataDecide-dclm-baseline-1B",
+ "recipe": "dclm-baseline",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.49166666666666664,
+  "margin_2digit": 0.07444768814990918,
+  "acc_3digit": 0.5016666666666667,
+  "margin_3digit": -0.04018089619775613,
+  "acc_4digit": 0.45166666666666666,
+  "margin_4digit": 0.004439526622494062,
+  "acc_all": 0.4816666666666667
+ }
+}

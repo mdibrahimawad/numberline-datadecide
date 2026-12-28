@@ -1,0 +1,80 @@
+[e18] 1/16 dolma1_7__150M__default__step5000 @ step5000-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step5000-seed-default in 41s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1470 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1424 tried) in 10s
+[beta-fine] seed 47: 1000 prompts kept (1434 tried) in 12s
+[e18] 2/16 dolma1_7__150M__default__step10000 @ step10000-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step10000-seed-default in 5s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1035 tried) in 7s
+[beta-fine] seed 46: 1000 prompts kept (1034 tried) in 7s
+[beta-fine] seed 47: 1000 prompts kept (1037 tried) in 8s
+[e18] 3/16 dolma1_7__150M__default__step13750 @ step13750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step13750-seed-default in 4s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1315 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1311 tried) in 10s
+[beta-fine] seed 47: 1000 prompts kept (1321 tried) in 11s
+[e18] 4/16 dolma1_7__150M__default__step18750 @ step18750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step18750-seed-default in 4s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1077 tried) in 8s
+[beta-fine] seed 46: 1000 prompts kept (1067 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1084 tried) in 8s
+[e18] 5/16 dolma1_7__150M__default__step23750 @ step23750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step23750-seed-default in 4s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1060 tried) in 8s
+[beta-fine] seed 46: 1000 prompts kept (1046 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1062 tried) in 6s
+[e18] 6/16 dolma1_7__150M__default__step28750 @ step28750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step28750-seed-default in 4s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1023 tried) in 6s
+[beta-fine] seed 46: 1000 prompts kept (1022 tried) in 7s
+[beta-fine] seed 47: 1000 prompts kept (1027 tried) in 8s
+[e18] 7/16 dolma1_7__150M__default__step33750 @ step33750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step33750-seed-default in 5s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1030 tried) in 7s
+[beta-fine] seed 46: 1000 prompts kept (1020 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1026 tried) in 8s
+[e18] 8/16 dolma1_7__150M__default__step38157 @ step38157-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-150M@step38157-seed-default in 5s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1021 tried) in 8s
+[beta-fine] seed 46: 1000 prompts kept (1015 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1020 tried) in 8s
+[e18] 9/16 dolma1_7-no-code__150M__default__step5000 @ step5000-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step5000-seed-default in 5s on cuda
+[beta-fine] seed 45: 533 prompts kept (69046 tried) in 277s
+[beta-fine] seed 46: 526 prompts kept (68627 tried) in 283s
+[beta-fine] seed 47: 533 prompts kept (69541 tried) in 264s
+[e18] 10/16 dolma1_7-no-code__150M__default__step10000 @ step10000-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step10000-seed-default in 5s on cuda
+[beta-fine] seed 45: 954 prompts kept (12732 tried) in 70s
+[beta-fine] seed 46: 954 prompts kept (12669 tried) in 71s
+[beta-fine] seed 47: 946 prompts kept (13479 tried) in 87s
+[e18] 11/16 dolma1_7-no-code__150M__default__step13750 @ step13750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step13750-seed-default in 4s on cuda
+[beta-fine] seed 45: 977 prompts kept (7631 tried) in 65s
+[beta-fine] seed 46: 973 prompts kept (8118 tried) in 56s
+[beta-fine] seed 47: 970 prompts kept (8200 tried) in 67s
+[e18] 12/16 dolma1_7-no-code__150M__default__step18750 @ step18750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step18750-seed-default in 7s on cuda
+[beta-fine] seed 45: 990 prompts kept (10222 tried) in 74s
+[beta-fine] seed 46: 986 prompts kept (11648 tried) in 77s
+[beta-fine] seed 47: 990 prompts kept (10655 tried) in 78s
+[e18] 13/16 dolma1_7-no-code__150M__default__step23750 @ step23750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step23750-seed-default in 6s on cuda
+[beta-fine] seed 45: 1000 prompts kept (2156 tried) in 22s
+[beta-fine] seed 46: 1000 prompts kept (1957 tried) in 19s
+[beta-fine] seed 47: 1000 prompts kept (1952 tried) in 15s
+[e18] 14/16 dolma1_7-no-code__150M__default__step28750 @ step28750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step28750-seed-default in 10s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1496 tried) in 13s
+[beta-fine] seed 46: 1000 prompts kept (1538 tried) in 15s
+[beta-fine] seed 47: 1000 prompts kept (1450 tried) in 12s
+[e18] 15/16 dolma1_7-no-code__150M__default__step33750 @ step33750-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step33750-seed-default in 5s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1327 tried) in 11s
+[beta-fine] seed 46: 1000 prompts kept (1319 tried) in 12s
+[beta-fine] seed 47: 1000 prompts kept (1334 tried) in 12s
+[e18] 16/16 dolma1_7-no-code__150M__default__step38157 @ step38157-seed-default
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-150M@step38157-seed-default in 5s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1315 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1309 tried) in 7s
+[beta-fine] seed 47: 1000 prompts kept (1330 tried) in 7s

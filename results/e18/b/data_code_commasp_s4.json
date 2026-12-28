@@ -1,0 +1,29 @@
+{
+ "arm": "code_commasp",
+ "seed": 4,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.1111670535809341,
+  "alpha_mle": -1.230077622926123,
+  "numbers": 558599.0,
+  "share_0_1": 0.3798610452220645,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.1303236942049484,
+  "alpha_mle": -1.1422545405527642,
+  "numbers": 496170.0,
+  "share_0_1": 0.22261724812060382,
+  "tokens_counted": 30000000
+ },
+ "layout_arm": {
+  "numbers": 86736,
+  "per_1k_after_digit_comma": 0.0,
+  "per_1k_glued_left": 525.2490315439956,
+  "comma_space_share": 0.9999298688547584
+ },
+ "example_arm_text": "<filename>examples/kgBaselineMatchers/src/main/java/de/uni_mannheim/informatik/dws/melt/kgbaseline/BaselineUtil.java\npackage de.uni_mannheim.informatik.dws.melt.kgbaseline;\n\nimport de.uni_mannheim.informatik.dws.melt.yet_another_alignment_api.Alignment;\nimport java.util.ArrayList;\nimport java.util.Collection;\nimport java.util.HashSet;\nimport java.util.List;\nimport java.util.Set;\nimport org.apache.jena.ontology.OntModel;\nimport org.apache.jena.ontology.OntResource;\nimport org.apache.jena.rdf.model.Property;\nimport org.apache.jena.rdf.model.RDFNode;\nimport org.apache.jena.rdf.model.Resource;\nimport org.apache.jena.rdf.model.StmtIterator;\nimport org.apache.jena.util.iterator.ExtendedIterator;\nimport org.slf4j.Logger;\nimport org.slf4j.LoggerFactory;\n\n\npublic class BaselineUtil {\n    private static final Logger LOGGER = LoggerFactory.getLogger(BaselineUtil.class);\n    \n    public static Alignment match(OntModel ont1, OntModel ont2, Alignment alignment, List<Property> properties, boolean lowerCase) {\n        LOGGER.info(\"Start matching\");\n        \n        LOGGER.info(\"Match classes\");\n        matchResources(ont1.listClasses(), ont2.listClasses(), alignment, properties, lowerCase);\n        \n        LOGGER.info(\"Match Properties\");\n        match",
+ "seconds": 246.99734711647034
+}

@@ -1,0 +1,130 @@
+[e18b] built code_resample s0: 300M tokens, α arm {'alpha_ols': -0.8891034500732872, 'alpha_mle': -1.2072538553565804, 'numbers': 547514.0, 'share_0_1': 0.3643340626906344, 'tokens_counted': 30000000}
+[e18b] code_resample_s0: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 8s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 7s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 7s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 6s
+[e18b] code_resample_s0 t000: {'step': 0, 'tokens': 0, 'eq': 0.37439992223243657, 'prose': 0.9005944755314658}
+[e18b] code_resample_s0 step 0/2288 loss 2.659 3k tok/s
+[e18b] code_resample_s0 step 25/2288 loss 2.540 30k tok/s
+[e18b] code_resample_s0 step 50/2288 loss 2.487 37k tok/s
+[e18b] code_resample_s0 step 75/2288 loss 2.439 41k tok/s
+[e18b] code_resample_s0 step 100/2288 loss 2.398 43k tok/s
+[e18b] code_resample_s0 step 125/2288 loss 2.734 44k tok/s
+[e18b] code_resample_s0 step 150/2288 loss 2.562 45k tok/s
+[e18b] code_resample_s0 step 175/2288 loss 2.607 46k tok/s
+[e18b] code_resample_s0 step 200/2288 loss 2.597 46k tok/s
+[e18b] code_resample_s0 step 225/2288 loss 2.643 46k tok/s
+[e18b] code_resample_s0 step 250/2288 loss 2.617 47k tok/s
+[e18b] code_resample_s0 step 275/2288 loss 2.453 47k tok/s
+[e18b] code_resample_s0 step 300/2288 loss 2.448 47k tok/s
+[e18b] code_resample_s0 step 325/2288 loss 2.754 48k tok/s
+[e18b] code_resample_s0 step 350/2288 loss 2.664 48k tok/s
+[e18b] code_resample_s0 step 375/2288 loss 2.590 48k tok/s
+[e18b] code_resample_s0 step 400/2288 loss 2.603 48k tok/s
+[e18b] code_resample_s0 step 425/2288 loss 2.498 48k tok/s
+[e18b] code_resample_s0 step 450/2288 loss 2.594 48k tok/s
+[e18b] code_resample_s0 step 475/2288 loss 2.593 48k tok/s
+[e18b] code_resample_s0 step 500/2288 loss 2.628 48k tok/s
+[e18b] code_resample_s0 step 525/2288 loss 2.533 49k tok/s
+[e18b] code_resample_s0 step 550/2288 loss 2.448 49k tok/s
+[e18b] code_resample_s0 step 575/2288 loss 2.604 49k tok/s
+[e18b] code_resample_s0 step 600/2288 loss 2.555 49k tok/s
+[e18b] code_resample_s0 step 625/2288 loss 2.585 49k tok/s
+[e18b] code_resample_s0 step 650/2288 loss 2.410 49k tok/s
+[e18b] code_resample_s0 step 675/2288 loss 2.280 49k tok/s
+[e18b] code_resample_s0 step 700/2288 loss 2.471 49k tok/s
+[e18b] code_resample_s0 step 725/2288 loss 2.523 49k tok/s
+[e18b] code_resample_s0 step 750/2288 loss 2.471 49k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 960 prompts kept (12385 tried) in 52s
+[beta-fine] seed 46: 970 prompts kept (12094 tried) in 53s
+[beta-fine] seed 47: 969 prompts kept (11719 tried) in 54s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1370 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1403 tried) in 10s
+[beta-fine] seed 47: 1000 prompts kept (1404 tried) in 9s
+[e18b] code_resample_s0 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.7574413299746192, 'prose': 0.8053042140854239}
+[e18b] code_resample_s0 step 775/2288 loss 2.746 45k tok/s
+[e18b] code_resample_s0 step 800/2288 loss 2.343 45k tok/s
+[e18b] code_resample_s0 step 825/2288 loss 2.599 45k tok/s
+[e18b] code_resample_s0 step 850/2288 loss 2.410 45k tok/s
+[e18b] code_resample_s0 step 875/2288 loss 2.411 46k tok/s
+[e18b] code_resample_s0 step 900/2288 loss 2.731 46k tok/s
+[e18b] code_resample_s0 step 925/2288 loss 2.582 46k tok/s
+[e18b] code_resample_s0 step 950/2288 loss 2.620 46k tok/s
+[e18b] code_resample_s0 step 975/2288 loss 2.478 46k tok/s
+[e18b] code_resample_s0 step 1000/2288 loss 2.468 46k tok/s
+[e18b] code_resample_s0 step 1025/2288 loss 2.564 46k tok/s
+[e18b] code_resample_s0 step 1050/2288 loss 2.596 46k tok/s
+[e18b] code_resample_s0 step 1075/2288 loss 2.505 46k tok/s
+[e18b] code_resample_s0 step 1100/2288 loss 2.449 46k tok/s
+[e18b] code_resample_s0 step 1125/2288 loss 2.635 46k tok/s
+[e18b] code_resample_s0 step 1150/2288 loss 2.587 47k tok/s
+[e18b] code_resample_s0 step 1175/2288 loss 2.346 47k tok/s
+[e18b] code_resample_s0 step 1200/2288 loss 2.543 47k tok/s
+[e18b] code_resample_s0 step 1225/2288 loss 2.631 47k tok/s
+[e18b] code_resample_s0 step 1250/2288 loss 2.513 47k tok/s
+[e18b] code_resample_s0 step 1275/2288 loss 2.432 47k tok/s
+[e18b] code_resample_s0 step 1300/2288 loss 2.543 47k tok/s
+[e18b] code_resample_s0 step 1325/2288 loss 2.486 47k tok/s
+[e18b] code_resample_s0 step 1350/2288 loss 2.657 47k tok/s
+[e18b] code_resample_s0 step 1375/2288 loss 2.719 47k tok/s
+[e18b] code_resample_s0 step 1400/2288 loss 2.509 47k tok/s
+[e18b] code_resample_s0 step 1425/2288 loss 2.496 47k tok/s
+[e18b] code_resample_s0 step 1450/2288 loss 2.465 47k tok/s
+[e18b] code_resample_s0 step 1475/2288 loss 2.621 47k tok/s
+[e18b] code_resample_s0 step 1500/2288 loss 2.571 47k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1183 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1189 tried) in 9s
+[beta-fine] seed 47: 1000 prompts kept (1172 tried) in 9s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1027 tried) in 8s
+[beta-fine] seed 46: 1000 prompts kept (1027 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1027 tried) in 8s
+[e18b] code_resample_s0 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.8083728160285254, 'prose': 0.854430104591023}
+[e18b] code_resample_s0 step 1525/2288 loss 2.430 47k tok/s
+[e18b] code_resample_s0 step 1550/2288 loss 2.466 47k tok/s
+[e18b] code_resample_s0 step 1575/2288 loss 2.641 47k tok/s
+[e18b] code_resample_s0 step 1600/2288 loss 2.531 47k tok/s
+[e18b] code_resample_s0 step 1625/2288 loss 2.394 47k tok/s
+[e18b] code_resample_s0 step 1650/2288 loss 2.405 47k tok/s
+[e18b] code_resample_s0 step 1675/2288 loss 2.514 47k tok/s
+[e18b] code_resample_s0 step 1700/2288 loss 2.516 47k tok/s
+[e18b] code_resample_s0 step 1725/2288 loss 2.518 47k tok/s
+[e18b] code_resample_s0 step 1750/2288 loss 2.628 47k tok/s
+[e18b] code_resample_s0 step 1775/2288 loss 2.387 47k tok/s
+[e18b] code_resample_s0 step 1800/2288 loss 2.640 47k tok/s
+[e18b] code_resample_s0 step 1825/2288 loss 2.472 47k tok/s
+[e18b] code_resample_s0 step 1850/2288 loss 2.537 47k tok/s
+[e18b] code_resample_s0 step 1875/2288 loss 2.492 47k tok/s
+[e18b] code_resample_s0 step 1900/2288 loss 2.417 47k tok/s
+[e18b] code_resample_s0 step 1925/2288 loss 2.309 47k tok/s
+[e18b] code_resample_s0 step 1950/2288 loss 2.441 48k tok/s
+[e18b] code_resample_s0 step 1975/2288 loss 2.542 48k tok/s
+[e18b] code_resample_s0 step 2000/2288 loss 2.588 48k tok/s
+[e18b] code_resample_s0 step 2025/2288 loss 2.641 48k tok/s
+[e18b] code_resample_s0 step 2050/2288 loss 2.439 48k tok/s
+[e18b] code_resample_s0 step 2075/2288 loss 2.599 48k tok/s
+[e18b] code_resample_s0 step 2100/2288 loss 2.498 48k tok/s
+[e18b] code_resample_s0 step 2125/2288 loss 2.451 48k tok/s
+[e18b] code_resample_s0 step 2150/2288 loss 2.705 48k tok/s
+[e18b] code_resample_s0 step 2175/2288 loss 2.335 48k tok/s
+[e18b] code_resample_s0 step 2200/2288 loss 2.421 48k tok/s
+[e18b] code_resample_s0 step 2225/2288 loss 2.459 48k tok/s
+[e18b] code_resample_s0 step 2250/2288 loss 2.520 48k tok/s
+[e18b] code_resample_s0 step 2275/2288 loss 2.336 48k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1207 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1214 tried) in 10s
+[beta-fine] seed 47: 1000 prompts kept (1192 tried) in 9s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1027 tried) in 8s
+[beta-fine] seed 46: 1000 prompts kept (1021 tried) in 9s
+[beta-fine] seed 47: 1000 prompts kept (1027 tried) in 8s
+[e18b] code_resample_s0 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.6670252593524435, 'prose': 0.773682180753737}

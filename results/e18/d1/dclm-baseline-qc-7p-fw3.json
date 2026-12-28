@@ -1,0 +1,22 @@
+{
+ "recipe": "dclm-baseline-qc-7p-fw3",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1926558,
+  "after_eq": 24465,
+  "before_eq": 6055,
+  "eq_any": 30401,
+  "kv_list": 6603,
+  "after_colon": 66431,
+  "tokens": 104857600
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "recipe": "dclm-baseline-qc-10p",
+ "windows": 4000,
+ "tokens": 1047387470,
+ "wall_s": 835.0500128269196,
+ "count_s": 802.5505540370941
+}

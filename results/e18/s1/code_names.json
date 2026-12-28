@@ -1,0 +1,15 @@
+{
+ "arm": "code_names",
+ "docs": 97,
+ "tokens": 61268,
+ "numbers": 0,
+ "numbers_per_1k_tokens": 0.0,
+ "mean_number_bits": null,
+ "median_number_bits": null,
+ "mean_number_token_bits": null,
+ "mean_bits_3plus_digits": null,
+ "share_0_or_1": null,
+ "mean_other_token_bits": 2.6321277618408203,
+ "by_digits": {},
+ "sample": "package com.dwarfeng.judge.stack.handler;\n\nimport com.dwarfeng.judge.stack.bean.entity.JudgerInfo;\nimport com.dwarfeng.subgrade.stack.exception.HandlerException;\nimport com.dwarfeng.subgrade.stack.handler.Handler;\n\n/**\n * \u5224\u65ad\u5668\u5904\u7406\u5668\u3002\n *\n * @author DwArFeng\n * @since beta-ksct.0.0\n */\npublic interface JudgerHandler extends Handler {\n\n    /**\n     * \u6839\u636e\u6307\u5b9a\u7684\u5224\u65ad\u5668\u4fe1\u606f\u6784\u9020\u4e00\u4e2a\u5224\u65ad\u5668\u3002\n     *\n     * @param judgerInfo \u5224\u65ad\u5668"
+}

@@ -1,0 +1,115 @@
+{
+ "name": "c4__1B__default",
+ "repo": "allenai/DataDecide-c4-1B",
+ "recipe": "c4",
+ "size": "1B",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "step": 69369,
+ "formats": {
+  "eq": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 0.98,
+    "log_err_wrong": 0.00043235965987485257,
+    "n_wrong": 6
+   },
+   "7": {
+    "acc": 0.9666666666666667,
+    "log_err_wrong": 0.0002899005998434725,
+    "n_wrong": 10
+   },
+   "8": {
+    "acc": 0.8966666666666666,
+    "log_err_wrong": 0.00018683350767962454,
+    "n_wrong": 31
+   },
+   "9": {
+    "acc": 0.9066666666666666,
+    "log_err_wrong": 8.231260142267285e-05,
+    "n_wrong": 28
+   }
+  },
+  "prose": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 0.98,
+    "log_err_wrong": 0.000970490866207541,
+    "n_wrong": 6
+   },
+   "6": {
+    "acc": 0.9366666666666666,
+    "log_err_wrong": 0.0008703299143265691,
+    "n_wrong": 19
+   },
+   "7": {
+    "acc": 0.8833333333333333,
+    "log_err_wrong": 0.0003697696961594225,
+    "n_wrong": 35
+   },
+   "8": {
+    "acc": 0.8133333333333334,
+    "log_err_wrong": 0.00018627256639979,
+    "n_wrong": 56
+   },
+   "9": {
+    "acc": 0.9,
+    "log_err_wrong": 6.397234786826593e-05,
+    "n_wrong": 30
+   }
+  }
+ }
+}

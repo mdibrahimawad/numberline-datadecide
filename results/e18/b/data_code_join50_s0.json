@@ -1,0 +1,29 @@
+{
+ "arm": "code_join50",
+ "seed": 0,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.043163854479914,
+  "alpha_mle": -1.236937821578149,
+  "numbers": 537789.0,
+  "share_0_1": 0.39262424482464314,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.159148809963599,
+  "alpha_mle": -1.1407075425981028,
+  "numbers": 486044.0,
+  "share_0_1": 0.22212186551011842,
+  "tokens_counted": 30000000
+ },
+ "layout_arm": {
+  "numbers": 103931,
+  "per_1k_after_digit_comma": 67.42935216634113,
+  "per_1k_glued_left": 614.2248222378308,
+  "comma_space_share": 0.4987029831387808
+ },
+ "example_arm_text": "<filename>src/main/java/seedu/eylah/diettracker/storage/JsonSerializableFoodBook.java<gh_stars>0\npackage seedu.eylah.diettracker.storage;\n\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\nimport com.fasterxml.jackson.annotation.JsonCreator;\nimport com.fasterxml.jackson.annotation.JsonProperty;\nimport com.fasterxml.jackson.annotation.JsonRootName;\n\nimport seedu.eylah.commons.exceptions.IllegalValueException;\nimport seedu.eylah.diettracker.model.FoodBook;\nimport seedu.eylah.diettracker.model.ReadOnlyFoodBook;\nimport seedu.eylah.diettracker.model.food.Food;\n\n/**\n * An Immutable FoodBook that is serializable to JSON format.\n */\n@JsonRootName(value = \"foodbook\")\nclass JsonSerializableFoodBook {\n\n    public static final String MESSAGE_DUPLICATE_FOOD = \"Food list contains duplicate food(s).\";\n\n    private final List<JsonAdaptedFood> foods = new ArrayList<>();\n\n    /**\n     * Constructs a {@code JsonSerializableFoodBook} with the given persons.\n     */\n    @JsonCreator\n    public JsonSerializableFoodBook(@JsonProperty(\"foods\") List<JsonAdaptedFood> foods) {\n        this.foods.addAll(foods);\n    }\n\n    /**\n     * Converts a given {@code ReadOnlyFoodBook} into this class for Jackson use.\n     *\n     * @param source future changes to this will not affect the created {@",
+ "seconds": 312.76499128341675
+}

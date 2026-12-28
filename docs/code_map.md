@@ -94,6 +94,8 @@ every documented `python -m …` / `modal run …` command and every import keep
 | `check_beta.py` | passes a β result only if the model has a clear number line at layers 6-11 and a plausible β at layer 8 | E09 |
 | `fetch_results.py` | download pod results from the private HF datasets to `results/` (`--kind paloma` also adds Dolma's 8 parts up) | E04, E06, E09 |
 | `pod.py` | stop / terminate the current pod safely | E04, E06 |
+| `agent.py` + `queue.json` (+ `queue_<pod>.json`) | long-running GPU pod agent (`--pod NAME` for several pods at once: own queue and `pod/status_NAME.json`, skips jobs finished on any pod): polls this branch every 2 min, runs the jobs listed in `queue.json` (up to `max_parallel`), uploads outputs and logs to the HF dataset `numberline-pod-results`, deletes the pod when idle 1 h / at max hours / on `shutdown` | E18 |
+| `e18.py` | first single-job E18 runner (superseded by `agent.py`) | E18 |
 
 ## src/: topology of numbers (E10, E11)
 
@@ -114,6 +116,17 @@ Vectors live in `mdibrahimawad/topology_number_line` (`data/<model>_vectors/`, `
 | `e11_tier1_laptop.py` | E11 tier 1 extraction (several prompts, random init, behaviour); `number_subset()` |
 | `e11_checkpoints.py`, `e11_ckpt_analysis.py`, `e11_ckpt_figure.py` | E11 checkpoints: extraction (laptop), pre-registered analysis, figure |
 | `e12_manifold.py`, `e12_report.py`, `e12_positive_control.py` | E12 1-D manifold tests (fakes, T1–T8), verdicts and figure, days/months positive control |
+| `e16_cooccurrence.py`, `e16_sweep.py`, `e16_analysis.py` | E16: exact-byte decoding of training windows, number pairs within 20 tokens, 8 context types, code vs text; sweep over the E03 windows; robust β target and pre-registered tests |
+| `e17_efficient_coding.py` | E17: efficient-coding β (q = 1, 1/2, 1/3) from exact counts vs robust β |
+| `e18_stage_a.py` | E18 A1/A2: code vs no-code matched pairs across sizes/seeds/checkpoints, robust β, sign test, α per recipe |
+| `e18_context_behaviour.py` | E18 A3/A4: β for a number in code vs text context; "which is larger" accuracy |
+| `e18_stage_c.py` | E18 C: β with plain-English and arrow copy prompts and without the copy filter, A1 pairs + 25 recipes, α next to β |
+| `e18_eq_context.py` | E18 D1: share of numbers next to `=` / `:` per recipe (code vs text), tests vs β |
+| `e18_h1_count.py` | E18 H1: next-number continuation accuracy in `x=` vs prose format |
+| `e18_p1_probe.py` | E18 P1: cross-validated read-out of log n from saved PCs (5 PCs vs PC1) |
+| `e18_b2_analysis.py` | E18 B2 final analysis from committed runs: per-arm effect per seed, pre-registered verdict, α-vs-effect Spearman, seed bootstrap, 4 figures -> `results/e18/b2_final.json`, `results/e18/figures/` |
+| `e18_s1_surprise.py` | E18 S1: start model's surprisal (bits) of every number in every Stage B arm, paired before/after tests, Spearman with the B2 effect, figure |
+| `e18_stage_b.py` | E18 B: continued pretraining of the no-code 300M model on 10 equal-token data arms (data build from DataDecide windows, number transforms, synthetic text, training loop, β at 4 points with a no-copy-filter fallback, α of the data; `report` gives effects vs control and Δα) |
 | `e11_shape_search.py`, `e11_shape_figure.py` | E11 shape search (discover / lock / test, resumable) and its figure |
 
 ## utils/
@@ -141,3 +154,7 @@ and the E00 counters.
 | `test_paloma_predictions.py` | E09 predictions = frozen lines applied to the corpus summaries (checked by hand), extrapolation flags |
 | `test_corpus_sample.py` | the random-sample counter on real files in every format over local HTTP: prefix + fractional last file, strata in proportion, corpus smaller than the budget, byte-range pieces count each line once |
 | `test_runpod_beta.py` | the GPU runner end to end with a fake worker and fake HF (full repo ids -> slug file names, upload, self-delete) |
+| `test_e18_b2_analysis.py` | E18 B2 verdict rule on both seeds, and a re-run that reproduces the committed verdicts and α test |
+| `test_e18_s1_surprise.py` | E18 S1 numbers matched to the tokens that cover them, truncated numbers dropped, pairing by document and position |
+| `test_e18_stage_b.py` | E18 B number transforms (names, resample, shuffle, no powers of two), synthetic arithmetic is correct, code-line detector, document split, empty-window skip, `text_eq`, evaluation fallback when the copy filter keeps nothing |
+| `test_e16.py` | E16 byte decoding vs tokenizer, number regex, context rules, pair counting, PMI β on a planted line |

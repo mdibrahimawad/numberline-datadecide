@@ -1,0 +1,1007 @@
+{
+ "rows": [
+  {
+   "name": "dolma1_7-no-code__150M__default",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 38157,
+   "part": "a1",
+   "beta": 0.2732479464217391,
+   "beta_prompt_seeds": [
+    0.2867919527271251,
+    0.2614389805159344,
+    0.2732479464217391
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__small-aux-2",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "small-aux-2",
+   "step": 307500,
+   "part": "a1",
+   "beta": 0.805603678214133,
+   "beta_prompt_seeds": [
+    0.81243161381741,
+    0.7970075191927708,
+    0.805603678214133
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__small-aux-3",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "small-aux-3",
+   "step": 417500,
+   "part": "a1",
+   "beta": 0.34438429131919757,
+   "beta_prompt_seeds": [
+    0.35260749037441885,
+    0.31025948042458623,
+    0.34438429131919757
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__1B__default",
+   "recipe": "dolma1_7-no-code",
+   "size": "1B",
+   "train_seed": "default",
+   "step": 69369,
+   "part": "a1",
+   "beta": 0.5513141617843067,
+   "beta_prompt_seeds": [
+    0.5513141617843067,
+    0.5315388209171196,
+    0.55771826117247
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__1B__large-aux-2",
+   "recipe": "dolma1_7-no-code",
+   "size": "1B",
+   "train_seed": "large-aux-2",
+   "step": 69369,
+   "part": "a1",
+   "beta": 0.6111607257419533,
+   "beta_prompt_seeds": [
+    0.6116670340850561,
+    0.5719099290520315,
+    0.6111607257419533
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__1B__large-aux-3",
+   "recipe": "dolma1_7-no-code",
+   "size": "1B",
+   "train_seed": "large-aux-3",
+   "step": 69369,
+   "part": "a1",
+   "beta": 0.5364778285630845,
+   "beta_prompt_seeds": [
+    0.541055940443688,
+    0.4813508493852276,
+    0.5364778285630845
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__300M__default",
+   "recipe": "dolma1_7-no-code",
+   "size": "300M",
+   "train_seed": "default",
+   "step": 45787,
+   "part": "a1",
+   "beta": 0.3743989866932821,
+   "beta_prompt_seeds": [
+    0.3782563798579184,
+    0.3705712626511291,
+    0.3743989866932821
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__300M__small-aux-2",
+   "recipe": "dolma1_7-no-code",
+   "size": "300M",
+   "train_seed": "small-aux-2",
+   "step": 45787,
+   "part": "a1",
+   "beta": 0.4364485331918739,
+   "beta_prompt_seeds": [
+    0.436890020891585,
+    0.4108051528303841,
+    0.4364485331918739
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__300M__small-aux-3",
+   "recipe": "dolma1_7-no-code",
+   "size": "300M",
+   "train_seed": "small-aux-3",
+   "step": 127166,
+   "part": "a1",
+   "beta": 0.6122985420541222,
+   "beta_prompt_seeds": [
+    0.6122985420541222,
+    0.6015428384712622,
+    0.6217276748165738
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__60M__default",
+   "recipe": "dolma1_7-no-code",
+   "size": "60M",
+   "train_seed": "default",
+   "step": 29052,
+   "part": "a1",
+   "beta": 0.6485363359784477,
+   "beta_prompt_seeds": [
+    0.6770123547068145,
+    0.6118268416670445,
+    0.6485363359784477
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__60M__small-aux-2",
+   "recipe": "dolma1_7-no-code",
+   "size": "60M",
+   "train_seed": "small-aux-2",
+   "step": 29042,
+   "part": "a1",
+   "beta": 0.6072702216012006,
+   "beta_prompt_seeds": [
+    0.7057368566247908,
+    0.6072702216012006,
+    0.5698199082760759
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__60M__small-aux-3",
+   "recipe": "dolma1_7-no-code",
+   "size": "60M",
+   "train_seed": "small-aux-3",
+   "step": 29042,
+   "part": "a1",
+   "beta": 0.41558721120059433,
+   "beta_prompt_seeds": [
+    0.4355047398700903,
+    0.41558721120059433,
+    0.4058373262221343
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__750M__default",
+   "recipe": "dolma1_7-no-code",
+   "size": "750M",
+   "train_seed": "default",
+   "step": 63589,
+   "part": "a1",
+   "beta": 0.6461239843901536,
+   "beta_prompt_seeds": [
+    0.661587752130079,
+    0.5943966485151325,
+    0.6461239843901536
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__750M__small-aux-2",
+   "recipe": "dolma1_7-no-code",
+   "size": "750M",
+   "train_seed": "small-aux-2",
+   "step": 28257,
+   "part": "a1",
+   "beta": 0.6240622698344669,
+   "beta_prompt_seeds": [
+    0.6579788913731501,
+    0.595277132428068,
+    0.6240622698344669
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__750M__small-aux-3",
+   "recipe": "dolma1_7-no-code",
+   "size": "750M",
+   "train_seed": "small-aux-3",
+   "step": 28257,
+   "part": "a1",
+   "beta": 0.3472900134040486,
+   "beta_prompt_seeds": [
+    0.3472900134040486,
+    0.32331802491482803,
+    0.3482470693182469
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 38157,
+   "part": "a1",
+   "beta": 0.5651212312033821,
+   "beta_prompt_seeds": [
+    0.5832092221296364,
+    0.5362181416829866,
+    0.5651212312033821
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__small-aux-2",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "small-aux-2",
+   "step": 307500,
+   "part": "a1",
+   "beta": 0.7809698485817804,
+   "beta_prompt_seeds": [
+    0.7890489135457429,
+    0.7611102108341261,
+    0.7809698485817804
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__small-aux-3",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "small-aux-3",
+   "step": 417500,
+   "part": "a1",
+   "beta": 0.4961227131233564,
+   "beta_prompt_seeds": [
+    0.4961227131233564,
+    0.4659988357239545,
+    0.49934176166286315
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__1B__default",
+   "recipe": "dolma1_7",
+   "size": "1B",
+   "train_seed": "default",
+   "step": 69369,
+   "part": "a1",
+   "beta": 0.9101722057490031,
+   "beta_prompt_seeds": [
+    0.9101722057490031,
+    0.8541792280254102,
+    0.9877370691812332
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__1B__large-aux-2",
+   "recipe": "dolma1_7",
+   "size": "1B",
+   "train_seed": "large-aux-2",
+   "step": 69369,
+   "part": "a1",
+   "beta": 0.9238052978291302,
+   "beta_prompt_seeds": [
+    0.9238052978291302,
+    0.8842718611495195,
+    0.950510125678474
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__1B__large-aux-3",
+   "recipe": "dolma1_7",
+   "size": "1B",
+   "train_seed": "large-aux-3",
+   "step": 69369,
+   "part": "a1",
+   "beta": 0.9336872237921471,
+   "beta_prompt_seeds": [
+    0.9423399110886984,
+    0.8489569786704118,
+    0.9336872237921471
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__300M__default",
+   "recipe": "dolma1_7",
+   "size": "300M",
+   "train_seed": "default",
+   "step": 45787,
+   "part": "a1",
+   "beta": 0.8625156976879371,
+   "beta_prompt_seeds": [
+    0.8625156976879371,
+    0.8232317938212621,
+    0.8728418204209751
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__300M__small-aux-2",
+   "recipe": "dolma1_7",
+   "size": "300M",
+   "train_seed": "small-aux-2",
+   "step": 45787,
+   "part": "a1",
+   "beta": 0.9564535057410449,
+   "beta_prompt_seeds": [
+    0.9706269492739372,
+    0.8813136521432747,
+    0.9564535057410449
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__300M__small-aux-3",
+   "recipe": "dolma1_7",
+   "size": "300M",
+   "train_seed": "small-aux-3",
+   "step": 127166,
+   "part": "a1",
+   "beta": 0.8847517973615844,
+   "beta_prompt_seeds": [
+    0.9017755168799281,
+    0.8338881610268404,
+    0.8847517973615844
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__60M__default",
+   "recipe": "dolma1_7",
+   "size": "60M",
+   "train_seed": "default",
+   "step": 29052,
+   "part": "a1",
+   "beta": 0.4870234611616716,
+   "beta_prompt_seeds": [
+    0.49042656809103574,
+    0.4870234611616716,
+    0.46666459822968476
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__60M__small-aux-2",
+   "recipe": "dolma1_7",
+   "size": "60M",
+   "train_seed": "small-aux-2",
+   "step": 29042,
+   "part": "a1",
+   "beta": 0.7639128546674133,
+   "beta_prompt_seeds": [
+    0.7720698294457028,
+    0.7639128546674133,
+    0.7362819895500038
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__60M__small-aux-3",
+   "recipe": "dolma1_7",
+   "size": "60M",
+   "train_seed": "small-aux-3",
+   "step": 29042,
+   "part": "a1",
+   "beta": 0.4846330570173093,
+   "beta_prompt_seeds": [
+    0.5130306392681571,
+    0.4846330570173093,
+    0.48461347858994397
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__750M__default",
+   "recipe": "dolma1_7",
+   "size": "750M",
+   "train_seed": "default",
+   "step": 63589,
+   "part": "a1",
+   "beta": 0.7288035756610387,
+   "beta_prompt_seeds": [
+    0.7442068065303823,
+    0.6933712127035,
+    0.7288035756610387
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__750M__small-aux-2",
+   "recipe": "dolma1_7",
+   "size": "750M",
+   "train_seed": "small-aux-2",
+   "step": 28257,
+   "part": "a1",
+   "beta": 0.5643466721149202,
+   "beta_prompt_seeds": [
+    0.5763720355980461,
+    0.5458392226008039,
+    0.5643466721149202
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7__750M__small-aux-3",
+   "recipe": "dolma1_7",
+   "size": "750M",
+   "train_seed": "small-aux-3",
+   "step": 28257,
+   "part": "a1",
+   "beta": 0.6388546582992658,
+   "beta_prompt_seeds": [
+    0.6504548537830075,
+    0.6128262383049244,
+    0.6388546582992658
+   ],
+   "layers": [
+    5,
+    11
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step10000",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 10000,
+   "part": "a2",
+   "beta": 0.2889289134387659,
+   "beta_prompt_seeds": [
+    0.2889289134387659,
+    0.2788947039448436,
+    0.29363812788870514
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step13750",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 13750,
+   "part": "a2",
+   "beta": 0.22480303062415166,
+   "beta_prompt_seeds": [
+    0.23725724559998937,
+    0.21187720800094878,
+    0.22480303062415166
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step18750",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 18750,
+   "part": "a2",
+   "beta": 0.2507016949686213,
+   "beta_prompt_seeds": [
+    0.21553674814637627,
+    0.2507016949686213,
+    0.25173492883315335
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step23750",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 23750,
+   "part": "a2",
+   "beta": 0.22490449697104467,
+   "beta_prompt_seeds": [
+    0.22490449697104467,
+    0.20574484561280557,
+    0.22839776873558146
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step28750",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 28750,
+   "part": "a2",
+   "beta": 0.23426520186546776,
+   "beta_prompt_seeds": [
+    0.25930160535099006,
+    0.22373608361527092,
+    0.23426520186546776
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step33750",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 33750,
+   "part": "a2",
+   "beta": 0.3118807142488803,
+   "beta_prompt_seeds": [
+    0.3319971854433785,
+    0.305130627348453,
+    0.3118807142488803
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step38157",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 38157,
+   "part": "a2",
+   "beta": 0.2732479464217391,
+   "beta_prompt_seeds": [
+    0.2867919527271251,
+    0.2614389805159344,
+    0.2732479464217391
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7-no-code__150M__default__step5000",
+   "recipe": "dolma1_7-no-code",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 5000,
+   "part": "a2",
+   "beta": 0.2515304358458433,
+   "beta_prompt_seeds": [
+    0.2976779379912088,
+    0.2515304358458433,
+    0.24375203919899713
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step10000",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 10000,
+   "part": "a2",
+   "beta": 0.33696327240281726,
+   "beta_prompt_seeds": [
+    0.34152288438476913,
+    0.33696327240281726,
+    0.3110433735537729
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step13750",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 13750,
+   "part": "a2",
+   "beta": 0.46099257210460703,
+   "beta_prompt_seeds": [
+    0.5122701998096637,
+    0.46099257210460703,
+    0.42469746058719987
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step18750",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 18750,
+   "part": "a2",
+   "beta": 0.44180639329792426,
+   "beta_prompt_seeds": [
+    0.491918941731765,
+    0.44180639329792426,
+    0.44059555746207996
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step23750",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 23750,
+   "part": "a2",
+   "beta": 0.5271129279261103,
+   "beta_prompt_seeds": [
+    0.5522636428647443,
+    0.5066969722050627,
+    0.5271129279261103
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step28750",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 28750,
+   "part": "a2",
+   "beta": 0.5002218074690605,
+   "beta_prompt_seeds": [
+    0.5136040380869588,
+    0.48840348295928593,
+    0.5002218074690605
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step33750",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 33750,
+   "part": "a2",
+   "beta": 0.5591437064886879,
+   "beta_prompt_seeds": [
+    0.5841215944850953,
+    0.5288508710548798,
+    0.5591437064886879
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step38157",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 38157,
+   "part": "a2",
+   "beta": 0.5651212312033821,
+   "beta_prompt_seeds": [
+    0.5832092221296364,
+    0.5362181416829866,
+    0.5651212312033821
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  },
+  {
+   "name": "dolma1_7__150M__default__step5000",
+   "recipe": "dolma1_7",
+   "size": "150M",
+   "train_seed": "default",
+   "step": 5000,
+   "part": "a2",
+   "beta": 0.32772034271226824,
+   "beta_prompt_seeds": [
+    0.32772034271226824,
+    0.3131483389469234,
+    0.3445071793451041
+   ],
+   "layers": [
+    4,
+    8
+   ]
+  }
+ ],
+ "a1_diffs": {
+  "150M|default": 0.291873284781643,
+  "150M|small-aux-2": -0.02463382963235261,
+  "150M|small-aux-3": 0.1517384218041588,
+  "1B|default": 0.35885804396469645,
+  "1B|large-aux-2": 0.3126445720871769,
+  "1B|large-aux-3": 0.3972093952290626,
+  "300M|default": 0.48811671099465503,
+  "300M|small-aux-2": 0.5200049725491711,
+  "300M|small-aux-3": 0.2724532553074622,
+  "60M|default": -0.16151287481677612,
+  "60M|small-aux-2": 0.15664263306621273,
+  "60M|small-aux-3": 0.06904584581671497,
+  "750M|default": 0.08267959127088509,
+  "750M|small-aux-2": -0.05971559771954671,
+  "750M|small-aux-3": 0.2915646448952172
+ },
+ "a1_by_size": {
+  "150M": {
+   "diffs": [
+    0.291873284781643,
+    -0.02463382963235261,
+    0.1517384218041588
+   ],
+   "mean": 0.1396592923178164,
+   "n_positive": 2
+  },
+  "1B": {
+   "diffs": [
+    0.35885804396469645,
+    0.3126445720871769,
+    0.3972093952290626
+   ],
+   "mean": 0.3562373370936453,
+   "n_positive": 3
+  },
+  "300M": {
+   "diffs": [
+    0.48811671099465503,
+    0.5200049725491711,
+    0.2724532553074622
+   ],
+   "mean": 0.4268583129504295,
+   "n_positive": 3
+  },
+  "60M": {
+   "diffs": [
+    -0.16151287481677612,
+    0.15664263306621273,
+    0.06904584581671497
+   ],
+   "mean": 0.021391868022050526,
+   "n_positive": 2
+  },
+  "750M": {
+   "diffs": [
+    0.08267959127088509,
+    -0.05971559771954671,
+    0.2915646448952172
+   ],
+   "mean": 0.1048428794821852,
+   "n_positive": 2
+  }
+ },
+ "a1_sign_test": {
+  "n": 15,
+  "positive": 12,
+  "p_one_sided": 0.017578125
+ },
+ "alpha": {
+  "dolma1_7": {
+   "alpha_ols": -1.4702872054329363,
+   "alpha_mle": -1.1283543455158047
+  },
+  "dolma1_7-no-code": {
+   "alpha_ols": -1.568886108722566,
+   "alpha_mle": -1.1123199168983948
+  },
+  "dolma1_7-no-math-code": {
+   "alpha_ols": -1.5720133514362618,
+   "alpha_mle": -1.0956161690881743
+  },
+  "dolma1_7-no-reddit": {
+   "alpha_ols": -1.4692296962931013,
+   "alpha_mle": -1.1267695907888777
+  },
+  "dolma1_7-no-flan": {
+   "alpha_ols": -1.476348278712925,
+   "alpha_mle": -1.1294078352929064
+  },
+  "dolma1_6plus": {
+   "alpha_ols": -1.4290428295012545,
+   "alpha_mle": -1.1230369616277855
+  },
+  "c4": {
+   "alpha_ols": -1.562534507675033,
+   "alpha_mle": -1.0743318351415654
+  },
+  "fineweb-pro": {
+   "alpha_ols": -1.761699229647942,
+   "alpha_mle": -1.0503300041684829
+  },
+  "fineweb-edu": {
+   "alpha_ols": -1.698782287676975,
+   "alpha_mle": -1.054090102551412
+  },
+  "falcon": {
+   "alpha_ols": -1.5051796147810628,
+   "alpha_mle": -1.0896590292124309
+  },
+  "falcon-and-cc": {
+   "alpha_ols": -1.581306386151631,
+   "alpha_mle": -1.0858194129796785
+  },
+  "falcon-and-cc-qc-10p": {
+   "alpha_ols": -1.6786360577521087,
+   "alpha_mle": -1.1599717596263268
+  },
+  "falcon-and-cc-qc-20p": {
+   "alpha_ols": -1.6793946637057542,
+   "alpha_mle": -1.1404843503140805
+  },
+  "falcon-and-cc-qc-orig-10p": {
+   "alpha_ols": -1.6481889318747354,
+   "alpha_mle": -1.1572333686134302
+  },
+  "falcon-and-cc-qc-tulu-10p": {
+   "alpha_ols": -1.6906548900783398,
+   "alpha_mle": -1.099715954258046
+  },
+  "dclm-baseline": {
+   "alpha_ols": -1.596472550006821,
+   "alpha_mle": -1.1297767541494983
+  },
+  "dclm-baseline-qc-7p-fw2": {
+   "alpha_ols": -1.6633735574027269,
+   "alpha_mle": -1.1227223175086167
+  },
+  "dclm-baseline-qc-7p-fw3": {
+   "alpha_ols": -1.7192763248179401,
+   "alpha_mle": -1.1089677110284109
+  },
+  "dclm-baseline-qc-fw-3p": {
+   "alpha_ols": -1.7306960659829063,
+   "alpha_mle": -1.092445391814638
+  },
+  "dclm-baseline-qc-fw-10p": {
+   "alpha_ols": -1.7230309513222277,
+   "alpha_mle": -1.0911216109938024
+  },
+  "dclm-baseline-qc-10p": {
+   "alpha_ols": -1.6142139923644727,
+   "alpha_mle": -1.1945615995961194
+  },
+  "dclm-baseline-qc-20p": {
+   "alpha_ols": -1.6060036352867304,
+   "alpha_mle": -1.1693858340267047
+  },
+  "dclm-baseline-25p-dolma1.7-75p": {
+   "alpha_ols": -1.5130277401356012,
+   "alpha_mle": -1.129574826516727
+  },
+  "dclm-baseline-50p-dolma1.7-50p": {
+   "alpha_ols": -1.5408168089257954,
+   "alpha_mle": -1.1290429723067565
+  },
+  "dclm-baseline-75p-dolma1.7-25p": {
+   "alpha_ols": -1.576955554372505,
+   "alpha_mle": -1.1299445631744989
+  },
+  "delta_code_minus_nocode": {
+   "alpha_ols": 0.09859890328962972,
+   "alpha_mle": -0.01603442861740989
+  }
+ }
+}

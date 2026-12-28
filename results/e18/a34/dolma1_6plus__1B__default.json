@@ -1,0 +1,16 @@
+{
+ "name": "dolma1_6plus__1B__default",
+ "repo": "allenai/DataDecide-dolma1_6plus-1B",
+ "recipe": "dolma1_6plus",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.4866666666666667,
+  "margin_2digit": 0.10596053729454677,
+  "acc_3digit": 0.47,
+  "margin_3digit": -0.09298732278247675,
+  "acc_4digit": 0.5566666666666666,
+  "margin_4digit": 0.28427846896151704,
+  "acc_all": 0.5044444444444445
+ }
+}

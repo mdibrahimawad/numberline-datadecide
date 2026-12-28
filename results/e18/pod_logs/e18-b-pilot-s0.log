@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 476, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 469, in main
+    train(a.arm, a.seed, a.device, a.micro, a.accum, a.lr, a.batch, a.tokens)
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 378, in train
+    data = build(arm, seed, tokens)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 338, in build
+    "alpha_arm": alpha_of(arm_t, tok), "alpha_mix": alpha_of(seqs.reshape(-1), tok),
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 304, in alpha_of
+    from src.sampling_validation import fit_alpha_mle, fit_alpha_ols
+  File "/workspace/numberline-datadecide/src/sampling_validation.py", line 34, in <module>
+    from modal_app.corpus_alpha_app import MAX_N, _fit_alpha
+  File "/workspace/numberline-datadecide/modal_app/corpus_alpha_app.py", line 11, in <module>
+    import modal
+ModuleNotFoundError: No module named 'modal'

@@ -1,0 +1,16 @@
+{
+ "name": "falcon-and-cc-qc-orig-10p__1B__default",
+ "repo": "allenai/DataDecide-falcon-and-cc-qc-orig-10p-1B",
+ "recipe": "falcon-and-cc-qc-orig-10p",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.71,
+  "margin_2digit": 0.3840786658724149,
+  "acc_3digit": 0.6233333333333333,
+  "margin_3digit": 0.5580775425334772,
+  "acc_4digit": 0.5366666666666666,
+  "margin_4digit": 0.21987314549585182,
+  "acc_all": 0.6233333333333333
+ }
+}

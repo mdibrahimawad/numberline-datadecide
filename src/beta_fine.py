@@ -53,10 +53,51 @@ def band(g: int, rel: float = BAND) -> range:
     return range(math.ceil(c * (1 - rel)), math.floor(c * (1 + rel)) + 1)
 
 
-def make_prompt(g: int, rng: random.Random, num_examples: int = 3) -> tuple[str, int]:
+# digit-free contexts placed before the standard prompt (E18 C4, "context switch")
+PY_CONTEXT = ("def scale(values, factor):\n    result = []\n    for v in values:\n"
+              "        result.append(v * factor)\n    return result\n\n")
+PROSE_CONTEXT = ("The garden behind the old house was quiet in the morning. Birds moved between the trees, "
+                 "and the gardener walked slowly along the path, checking each plant before the heat of the day.\n\n")
+
+# prompt formats (E18 C1): "eq" is the protocol of every earlier experiment
+FORMATS = {
+    "eq": lambda ctx, n: ",".join(f"{c}={c}" for c in ctx) + f",{n}=",
+    "prose": lambda ctx, n: " ".join(f"{c} is {c}." for c in ctx) + f" {n} is",
+    "arrow": lambda ctx, n: "".join(f"{c} -> {c}\n" for c in ctx) + f"{n} ->",
+    # E18 C3: which part of the '=' format matters
+    "eqsp": lambda ctx, n: ", ".join(f"{c} = {c}" for c in ctx) + f", {n} =",
+    "eqnl": lambda ctx, n: "".join(f"{c}={c}\n" for c in ctx) + f"{n}=",
+    "colon": lambda ctx, n: ",".join(f"{c}:{c}" for c in ctx) + f",{n}:",
+    "equals": lambda ctx, n: " ".join(f"{c} equals {c}." for c in ctx) + f" {n} equals",
+    # E18 C4: other structured formats, and the standard prompt after a code / prose context
+    "json": lambda ctx, n: "{" + ", ".join(f'"{c}": {c}' for c in ctx) + f', "{n}":',
+    "csv": lambda ctx, n: "".join(f"{c},{c}\n" for c in ctx) + f"{n},",
+    "latex": lambda ctx, n: ", ".join(f"${c}={c}$" for c in ctx) + f", ${n}=",
+    "pyctx": lambda ctx, n: PY_CONTEXT + ",".join(f"{c}={c}" for c in ctx) + f",{n}=",
+    "prosectx": lambda ctx, n: PROSE_CONTEXT + ",".join(f"{c}={c}" for c in ctx) + f",{n}=",
+    # E19 comma gate: is it the "digits," right before n (a thousands-comma reading), not dense packing?
+    "eqsemi": lambda ctx, n: ";".join(f"{c}={c}" for c in ctx) + f";{n}=",
+    "eqlastsp": lambda ctx, n: ",".join(f"{c}={c}" for c in ctx) + f", {n}=",
+    "eqword": lambda ctx, n: ",".join(f"{c}={c}" for c in ctx) + f",x {n}=",
+    # E19c ablations. Separator sweep (what sits between pairs and before n):
+    "eqpipe": lambda ctx, n: "|".join(f"{c}={c}" for c in ctx) + f"|{n}=",
+    "eqtab": lambda ctx, n: "\t".join(f"{c}={c}" for c in ctx) + f"\t{n}=",
+    "eqspace": lambda ctx, n: " ".join(f"{c}={c}" for c in ctx) + f" {n}=",
+    "eqcsp": lambda ctx, n: ", ".join(f"{c}={c}" for c in ctx) + f", {n}=",
+    # the comma before n does not touch a digit on its left
+    "eqspcomma": lambda ctx, n: " ,".join(f"{c}={c}" for c in ctx) + f" ,{n}=",
+    "eqxcomma": lambda ctx, n: ",".join(f"{c}={c}x" for c in ctx) + f",{n}=",
+    # context length: 0-2 previous pairs
+    "eqctx0": lambda ctx, n: f"{n}=",
+    "eqctx1": lambda ctx, n: f"{ctx[-1]}={ctx[-1]},{n}=",
+    "eqctx2": lambda ctx, n: ",".join(f"{c}={c}" for c in ctx[-2:]) + f",{n}=",
+}
+
+
+def make_prompt(g: int, rng: random.Random, num_examples: int = 3, fmt: str = "eq") -> tuple[str, int]:
     n = rng.choice(band(g))
     ctx = [rng.randint(0, UPPER) for _ in range(num_examples)]
-    return ",".join(f"{c}={c}" for c in ctx) + f",{n}=", n
+    return FORMATS[fmt](ctx, n), n
 
 
 # --------------------------------------------------------------------------- #
@@ -188,13 +229,20 @@ def last_token_states(model, tokenizer, device, prompts: list[str], batch: int) 
 
 
 def filtered_prompts(model, tokenizer, device, seed: int, k: int, max_new: int,
-                     max_candidates: int, batch: int) -> tuple[list[str], np.ndarray, np.ndarray, dict]:
+                     max_candidates: int, batch: int, fmt: str = "eq",
+                     copy_filter: bool = True) -> tuple[list[str], np.ndarray, np.ndarray, dict]:
     """k prompts per group whose greedy continuation starts with the target; rejected
-    slots are resampled from the same band, all pending slots checked in one batch."""
+    slots are resampled from the same band, all pending slots checked in one batch.
+    copy_filter=False keeps the first k prompts as drawn (identical for every model)."""
     rng = random.Random(seed)
     slots = [{"g": g, "tries": 0} for g in range(N_GROUPS) for _ in range(k)]
     for s in slots:
-        s["prompt"], s["n"] = make_prompt(s["g"], rng)
+        s["prompt"], s["n"] = make_prompt(s["g"], rng, fmt=fmt)
+    if not copy_filter:
+        stats = {str(g): {"tried": k, "accepted": k, "examples": [], "rejection_rate": 0.0, "failed_slots": 0}
+                 for g in range(N_GROUPS)}
+        return ([s["prompt"] for s in slots], np.array([s["n"] for s in slots], float),
+                np.array([s["g"] for s in slots]), stats)
     stats = {str(g): {"tried": 0, "accepted": 0, "examples": []} for g in range(N_GROUPS)}
     pending = list(range(len(slots)))
     while pending:
@@ -213,7 +261,7 @@ def filtered_prompts(model, tokenizer, device, seed: int, k: int, max_new: int,
                 if len(st["examples"]) < 3:
                     st["examples"].append({"prompt": s["prompt"], "response": text})
                 if s["tries"] < max_candidates:
-                    s["prompt"], s["n"] = make_prompt(s["g"], rng)
+                    s["prompt"], s["n"] = make_prompt(s["g"], rng, fmt=fmt)
                     still.append(i)
         pending = still
     keep = [s for s in slots if s.get("ok")]
@@ -242,7 +290,8 @@ def _summ(rows: list[dict], key: str) -> dict:
 
 def run_model(repo_id: str, revision: str | None, *, seeds: list[int], k: int, batch: int,
               max_new: int, max_candidates: int, device: str | None, dtype: str,
-              old_layer: int | None) -> tuple[dict, dict]:
+              old_layer: int | None, fmt: str = "eq", copy_filter: bool = True,
+              model_and_tokenizer=None) -> tuple[dict, dict]:
     from src.datadecide_sweep import select_joint_layer
     from src.geometry import GeometryConfig, LayerMetrics, _load_model, _resolve_device, _seed_all
 
@@ -250,7 +299,7 @@ def run_model(repo_id: str, revision: str | None, *, seeds: list[int], k: int, b
     _seed_all(seeds[0])
     dev = _resolve_device(cfg.device)
     t0 = time.time()
-    model, tokenizer = _load_model(cfg, dev, None)
+    model, tokenizer = model_and_tokenizer or _load_model(cfg, dev, None)
     model.eval()
     print(f"[beta-fine] loaded {repo_id}@{revision} in {time.time() - t0:.0f}s on {dev}", flush=True)
 
@@ -258,7 +307,7 @@ def run_model(repo_id: str, revision: str | None, *, seeds: list[int], k: int, b
     for seed in seeds:
         t = time.time()
         prompts, targets, groups, fstats = filtered_prompts(model, tokenizer, dev, seed, k, max_new,
-                                                            max_candidates, batch)
+                                                            max_candidates, batch, fmt, copy_filter)
         states = last_token_states(model, tokenizer, dev, prompts, batch)
         layers = {}
         scores = np.zeros((states.shape[0], len(prompts), N_PCS), np.float16)

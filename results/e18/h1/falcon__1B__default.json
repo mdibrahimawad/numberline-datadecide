@@ -1,0 +1,115 @@
+{
+ "name": "falcon__1B__default",
+ "repo": "allenai/DataDecide-falcon-1B",
+ "recipe": "falcon",
+ "size": "1B",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "step": 69369,
+ "formats": {
+  "eq": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "7": {
+    "acc": 0.9733333333333334,
+    "log_err_wrong": 0.0004134169583041843,
+    "n_wrong": 8
+   },
+   "8": {
+    "acc": 0.8966666666666666,
+    "log_err_wrong": 0.00018619270677611594,
+    "n_wrong": 31
+   },
+   "9": {
+    "acc": 0.8866666666666667,
+    "log_err_wrong": 6.344382200798612e-05,
+    "n_wrong": 34
+   }
+  },
+  "prose": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 0.99,
+    "log_err_wrong": 0.0009770408663117578,
+    "n_wrong": 3
+   },
+   "6": {
+    "acc": 0.9533333333333334,
+    "log_err_wrong": 0.000459922622387491,
+    "n_wrong": 14
+   },
+   "7": {
+    "acc": 0.93,
+    "log_err_wrong": 0.0001953202110292789,
+    "n_wrong": 21
+   },
+   "8": {
+    "acc": 0.83,
+    "log_err_wrong": 9.647772602229689e-05,
+    "n_wrong": 51
+   },
+   "9": {
+    "acc": 0.87,
+    "log_err_wrong": 4.492779002645848e-05,
+    "n_wrong": 39
+   }
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "Qwen/Qwen2.5-32B": {
+  "succ_join": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "succ_sp": {
+   "acc": 0.9983333333333333,
+   "acc_2d": 1.0,
+   "acc_3d": 0.995,
+   "acc_4d": 1.0
+  },
+  "max_join": {
+   "acc": 0.8066666666666666,
+   "acc_same_digits": 0.8979591836734694,
+   "acc_diff_digits": 0.7770419426048565,
+   "margin": 0.997742117245992
+  },
+  "max_sp": {
+   "acc": 0.8166666666666667,
+   "acc_same_digits": 0.9523809523809523,
+   "acc_diff_digits": 0.7726269315673289,
+   "margin": 1.2279773957530657
+  },
+  "min_join": {
+   "acc": 0.805,
+   "acc_same_digits": 0.8775510204081632,
+   "acc_diff_digits": 0.7814569536423841,
+   "margin": 1.6606775933504105
+  },
+  "min_sp": {
+   "acc": 0.9266666666666666,
+   "acc_same_digits": 0.9659863945578231,
+   "acc_diff_digits": 0.9139072847682119,
+   "margin": 2.1668218777825436
+  },
+  "prose": {
+   "acc": 0.945,
+   "acc_same_digits": 1.0,
+   "acc_diff_digits": 0.9271523178807947,
+   "margin": 3.033735885322094
+  }
+ },
+ "allenai/OLMo-2-0325-32B": {
+  "succ_join": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "succ_sp": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "max_join": {
+   "acc": 0.8833333333333333,
+   "acc_same_digits": 0.9727891156462585,
+   "acc_diff_digits": 0.8543046357615894,
+   "margin": 4.544281925541339
+  },
+  "max_sp": {
+   "acc": 0.9466666666666667,
+   "acc_same_digits": 1.0,
+   "acc_diff_digits": 0.9293598233995585,
+   "margin": 5.588585727867515
+  },
+  "min_join": {
+   "acc": 0.9383333333333334,
+   "acc_same_digits": 0.8979591836734694,
+   "acc_diff_digits": 0.9514348785871964,
+   "margin": 3.660537459284533
+  },
+  "min_sp": {
+   "acc": 0.9766666666666667,
+   "acc_same_digits": 0.9863945578231292,
+   "acc_diff_digits": 0.9735099337748344,
+   "margin": 5.492415032174128
+  },
+  "prose": {
+   "acc": 0.9533333333333334,
+   "acc_same_digits": 0.9183673469387755,
+   "acc_diff_digits": 0.9646799116997793,
+   "margin": 8.275329756610542
+  }
+ },
+ "meta-llama/Llama-3.1-70B": {
+  "succ_join": {
+   "acc": 0.995,
+   "acc_2d": 1.0,
+   "acc_3d": 0.985,
+   "acc_4d": 1.0
+  },
+  "succ_sp": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "max_join": {
+   "acc": 0.285,
+   "acc_same_digits": 0.46258503401360546,
+   "acc_diff_digits": 0.22737306843267108,
+   "margin": -1.1655285969376563
+  },
+  "max_sp": {
+   "acc": 0.2866666666666667,
+   "acc_same_digits": 0.47619047619047616,
+   "acc_diff_digits": 0.2251655629139073,
+   "margin": -1.1194555880626043
+  },
+  "min_join": {
+   "acc": 0.775,
+   "acc_same_digits": 0.6326530612244898,
+   "acc_diff_digits": 0.8211920529801324,
+   "margin": 1.4932895406087239
+  },
+  "min_sp": {
+   "acc": 0.755,
+   "acc_same_digits": 0.5918367346938775,
+   "acc_diff_digits": 0.8079470198675497,
+   "margin": 1.5717259726921717
+  },
+  "prose": {
+   "acc": 0.9766666666666667,
+   "acc_same_digits": 1.0,
+   "acc_diff_digits": 0.9690949227373068,
+   "margin": 3.9150943733379244
+  }
+ },
+ "Qwen/Qwen2.5-72B": {
+  "succ_join": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "succ_sp": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "max_join": {
+   "acc": 0.8816666666666667,
+   "acc_same_digits": 0.9795918367346939,
+   "acc_diff_digits": 0.8498896247240618,
+   "margin": 1.3703035022318364
+  },
+  "max_sp": {
+   "acc": 0.8883333333333333,
+   "acc_same_digits": 0.9863945578231292,
+   "acc_diff_digits": 0.8565121412803532,
+   "margin": 1.3326684426019588
+  },
+  "min_join": {
+   "acc": 0.9883333333333333,
+   "acc_same_digits": 0.9931972789115646,
+   "acc_diff_digits": 0.9867549668874173,
+   "margin": 2.435483739475409
+  },
+  "min_sp": {
+   "acc": 0.995,
+   "acc_same_digits": 0.9931972789115646,
+   "acc_diff_digits": 0.9955849889624724,
+   "margin": 2.557453134432435
+  },
+  "prose": {
+   "acc": 0.9233333333333333,
+   "acc_same_digits": 1.0,
+   "acc_diff_digits": 0.8984547461368654,
+   "margin": 3.254900491038958
+  }
+ }
+}

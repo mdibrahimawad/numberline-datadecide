@@ -1,0 +1,313 @@
+{
+ "relative_weight_change": {
+  "model.transformer.wte.weight": 0.07620153576135635,
+  "model.transformer.ln_f.weight": 0.009807433933019638,
+  "model.transformer.blocks.0.attn_out.weight": 0.1381145566701889,
+  "model.transformer.blocks.0.ff_out.weight": 0.08184906095266342,
+  "model.transformer.blocks.0.att_proj.weight": 0.05703657865524292,
+  "model.transformer.blocks.0.ff_proj.weight": 0.06533817201852798,
+  "model.transformer.blocks.0.attn_norm.weight": 0.033101968467235565,
+  "model.transformer.blocks.0.ff_norm.weight": 0.0284356027841568,
+  "model.transformer.blocks.1.attn_out.weight": 0.08933770656585693,
+  "model.transformer.blocks.1.ff_out.weight": 0.08194086700677872,
+  "model.transformer.blocks.1.att_proj.weight": 0.06755458563566208,
+  "model.transformer.blocks.1.ff_proj.weight": 0.06891148537397385,
+  "model.transformer.blocks.1.attn_norm.weight": 0.0372973307967186,
+  "model.transformer.blocks.1.ff_norm.weight": 0.017265863716602325,
+  "model.transformer.blocks.2.attn_out.weight": 0.0950729176402092,
+  "model.transformer.blocks.2.ff_out.weight": 0.08421941846609116,
+  "model.transformer.blocks.2.att_proj.weight": 0.0728926807641983,
+  "model.transformer.blocks.2.ff_proj.weight": 0.07347161322832108,
+  "model.transformer.blocks.2.attn_norm.weight": 0.019010506570339203,
+  "model.transformer.blocks.2.ff_norm.weight": 0.014281460084021091,
+  "model.transformer.blocks.3.attn_out.weight": 0.09098973870277405,
+  "model.transformer.blocks.3.ff_out.weight": 0.08319488912820816,
+  "model.transformer.blocks.3.att_proj.weight": 0.07423990219831467,
+  "model.transformer.blocks.3.ff_proj.weight": 0.07660280168056488,
+  "model.transformer.blocks.3.attn_norm.weight": 0.019969377666711807,
+  "model.transformer.blocks.3.ff_norm.weight": 0.013350088149309158,
+  "model.transformer.blocks.4.attn_out.weight": 0.0824074074625969,
+  "model.transformer.blocks.4.ff_out.weight": 0.08259209990501404,
+  "model.transformer.blocks.4.att_proj.weight": 0.07385902851819992,
+  "model.transformer.blocks.4.ff_proj.weight": 0.07712840288877487,
+  "model.transformer.blocks.4.attn_norm.weight": 0.017941663041710854,
+  "model.transformer.blocks.4.ff_norm.weight": 0.013971986249089241,
+  "model.transformer.blocks.5.attn_out.weight": 0.07768920063972473,
+  "model.transformer.blocks.5.ff_out.weight": 0.07732633501291275,
+  "model.transformer.blocks.5.att_proj.weight": 0.07613793015480042,
+  "model.transformer.blocks.5.ff_proj.weight": 0.07588742673397064,
+  "model.transformer.blocks.5.attn_norm.weight": 0.016705023124814034,
+  "model.transformer.blocks.5.ff_norm.weight": 0.016022497788071632,
+  "model.transformer.blocks.6.attn_out.weight": 0.07893063873052597,
+  "model.transformer.blocks.6.ff_out.weight": 0.07813658565282822,
+  "model.transformer.blocks.6.att_proj.weight": 0.07979857176542282,
+  "model.transformer.blocks.6.ff_proj.weight": 0.07737908512353897,
+  "model.transformer.blocks.6.attn_norm.weight": 0.017041079699993134,
+  "model.transformer.blocks.6.ff_norm.weight": 0.012172953225672245,
+  "model.transformer.blocks.7.attn_out.weight": 0.07635710388422012,
+  "model.transformer.blocks.7.ff_out.weight": 0.07721029967069626,
+  "model.transformer.blocks.7.att_proj.weight": 0.08137911558151245,
+  "model.transformer.blocks.7.ff_proj.weight": 0.07809433341026306,
+  "model.transformer.blocks.7.attn_norm.weight": 0.016022533178329468,
+  "model.transformer.blocks.7.ff_norm.weight": 0.011761815287172794,
+  "model.transformer.blocks.8.attn_out.weight": 0.07252621650695801,
+  "model.transformer.blocks.8.ff_out.weight": 0.07764609903097153,
+  "model.transformer.blocks.8.att_proj.weight": 0.07829880714416504,
+  "model.transformer.blocks.8.ff_proj.weight": 0.07902901619672775,
+  "model.transformer.blocks.8.attn_norm.weight": 0.015677643939852715,
+  "model.transformer.blocks.8.ff_norm.weight": 0.011396768502891064,
+  "model.transformer.blocks.9.attn_out.weight": 0.0708039402961731,
+  "model.transformer.blocks.9.ff_out.weight": 0.07706928253173828,
+  "model.transformer.blocks.9.att_proj.weight": 0.07930488139390945,
+  "model.transformer.blocks.9.ff_proj.weight": 0.07870633900165558,
+  "model.transformer.blocks.9.attn_norm.weight": 0.015206282027065754,
+  "model.transformer.blocks.9.ff_norm.weight": 0.012990972958505154,
+  "model.transformer.blocks.10.attn_out.weight": 0.07075360417366028,
+  "model.transformer.blocks.10.ff_out.weight": 0.07664328068494797,
+  "model.transformer.blocks.10.att_proj.weight": 0.08103761076927185,
+  "model.transformer.blocks.10.ff_proj.weight": 0.07877524942159653,
+  "model.transformer.blocks.10.attn_norm.weight": 0.015807803720235825,
+  "model.transformer.blocks.10.ff_norm.weight": 0.012629648670554161,
+  "model.transformer.blocks.11.attn_out.weight": 0.06681111454963684,
+  "model.transformer.blocks.11.ff_out.weight": 0.07557198405265808,
+  "model.transformer.blocks.11.att_proj.weight": 0.07893683016300201,
+  "model.transformer.blocks.11.ff_proj.weight": 0.0775657668709755,
+  "model.transformer.blocks.11.attn_norm.weight": 0.016695840284228325,
+  "model.transformer.blocks.11.ff_norm.weight": 0.013781329616904259,
+  "model.transformer.blocks.12.attn_out.weight": 0.06725738942623138,
+  "model.transformer.blocks.12.ff_out.weight": 0.07403163611888885,
+  "model.transformer.blocks.12.att_proj.weight": 0.08141688257455826,
+  "model.transformer.blocks.12.ff_proj.weight": 0.07728055864572525,
+  "model.transformer.blocks.12.attn_norm.weight": 0.016351351514458656,
+  "model.transformer.blocks.12.ff_norm.weight": 0.015964990481734276,
+  "model.transformer.blocks.13.attn_out.weight": 0.06434810906648636,
+  "model.transformer.blocks.13.ff_out.weight": 0.07241125404834747,
+  "model.transformer.blocks.13.att_proj.weight": 0.0788440853357315,
+  "model.transformer.blocks.13.ff_proj.weight": 0.077269546687603,
+  "model.transformer.blocks.13.attn_norm.weight": 0.018366139382123947,
+  "model.transformer.blocks.13.ff_norm.weight": 0.01853298582136631,
+  "model.transformer.blocks.14.attn_out.weight": 0.06413659453392029,
+  "model.transformer.blocks.14.ff_out.weight": 0.07028894871473312,
+  "model.transformer.blocks.14.att_proj.weight": 0.0792565792798996,
+  "model.transformer.blocks.14.ff_proj.weight": 0.07639060914516449,
+  "model.transformer.blocks.14.attn_norm.weight": 0.018408356234431267,
+  "model.transformer.blocks.14.ff_norm.weight": 0.02323407679796219,
+  "model.transformer.blocks.15.attn_out.weight": 0.06293341517448425,
+  "model.transformer.blocks.15.ff_out.weight": 0.06709112972021103,
+  "model.transformer.blocks.15.att_proj.weight": 0.07836796343326569,
+  "model.transformer.blocks.15.ff_proj.weight": 0.07325775176286697,
+  "model.transformer.blocks.15.attn_norm.weight": 0.016633981838822365,
+  "model.transformer.blocks.15.ff_norm.weight": 0.02222909778356552,
+  "model.transformer.ff_out.weight": 0.11539409309625626
+ },
+ "beta": {
+  "none": {
+   "eq": {
+    "beta": 0.3400865409955985,
+    "r2_n": 0.7414400427873307,
+    "dr2_c3": 0.0037525967393804266,
+    "dr2_c1": 0.0004651914263616203,
+    "r2_c3_alone": 0.00835377937897527
+   },
+   "eqlastsp": {
+    "beta": 0.585741403890833,
+    "r2_n": 0.9202462090761111,
+    "dr2_c3": 0.0022577875486230153,
+    "dr2_c1": 0.00016765084455683255,
+    "r2_c3_alone": 0.006314072722220414
+   }
+  },
+  "emb": {
+   "eq": {
+    "beta": 0.34149691662377574,
+    "r2_n": 0.7439018185963461,
+    "dr2_c3": 0.003946739876123627,
+    "dr2_c1": 0.00040946361317297154,
+    "r2_c3_alone": 0.008605478715786445
+   },
+   "eqlastsp": {
+    "beta": 0.5845535504763725,
+    "r2_n": 0.9185640287393111,
+    "dr2_c3": 0.0022277318380122496,
+    "dr2_c1": 0.0001669748073976272,
+    "r2_c3_alone": 0.006543624121602587
+   }
+  },
+  "attn_all": {
+   "eq": {
+    "beta": 0.36449631389483156,
+    "r2_n": 0.7697523825590852,
+    "dr2_c3": 0.004047447721821132,
+    "dr2_c1": 0.00041239014121842644,
+    "r2_c3_alone": 0.00892825607102432
+   },
+   "eqlastsp": {
+    "beta": 0.6211361525483294,
+    "r2_n": 0.9301154911552654,
+    "dr2_c3": 0.0026082458869429886,
+    "dr2_c1": 4.130603953598845e-05,
+    "r2_c3_alone": 0.007216134759692104
+   }
+  },
+  "mlp_all": {
+   "eq": {
+    "beta": 0.47149595689654955,
+    "r2_n": 0.8084659905067904,
+    "dr2_c3": 0.007132427212602084,
+    "dr2_c1": 0.00039559747679356646,
+    "r2_c3_alone": 0.011429855494123151
+   },
+   "eqlastsp": {
+    "beta": 0.6836218708855688,
+    "r2_n": 0.9285867891631209,
+    "dr2_c3": 0.004189259025185331,
+    "dr2_c1": 0.00017498004424013454,
+    "r2_c3_alone": 0.00891810558676003
+   }
+  },
+  "blocks_0-3": {
+   "eq": {
+    "beta": 0.5061498652587935,
+    "r2_n": 0.8396540043770623,
+    "dr2_c3": 0.005730801051620969,
+    "dr2_c1": 0.0003447788358721393,
+    "r2_c3_alone": 0.009849547727144239
+   },
+   "eqlastsp": {
+    "beta": 0.7016039844647625,
+    "r2_n": 0.9307878245777752,
+    "dr2_c3": 0.004233669648663214,
+    "dr2_c1": 5.726948346584937e-05,
+    "r2_c3_alone": 0.009139398269020787
+   }
+  },
+  "blocks_4-7": {
+   "eq": {
+    "beta": 0.33133584398742694,
+    "r2_n": 0.7271510914786615,
+    "dr2_c3": 0.005458474445287798,
+    "dr2_c1": 0.0005305732945757789,
+    "r2_c3_alone": 0.01075261993647644
+   },
+   "eqlastsp": {
+    "beta": 0.5984542679464472,
+    "r2_n": 0.9236744038831836,
+    "dr2_c3": 0.00326720421219354,
+    "dr2_c1": 9.63725146249412e-05,
+    "r2_c3_alone": 0.007968662301721314
+   }
+  },
+  "blocks_8-11": {
+   "eq": {
+    "beta": 0.33138174756370997,
+    "r2_n": 0.7390057770347056,
+    "dr2_c3": 0.004001820182409878,
+    "dr2_c1": 0.00043005196265959763,
+    "r2_c3_alone": 0.00870956147835362
+   },
+   "eqlastsp": {
+    "beta": 0.5855467085236279,
+    "r2_n": 0.9208138769031103,
+    "dr2_c3": 0.0021211982062586837,
+    "dr2_c1": 0.0001559563949765641,
+    "r2_c3_alone": 0.006170802323798614
+   }
+  },
+  "blocks_12-15": {
+   "eq": {
+    "beta": 0.34008648496707317,
+    "r2_n": 0.7414399635147948,
+    "dr2_c3": 0.0037526020354157357,
+    "dr2_c1": 0.00046519090634002314,
+    "r2_c3_alone": 0.008353736287957674
+   },
+   "eqlastsp": {
+    "beta": 0.5857413313012229,
+    "r2_n": 0.9202463760205564,
+    "dr2_c3": 0.0022577880298567826,
+    "dr2_c1": 0.00016765068495635686,
+    "r2_c3_alone": 0.006314088258009387
+   }
+  },
+  "attn_0-3": {
+   "eq": {
+    "beta": 0.38776455540788984,
+    "r2_n": 0.7811079039301945,
+    "dr2_c3": 0.003809182271295849,
+    "dr2_c1": 0.00035975660976364905,
+    "r2_c3_alone": 0.008173108821670392
+   },
+   "eqlastsp": {
+    "beta": 0.6302674019571002,
+    "r2_n": 0.9277099337223468,
+    "dr2_c3": 0.0026398208259516,
+    "dr2_c1": 0.00011208453014824713,
+    "r2_c3_alone": 0.0069541756901331875
+   }
+  },
+  "attn_4-7": {
+   "eq": {
+    "beta": 0.33150795430042823,
+    "r2_n": 0.7331529894007465,
+    "dr2_c3": 0.0041006203589916135,
+    "dr2_c1": 0.0005741356279983512,
+    "r2_c3_alone": 0.00885907201588879
+   },
+   "eqlastsp": {
+    "beta": 0.5751648191958427,
+    "r2_n": 0.9228497133337896,
+    "dr2_c3": 0.002544477396654405,
+    "dr2_c1": 7.132185453987258e-05,
+    "r2_c3_alone": 0.006775660515910752
+   }
+  },
+  "attn_8-11": {
+   "eq": {
+    "beta": 0.330699854428307,
+    "r2_n": 0.7381744560960374,
+    "dr2_c3": 0.0038863887552146,
+    "dr2_c1": 0.00046105235051304864,
+    "r2_c3_alone": 0.008539396926750367
+   },
+   "eqlastsp": {
+    "beta": 0.584230848966208,
+    "r2_n": 0.9204183032870307,
+    "dr2_c3": 0.002215143722160029,
+    "dr2_c1": 0.00016029994981828617,
+    "r2_c3_alone": 0.006272633897838624
+   }
+  },
+  "attn_12-15": {
+   "eq": {
+    "beta": 0.34008673858067967,
+    "r2_n": 0.741439760002135,
+    "dr2_c3": 0.003752598528987191,
+    "dr2_c1": 0.0004651908351334428,
+    "r2_c3_alone": 0.008353737751367591
+   },
+   "eqlastsp": {
+    "beta": 0.5857413971739288,
+    "r2_n": 0.9202462185022992,
+    "dr2_c3": 0.002257786741681692,
+    "dr2_c1": 0.00016765065130091333,
+    "r2_c3_alone": 0.006314088321807227
+   }
+  },
+  "all": {
+   "eq": {
+    "beta": 0.5119057118156151,
+    "r2_n": 0.8418464203114919,
+    "dr2_c3": 0.007662805878670346,
+    "dr2_c1": 0.0003012638661185063,
+    "r2_c3_alone": 0.012772843735593604
+   },
+   "eqlastsp": {
+    "beta": 0.7284137663017746,
+    "r2_n": 0.9347368846047316,
+    "dr2_c3": 0.005118352776167409,
+    "dr2_c1": 2.421752951387024e-05,
+    "r2_c3_alone": 0.010273483608052929
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "falcon-and-cc-qc-tulu-10p__1B__default",
+ "repo": "allenai/DataDecide-falcon-and-cc-qc-tulu-10p-1B",
+ "recipe": "falcon-and-cc-qc-tulu-10p",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.4166666666666667,
+  "margin_2digit": 0.054866996742784974,
+  "acc_3digit": 0.5433333333333333,
+  "margin_3digit": 0.23931057838723063,
+  "acc_4digit": 0.5333333333333333,
+  "margin_4digit": 0.19927302468568087,
+  "acc_all": 0.49777777777777776
+ }
+}

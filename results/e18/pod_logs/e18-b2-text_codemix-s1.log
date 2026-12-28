@@ -1,0 +1,130 @@
+[e18b] built text_codemix s1: 300M tokens, α arm {'alpha_ols': -0.8811757046644961, 'alpha_mle': -1.2078303029879323, 'numbers': 466465.0, 'share_0_1': 0.36389868478878373, 'tokens_counted': 30000000}
+[e18b] text_codemix_s1: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 11s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 5s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 3s
+[e18b] text_codemix_s1 t000: {'step': 0, 'tokens': 0, 'eq': 0.37440025084370004, 'prose': 0.9005979083856382}
+[e18b] text_codemix_s1 step 0/2288 loss 2.990 4k tok/s
+[e18b] text_codemix_s1 step 25/2288 loss 2.990 48k tok/s
+[e18b] text_codemix_s1 step 50/2288 loss 2.996 64k tok/s
+[e18b] text_codemix_s1 step 75/2288 loss 3.077 72k tok/s
+[e18b] text_codemix_s1 step 100/2288 loss 2.946 77k tok/s
+[e18b] text_codemix_s1 step 125/2288 loss 3.059 80k tok/s
+[e18b] text_codemix_s1 step 150/2288 loss 2.974 83k tok/s
+[e18b] text_codemix_s1 step 175/2288 loss 2.997 84k tok/s
+[e18b] text_codemix_s1 step 200/2288 loss 2.956 86k tok/s
+[e18b] text_codemix_s1 step 225/2288 loss 3.047 87k tok/s
+[e18b] text_codemix_s1 step 250/2288 loss 3.005 88k tok/s
+[e18b] text_codemix_s1 step 275/2288 loss 3.112 89k tok/s
+[e18b] text_codemix_s1 step 300/2288 loss 3.025 89k tok/s
+[e18b] text_codemix_s1 step 325/2288 loss 3.010 90k tok/s
+[e18b] text_codemix_s1 step 350/2288 loss 3.075 90k tok/s
+[e18b] text_codemix_s1 step 375/2288 loss 3.060 91k tok/s
+[e18b] text_codemix_s1 step 400/2288 loss 3.015 91k tok/s
+[e18b] text_codemix_s1 step 425/2288 loss 3.016 91k tok/s
+[e18b] text_codemix_s1 step 450/2288 loss 3.037 92k tok/s
+[e18b] text_codemix_s1 step 475/2288 loss 3.063 92k tok/s
+[e18b] text_codemix_s1 step 500/2288 loss 3.000 92k tok/s
+[e18b] text_codemix_s1 step 525/2288 loss 3.033 92k tok/s
+[e18b] text_codemix_s1 step 550/2288 loss 3.019 93k tok/s
+[e18b] text_codemix_s1 step 575/2288 loss 2.996 93k tok/s
+[e18b] text_codemix_s1 step 600/2288 loss 3.046 93k tok/s
+[e18b] text_codemix_s1 step 625/2288 loss 3.023 93k tok/s
+[e18b] text_codemix_s1 step 650/2288 loss 2.955 93k tok/s
+[e18b] text_codemix_s1 step 675/2288 loss 2.957 93k tok/s
+[e18b] text_codemix_s1 step 700/2288 loss 3.077 93k tok/s
+[e18b] text_codemix_s1 step 725/2288 loss 3.022 94k tok/s
+[e18b] text_codemix_s1 step 750/2288 loss 2.929 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 996 prompts kept (6057 tried) in 23s
+[beta-fine] seed 46: 998 prompts kept (5528 tried) in 20s
+[beta-fine] seed 47: 998 prompts kept (5532 tried) in 21s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1134 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1103 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1104 tried) in 4s
+[e18b] text_codemix_s1 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.29261902204291274, 'prose': 0.8498842825760031}
+[e18b] text_codemix_s1 step 775/2288 loss 3.016 87k tok/s
+[e18b] text_codemix_s1 step 800/2288 loss 2.960 88k tok/s
+[e18b] text_codemix_s1 step 825/2288 loss 2.966 88k tok/s
+[e18b] text_codemix_s1 step 850/2288 loss 3.017 88k tok/s
+[e18b] text_codemix_s1 step 875/2288 loss 3.002 88k tok/s
+[e18b] text_codemix_s1 step 900/2288 loss 3.006 89k tok/s
+[e18b] text_codemix_s1 step 925/2288 loss 2.883 89k tok/s
+[e18b] text_codemix_s1 step 950/2288 loss 2.911 89k tok/s
+[e18b] text_codemix_s1 step 975/2288 loss 2.988 89k tok/s
+[e18b] text_codemix_s1 step 1000/2288 loss 3.032 89k tok/s
+[e18b] text_codemix_s1 step 1025/2288 loss 3.042 90k tok/s
+[e18b] text_codemix_s1 step 1050/2288 loss 3.012 90k tok/s
+[e18b] text_codemix_s1 step 1075/2288 loss 3.065 90k tok/s
+[e18b] text_codemix_s1 step 1100/2288 loss 2.953 90k tok/s
+[e18b] text_codemix_s1 step 1125/2288 loss 3.054 90k tok/s
+[e18b] text_codemix_s1 step 1150/2288 loss 3.066 90k tok/s
+[e18b] text_codemix_s1 step 1175/2288 loss 3.039 90k tok/s
+[e18b] text_codemix_s1 step 1200/2288 loss 3.023 91k tok/s
+[e18b] text_codemix_s1 step 1225/2288 loss 3.107 91k tok/s
+[e18b] text_codemix_s1 step 1250/2288 loss 3.033 91k tok/s
+[e18b] text_codemix_s1 step 1275/2288 loss 2.960 91k tok/s
+[e18b] text_codemix_s1 step 1300/2288 loss 3.054 91k tok/s
+[e18b] text_codemix_s1 step 1325/2288 loss 2.998 91k tok/s
+[e18b] text_codemix_s1 step 1350/2288 loss 3.009 91k tok/s
+[e18b] text_codemix_s1 step 1375/2288 loss 2.873 91k tok/s
+[e18b] text_codemix_s1 step 1400/2288 loss 2.960 91k tok/s
+[e18b] text_codemix_s1 step 1425/2288 loss 2.994 92k tok/s
+[e18b] text_codemix_s1 step 1450/2288 loss 2.965 92k tok/s
+[e18b] text_codemix_s1 step 1475/2288 loss 2.972 92k tok/s
+[e18b] text_codemix_s1 step 1500/2288 loss 2.943 92k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1872 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1780 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1816 tried) in 9s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1011 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1013 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 4s
+[e18b] text_codemix_s1 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.34816535156959993, 'prose': 0.9113214595796847}
+[e18b] text_codemix_s1 step 1525/2288 loss 2.955 90k tok/s
+[e18b] text_codemix_s1 step 1550/2288 loss 3.033 90k tok/s
+[e18b] text_codemix_s1 step 1575/2288 loss 3.012 90k tok/s
+[e18b] text_codemix_s1 step 1600/2288 loss 2.862 90k tok/s
+[e18b] text_codemix_s1 step 1625/2288 loss 2.987 91k tok/s
+[e18b] text_codemix_s1 step 1650/2288 loss 2.933 91k tok/s
+[e18b] text_codemix_s1 step 1675/2288 loss 3.037 91k tok/s
+[e18b] text_codemix_s1 step 1700/2288 loss 2.931 91k tok/s
+[e18b] text_codemix_s1 step 1725/2288 loss 2.932 91k tok/s
+[e18b] text_codemix_s1 step 1750/2288 loss 2.929 91k tok/s
+[e18b] text_codemix_s1 step 1775/2288 loss 3.062 91k tok/s
+[e18b] text_codemix_s1 step 1800/2288 loss 3.027 91k tok/s
+[e18b] text_codemix_s1 step 1825/2288 loss 3.020 91k tok/s
+[e18b] text_codemix_s1 step 1850/2288 loss 2.997 91k tok/s
+[e18b] text_codemix_s1 step 1875/2288 loss 2.939 91k tok/s
+[e18b] text_codemix_s1 step 1900/2288 loss 2.905 91k tok/s
+[e18b] text_codemix_s1 step 1925/2288 loss 2.980 91k tok/s
+[e18b] text_codemix_s1 step 1950/2288 loss 3.018 92k tok/s
+[e18b] text_codemix_s1 step 1975/2288 loss 2.982 92k tok/s
+[e18b] text_codemix_s1 step 2000/2288 loss 2.992 92k tok/s
+[e18b] text_codemix_s1 step 2025/2288 loss 2.917 92k tok/s
+[e18b] text_codemix_s1 step 2050/2288 loss 2.980 92k tok/s
+[e18b] text_codemix_s1 step 2075/2288 loss 3.034 92k tok/s
+[e18b] text_codemix_s1 step 2100/2288 loss 2.952 92k tok/s
+[e18b] text_codemix_s1 step 2125/2288 loss 3.048 92k tok/s
+[e18b] text_codemix_s1 step 2150/2288 loss 2.892 92k tok/s
+[e18b] text_codemix_s1 step 2175/2288 loss 3.034 92k tok/s
+[e18b] text_codemix_s1 step 2200/2288 loss 2.994 92k tok/s
+[e18b] text_codemix_s1 step 2225/2288 loss 3.188 92k tok/s
+[e18b] text_codemix_s1 step 2250/2288 loss 2.995 92k tok/s
+[e18b] text_codemix_s1 step 2275/2288 loss 3.003 92k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1679 tried) in 7s
+[beta-fine] seed 46: 1000 prompts kept (1690 tried) in 7s
+[beta-fine] seed 47: 1000 prompts kept (1713 tried) in 7s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1014 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1011 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1020 tried) in 4s
+[e18b] text_codemix_s1 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.3602667901494704, 'prose': 0.9783203483025696}

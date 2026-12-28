@@ -1,0 +1,32 @@
+{
+ "arm": "code",
+ "docs": 97,
+ "tokens": 60596,
+ "numbers": 688,
+ "numbers_per_1k_tokens": 11.353884744867647,
+ "mean_number_bits": 4.211459532106473,
+ "median_number_bits": 3.6727488040924072,
+ "mean_number_token_bits": 4.163051951277663,
+ "mean_bits_3plus_digits": 6.4263876790858125,
+ "share_0_or_1": 0.3444767441860465,
+ "mean_other_token_bits": 2.473331928253174,
+ "by_digits": {
+  "1": {
+   "n": 378,
+   "mean_bits": 2.8021910817151943
+  },
+  "2": {
+   "n": 178,
+   "mean_bits": 5.561644694166195
+  },
+  "3": {
+   "n": 60,
+   "mean_bits": 6.448871019793054
+  },
+  "4": {
+   "n": 72,
+   "mean_bits": 6.407651561829779
+  }
+ },
+ "sample": "package com.dwarfeng.judge.stack.handler;\n\nimport com.dwarfeng.judge.stack.bean.entity.JudgerInfo;\nimport com.dwarfeng.subgrade.stack.exception.HandlerException;\nimport com.dwarfeng.subgrade.stack.handler.Handler;\n\n/**\n * \u5224\u65ad\u5668\u5904\u7406\u5668\u3002\n *\n * @author DwArFeng\n * @since beta-1.0.0\n */\npublic interface JudgerHandler extends Handler {\n\n    /**\n     * \u6839\u636e\u6307\u5b9a\u7684\u5224\u65ad\u5668\u4fe1\u606f\u6784\u9020\u4e00\u4e2a\u5224\u65ad\u5668\u3002\n     *\n     * @param judgerInfo \u5224\u65ad\u5668\u4fe1\u606f\u3002"
+}

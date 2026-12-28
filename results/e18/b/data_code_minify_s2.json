@@ -1,0 +1,29 @@
+{
+ "arm": "code_minify",
+ "seed": 2,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.004714587622558,
+  "alpha_mle": -1.2086946724999814,
+  "numbers": 510113.0,
+  "share_0_1": 0.38769057052064937,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.157417361124814,
+  "alpha_mle": -1.1347647268183214,
+  "numbers": 503397.0,
+  "share_0_1": 0.22269302359767737,
+  "tokens_counted": 30000000
+ },
+ "layout_arm": {
+  "numbers": 77642,
+  "per_1k_after_digit_comma": 130.4577419437933,
+  "per_1k_glued_left": 653.0743669663326,
+  "comma_space_share": 0.0
+ },
+ "example_arm_text": "<issue_start><issue_comment>Title: Add build steps\nusername_0: Hey there! I was wanting to test out Boostnote Next in its current state,but I'm not entirely sure how to get all the dependencies setup. I've never worked with Electron or Yarn before,so it's a bit of a pain to stumble through the build process unguided.  \r\nAre there plans to add build instructions soon?  \r\nThanks!\n<issue_comment>username_1: We'll clean up all scripts soon! For now,`npm install && npm start` should just work.<issue_closed><issue_start><issue_comment>Title: Allow users to just set monitoring.cluster_uuid\nusername_0: Currently there is a bug in libbeat which allows users to set `monitoring.cluster_uuid` only if there is also a monitoring reporter configured. This does not allow Metricbeat's `beat` module to monitor a beat that wants to specify this setting.\r\n\r\nThis PR fixes this bug by:\r\n- parsing out the `monitoring.cluster_uuid` setting before the reporter configuration is done;\r\n- exposing the parsed out value via the monitoring registry,regardless of whether monitoring is enabled or not. This allows the `GET state` API to use,so Metricbeat's `beat` module may be able to fetch it; and\r\n- considering monitoring as disabled if the only setting under `monitoring` is `cluster_uuid`,as we expect the other settings to be related to the reporter (`monitoring.elasticsearch.*`).\r\n\r\nThis PR also does a bit of cleanup by extracting the monitoring setup code out of `(*Beat).launch` and into its own method.\n<issue_comment>username_1: Pinging @elastic/stack-monitoring (Stack monitoring)\n<issue_comment>username_2",
+ "seconds": 887.5908551216125
+}

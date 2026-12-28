@@ -1,0 +1,23 @@
+{
+ "arm": "text_eq",
+ "seed": 1,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.1926334675888945,
+  "alpha_mle": -1.0925337684984908,
+  "numbers": 458298.0,
+  "share_0_1": 0.12740618549502725,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.2011366435917765,
+  "alpha_mle": -1.1008865270055839,
+  "numbers": 467362.0,
+  "share_0_1": 0.13196622746393588,
+  "tokens_counted": 30000000
+ },
+ "example_arm_text": "An Internet-of-Things (IoT) and M2M professional services & technology consultancy, and hardware and software development company. We have specialist skills in working with IoT Application Enablement Platform\u2019s (AEP\u2019s), analytics, and many different types of embedded hardware, sensor, and wireless solutions. We also advise businesses in M2M & IoT verticals on new products and services strategies, as well as corporate, enterprise, and government entities looking for real-time sensor information to power advanced analytics insights and decision making capabilities.\nWe specialise as an Internet-of-Things (IoT) & M2M professional services consultancy, and in IoT software & hardware development guidance. We\u2019ll help with the high-level strategy, and the detailed technical views - and yes, the details are important!\nAssistance with the development of rapid M2M & IoT Proof-of-Concepts (PoC\u2019s) \u2014 lower business risks by testing the validity of ideas, before production run commitments. This is end-to-end solutions also, not just connecting devices.\nWe can provide professional software development for Libelium\u2019s WaspMote based Plug & Sense sensors and Meshlium embedded Linux OS gateway hubs. There are cost-effective wireless Smart-City, Smart-Ag, Smart-Water, Smart-Metering, Smart-Parking, Smart-Security, and Smart-Environment sensors.\nProviding consulting and software API integration development skills for customers using the global Jasper Wireless IoT platform. Jasper\u2019s API\u2019s allow detailed cellular M2M device and plan management. M2M DevKits are available also.\nWe provide full-spectrum M2M & IoT consultancy and professional services to businesses and start-ups seeking guidance and advice on their IoT product development and transition strategies. We show how to enable real-time connected smart products and services.\nNeed to submit your",
+ "seconds": 247.02683854103088
+}

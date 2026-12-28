@@ -1,0 +1,147 @@
+[e18b] built control s1: 300M tokens, α arm {'alpha_ols': -1.2013795988181502, 'alpha_mle': -1.0911350654044127, 'numbers': 471686.0, 'share_0_1': 0.12602239625513584, 'tokens_counted': 30000000}
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 55s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 60s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 51s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 30s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 30s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 39s
+[e18b] control_s1 t000: {'step': 0, 'tokens': 0, 'eq': 0.37439992223243657, 'prose': 0.9005944755314658}
+[e18b] control_s1 step 0/2288 loss 2.994 0k tok/s
+[e18b] control_s1 step 25/2288 loss 2.950 8k tok/s
+[e18b] control_s1 step 50/2288 loss 2.956 13k tok/s
+[e18b] control_s1 step 75/2288 loss 3.011 15k tok/s
+[e18b] control_s1 step 100/2288 loss 2.946 17k tok/s
+[e18b] control_s1 step 125/2288 loss 3.028 18k tok/s
+[e18b] control_s1 step 150/2288 loss 2.915 19k tok/s
+[e18b] control_s1 step 175/2288 loss 3.000 20k tok/s
+[e18b] control_s1 step 200/2288 loss 3.001 21k tok/s
+[e18b] control_s1 step 225/2288 loss 3.032 21k tok/s
+[e18b] control_s1 step 250/2288 loss 2.986 21k tok/s
+[e18b] control_s1 step 275/2288 loss 3.107 22k tok/s
+[e18b] control_s1 step 300/2288 loss 3.063 22k tok/s
+[e18b] control_s1 step 325/2288 loss 2.993 22k tok/s
+[e18b] control_s1 step 350/2288 loss 3.042 22k tok/s
+[e18b] control_s1 step 375/2288 loss 3.023 23k tok/s
+[e18b] control_s1 step 400/2288 loss 2.986 23k tok/s
+[e18b] control_s1 step 425/2288 loss 3.040 23k tok/s
+[e18b] control_s1 step 450/2288 loss 3.030 23k tok/s
+[e18b] control_s1 step 475/2288 loss 2.998 23k tok/s
+[e18b] control_s1 step 500/2288 loss 2.964 23k tok/s
+[e18b] control_s1 step 525/2288 loss 3.031 23k tok/s
+[e18b] control_s1 step 550/2288 loss 3.028 24k tok/s
+[e18b] control_s1 step 575/2288 loss 2.989 24k tok/s
+[e18b] control_s1 step 600/2288 loss 3.025 24k tok/s
+[e18b] control_s1 step 625/2288 loss 3.020 24k tok/s
+[e18b] control_s1 step 650/2288 loss 3.000 24k tok/s
+[e18b] control_s1 step 675/2288 loss 2.964 24k tok/s
+[e18b] control_s1 step 700/2288 loss 3.065 24k tok/s
+[e18b] control_s1 step 725/2288 loss 3.020 24k tok/s
+[e18b] control_s1 step 750/2288 loss 2.944 24k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1358 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1358 tried) in 17s
+[beta-fine] seed 47: 1000 prompts kept (1367 tried) in 16s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1055 tried) in 13s
+[beta-fine] seed 46: 1000 prompts kept (1058 tried) in 14s
+[beta-fine] seed 47: 1000 prompts kept (1066 tried) in 30s
+[e18b] control_s1 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.29625358097766635, 'prose': 0.7402771374806091}
+[e18b] control_s1 step 775/2288 loss 3.012 24k tok/s
+[e18b] control_s1 step 800/2288 loss 2.967 24k tok/s
+[e18b] control_s1 step 825/2288 loss 2.986 24k tok/s
+[e18b] control_s1 step 850/2288 loss 3.014 24k tok/s
+[e18b] control_s1 step 875/2288 loss 2.990 24k tok/s
+[e18b] control_s1 step 900/2288 loss 3.000 24k tok/s
+[e18b] control_s1 step 925/2288 loss 2.860 24k tok/s
+[e18b] control_s1 step 950/2288 loss 2.895 24k tok/s
+[e18b] control_s1 step 975/2288 loss 3.028 24k tok/s
+[e18b] control_s1 step 1000/2288 loss 3.004 24k tok/s
+[e18b] control_s1 step 1025/2288 loss 3.041 24k tok/s
+[e18b] control_s1 step 1050/2288 loss 3.048 24k tok/s
+[e18b] control_s1 step 1075/2288 loss 3.014 25k tok/s
+[e18b] control_s1 step 1100/2288 loss 2.990 25k tok/s
+[e18b] control_s1 step 1125/2288 loss 3.028 25k tok/s
+[e18b] control_s1 step 1150/2288 loss 3.047 25k tok/s
+[e18b] control_s1 step 1175/2288 loss 3.039 25k tok/s
+[e18b] control_s1 step 1200/2288 loss 3.021 25k tok/s
+[e18b] control_s1 step 1225/2288 loss 3.070 26k tok/s
+[e18b] control_s1 step 1250/2288 loss 3.019 26k tok/s
+[e18b] control_s1 step 1275/2288 loss 2.962 26k tok/s
+[e18b] control_s1 step 1300/2288 loss 3.042 26k tok/s
+[e18b] control_s1 step 1325/2288 loss 2.992 26k tok/s
+[e18b] control_s1 step 1350/2288 loss 3.016 26k tok/s
+[e18b] control_s1 step 1375/2288 loss 2.900 26k tok/s
+[e18b] control_s1 step 1400/2288 loss 2.947 27k tok/s
+[e18b] control_s1 step 1425/2288 loss 2.962 27k tok/s
+[e18b] control_s1 step 1450/2288 loss 2.978 27k tok/s
+[e18b] control_s1 step 1475/2288 loss 3.005 27k tok/s
+[e18b] control_s1 step 1500/2288 loss 2.960 27k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1383 tried) in 23s
+[beta-fine] seed 46: 1000 prompts kept (1380 tried) in 34s
+[beta-fine] seed 47: 1000 prompts kept (1358 tried) in 31s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1022 tried) in 11s
+[beta-fine] seed 46: 1000 prompts kept (1025 tried) in 22s
+[beta-fine] seed 47: 1000 prompts kept (1031 tried) in 15s
+[e18b] control_s1 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.34227094330852853, 'prose': 0.8408531450457624}
+[e18b] control_s1 step 1525/2288 loss 2.974 27k tok/s
+[e18b] control_s1 step 1550/2288 loss 3.010 27k tok/s
+[e18b] control_s1 step 1575/2288 loss 2.959 27k tok/s
+[e18b] control_s1 step 1600/2288 loss 2.790 27k tok/s
+[e18b] control_s1 step 1625/2288 loss 2.988 27k tok/s
+[e18b] control_s1 step 1650/2288 loss 2.970 27k tok/s
+[e18b] control_s1 step 1675/2288 loss 3.026 27k tok/s
+[e18b] control_s1 step 1700/2288 loss 2.939 27k tok/s
+[e18b] control_s1 step 1725/2288 loss 2.919 27k tok/s
+[e18b] control_s1 step 1750/2288 loss 2.919 27k tok/s
+[e18b] control_s1 step 1775/2288 loss 3.042 27k tok/s
+[e18b] control_s1 step 1800/2288 loss 3.025 27k tok/s
+[e18b] control_s1 step 1825/2288 loss 2.985 27k tok/s
+[e18b] control_s1 step 1850/2288 loss 2.997 28k tok/s
+[e18b] control_s1 step 1875/2288 loss 2.931 28k tok/s
+[e18b] control_s1 step 1900/2288 loss 2.919 28k tok/s
+[e18b] control_s1 step 1925/2288 loss 2.994 28k tok/s
+[e18b] control_s1 step 1950/2288 loss 2.965 28k tok/s
+[e18b] control_s1 step 1975/2288 loss 2.980 28k tok/s
+[e18b] control_s1 step 2000/2288 loss 2.984 28k tok/s
+[e18b] control_s1 step 2025/2288 loss 2.911 29k tok/s
+[e18b] control_s1 step 2050/2288 loss 2.945 29k tok/s
+[e18b] control_s1 step 2075/2288 loss 2.974 29k tok/s
+[e18b] control_s1 step 2100/2288 loss 2.960 29k tok/s
+[e18b] control_s1 step 2125/2288 loss 2.998 29k tok/s
+[e18b] control_s1 step 2150/2288 loss 2.904 29k tok/s
+[e18b] control_s1 step 2175/2288 loss 3.030 30k tok/s
+[e18b] control_s1 step 2200/2288 loss 3.035 30k tok/s
+[e18b] control_s1 step 2225/2288 loss 3.149 30k tok/s
+[e18b] control_s1 step 2250/2288 loss 2.963 30k tok/s
+[e18b] control_s1 step 2275/2288 loss 2.969 30k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1326 tried) in 12s
+[beta-fine] seed 46: 1000 prompts kept (1382 tried) in 14s
+[beta-fine] seed 47: 1000 prompts kept (1351 tried) in 13s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1024 tried) in 11s
+[beta-fine] seed 46: 1000 prompts kept (1023 tried) in 12s
+[beta-fine] seed 47: 1000 prompts kept (1042 tried) in 11s
+[e18b] control_s1 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.3644282263564201, 'prose': 0.9113665209988301}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 509, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 502, in main
+    train(a.arm, a.seed, a.device, a.micro, a.accum, a.lr, a.batch, a.tokens)
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 406, in train
+    data = build(arm, seed, tokens)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 359, in build
+    arm_t = arm_tokens(arm, n_arm, seed, tok, pool)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 280, in arm_tokens
+    a = np.concatenate([np.append(d, EOS).astype(np.uint16) for d in ds])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: need at least one array to concatenate

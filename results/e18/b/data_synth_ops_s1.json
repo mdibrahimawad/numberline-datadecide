@@ -1,0 +1,23 @@
+{
+ "arm": "synth_ops",
+ "seed": 1,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.2723065480476932,
+  "alpha_mle": -1.1577331785188687,
+  "numbers": 8522411.0,
+  "share_0_1": 0.30756038402747765,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.2016847560861434,
+  "alpha_mle": -1.1518977565586574,
+  "numbers": 3126835.0,
+  "share_0_1": 0.29065045005572726,
+  "tokens_counted": 30000000
+ },
+ "example_arm_text": "Between 0 and 9 there are 8 whole numbers. There were 100 steps and then 0 more, so 100 steps in total. There were 25 tickets and then 1 more, so 26 tickets in total. Between 1 and 21 there are 19 whole numbers. 1285 stones is more than 600 stones. 331 is larger than 0. Half of 6812 is 3406. If you add 15 to 9762 you get 9777. 500 birds is more than 1 birds. We had 2012 chairs, gave away 539, and kept 1473. 32 is larger than 5. 1 is less than 23, and 23 is greater than 1. 8 and 1 together make 9. 12 plus 2 equals 14. Twice 7 is 14. We had 2010 cars, gave away 2, and kept 2008. The difference between 8 and 7 is 1. 200 plus 2 equals 202. 2013 is larger than 0. Is 579 bigger than 6? Yes, 579 is bigger. 1 books is more than 0 books. 16 is larger than 0. 0 is smaller than 4. 1 minus 0 is 1. 2 and 0 together make 2. Is 2 bigger than 1? Yes, 2 is bigger. Half of 8344 is 4172. Take 23 away from 2713 and 2690 are left. There were 22 trees and then 0 more, so 22 trees in total. 3 items is more than 0 items. 0 is less than 1, and 1 is greater than 0. We had 9 chairs, gave away 1, and kept 8. Between 0 and 2 there are 1 whole numbers. 4 is not equal to 0. 0 is smaller than 1. 150 tickets is more than 9 tickets. 3 is smaller than 169. There were 23 steps and then 20 more, so 43 steps in total. 652 is larger than 0. Twice 0 is 0. 9 coins is more than 0 coins. Twice 2 is 4. Twice 1 is 2. Is 0 bigger than 1? No,",
+ "seconds": 179.68731713294983
+}

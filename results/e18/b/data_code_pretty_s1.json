@@ -1,0 +1,29 @@
+{
+ "arm": "code_pretty",
+ "seed": 1,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.03388549938243,
+  "alpha_mle": -1.2359802726080458,
+  "numbers": 601078.0,
+  "share_0_1": 0.38358915149115425,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.1761161845596395,
+  "alpha_mle": -1.1412187845099908,
+  "numbers": 509262.0,
+  "share_0_1": 0.23282711060318656,
+  "tokens_counted": 30000000
+ },
+ "layout_arm": {
+  "numbers": 88148,
+  "per_1k_after_digit_comma": 0.0,
+  "per_1k_glued_left": 466.7037255524799,
+  "comma_space_share": 0.9999200007111048
+ },
+ "example_arm_text": "---\nlayout: post\ndate: '2015-09-19'\ntitle: \"Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\"\ncategory: Sleeves\ntags: [Sleeves]\n---\n### Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\nJust **$214.99**\n### \n\n&nbsp;\n<a href = \"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src = \"//www.eudances.com/6343-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt = \"After Six Lux Chiffon Bridesmaids Dress 6676\" style = \"width:100%;\" /></a>\n\n<!-- break --><a href = \"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src = \"//www.eudances.com/6342-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt = \"After Six Lux Chiffon Bridesmaids Dress 6676\" style = \"width:100%;\" /></a>\nBuy it: [https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html](https://www.eudances.com/en/sleeves/2298-after-six-lux",
+ "seconds": 111.39018082618713
+}

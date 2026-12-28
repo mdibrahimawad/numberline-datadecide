@@ -1,0 +1,134 @@
+{
+ "EleutherAI/pythia-12b": {
+  "succ_join": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "succ_sp": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "max_join": {
+   "acc": 0.5683333333333334,
+   "acc_same_digits": 0.6666666666666666,
+   "acc_diff_digits": 0.5364238410596026,
+   "margin": 0.08917319357395172
+  },
+  "max_sp": {
+   "acc": 0.6066666666666667,
+   "acc_same_digits": 0.5986394557823129,
+   "acc_diff_digits": 0.609271523178808,
+   "margin": 0.2647784885764122
+  },
+  "min_join": {
+   "acc": 0.6116666666666667,
+   "acc_same_digits": 0.6394557823129252,
+   "acc_diff_digits": 0.6026490066225165,
+   "margin": 0.25029647757609685
+  },
+  "min_sp": {
+   "acc": 0.5683333333333334,
+   "acc_same_digits": 0.7142857142857143,
+   "acc_diff_digits": 0.5209713024282561,
+   "margin": 0.141823617964983
+  },
+  "prose": {
+   "acc": 0.68,
+   "acc_same_digits": 0.6258503401360545,
+   "acc_diff_digits": 0.6975717439293598,
+   "margin": 0.8389154700189829
+  }
+ },
+ "allenai/OLMo-2-1124-13B": {
+  "succ_join": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "succ_sp": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "max_join": {
+   "acc": 0.9116666666666666,
+   "acc_same_digits": 0.9659863945578231,
+   "acc_diff_digits": 0.8940397350993378,
+   "margin": 2.7517021695516695
+  },
+  "max_sp": {
+   "acc": 0.955,
+   "acc_same_digits": 0.9591836734693877,
+   "acc_diff_digits": 0.9536423841059603,
+   "margin": 3.219316472150773
+  },
+  "min_join": {
+   "acc": 0.9016666666666666,
+   "acc_same_digits": 0.8775510204081632,
+   "acc_diff_digits": 0.9094922737306843,
+   "margin": 2.43147212900687
+  },
+  "min_sp": {
+   "acc": 0.935,
+   "acc_same_digits": 0.9319727891156463,
+   "acc_diff_digits": 0.9359823399558499,
+   "margin": 2.7502510083746166
+  },
+  "prose": {
+   "acc": 0.9883333333333333,
+   "acc_same_digits": 1.0,
+   "acc_diff_digits": 0.9845474613686535,
+   "margin": 5.7167984340976306
+  }
+ },
+ "Qwen/Qwen2.5-14B": {
+  "succ_join": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "succ_sp": {
+   "acc": 1.0,
+   "acc_2d": 1.0,
+   "acc_3d": 1.0,
+   "acc_4d": 1.0
+  },
+  "max_join": {
+   "acc": 0.775,
+   "acc_same_digits": 0.7619047619047619,
+   "acc_diff_digits": 0.7792494481236203,
+   "margin": 1.2027237301071485
+  },
+  "max_sp": {
+   "acc": 0.8566666666666667,
+   "acc_same_digits": 0.9455782312925171,
+   "acc_diff_digits": 0.8278145695364238,
+   "margin": 1.3178939088682333
+  },
+  "min_join": {
+   "acc": 0.925,
+   "acc_same_digits": 0.9455782312925171,
+   "acc_diff_digits": 0.9183222958057395,
+   "margin": 2.07197984966139
+  },
+  "min_sp": {
+   "acc": 0.945,
+   "acc_same_digits": 1.0,
+   "acc_diff_digits": 0.9271523178807947,
+   "margin": 2.355083777830005
+  },
+  "prose": {
+   "acc": 0.93,
+   "acc_same_digits": 1.0,
+   "acc_diff_digits": 0.9072847682119205,
+   "margin": 2.275716753701369
+  }
+ }
+}

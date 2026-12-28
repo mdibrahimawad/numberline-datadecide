@@ -1,0 +1,104 @@
+[e18b] built synth_ops s0: 300M tokens, α arm {'alpha_ols': -1.2749063541834165, 'alpha_mle': -1.1579004702650426, 'numbers': 8520807.0, 'share_0_1': 0.30799383203961783, 'tokens_counted': 30000000}
+[e18b] synth_ops_s0: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 12s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 11s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 10s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 9s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 8s
+[e18b] synth_ops_s0 t000: {'step': 0, 'tokens': 0, 'eq': 0.37439992223243657, 'prose': 0.9005944755314658}
+[e18b] synth_ops_s0 step 0/2288 loss 2.747 2k tok/s
+[e18b] synth_ops_s0 step 25/2288 loss 2.412 27k tok/s
+[e18b] synth_ops_s0 step 50/2288 loss 2.332 35k tok/s
+[e18b] synth_ops_s0 step 75/2288 loss 2.275 39k tok/s
+[e18b] synth_ops_s0 step 100/2288 loss 2.279 41k tok/s
+[e18b] synth_ops_s0 step 125/2288 loss 2.598 43k tok/s
+[e18b] synth_ops_s0 step 150/2288 loss 2.397 44k tok/s
+[e18b] synth_ops_s0 step 175/2288 loss 2.489 44k tok/s
+[e18b] synth_ops_s0 step 200/2288 loss 2.541 45k tok/s
+[e18b] synth_ops_s0 step 225/2288 loss 2.488 46k tok/s
+[e18b] synth_ops_s0 step 250/2288 loss 2.554 46k tok/s
+[e18b] synth_ops_s0 step 275/2288 loss 2.271 46k tok/s
+[e18b] synth_ops_s0 step 300/2288 loss 2.334 47k tok/s
+[e18b] synth_ops_s0 step 325/2288 loss 2.598 47k tok/s
+[e18b] synth_ops_s0 step 350/2288 loss 2.524 47k tok/s
+[e18b] synth_ops_s0 step 375/2288 loss 2.457 47k tok/s
+[e18b] synth_ops_s0 step 400/2288 loss 2.487 47k tok/s
+[e18b] synth_ops_s0 step 425/2288 loss 2.378 48k tok/s
+[e18b] synth_ops_s0 step 450/2288 loss 2.485 48k tok/s
+[e18b] synth_ops_s0 step 475/2288 loss 2.393 48k tok/s
+[e18b] synth_ops_s0 step 500/2288 loss 2.527 48k tok/s
+[e18b] synth_ops_s0 step 525/2288 loss 2.398 48k tok/s
+[e18b] synth_ops_s0 step 550/2288 loss 2.354 48k tok/s
+[e18b] synth_ops_s0 step 575/2288 loss 2.470 48k tok/s
+[e18b] synth_ops_s0 step 600/2288 loss 2.310 48k tok/s
+[e18b] synth_ops_s0 step 625/2288 loss 2.433 48k tok/s
+[e18b] synth_ops_s0 step 650/2288 loss 2.373 48k tok/s
+[e18b] synth_ops_s0 step 675/2288 loss 2.134 49k tok/s
+[e18b] synth_ops_s0 step 700/2288 loss 2.342 49k tok/s
+[e18b] synth_ops_s0 step 725/2288 loss 2.353 49k tok/s
+[e18b] synth_ops_s0 step 750/2288 loss 2.184 49k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 958 prompts kept (10277 tried) in 49s
+[beta-fine] seed 46: 959 prompts kept (10134 tried) in 48s
+[beta-fine] seed 47: 956 prompts kept (10178 tried) in 50s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 4 prompts kept (99851 tried) in 210s
+[beta-fine] seed 46: 5 prompts kept (99826 tried) in 208s
+[beta-fine] seed 47: 2 prompts kept (99868 tried) in 208s
+[e18b] synth_ops_s0 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.36100561718548324, 'prose': nan}
+[e18b] synth_ops_s0 step 775/2288 loss 2.652 36k tok/s
+[e18b] synth_ops_s0 step 800/2288 loss 2.285 36k tok/s
+[e18b] synth_ops_s0 step 825/2288 loss 2.461 36k tok/s
+[e18b] synth_ops_s0 step 850/2288 loss 2.368 37k tok/s
+[e18b] synth_ops_s0 step 875/2288 loss 2.328 37k tok/s
+[e18b] synth_ops_s0 step 900/2288 loss 2.642 37k tok/s
+[e18b] synth_ops_s0 step 925/2288 loss 2.442 37k tok/s
+[e18b] synth_ops_s0 step 950/2288 loss 2.516 38k tok/s
+[e18b] synth_ops_s0 step 975/2288 loss 2.350 38k tok/s
+[e18b] synth_ops_s0 step 1000/2288 loss 2.433 38k tok/s
+[e18b] synth_ops_s0 step 1025/2288 loss 2.429 38k tok/s
+[e18b] synth_ops_s0 step 1050/2288 loss 2.379 38k tok/s
+[e18b] synth_ops_s0 step 1075/2288 loss 2.386 39k tok/s
+[e18b] synth_ops_s0 step 1100/2288 loss 2.333 39k tok/s
+[e18b] synth_ops_s0 step 1125/2288 loss 2.445 39k tok/s
+[e18b] synth_ops_s0 step 1150/2288 loss 2.541 39k tok/s
+[e18b] synth_ops_s0 step 1175/2288 loss 2.220 39k tok/s
+[e18b] synth_ops_s0 step 1200/2288 loss 2.445 40k tok/s
+[e18b] synth_ops_s0 step 1225/2288 loss 2.519 40k tok/s
+[e18b] synth_ops_s0 step 1250/2288 loss 2.342 40k tok/s
+[e18b] synth_ops_s0 step 1275/2288 loss 2.367 40k tok/s
+[e18b] synth_ops_s0 step 1300/2288 loss 2.401 40k tok/s
+[e18b] synth_ops_s0 step 1325/2288 loss 2.352 40k tok/s
+[e18b] synth_ops_s0 step 1350/2288 loss 2.542 41k tok/s
+[e18b] synth_ops_s0 step 1375/2288 loss 2.603 41k tok/s
+[e18b] synth_ops_s0 step 1400/2288 loss 2.417 41k tok/s
+[e18b] synth_ops_s0 step 1425/2288 loss 2.461 41k tok/s
+[e18b] synth_ops_s0 step 1450/2288 loss 2.338 41k tok/s
+[e18b] synth_ops_s0 step 1475/2288 loss 2.547 41k tok/s
+[e18b] synth_ops_s0 step 1500/2288 loss 2.439 41k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (2610 tried) in 21s
+[beta-fine] seed 46: 1000 prompts kept (2423 tried) in 22s
+[beta-fine] seed 47: 1000 prompts kept (2565 tried) in 22s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 520, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 513, in main
+    train(a.arm, a.seed, a.device, a.micro, a.accum, a.lr, a.batch, a.tokens)
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 445, in train
+    **evaluate(model, tokenizer, dev, tag, run_name, batch)}
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/numberline-datadecide/src/e18_stage_b.py", line 400, in evaluate
+    payload, arrays = run_model(BASE_REPO, BASE_REV, seeds=[45, 46, 47], k=int(os.environ.get("E18B_EVAL_K", 100)), batch=batch, max_new=8,
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/numberline-datadecide/src/beta_fine.py", line 297, in run_model
+    scores = np.zeros((states.shape[0], len(prompts), N_PCS), np.float16)
+                       ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'shape'

@@ -1,0 +1,115 @@
+{
+ "name": "dclm-baseline-25p-dolma1.7-75p__1B__default",
+ "repo": "allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B",
+ "recipe": "dclm-baseline-25p-dolma1.7-75p",
+ "size": "1B",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "step": 69369,
+ "formats": {
+  "eq": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "7": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "8": {
+    "acc": 0.99,
+    "log_err_wrong": 0.00019736173114172486,
+    "n_wrong": 3
+   },
+   "9": {
+    "acc": 0.96,
+    "log_err_wrong": 0.0001835968412011482,
+    "n_wrong": 12
+   }
+  },
+  "prose": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 0.9733333333333334,
+    "log_err_wrong": 0.0035324644251013655,
+    "n_wrong": 8
+   },
+   "7": {
+    "acc": 0.9233333333333333,
+    "log_err_wrong": 0.0003848422776443686,
+    "n_wrong": 23
+   },
+   "8": {
+    "acc": 0.8966666666666666,
+    "log_err_wrong": 0.00916653872433879,
+    "n_wrong": 31
+   },
+   "9": {
+    "acc": 0.91,
+    "log_err_wrong": 4.490920658601873e-05,
+    "n_wrong": 27
+   }
+  }
+ }
+}

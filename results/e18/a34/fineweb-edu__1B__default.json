@@ -1,0 +1,16 @@
+{
+ "name": "fineweb-edu__1B__default",
+ "repo": "allenai/DataDecide-fineweb-edu-1B",
+ "recipe": "fineweb-edu",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.4866666666666667,
+  "margin_2digit": 0.16686486636598905,
+  "acc_3digit": 0.49166666666666664,
+  "margin_3digit": 0.05721213806110124,
+  "acc_4digit": 0.51,
+  "margin_4digit": 0.21452599351604779,
+  "acc_all": 0.4961111111111111
+ }
+}

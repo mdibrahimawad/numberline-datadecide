@@ -1,0 +1,34 @@
+{
+ "shutdown": false,
+ "max_parallel": 2,
+ "jobs": [
+  {
+   "id": "e18-b2-text_codemix-s1",
+   "cmd": "python -m src.e18_stage_b train --arm text_codemix --seed 1 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-math-s1",
+   "cmd": "python -m src.e18_stage_b train --arm math --seed 1 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-synth_ops-s1",
+   "cmd": "python -m src.e18_stage_b train --arm synth_ops --seed 1 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  },
+  {
+   "id": "e18-b2-text_eq-s1",
+   "cmd": "python -m src.e18_stage_b train --arm text_eq --seed 1 --device cuda",
+   "outputs": [
+    "results/e18/b"
+   ]
+  }
+ ]
+}

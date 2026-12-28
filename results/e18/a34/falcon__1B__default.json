@@ -1,0 +1,16 @@
+{
+ "name": "falcon__1B__default",
+ "repo": "allenai/DataDecide-falcon-1B",
+ "recipe": "falcon",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "a4": {
+  "acc_2digit": 0.4866666666666667,
+  "margin_2digit": 0.28133383103956777,
+  "acc_3digit": 0.49166666666666664,
+  "margin_3digit": 0.14356445383901398,
+  "acc_4digit": 0.5616666666666666,
+  "margin_4digit": 0.40264092609286306,
+  "acc_all": 0.5133333333333333
+ }
+}

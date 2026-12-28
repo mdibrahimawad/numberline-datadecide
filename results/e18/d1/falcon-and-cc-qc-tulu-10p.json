@@ -1,0 +1,22 @@
+{
+ "recipe": "falcon-and-cc-qc-tulu-10p",
+ "windows": 400,
+ "code": {
+  "numbers": 0,
+  "after_eq": 0,
+  "before_eq": 0,
+  "eq_any": 0,
+  "kv_list": 0,
+  "after_colon": 0,
+  "tokens": 0
+ },
+ "text": {
+  "numbers": 1818061,
+  "after_eq": 26219,
+  "before_eq": 3610,
+  "eq_any": 29761,
+  "kv_list": 4438,
+  "after_colon": 60993,
+  "tokens": 104808385
+ }
+}

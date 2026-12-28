@@ -1,0 +1,115 @@
+{
+ "name": "dclm-baseline-qc-10p__1B__default",
+ "repo": "allenai/DataDecide-dclm-baseline-qc-10p-1B",
+ "recipe": "dclm-baseline-qc-10p",
+ "size": "1B",
+ "train_seed": "default",
+ "revision": "step69369-seed-default",
+ "step": 69369,
+ "formats": {
+  "eq": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "6": {
+    "acc": 0.98,
+    "log_err_wrong": 0.004278797979274971,
+    "n_wrong": 6
+   },
+   "7": {
+    "acc": 0.9733333333333334,
+    "log_err_wrong": 0.0009537668772475044,
+    "n_wrong": 8
+   },
+   "8": {
+    "acc": 0.9266666666666666,
+    "log_err_wrong": 0.000634532090803922,
+    "n_wrong": 22
+   },
+   "9": {
+    "acc": 0.89,
+    "log_err_wrong": 0.00012218159650240787,
+    "n_wrong": 33
+   }
+  },
+  "prose": {
+   "0": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "1": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "2": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "3": {
+    "acc": 0.94,
+    "log_err_wrong": 0.007825337511956592,
+    "n_wrong": 18
+   },
+   "4": {
+    "acc": 1.0,
+    "log_err_wrong": 0.0,
+    "n_wrong": 0
+   },
+   "5": {
+    "acc": 0.9,
+    "log_err_wrong": 0.0019518885975220498,
+    "n_wrong": 30
+   },
+   "6": {
+    "acc": 0.96,
+    "log_err_wrong": 0.0031413842708912063,
+    "n_wrong": 12
+   },
+   "7": {
+    "acc": 0.88,
+    "log_err_wrong": 0.00036914170337115637,
+    "n_wrong": 36
+   },
+   "8": {
+    "acc": 0.82,
+    "log_err_wrong": 0.00018619270677611594,
+    "n_wrong": 54
+   },
+   "9": {
+    "acc": 0.8366666666666667,
+    "log_err_wrong": 8.460831546402991e-05,
+    "n_wrong": 49
+   }
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "recipe": "dolma1_6plus",
+ "windows": 400,
+ "code": {
+  "numbers": 256682,
+  "after_eq": 13949,
+  "before_eq": 767,
+  "eq_any": 14712,
+  "kv_list": 9614,
+  "after_colon": 25546,
+  "tokens": 13107200
+ },
+ "text": {
+  "numbers": 1701402,
+  "after_eq": 18681,
+  "before_eq": 1635,
+  "eq_any": 20297,
+  "kv_list": 4218,
+  "after_colon": 70464,
+  "tokens": 91750400
+ }
+}

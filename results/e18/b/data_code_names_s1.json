@@ -1,0 +1,23 @@
+{
+ "arm": "code_names",
+ "seed": 1,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": NaN,
+  "alpha_mle": NaN,
+  "numbers": 0.0,
+  "share_0_1": 0.0,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.1074527964450895,
+  "alpha_mle": -1.1049075960976342,
+  "numbers": 316313.0,
+  "share_0_1": 0.13629221688643844,
+  "tokens_counted": 30000000
+ },
+ "example_arm_text": "---\nlayout: post\ndate: 'kxbp-kcdz-kxcx'\ntitle: \"Sleeves After Six Lux Chiffon Bridesmaids Dress khzc\"\ncategory: Sleeves\ntags: [Sleeves]\n---\n### Sleeves After Six Lux Chiffon Bridesmaids Dress khzc\nJust **$klsg.99**\n### \n\n&nbsp;\n<a href=\"https://www.eudances.com/en/sleeves/kdrd-after-six-lux-chiffon-bridesmaids-dress-khzc.html\"><img src=\"//www.eudances.com/kphr-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-khzc.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress khzc\" style=\"width:ktpm%;\" /></a>\n\n<!-- break --><a href=\"https://www.eudances.com/en/sleeves/kdrd-after-six-lux-chiffon-bridesmaids-dress-khzc.html\"><img src=\"//www.eudances.com/kqrh-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-khzc.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress khzc\" style=\"width:ktpm%;\" /></a>\nBuy it: [https://www.eudances.com/en/sleeves/kdrd-after-six-lux-chiffon-bridesmaids-dress-khzc.html](https://www.eudances.com/en/sleeves/k",
+ "seconds": 179.98389792442322
+}
