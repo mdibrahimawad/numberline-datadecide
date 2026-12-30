@@ -1,0 +1,70 @@
+\section{Introduction}
+
+Understanding how Large Language Models (LLMs) encode and interpret numbers
+internally remains an important challenge for advancing their numerical
+reasoning capabilities. Recent work has found that LLMs represent numerical
+magnitude in a compressed, nonlinear manner, drawing parallels with the
+logarithmic mental number line proposed in human cognition
+~\citep{alquboj2025numberRepresentations,shah2023numericMagnitude}.
+More specifically, \citet{alquboj2025numberRepresentations} showed that
+internal number representations in LLMs are not uniformly spaced; rather,
+their spacing changes with numerical magnitude. They quantify this compression
+using the Scaling Rate Index, \(\beta\), which measures how the spacing between
+representations changes across numerical scales, with smaller values of
+\(\beta\) indicating stronger compression.
+
+Figure~\ref{fig:number-line-projection} illustrates the PCA-based numberline
+projection, while Figure~\ref{fig:arch} summarizes the
+corpus-to-geometry pipeline.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{figs/figure2_numberline_representation_pipeline.pdf}
+    \caption{High-dimensional hidden states are projected into lower-dimensional space using PCA, where decreasing spacing at larger magnitudes indicates compression.}
+    \label{fig:number-line-projection}
+\end{figure}
+
+
+
+
+However, why number-line compression appears across models, and why its
+strength differs between them, remains unclear. Studies of human number-line
+estimation show that young children often represent numbers logarithmically,
+while their estimates become more linear with age, numerical experience, and
+formal mathematics education
+~\citep{siegler2003numericalEstimation,dehaene2008logOrLinear}.
+This suggests that number-line geometry can change with experience and
+numerical exposure, motivating us to examine pretraining data as a possible
+source of compression in LLMs. Efficient-coding theory provides a possible
+explanation: systems with limited representational capacity allocate greater
+precision to frequently observed inputs and less precision to rare inputs
+~\citep{ganguli2014efficient,pratcarrabin2022efficient}. Since small numbers
+occur much more frequently than large numbers in natural text, this unequal
+exposure may contribute to stronger compression at larger numerical
+magnitudes.
+
+Understanding this relationship is important because pretraining frequency has
+already been shown to affect both model behavior and representation formation.
+\citet{razeghi2022pretrainingTermFrequencies} showed that performance on
+numerical tasks varies strongly with the frequency of relevant terms in
+pretraining data. \citet{merullo2025linearRepresentationsFrequency} further
+showed that pretraining frequency can influence the formation of internal
+representations in language models. However, it remains unclear whether
+numerical frequency is reflected in the geometry of number representations and
+whether it can help explain why different models develop different levels of
+compression. In this work, we examine whether numerical frequency leaves such
+a geometric signature inside LLMs. We therefore investigate whether differences
+in numeral-frequency distributions across pretraining corpora are associated
+with differences in number-line compression across models.
+
+To study this relationship, we proceed in stages, each designed to test what the previous one could not. We first analyze 22 base language models matched to 10 documented pretraining corpora, describing each corpus by a magnitude-frequency decay parameter $\alpha$ and each model by its number-line compression factor $\beta$. Numeral frequency decreases with magnitude in a Zipf-like pattern in all ten corpora \citep{zipf1949humanBehavior,newman2005powerLaws}, all models show compressed number lines, and flatter distributions go with less compression. This association, however, compares models that differ in architecture, tokenizer, training recipe and corpus all at once.
+
+We therefore turn to DataDecide \citep{magnusson2025datadecide}, a suite of models that share one architecture and tokenizer and differ in their data mixture. There the frequency explanation breaks: what $\alpha$ appeared to explain is explained by the share of source code. Matched recipes and continued-pretraining experiments show that code \emph{causes} less compression, and that the numbers code contains are not the reason. The remaining question, \emph{which property of code}, leads to a single layout habit: programmers and data files often join numbers with a comma and no space. Figure~\ref{fig:comma-seeds} previews the decisive contrast, in which the same code with one extra space after each comma largely loses its effect.
+
+In summary, our concrete contributions are:
+\begin{itemize}
+    \item First, we report a corpus-to-geometry association across 22 models and 10 corpora, followed by the test that rejects numeral frequency as its cause: across 25 matched-architecture recipes, $\alpha$ explains nothing beyond code share.
+    \item Second, we show that code causes less compression, with evidence from 15 matched recipe pairs and from continued pretraining on ten controlled data arms.
+    \item Third, a pre-registered contrast shows that \texttt{a,b} rather than \texttt{a, b} carries the effect, at 300M (5 seeds) and 1B (3 seeds).
+    \item Finally, a variance--monotonicity layer criterion and a robust $\beta$ protocol support these comparisons; weight transplant and activation patching localize the effect to the first transformer blocks; a fixed probe direction traces the same comma sensitivity across 23 models from 0.1B to 72B, including where it weakens.
+\end{itemize}

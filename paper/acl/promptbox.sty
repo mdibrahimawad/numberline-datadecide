@@ -1,0 +1,36 @@
+%% promptbox.sty -- coloured boxes that show prompts and training text exactly as the model sees them.
+%% Colours follow figstyle.tex (Okabe--Ito): joined comma blue, spaced comma vermillion, semicolon green.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{promptbox}[2026/12/30 prompt boxes for the number-line paper]
+\RequirePackage[most]{tcolorbox}
+\providecolor{joinc}{HTML}{0072B2}
+\providecolor{spacec}{HTML}{D55E00}
+\providecolor{semic}{HTML}{009E73}
+\providecolor{ctrlc}{HTML}{8C8C8C}
+% \begin{promptbox}{<colour>}{<title>} ... \end{promptbox}
+\newtcolorbox{promptbox}[3][]{enhanced, breakable=false,
+  colback=#2!5!white, colframe=#2!75!black, boxrule=0.45pt, arc=1.6pt,
+  left=3pt, right=3pt, top=2pt, bottom=2pt, boxsep=0pt,
+  fonttitle=\sffamily\scriptsize\bfseries, coltitle=white, colbacktitle=#2!85!black,
+  title={#3}, toptitle=1pt, bottomtitle=1pt, fontupper=\scriptsize,
+  colbacklower=#2!11!white, fontlower=\scriptsize\color{black!70},
+  segmentation style={#2!55!white, line width=0.4pt, dash pattern=on 1.5pt off 1.5pt},
+  middle=1.5pt, before skip=4pt, after skip=4pt, #1}
+% a placeholder in a template, e.g. \pslot{s}
+\newcommand{\pslot}[1]{\ensuremath{\langle}\textit{#1}\ensuremath{\rangle}}
+% the expected completion
+\newcommand{\pout}[1]{\textcolor{black!55}{\ensuremath{\to}}\,\texttt{#1}}
+% a labelled row inside a box: \prow{label}{content}
+\newlength{\prowwd}\setlength{\prowwd}{2.6em}
+\newcommand{\prow}[2]{\makebox[\prowwd][l]{\sffamily\textcolor{black!55}{#1}}\texttt{#2}\par}
+% highlighted characters: separator, visible space, queried number
+\newcommand{\psep}[2]{\textcolor{#1}{\textbf{#2}}}
+\newcommand{\pspc}[1]{\textcolor{#1}{\textvisiblespace}}
+\newcommand{\pn}[1]{\underline{#1}}
+% a token chip, e.g. \ptok{joinc}{4821}
+\newcommand{\ptok}[2]{\tcbox[on line, colback=#1!12!white, colframe=#1!60!white, boxrule=0.3pt, arc=1pt,
+  left=1pt, right=1pt, top=0pt, bottom=0pt, boxsep=0.5pt]{\texttt{#2}}}
+% a small label chip for diagrams, e.g. \pchip{joinc}{code}
+\newcommand{\pchip}[2]{\tcbox[on line, colback=#1!16!white, colframe=#1!60!white, boxrule=0.3pt, arc=1.5pt,
+  left=1.5pt, right=1.5pt, top=0.5pt, bottom=0.5pt, boxsep=0.5pt, fontupper=\sffamily\tiny\color{#1!50!black}]{#2}}
+\endinput

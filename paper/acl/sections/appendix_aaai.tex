@@ -1,0 +1,764 @@
+\section{Related Work}
+
+Many previous studies have explored whether language models can understand and
+represent numerical information. Early work on numeracy showed that language
+models can capture some numerical properties, but still struggle with numerical
+prediction and arithmetic reasoning
+\citep{spithourakis2018numeracyLanguageModels,wallace2019probingNumeracy}.
+More recent work has found that LLMs exhibit numerical-comparison patterns such
+as distance, size, and ratio effects, suggesting that their behavior reflects
+some properties of human numerical cognition
+\citep{shah2023numericMagnitude}. Pretraining exposure has also been connected
+to numerical performance. In particular,
+\citet{razeghi2022pretrainingTermFrequencies} showed that models perform better
+on numerical reasoning instances whose relevant terms occur more frequently in
+the pretraining data. Although this work concerns task performance rather than
+representation geometry, it provides broader evidence that numerical behavior
+can depend on the distribution of numerical information during pretraining.
+
+Beyond behavioral performance, other studies have examined how numerical
+information is represented in the hidden states of language models.
+\citet{zhu2025numbersLinearly} showed that numerical values can be recovered
+from hidden states using linear probes. Similarly,
+\citet{heinzerling2024monotonicNumericProperties} identified monotonic
+directions that encode numerical attributes, while
+\citet{elshangiti2025geometryNumericalReasoning} showed that numerical
+properties used in comparison tasks can be represented in low-dimensional
+linear subspaces. These findings provide evidence that numerical magnitude is
+organized through structured internal directions. However, identifying a
+numerical direction does not determine whether values are uniformly spaced
+along that direction or how the spacing changes across numerical magnitudes.
+
+Most directly related to our geometric analysis,
+\citet{alquboj2025numberRepresentations} showed that LLMs form compressed and
+non-uniform number-line representations. Their work measures how the spacing
+between successive magnitude groups changes using the Scaling Rate Index
+\(\beta\), establishing that numerical representations can range across
+sub-logarithmic, logarithmic, and super-logarithmic regimes. Other work has
+shown that similar numerical structures can emerge across different model
+families \citep{fu2026convergentEvolution}. At the same time, numerical
+representations may also contain information related to individual digits,
+base-10 structure, and textual form rather than numerical magnitude alone
+\citep{levy2025digitRepresentations,marjieh2025whatIsANumber}. These findings
+make tokenization and surface-form structure important possible confounds when
+interpreting an apparent internal number line.
+
+A separate line of work suggests that representational geometry can be shaped
+by experience and input frequency. Studies of human number-line estimation
+show that numerical representations can change from more logarithmic to more
+linear forms with development, education, and numerical experience
+\citep{siegler2003numericalEstimation,dehaene2008logOrLinear}. Efficient-coding
+accounts further propose that representational precision is allocated according
+to the frequency of observed inputs, giving more precision to common values and
+less precision to rare values
+\citep{ganguli2014efficient,pratcarrabin2022efficient}. In language models,
+\citet{merullo2025linearRepresentationsFrequency} showed that pretraining
+frequency is related to the formation and quality of internal linear
+representations. Together, these results motivate examining whether unequal
+exposure to numerical magnitudes is associated with differences in the geometry
+of learned number representations.
+
+Our work connects these directions by studying whether corpus-level
+integer-frequency distributions are associated with number-line geometry across
+matched pretraining corpora and language models. We characterize the frequency
+of integers directly as a function of numerical magnitude using the exponent
+\(\alpha\), rather than using the classical Zipf rank--frequency relation
+\citep{zipf1949humanBehavior,newman2005powerLaws,
+clauset2009powerLawDistributions}. We then compare this corpus-level statistic with the representation scaling
+factor \(\beta\) across 22 base models matched to 10 documented pretraining
+corpora. Beyond reproducing the one-dimensional number-line analysis, we select
+the representative layer using a joint criterion that combines PC1 explained
+variance with numerical monotonicity, rather than relying on variance alone.
+We also test whether the observed ordering can be explained by prompt context,
+tokenization, or surface form using paired numeral prompts, random-letter
+controls, and related single-token words. A depth-wise analysis shows that the
+clearest numerical structure is concentrated primarily in early-to-middle
+layers. Finally, projections across PC1--PC3 show that the dominant numerical
+direction is often embedded within a curved low-dimensional trajectory rather
+than forming a perfectly straight line. The final corpus-to-geometry analysis
+is restricted to six independent corpora that satisfy the inclusion
+requirements, so the resulting positive association between \(\alpha\) and
+\(\beta\) is interpreted as descriptive correlational evidence rather than as
+a causal effect of numeral frequency on representation geometry. The causal experiments of the main paper were run to test exactly this reading, and they attribute the association to source code and its comma layout rather than to numeral frequency.
+
+\section{Logarithmic Mental Line Hypothesis}
+The logarithmic mental line hypothesis proposes that numerical magnitudes are not always represented with uniform spacing. Instead, smaller numbers are represented with relatively larger separations, while larger numbers become increasingly compressed. This produces an approximately logarithmic order of magnitude, where equal ratios are represented more similarly than equal absolute differences. Such compression has been observed in human numerical cognition, especially in approximate estimation and early numerical development, and provides a useful reference point for studying whether LLMs organize numbers in a smaller geometric structure.
+
+Our scaling analysis uses four approximately decade-spaced groups. If their
+projected centroids have adjacent distances \(d_i=A\beta^i\), then
+\(\beta<1\), \(\beta=1\), and \(\beta>1\) describe sub-logarithmic,
+logarithmic, and super-logarithmic spacing, respectively. Because the input
+scale advances by powers of ten, \(\beta=10\) corresponds to linear spacing
+in raw numerical magnitude. Thus, \(\beta>1\) does not by itself imply an
+uncompressed linear representation.
+
+\section{Complete Representation-Geometry Protocol}
+\label{app:geometry-protocol}
+
+\subsection{Magnitude groups and prompts}
+
+The executed experiments use
+\begin{equation}
+\begin{aligned}
+G_1&=[1, 39],&
+G_2&=[80,119],\\
+G_3&=[980,1019],&
+G_4&=[9980,10019].
+\end{aligned}
+\label{eq:app-groups}
+\end{equation}
+Each run samples 40 targets per group, except the layer-selection runs for
+OpenLLaMA-13B and OLMo-3-32B, which use 30. Their frozen layers are evaluated
+with 40 targets per group, as for the other models. Sampling is with
+replacement from the corresponding inclusive interval.
+
+For a target \(x\), the numeral prompt has three identity demonstrations:
+\begin{equation}
+c_1=c_1,c_2=c_2,c_3=c_3,x=,
+\label{eq:app-prompt}
+\end{equation}
+where each \(c_j\) is sampled uniformly from \([0,10000]\). The hidden state
+is extracted at the final prompt token, which diagnostics verify is a
+standalone ``\(=\)'' token. In the independent-context condition, each target
+receives independently sampled demonstrations. In the paired-context
+condition, target slot \(j\) receives the same three demonstrations in every
+magnitude group, so context varies across slots but not across groups within a
+slot.
+
+\subsection{Correct-output filter}
+\label{app:output-filter}
+
+We retain a numeral prompt only when greedy decoding produces the target
+integer as the first generated integer. Text controls are retained only when
+the generated text before the first comma, semicolon, equality sign, or
+newline exactly matches the target string. Decoding is deterministic
+(\texttt{do\_sample=False}); numeral responses use at most eight new tokens.
+When a candidate is rejected, a replacement is sampled for the same group and
+slot. The procedure retries up to 100 candidates, preserving 40 accepted
+examples per group rather than allowing filtering to change group size.
+
+\subsection{Selection and evaluation seeds}
+\label{app:seed-split}
+
+Seeds \(42,43,44\) are used only for layer selection. For seed \(s\) and
+layer \(\ell\), we calculate
+\[
+q_{s,\ell}
+=
+\sqrt{\sigma^2_{s,\ell}|\rho_{s,\ell}|},
+\qquad
+Q_\ell
+=
+\operatorname{median}_{s\in\{42,43,44\}}q_{s,\ell}.
+\]
+The selected layer
+\[
+\ell^\star=\arg\max_\ell Q_\ell
+\]
+is then frozen. All reported model-level means, standard deviations, and
+confidence intervals are computed from disjoint prompt seeds \(45,46,47\) at
+that frozen layer. This split prevents the reported \(\sigma^2\) and
+\(\lvert\rho_s\rvert\) from being evaluated on the same prompt samples used
+to select the layer.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=1.0\columnwidth]{figs/all_models_spacing_estimators.pdf}
+\caption{Observed adjacent magnitude-group distances at each model's frozen layer. Curves show the direct nonlinear and log-linear
+geometric fits; bands are 95\% \(t\) confidence intervals over evaluation
+seeds 45--47.}
+\label{fig:app-spacing-estimators}
+\end{figure}
+
+\section{Properties of Joint Layer-Selection Objective}
+\label{app:joint-score}
+
+The geometric mean used in Section~\ref{sec:joint-layer-selection} requires
+both PC1 concentration and numerical ordering to be high. The following
+properties formalize this behavior.
+
+\begin{lemma}[Boundedness and non-substitutability]
+\label{lem:joint-boundedness}
+For \(\sigma^2_{s,\ell},|\rho_{s,\ell}|\in[0,1]\),
+\[
+0\le q_{s,\ell}\le1,
+\]
+and \(q_{s,\ell}=0\) if and only if
+\(\sigma^2_{s,\ell}=0\) or \(|\rho_{s,\ell}|=0\).
+\end{lemma}
+\begin{proof}
+The product of the two nonnegative bounded quantities lies in \([0,1]\).
+Its square root is zero exactly when at least one factor is zero.
+\end{proof}
+
+\begin{lemma}[AM--GM balance bound]
+\label{lem:joint-amgm}
+\[
+q_{s,\ell}
+\le
+\frac{\sigma^2_{s,\ell}+|\rho_{s,\ell}|}{2},
+\]
+with equality if and only if
+\(\sigma^2_{s,\ell}=|\rho_{s,\ell}|\).
+\end{lemma}
+\begin{proof}
+The result follows directly from the arithmetic--geometric mean inequality
+for two nonnegative quantities \citep{hardy1952inequalities}.
+\end{proof}
+
+\begin{lemma}[Equal relative sensitivity]
+\label{lem:joint-elasticity}
+For positive \(\sigma^2_{s,\ell}\) and \(|\rho_{s,\ell}|\),
+\[
+\frac{\partial\log q_{s,\ell}}{\partial\log\sigma^2_{s,\ell}}
+=
+\frac{\partial\log q_{s,\ell}}{\partial\log|\rho_{s,\ell}|}
+=\frac12.
+\]
+\end{lemma}
+\begin{proof}
+Take logarithms:
+\[
+\log q_{s,\ell}
+=
+\tfrac12\log\sigma^2_{s,\ell}
++
+\tfrac12\log|\rho_{s,\ell}|,
+\]
+then differentiate with respect to each log metric.
+\end{proof}
+
+\begin{algorithm}[h!]
+\caption{Layer, Monotonicity ($\rho$), and Compression ($\beta$)}
+\label{alg:rho_beta_computation}
+\begin{algorithmic}[1]
+
+\REQUIRE Log-spaced groups $\{G_i\}$ with $x_i=10^i$, model $\mathcal{M}$,
+selection seeds $\mathcal{S}_{\mathrm{sel}}$, evaluation seeds
+$\mathcal{S}_{\mathrm{eval}}$
+\ENSURE Selected layer $\ell^\star$, monotonicity $\rho$, compression $\beta$
+
+\FOR{each seed $s\in\mathcal{S}_{\mathrm{sel}}$}
+    \STATE $\{h_{s,\ell}(x)\}_{\ell=1}^{L}
+    \gets \mathcal{M}(x),\;\forall x\in\bigcup_iG_i$
+
+    \FOR{each layer $\ell$}
+        \STATE $T_{s,\ell}\gets
+        \mathrm{PCA}_1(\{h_{s,\ell}(x)\})$
+        \STATE $\tilde f_{s,\ell}(x)
+        \gets T_{s,\ell}(h_{s,\ell}(x))$
+        \STATE $\sigma^2_{s,\ell}
+        \gets \lambda_{s,\ell,1}/\sum_j\lambda_{s,\ell,j}$
+        \STATE $\rho_{s,\ell}
+        \gets \mathrm{Spearman}(x,\tilde f_{s,\ell}(x))$
+        \STATE $q_{s,\ell}
+        \gets \sqrt{\sigma^2_{s,\ell}|\rho_{s,\ell}|}$
+    \ENDFOR
+\ENDFOR
+
+\STATE $Q_\ell
+\gets \operatorname{median}_{s\in\mathcal{S}_{\mathrm{sel}}}q_{s,\ell}$
+\STATE $\ell^\star\gets\arg\max_\ell Q_\ell$
+
+\FOR{each seed $s\in\mathcal{S}_{\mathrm{eval}}$}
+    \STATE $\{h_{s,\ell^\star}(x)\}
+    \gets\mathcal{M}(x),\;\forall x\in\bigcup_iG_i$
+    \STATE $T_{s,\ell^\star}\gets
+    \mathrm{PCA}_1(\{h_{s,\ell^\star}(x)\})$
+    \STATE $\tilde f_{s,\ell^\star}(x)
+    \gets T_{s,\ell^\star}(h_{s,\ell^\star}(x))$
+    \STATE $\rho_s\gets
+    \left|\mathrm{Spearman}(x,\tilde f_{s,\ell^\star}(x))\right|$
+
+    \FOR{each group $G_i$}
+        \STATE $\bar f_s(i)
+        \gets\mathbb{E}_{x\in G_i}[\tilde f_{s,\ell^\star}(x)]$
+    \ENDFOR
+
+    \STATE $d_{s,i}\gets
+    |\bar f_s(i+1)-\bar f_s(i)|,\quad i=1,\ldots,n-1$
+    \STATE $\mathcal{L}_s(A,\beta)
+    \gets\sum_{i=1}^{n-1}(d_{s,i}-A\beta^i)^2$
+    \STATE $(A_s^\star,\beta_s)
+    \gets\arg\min_{A,\beta>0}\mathcal{L}_s(A,\beta)$
+\ENDFOR
+
+\STATE $\rho\gets
+\operatorname{mean}_{s\in\mathcal{S}_{\mathrm{eval}}}\rho_s$
+\STATE $\beta\gets
+\operatorname{mean}_{s\in\mathcal{S}_{\mathrm{eval}}}\beta_s$
+
+\RETURN $\ell^\star,\rho,\beta$
+
+\end{algorithmic}
+\end{algorithm}
+
+\section{Tokenization and Control Experiments}
+\label{app:controls}
+
+\subsection{Control conditions}
+
+The five experiments separate numerical magnitude from context and
+token-count structure. All conditions use the same four groups, output
+filter, seed split, layer-selection rule, and spacing estimators.
+
+For each model and magnitude group, the random-letter and related-word target
+token counts are sampled from that model's numeral token-count distribution.
+For example, if a sampled numeral is split into three tokens, the control
+target is resampled until it also contains exactly three tokenizer tokens.
+The controls therefore test whether aggregating more tokens is sufficient to
+produce an ordered projection. They do not force the same token identities or
+the same character lengths.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=1.0\columnwidth]{figs/control_conditions_examples.pdf}
+\caption{Examples of the five representation probes, all of which use the
+same magnitude groups, output filter, layer-selection split, and spacing
+estimators. The independent numeral condition samples demonstrations
+separately for each target, whereas the paired condition reuses identical
+demonstrations at matched slots across the four magnitude groups. The
+nonnumeric controls reproduce each model's numeral target-token distribution
+using either random strings or semantically related color words; pairing the
+random-letter prompts additionally fixes the surrounding context. All shown
+prompts were accepted under evaluation seed 45.}
+\label{fig:app-probe-examples}
+\end{figure}
+
+\subsection{Uncertainty and interpretation}
+
+Figure~\ref{fig:app-control-ci} reports 95\% \(t\) intervals across evaluation
+seeds for every condition. The paired numeral condition tests whether the
+ordering survives exact context matching. The nonnumeric conditions establish
+the strongest tokenization/surface-form baseline for each model. A model is
+treated as magnitude-specific only when its weaker numeral monotonicity
+exceeds its strongest nonnumeric control by at least \(0.10\), while its
+weaker numeral PC1 variance is at least \(0.30\) and its weaker numeral
+monotonicity is at least \(0.85\).
+
+\begin{figure}[h!t]
+\centering
+\includegraphics[width=1.0\columnwidth]{figs/control_probe_uncertainty.pdf}
+\caption{Monotonicity and PC1 explained variance under the five probe
+conditions. Points are evaluation-seed means and bars are 95\% \(t\)
+confidence intervals. Numeral controls compare independent and exactly paired
+contexts; nonnumeric controls match the model-specific numeral token-count
+distribution.}
+\label{fig:app-control-ci}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=1.0\columnwidth]{figs/tokenization.pdf}
+\caption{Tokenizer lengths of sampled numeral targets for models 1--11.
+Distributions are model-specific and generally increase with magnitude,
+motivating token-count-matched nonnumeric controls. Diamonds and bars denote
+means and standard deviations.}
+\label{fig:app-tokenization}
+\end{figure}
+
+The controls identify a clear failure mode in the StarCoderBase family:
+letter controls retain monotonicity close to the numeral probes. Their
+apparent numerical axis can therefore be produced largely by token-count or
+surface-form structure, and these models are not used in the corpus-level
+association. Other models can pass the magnitude-specificity criterion but
+fail the geometric spacing fit; those failures are kept distinct because
+high \(|\rho_s|\) establishes ordering but not geometric spacing of the group
+centroids.
+
+\section{Model-Inclusion Audit}
+\label{app:model-inclusion}
+
+The corpus-level analysis is defined by prespecified, model-level diagnostics
+rather than by the direction of the final \(\alpha\)--\(\beta\) correlation.
+A model is retained only if
+\begin{equation}
+\begin{aligned}
+\min(\rho_{\rm num})&\ge0.85, \\
+\min(\sigma^2_{\rm num})&\ge0.30,\\
+\min(\rho_{\rm num})-\max(\rho_{\rm ctrl})&\ge0.10,
+\end{aligned}
+\label{eq:app-control-criteria}
+\end{equation}
+the median evaluation-seed \(R^2_{\mathrm{NL}}>0.20\), and the counted corpus
+matches the relevant training stage. The same retained set is used for the
+nonlinear and log-linear estimators. Table~\ref{tab:app-inclusion-audit}
+reports every decision.
+
+\begin{table*}[t]
+
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccl@{}}
+\toprule
+Model & \(\rho_{\rm num}\) & \(\sigma^2_{\rm num}\)
+& \(\rho_{\rm ctrl}\) & \(\Delta\rho\) & \(\widetilde R^2_{\rm NL}\)
+& Keep & Exclusion \\
+\midrule
+Falcon-RW-1B        & .930 & .304 & .652 & .278 & .378 & Yes & -- \\
+Falcon-RW-7B        & .924 & .317 & .675 & .250 & .014 & No  & Fit \\
+INCITE-3B           & .919 & .396 & .622 & .296 & .026 & No  & Fit \\
+INCITE-7B           & .936 & .376 & .631 & .305 & .014 & No  & Fit \\
+OLMo-7B-2T          & .912 & .492 & .653 & .259 & .281 & Yes & -- \\
+OLMo-7B-Twin-2T     & .913 & .505 & .606 & .307 & .338 & Yes & -- \\
+StarCoderBase-1B    & .860 & .364 & .838 & .022 & .780 & No  & Control \\
+StarCoderBase-3B    & .839 & .366 & .839 & .000 & .778 & No  & Control \\
+StarCoderBase-7B    & .897 & .355 & .862 & .035 & .455 & No  & Control \\
+StarCoderBase-15.5B & .899 & .329 & .853 & .045 & .620 & No  & Control \\
+OpenLLaMA-3B        & .934 & .515 & .797 & .137 & .223 & Yes & -- \\
+OpenLLaMA-7B        & .966 & .523 & .832 & .134 & .649 & Yes & -- \\
+OpenLLaMA-13B       & .983 & .459 & .806 & .177 & .678 & Yes & -- \\
+LLM360/Amber        & .976 & .684 & .830 & .146 & .278 & Yes & -- \\
+LLM360/Crystal      & .954 & .560 & .844 & .110 & .005 & No  & Fit \\
+LLM360/K2           & .950 & .581 & .819 & .131 & .316 & Yes & -- \\
+OLMo-3-32B          & .735 & .244 & .689 & .046 & .510 & No  & Control, stage \\
+BTLM-3B-8K          & .933 & .440 & .636 & .297 & .001 & No  & Fit, stage \\
+LLM-JP-3-1.8B       & .975 & .493 & .585 & .390 & .719 & Yes & -- \\
+LLM-JP-3-3.7B       & .935 & .497 & .524 & .410 & .766 & Yes & -- \\
+LLM-JP-3-7.2B       & .922 & .451 & .622 & .301 & .080 & No  & Fit \\
+LLM-JP-3-13B        & .887 & .421 & .617 & .270 & .067 & No  & Fit \\
+\bottomrule
+\end{tabular*}
+\caption{Complete model-inclusion audit. \(\rho_{\rm num}\) and
+\(\sigma^2_{\rm num}\) are minima across the two numeral probes;
+\(\rho_{\rm ctrl}\) is the maximum across the three nonnumeric controls.
+``Fit'' denotes \(R^2_{\mathrm{NL}}\leq0.20\), ``control'' denotes failure of
+Equation~\ref{eq:app-control-criteria}, and ``stage'' denotes a mismatch
+between the counted corpus and the evaluated training stage.}
+\label{tab:app-inclusion-audit}
+\end{table*}
+
+The 10 retained models map to six corpora: RefinedWeb, RedPajama-Data-1T,
+Dolma v1.5, AmberDatasets, K2Datasets, and LLM-JP Corpus v3. Models rejected
+by the diagnostic criteria remain in the descriptive 22-model analyses, but
+do not determine the filtered corpus-level result.
+
+\subsection{Architectural Interpretation of Model Exclusions}
+\label{app:architectural-exclusions}
+
+The exclusion criteria diagnose when a one-dimensional numerical scaling
+factor cannot be interpreted reliably; they do not by themselves establish
+architecture as the causal mechanism. Nevertheless, the family-level patterns
+in Table~\ref{tab:app-inclusion-audit} suggest several plausible explanations
+involving the combined effects of architecture, tokenizer, pretraining domain,
+and training stage.
+
+We start with the code models. All StarCoderBase models fail the control criterion because their nonnumeric
+controls achieve nearly the same monotonicity as their numeral probes:
+\(\Delta\rho\in[0.000,0.045]\). This family is specialized for source code,
+where digit strings, identifiers, and repeated symbolic patterns are common.
+Its tokenizer and learned sequence-processing mechanisms may therefore organize
+inputs according to token count or surface form even when numerical magnitude
+is absent. The resulting PCA axis is ordered, but the controls show that this
+ordering is not specifically numerical. Code specialization alone is not
+sufficient to produce this failure, however: Crystal passes the control
+criterion and is excluded only because of its spacing fit.
+
+A second group behaves differently. Falcon-RW-7B, both INCITE models, Crystal, and the 7.2B and 13B LLM-JP models
+retain high numeral monotonicity but have
+\(\widetilde R^2_{\mathrm{NL}}\leq0.20\). Their hidden states therefore contain
+an ordered numerical direction, yet the three adjacent group distances are not
+well described by the single geometric law \(d_i=A\beta^i\). A plausible
+interpretation is that numerical magnitude is distributed across multiple
+directions or follows a curved trajectory whose PC1 projection preserves rank
+but distorts spacing. These models are excluded from the
+\(\alpha\)--\(\beta\) analysis because their fitted \(\beta\) is not an
+adequate summary of that geometry, not because they lack numerical information.
+
+Same-family contrasts further show that architecture name alone is
+insufficient. Falcon-RW-1B passes the spacing criterion whereas Falcon-RW-7B
+does not, and the smaller LLM-JP models pass while their larger counterparts
+fail. Conversely, OpenLLaMA passes at all three scales whereas both INCITE
+models fail despite sharing RedPajama pretraining data. These contrasts are
+consistent with model depth, parameter scale, tokenizer design, and
+optimization changing how magnitude is distributed across the residual
+stream.
+
+Finally, OLMo-3-32B and BTLM-3B-8K are additionally excluded because the counted corpus
+does not uniquely match the training stage represented by the evaluated
+checkpoint. Continued pretraining, long-context adaptation, or changes in the
+training mixture can alter the learned geometry after the corpus exposure
+summarized by \(\alpha\). OLMo-3-32B also fails the control criterion, while
+BTLM fails the geometric spacing criterion. Including either model would
+therefore conflate architectural geometry with an unmatched corpus statistic.
+
+Overall, rejection should not be interpreted as evidence that a model lacks a
+number line. It means that at least one condition required for the
+corpus-level hypothesis is violated: the extracted direction is not
+magnitude-specific, its spacing is not captured by a single \(\beta\), or the
+measured corpus exponent does not correspond to the evaluated training stage.
+
+\subsection{Architecture and Training-Aware Interpretation}
+\label{app:architecture-exclusions}
+
+The exclusion criteria in Table~\ref{tab:app-inclusion-audit} are empirical;
+architecture is considered only as a possible explanation for each observed
+failure mode. The present comparisons do not isolate architectural causality,
+which would require training otherwise identical models while varying one
+component at a time.
+
+The clearest family-level failure occurs for StarCoderBase. All four model
+sizes produce similarly strong monotonicity for numerals and nonnumeric
+controls, yielding control margins of only
+\(\Delta\rho=.000\text{--}.045\). StarCoderBase uses a code-oriented
+GPTBigCode decoder, multi-query attention, an infilling objective, and a
+tokenizer trained primarily on source code~\citep{li2023starcoder}. In our
+tokenization analysis, numeral length also increases systematically across
+magnitude groups. Consequently, the hidden state at the final prompt position
+can organize examples according to token count, segmentation, or span
+structure without representing numerical magnitude itself. The consistency
+of this result across all four model sizes suggests that a shared property of
+the tokenizer, code corpus, or infilling objective is more plausible than
+parameter count. However, the experiment does not identify which of these
+shared components is causal.
+
+Turning to Falcon, we see that Falcon-RW-7B passes the monotonicity, explained-variance, and nonnumeric-control
+criteria, but its inter-group spacings are poorly described by a single
+geometric progression
+(\(\widetilde R_{\mathrm{NL}}^2=.014\)). Falcon-RW-1B and Falcon-RW-7B share
+an ALiBi-based decoder and RefinedWeb training data, while differing
+substantially in width and depth~\citep{penedo2023refinedweb}. The retained
+1B model therefore shows that ALiBi and the shared tokenizer are not
+sufficient explanations for the 7B failure. A more defensible interpretation
+is that scale or optimization changes the spacing geometry: Falcon-RW-7B
+contains a magnitude-specific ordered direction, but that direction does not
+follow the assumed single-\(\beta\) law.
+
+A similar picture holds for INCITE. Both INCITE models use a GPT-NeoX-style decoder and fail only the geometric-fit
+criterion, despite strong numerical monotonicity and control margins. By
+contrast, the OpenLLaMA models trained on RedPajama satisfy the inclusion
+criteria while using a LLaMA-style architecture and a different tokenizer
+\citep{computer2024redpajama}. This same-corpus contrast suggests that the
+architecture--tokenizer--optimization combination moderates the geometry of
+the learned number line. It does not establish which component is
+responsible, but it shows that corpus frequency alone is insufficient to
+determine \(\beta\).
+
+Crystal presents another case. Crystal exhibits high monotonicity and explained variance and narrowly passes
+the control criterion, yet has almost no support for geometric spacing
+(\(\widetilde R_{\mathrm{NL}}^2=.005\)). Crystal combines a LLaMA-like
+decoder with maximal-update parameterization, modified attention scaling,
+partial rotary embeddings, and a staged curriculum that introduces
+code-intensive data~\citep{liu2023llm360}. These differences may produce an
+ordered but non-geometric numerical direction. Accordingly, Crystal is
+excluded because a single scaling factor does not adequately summarize its
+spacing, not because numerical ordering is absent.
+
+In contrast, OLMo-3-32B fails monotonicity, explained variance, and the nonnumeric-control
+margin. It is also produced through a multi-stage model flow involving
+targeted mid-training, long-context adaptation, and checkpoint merging
+\citep{olmo2026olmo3}. These later stages separate the evaluated
+checkpoint from a simple corpus-to-model mapping and may distribute numerical
+information across several latent directions rather than one dominant
+principal component. Its exclusion therefore reflects both weak evidence for
+a numeral-specific one-dimensional representation and a mismatch between the
+counted corpus and the checkpoint's complete training history.
+
+Likewise, BTLM combines a GPT-style decoder with ALiBi, SwiGLU, maximal-update
+parameterization, and a context-length curriculum that transitions from
+\(2{,}048\) to \(8{,}192\) tokens~\citep{dey2023btlm3b8k7bparameterperformance}. Although it passes the
+ordering and control criteria, its geometric fit is negligible
+(\(\widetilde R_{\mathrm{NL}}^2=.001\)). The model therefore contains an
+ordered numerical direction, but its three inter-group spacings are not
+captured by one \(\beta\). The context-length training transition also makes
+the final checkpoint less directly attributable to a single corpus-frequency
+estimate.
+
+Lastly, the larger LLM-JP models pass the representation and control criteria but fail
+the spacing-fit threshold. Since the retained 1.8B and 3.7B models share the
+same LLaMA-style architecture, tokenizer family, and pretraining corpus, the
+failure cannot be attributed to those shared components alone. The
+within-family difference instead indicates that model depth, scale, or
+optimization changes the inter-group spacings enough that a stable
+single-\(\beta\) description no longer applies.
+
+Overall, the rejected models represent distinct failure modes. StarCoderBase
+is excluded because its apparent ordering is reproduced by nonnumeric
+controls and is therefore compatible with tokenization or sequence structure.
+OLMo-3 fails both magnitude specificity and corpus--checkpoint matching.
+Falcon-RW-7B, INCITE, Crystal, BTLM, and the larger LLM-JP models preserve a
+numeral-specific ordered direction but do not satisfy the assumed geometric
+spacing law. Thus, exclusion should not generally be interpreted as evidence
+that a model lacks numerical structure; it means that its structure cannot
+support a reliable corpus-level \(\alpha\)--\(\beta\) comparison under the
+present operational definition.
+
+\section{Corpus Counting and Exponent Robustness}
+\label{app:corpora}
+
+\subsection{Integer extraction and normalization}
+
+Each available corpus is processed in a complete pass over its released
+shards. We extract digit strings using \verb|\b\d+\b|, convert each match to
+an integer so that forms such as \texttt{001} and \texttt{1} share a count,
+and retain \(0\le N\le10000\). The magnitude exponent excludes \(N=0\) and
+zero-count integers and is estimated by
+\begin{equation}
+\log C(N)=c+\alpha\log N+\epsilon_N,
+\qquad 1\le N\le10000.
+\label{eq:app-alpha-fit}
+\end{equation}
+Here \(N\) is numerical value, not frequency rank. Accordingly, we call the
+pattern magnitude-frequency or Zipf-like rather than a classical
+rank-frequency Zipf law.
+
+The robust and exclusion-based estimates preserve the overall negative
+decay. Excluding rounded values or year-like values changes \(\alpha\) less
+than equal-decade weighting. The latter produces the largest changes for
+SlimPajama and K2, showing that their single OLS exponents are sensitive to
+how decades are weighted. The bootstrap intervals quantify uncertainty over
+integer values, not uncertainty from resampling documents or unobserved
+training data.
+
+\subsection{Zipf baseline and salient-number deviations}
+\label{app:KL}
+
+For a secondary diagnostic, define
+\[
+p(N)=\frac{C(N)}{\sum_{k=0}^{10000}C(k)},\qquad
+q(N)=\frac{(N+1)^{-1}}{\sum_{k=0}^{10000}(k+1)^{-1}}.
+\]
+We report
+\begin{equation}
+D_{\mathrm{KL}}(p\parallel q)
+=
+\sum_{N=0}^{10000}p(N)\log\frac{p(N)}{q(N)}.
+\label{eq:kl_divergence}
+\end{equation}
+This comparison does not assume that the data follow a perfect Zipf law;
+it summarizes deviation from a fixed \(1/(N+1)\) reference. Round numbers,
+years, dates, and culturally salient values produce systematic local peaks.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=1.0\columnwidth]{figs/round_numbers.pdf}
+\caption{Integer counts stratified by roundness. Multiples of 10 and 100
+produce systematic peaks, while the concentration near 1800--2025 is
+consistent with frequent years.}
+\label{fig:round-number-effects}
+\end{figure}
+
+\section{Statistical Analysis of the Corpus--Geometry}
+\label{app:alpha-beta-inference}
+
+\subsection{Uncertainty and exact permutation tests}
+
+The inferential unit is the corpus, not the model. For a corpus with several
+retained models, we average their \(\beta\) estimates within each evaluation
+seed and then summarize the resulting three corpus-level values. This avoids
+treating models trained on the same corpus as independent corpus
+observations. Figure~\ref{fig:app-alpha-beta-inference} reports
+stratified-bootstrap intervals for \(\alpha\) and 95\% \(t\) intervals for
+the corpus-level \(\beta\) summaries.
+
+For the six retained corpora, we enumerate all \(6!=720\) permutations of
+the corpus-level \(\beta\) values to obtain two-sided exact \(p\)-values for
+Pearson and Spearman correlations. We additionally perform 50,000
+corpus-level bootstrap resamples. Table~\ref{tab:app-alpha-beta-inference}
+shows that both estimators produce a positive point association, but that the
+uncertainty is large.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\columnwidth]{figs/alpha_beta_inference.pdf}
+\caption{Corpus-level \(\alpha\)--\(\beta\) association for the six retained
+corpora. Horizontal intervals are stratified bootstrap intervals for
+\(\alpha\); vertical intervals are 95\% \(t\) intervals propagated from
+evaluation seeds and retained models. The fitted line is descriptive.}
+\label{fig:app-alpha-beta-inference}
+\end{figure}
+
+\begin{table}[h!]
+
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Statistic & Nonlinear & Log-linear \\
+\midrule
+Pearson \(r\) & .814 & .810 \\
+95\% bootstrap CI & [-.525,.998] & [-.639,1.000] \\
+Exact \(p\) & .061 & .071 \\
+Spearman \(\rho_s\) & .600 & .600 \\
+95\% bootstrap CI & [-.636,1.000] & [-.800,1.000] \\
+Exact \(p\) & .242 & .242 \\
+OLS slope & 3.159 & 6.403 \\
+95\% bootstrap CI & [-1.208,5.563] & [-2.374,11.642] \\
+\bottomrule
+\end{tabular}
+\caption{Corpus-level association for the retained set. Bootstrap intervals
+resample the six corpus observations; \(p\)-values are exact over all 720
+permutations.}
+\label{tab:app-alpha-beta-inference}
+\end{table}
+
+The point estimates agree in direction, but neither exact permutation test is
+below \(0.05\), and both bootstrap intervals include negative associations.
+We therefore interpret the result as suggestive observational evidence, not
+as confirmation of a population-level law.
+
+\section{Additional Representation Diagnostics}
+\label{app:representation-diagnostics}
+
+\subsection{Layer profiles and PCA projections}
+
+Figure~\ref{fig:app-layer-profiles} shows all layer-wise metrics. Confidence
+bands are 95\% \(t\) intervals over the three selection seeds. The direct and
+log-linear \(\beta\) curves use the same PCA projections, so their differences
+reflect only the spacing objective. Figure~\ref{fig:pca-projections} shows the
+evaluation-seed PC1 projections at the frozen layers.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=1.0\columnwidth]{figs/layer_profiles_pca_joint.pdf}
+\caption{Layer-wise PC1 explained variance, monotonicity, and scaling factors
+for models 1--11. Curves summarize selection seeds 42--44 and bands show 95\%
+\(t\) intervals. Vertical markers identify the frozen joint-selected layer.}
+\label{fig:app-layer-profiles}
+\end{figure}
+
+\begin{figure}[hb!]
+\centering
+\includegraphics[width=1.0\columnwidth]{figs/pca_scatter.pdf}
+\caption{PC1 projections at each frozen layer for models 1--11. Colors
+identify magnitude groups; titles report evaluation-seed geometry and both
+spacing estimates. PCA-axis reversal does not change \(|\rho_s|\), group
+distances, or \(\beta\).}
+\label{fig:pca-projections}
+\end{figure}
+
+\section{Reproducibility Details}
+\label{app:reproducibility}
+
+\subsection{Models, tokenizers, and revisions}
+
+The models and their corpus associations are listed in
+Table~\ref{tab:corpus-alpha-model-family}. OLMo-7B is evaluated at revision
+\texttt{step452000-tokens2000B}. Other checkpoints use the repository default
+revision resolved when the experiment was run. OpenLLaMA models use the slow
+tokenizer (\texttt{use\_fast=False}) and explicitly prepend the tokenizer's
+BOS token; the remaining models use their default fast tokenizer without an
+explicitly prepended BOS token. Tokenization diagnostics verify that no prompt
+contains a duplicate BOS token and that the final prompt token is ``\(=\)''.
+
+The repository-default revisions are a reproducibility limitation because
+commit hashes were not frozen for every checkpoint. Reproduction should
+record the resolved model and tokenizer commit for each model before loading
+weights.
+
+\subsection{Software and hardware}
+
+Representation experiments run in Modal containers based on Debian slim and
+Python 3.12. Declared dependencies are PyTorch 2.6.0,
+Transformers \(\ge4.44,<5\), Accelerate \(\ge0.33\),
+scikit-learn \(\ge1.4\), SciPy \(\ge1.11\), and NumPy \(\ge1.26\).
+Containers allocate eight CPU cores and 32\,GB host memory. A single
+NVIDIA A100-40GB is the default accelerator; H100 accelerators are used for
+larger checkpoints. Mixed precision follows model support
+(\texttt{float16} or \texttt{bfloat16}).
+
+Corpus counting uses CPU-only Modal workers with two to four cores and
+8--16\,GB memory per worker, with up to 100 workers for sharded corpora. The
+counter merges per-shard integer histograms exactly before fitting
+Equation~\ref{eq:app-alpha-fit}.
+

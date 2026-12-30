@@ -1,0 +1,136 @@
+\section{Experiments}
+\label{sec:experiments}
+\subsection{Numeral Frequency Across Model Families}
+\label{sec:step1}
+Our story begins with the hypothesis most readers would try first: models see small numbers far more often than large ones, so perhaps they simply devote less representational room to what they rarely see. To test it we need corpora that are public and models trained only on them, without instruction tuning or other post-training. We selected 22 such base models on 10 corpora and counted every integer in $[0:10{,}000]$. Figure~\ref{fig:arch} shows the pipeline.
+
+We first look at the data. We model the empirical distribution as a power law in numerical magnitude, $\mathrm{count}(N)\propto N^{\alpha}$ with $\alpha<0$, where $N$ is the integer value itself and not its frequency rank; we estimate $\alpha$ by least squares on $\log \mathrm{count}(N)=c+\alpha\log N+\epsilon_N$. All ten corpora decay with magnitude, with $\alpha$ between $-1.56$ and $-1.18$ and log--log $R^2$ between $0.68$ and $0.91$ (Table~\ref{tab:corpus-alpha-model-family}; distributions in Figure~\ref{fig:count}). Round numbers and years produce local peaks on top of the decay.
+
+
+Turning from the corpora to the models, we find that all 22 have a strongly ordered numerical direction at their selected layer, with $|\rho_s|\in[0.84,0.98]$ and PC1 explaining $0.25$--$0.68$ of the variance (Table~\ref{tab:pca-results-all-models}). Every mean estimate satisfies $\beta<10$, so all models are compressed relative to a linear number line. The structure is clearest in early-to-middle layers (Figure~\ref{fig:normalized-depth}), and magnitude groups trace curved rather than straight trajectories in PC1--PC3 (Figure~\ref{fig:manifold-geometry}). Controls with paired contexts, random letters and single-token words show that 17 of the 22 models order numerals substantially better than any nonnumeric control (Figure~\ref{fig:probe-controls}).
+
+With both quantities in hand, we then asked whether the two vary together. Keeping only corpus--model pairs whose representation is magnitude-specific, whose spacing is well fitted and whose corpus matches the training stage leaves six corpora. Among them, flatter frequency decay goes with larger $\beta$ under both estimators ($r=0.81$; Figure~\ref{fig:alpha-beta-filtered}).
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\columnwidth]{figs/alpha_beta_filtered_corpus_estimators.pdf}
+    \caption{Corpus-level association between the frequency exponent $\alpha$ and mean $\beta$ for the six retained corpora, under the nonlinear~(a) and log-linear~(b) estimators.}
+    \label{fig:alpha-beta-filtered}
+\end{figure}
+
+This result is suggestive and nothing more. Six points give a wide interval: neither exact permutation test falls below $0.05$, and bootstrap intervals include negative values (Table~\ref{tab:app-alpha-beta-inference}). More importantly, the corpora differ in much more than their integers, and the models differ in architecture and tokenizer. To learn whether frequency is the cause, we need to change the data while holding everything else fixed.
+
+\subsection{Controlling Architecture and Tokenizer}
+\label{sec:step2}
+DataDecide \citep{magnusson2025datadecide} offers exactly this setting: models with one architecture, one tokenizer and one training procedure, trained on 25 different data recipes. We use its 1B models and count integers in a 100B-token sample of each recipe's training stream.
+
+Before comparing recipes, however, we need a sharper instrument, because differences between recipes are smaller than differences between families, so we tighten the measurement. Prompts follow the copy format \texttt{c1=c1,c2=c2,c3=c3,n=}, with $n$ drawn from ten magnitude bands and kept only if the model copies it correctly. Instead of fitting three gaps between four group means, we fit the continuous form of Equation~\ref{eq:beta setting} to every prompt, $y = a + s\,(B^{u}-1)/\ln B$ with $u=\log_{10} n - 1$, where $y$ is the PC1 score. $B$ plays the role of $\beta$; at $B=1$ the form is its limit $y=a+su$, a logarithmic line, so $s$ and $B$ stay identifiable there. We report $B$ as $\beta$, averaged over the middle layers (5--11 of 16) and taken as the median of three prompt seeds (\emph{robust $\beta$}; Appendix~\ref{app:robust-beta}). Prompt-seed noise is about $\pm0.015$.
+
+At first, this setting appears to support the hypothesis. Across the 25 recipes, robust $\beta$ ranges from $0.37$ to $1.31$, and $\alpha$ correlates with it ($r=0.67$), seemingly confirming the cross-family result. The confirmation does not survive scrutiny. A maximum-likelihood estimate of the exponent shows no relation ($r=-0.19$, $p=0.37$). Within the 18 recipes without code the relation is absent ($r=-0.15$), and after regressing out code share it is $r=-0.03$. Code share alone correlates with $\beta$ at $r=0.91$ (Figure~\ref{fig:datadecide}).
+
+\begin{figure}[t]
+    \centering
+    \input{figs/datadecide_alpha_code}
+    \caption{25 DataDecide recipes (filled: recipes that contain code). The frequency exponent $\alpha$ tracks $\beta$ only because recipes with more code also have flatter integer distributions.}
+    \label{fig:datadecide}
+\end{figure}
+
+We gave frequency and its relatives further chances with rules fixed before the results were seen (Table~\ref{tab:frequency}). No formula frozen on these recipes transferred to six held-out Paloma baseline models \citep{magnusson2023paloma}; an efficient-coding prediction and measures of number co-occurrence added nothing beyond code share. The variable that survives is code. A correlation with code share, however, is still a correlation.
+
+\subsection{Code Causally Reduces Compression}
+\label{sec:step3}
+Fortunately, DataDecide lets us go beyond correlation, since it releases one recipe both with and without code, at five sizes and three training seeds each. These 15 pairs differ only in the presence of code. The model with code has the larger $\beta$ in 12 of 15 pairs (sign test, $p=0.018$), in every seed at 300M and 1B (Figure~\ref{fig:matched}a). Without the copy filter, so that both members of a pair see identical prompts, the count rises to 14 of 15 ($p=0.0005$). The gap opens within the first third of training and then persists (Figure~\ref{fig:matched}b).
+
+\begin{figure*}[t]
+    \centering
+    \input{figs/matched_pairs}
+    \caption{Matched DataDecide recipes. (a) The same recipe with and without code at five sizes and three training seeds; numbers above each size count the pairs in which code raises $\beta$. (b) The 150M pair over training.}
+    \label{fig:matched}
+\end{figure*}
+
+A closer look shows that the effect depends on how numbers are presented, and this dependence turns out to be the clue that leads to its cause. The gap is $+0.23$ on the copy prompt but only $+0.06$ on its plain-English version (11 of 15 pairs), is absent for JSON and CSV layouts, where the queried number follows a space or a line break rather than a comma, and is absent when a single number is read alone. Code-trained models have $\beta\approx1$ in every format we tried; models without code are compressed mainly in dense, comma-separated lists. Code thus changes how the model reads numbers in one kind of context, not its number sense everywhere.
+
+\subsection{Which Property of Code Matters}
+\label{sec:step4}
+To isolate the property, we continue training the 300M model without code for another 300M tokens. Two thirds replay its original data; the last third comes from one of several arms (Table~\ref{tab:arms}). The effect of an arm is $\beta_{\text{arm}}-\beta_{\text{control}}$ at the end of training for the same data seed. Arms, measures and decision rules were fixed in advance.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrc@{}}
+\toprule
+Arm & Tests & $\Delta\beta$ & $>0$ \\
+\midrule
+\grp{Code}
+\quad as is & code at all & \textbf{+0.119} & 3/3 \\
+\quad numbers resampled & number relations & $+0.374$ & 2/2 \\
+\quad no powers of two & special constants & $+0.118$ & 2/2 \\
+\quad numbers $\to$ names & numbers themselves & $+0.061$ & 2/2 \\
+\addlinespace[2pt]
+\grp{Prose}
+\quad numbers shuffled & number meaning & $+0.087$ & 2/2 \\
+\quad written as \texttt{x=n} & the \texttt{=} format & $+0.025$ & 2/2 \\
+\quad code's numbers & frequency ($\alpha$) & $-0.026$ & 0/2 \\
+\addlinespace[2pt]
+\grp{Other}
+\quad synthetic counting & counting order & $+0.016$ & 1/2 \\
+\quad mathematics & mathematics & $+0.012$ & 1/2 \\
+\quad synthetic arithmetic & operations & $+0.011$ & 2/2 \\
+\bottomrule
+\end{tabular}
+\caption{Continued pretraining of the no-code 300M model on one third arm data. $\Delta\beta$: change in robust $\beta$ against a control arm given more no-code text (mean over seeds); $>0$: seeds with a positive change.}
+\label{tab:arms}
+\end{table}
+
+Three readings follow (Figure~\ref{fig:arms}). First, adding code raises $\beta$ in our own runs. Second, the numbers code contains are not what does it: prose given code's numbers does nothing, while code with \emph{randomly resampled} numbers works three times better than real code. Third, the change in $\alpha$ across arms does not predict the change in $\beta$ (Spearman $\rho=0.24$, below the pre-set bar of $0.6$). Operations, counting order and mathematics, each a plausible property of code, do not reproduce the effect either. What remains is how numbers sit on the page.
+
+
+
+\subsection{Comma-Joined Numbers}
+\label{sec:step5}
+\begin{figure*}[t]
+\centering
+\input{figs/layouts}
+\caption{Layouts compared in \S\ref{sec:step5}: test prompt (one context pair shown), training text, and the tokens read before $n$ in the DataDecide tokenizer.}
+\label{fig:layouts}
+\end{figure*}
+
+Code is full of number lists such as \texttt{[3,14,15]} and arguments such as \texttt{(0,255)}. We therefore rewrote \emph{only the whitespace} of the same code, joining (\texttt{a,b}) or spacing (\texttt{a, b}) every comma (Figure~\ref{fig:layouts}).
+
+A single space removes most of the effect: joined commas beat spaced commas in all five seeds (mean gap $0.080$), meeting both pre-registered criteria ($\geq4/5$ seeds and mean $\geq0.03$). Over the seeds shared with the plain code arm, spacing removes 82\% of the code effect. Minified code keeps the effect; pretty-printed code loses most of it. We then repeated the contrast at 1B with three seeds, where it grows: the joined-minus-spaced gap is $+0.27$ on average and positive in every seed (Figure~\ref{fig:comma-seeds}; trajectories in Figure~\ref{fig:traj}).
+
+The space also changes tokenization: in the DataDecide tokenizer \texttt{, 15} and \texttt{,15} give different number tokens. A final pre-registered arm separates the two by replacing each comma before a number in the joined code with a semicolon (\texttt{f(2;4)}), which leaves the number tokens exactly as in the joined arm. It has no effect ($+0.002$, below the joined arm in 5 of 5 seeds; Table~\ref{tab:layout}): the comma itself, not the number token, carries the effect.
+
+\begin{figure}[t]
+    \centering
+    \input{figs/comma_seeds}
+    \caption{The pre-registered layout contrasts: the same code with joined commas, semicolons or spaced commas; 5 seeds at 300M, 3 at 1B (all layout arms: Table~\ref{tab:layout}).}
+    \label{fig:comma-seeds}
+\end{figure}
+
+A change in $\beta$ could also merely reflect PC1 rotating toward another feature, so we also read the states along a fixed probe direction for $\log n$ trained on plain-English prompts. On this measure the joined layouts ($0.84$--$0.97$) still separate from the spaced layouts and the control ($0.69$--$0.82$; Table~\ref{tab:fixeddir-arms}).
+
+A natural follow-up is how many joined commas are needed. Joining a share $p\in\{0,.25,.5,.75,1\}$ of commas passes the pre-registered test (Spearman $\rho=0.25$ and $E(0.75)>E(0.25)$), but the curve saturates early and is not monotonic (Figure~\ref{fig:dose}). We read it as showing that \emph{some} joined commas are needed, not as a dose--response law.
+
+Even in models that never saw code, a comma directly after a digit is the most compressing of all separators we tried, and code training lifts every format to about 0.8--1.2 (Table~\ref{tab:sep}).
+
+% ============================================================ Mechanism
+\subsection{Localizing the Effect}
+\label{sec:mechanism}
+Having found what in the data matters, we ask where it acts. We first copy groups of weights from a trained donor into the untrained no-code model and measure how much of the full transplant's gain in $\beta$ each group recovers. Blocks 0--3 alone recover $96$--$100\%$, MLPs $73$--$92\%$ and attention $7$--$17\%$, for code donors and a joined-comma donor alike (Figure~\ref{fig:mechanism}a).
+
+The transplant tells us which weights matter, but not which token is read. For that, following causal interventions on hidden states \citep{vig2020causal,meng2022locating}, we replace one position's state in the comma prompt with its state from the same prompt written with semicolons. Patching the separator in block 0 raises $\beta$ from $0.54$ to $0.88$; from block 1 the same leverage has moved to the digits of the queried number, and it disappears by block 9 (Figure~\ref{fig:mechanism}b). The comma is therefore read where it stands, immediately, and its consequence is written into the number that follows.
+
+
+
+% ============================================================ Generalisation
+\subsection{Generalization to Public Models}
+\label{sec:generalise}
+To see how far the comma sensitivity reaches beyond our training family, we compare \texttt{a,b} and \texttt{a, b} test prompts in public models \citep{biderman2023pythia,qwen2025qwen25,grattafiori2024llama3,olmo2025olmo2,gemma2024gemma2,radford2019gpt2}. Because PC1 fits become unstable above 7B, we read every model along its fixed prose-trained direction ($R^2=0.86$--$0.98$).
+
+The joined prompt is more compressed in 19 of 23 models (two-sided sign test, $p=0.003$; Figure~\ref{fig:models23}, Table~\ref{tab:models23}), with reversals in both Llama-3.1 models and OLMo-2 32B. The split follows the tokenizer more than the size. Where \texttt{, 15} yields a different number token than \texttt{,15} (GPT-2-style tokenizers), joined is lower in 9 of 9 models, median gap $+0.21$; where spaces and digits stay apart (Llama-3, Qwen2.5, OLMo-2, Gemma-2), in 10 of 14, median $+0.05$. Part of the first gap may thus reflect which number token is read, but with number tokens held fixed (\texttt{a,b} vs.\ \texttt{a;b}) joined is still lower in 19 of 23. The signature also appears early in natural pretraining: in public Pythia checkpoints the joined prompt is more compressed at all nine checkpoints with a stable fit, starting at step 1k (Figure~\ref{fig:pythia}).
+
+% ============================================================ Behaviour
+\subsection{Behavioral Consequences}
+\label{sec:behaviour}
+Finally, does the geometry show up in behaviour? Only partly. On a counting task (continue $s, s{+}1, s{+}2$), 300M arms that raise $\beta$ also count better (code $0.93$ vs.\ control $0.88$), and code models count four-digit numbers better in all 9 matched DataDecide pairs. On a comparison task, every one of the 8 large public models above chance is less accurate on \texttt{max(a,b)} than on \texttt{max(a, b)} (Table~\ref{tab:compare}). At 1B, however, the large shift in $\beta$ comes with no measurable change: counting is near ceiling in all arms and comparison is at chance. We therefore claim only that the layout which changes the geometry is also one that some large models handle less well.

@@ -1,0 +1,30 @@
+% prompt boxes (promptbox.sty): the layouts compared in the comma experiments
+\setlength{\prowwd}{2.3em}\frenchspacing
+\begin{minipage}[t]{0.243\textwidth}
+\begin{promptbox}{joinc}{Joined comma \texttt{a,b}}
+\prow{test}{482=482\psep{joinc}{,}\pn{35}=}
+\prow{train}{f(2\psep{joinc}{,}4) [3\psep{joinc}{,}14]}
+\prow{token}{\ptok{joinc}{,}\,\ptok{joinc}{35}}
+\end{promptbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.243\textwidth}
+\begin{promptbox}{spacec}{Spaced comma \texttt{a, b}}
+\prow{test}{482=482\psep{spacec}{,}\pspc{spacec}\pn{35}=}
+\prow{train}{f(2\psep{spacec}{,}\pspc{spacec}4) [3\psep{spacec}{,}\pspc{spacec}14]}
+\prow{token}{\ptok{spacec}{,}\,\ptok{spacec}{\textvisiblespace35}}
+\end{promptbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.243\textwidth}
+\begin{promptbox}{semic}{Semicolon \texttt{a;b}}
+\prow{test}{482=482\psep{semic}{;}\pn{35}=}
+\prow{train}{f(2\psep{semic}{;}4) [3\psep{semic}{;}14]}
+\prow{token}{\ptok{semic}{;}\,\ptok{semic}{35}}
+\end{promptbox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.243\textwidth}
+\begin{promptbox}{ctrlc}{Plain English}
+\prow{test}{482 is 482. \pn{35} is}
+\prow{train}{\textsf{no-code prose}}
+\prow{token}{\ptok{ctrlc}{\textvisiblespace35}}
+\end{promptbox}
+\end{minipage}

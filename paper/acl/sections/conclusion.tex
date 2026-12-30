@@ -1,0 +1,9 @@
+\section{Conclusion}
+We began with a simple explanation for number-line compression: rare large numbers get less representational room. Holding the model fixed took it apart: the association with numeral frequency disappeared once source code was controlled, and intervention showed that code itself lowers compression, through something as small as a comma written without a space. The effect is read in the first blocks and appears early in natural pretraining. Corpus statistics that predict representations may only proxy for a data source.
+
+\section*{Limitations}
+Our conclusions come with several limits. The first concerns scale: causal training stops at 1B. In models whose tokenizers keep spaces and digits apart, most of them at 7--72B, the comma sensitivity is weak, rests on a fixed-direction probe, and reverses in some families, and our public-model comparison cannot fully separate tokenizer family from size; the large-model analyses were not pre-registered, and models within a family are not independent. The effect also depends on the prompt. It is clearest in dense, code-like lists and is absent when a number is read alone, so it describes how numbers are read in such contexts, not a global property of the model. 
+
+Turning to behaviour, the link to task accuracy is partial and absent at 1B; the comparison task has a length bias that averaging \texttt{max} and \texttt{min} may not fully remove. Similarly, the dose curve has two seeds and is not monotonic. Nor is the comma necessarily the only factor, since shuffling the numbers inside prose also raised $\beta$ somewhat. 
+
+Finally, the cross-family analysis (\S\ref{sec:step1}) is correlational and retains only six corpora. In addition, all experiments use digit strings in $[1,10^4]$; written numbers, decimals and other languages are outside our scope. Patching, separator sweeps and checkpoint analyses are exploratory.

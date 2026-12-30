@@ -1,0 +1,60 @@
+% ACL (ARR) submission. Compile with pdfLaTeX.
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[11pt]{article}
+\usepackage[review]{acl}   % drop [review] for the camera-ready and fill in \author
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage{booktabs,tabularx,array,multirow,makecell}
+\usepackage{algorithm,algorithmic}
+\usepackage{float,placeins}
+\input{figstyle}
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpbot}{0pt plus 1fil}\makeatother % float pages start at the top
+\usepackage{promptbox}
+
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+% table helpers (booktabs only; no cell fills)
+\definecolor{head}{HTML}{FFFFFF}\definecolor{stripe}{HTML}{FFFFFF}
+\newcommand{\head}{}
+\newcommand{\up}{}\newcommand{\dn}{}\newcommand{\md}{}
+\newcommand{\best}{\bfseries}
+\newcommand{\gr}[1]{{\color{black!50}#1}}
+\newcommand{\grp}[1]{\multicolumn{4}{@{}l}{\textit{#1}}\\}
+
+\title{What Compresses the Number Line?\\From Numeral Frequency to a Comma in Code}
+\author{Anonymous ACL submission}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Large language models exhibit compressed, non-uniform internal representations of numerical magnitude, yet the pretraining factors behind this geometry remain unclear. We start from the natural hypothesis that numeral frequency shapes it: across six pretraining corpora matched to ten base models, flatter integer-frequency distributions (larger $\alpha$) go with less compressed number lines (larger $\beta$). We then test this association where it can fail. Across 25 DataDecide recipes that share architecture and tokenizer, $\alpha$ correlates with $\beta$ ($r=0.67$), but the correlation vanishes once the share of source code is controlled ($r=-0.03$), while code share alone reaches $r=0.91$. Removing code from a recipe lowers $\beta$ in 12 of 15 matched pairs, and continued pretraining on code raises it, whereas giving prose the numbers found in code does not. The effect is carried mainly by one layout feature: numbers joined by commas, as in \texttt{a,b}. Adding a space after each comma removes about 80\% of the code effect, and joined commas beat spaced ones in every seed (5/5 at 300M, 3/3 at 1B; pre-registered). Replacing those commas with semicolons, which leaves the number tokens unchanged, removes the effect as well. Weight transplant and activation patching place the effect in the first transformer blocks, and the same comma sensitivity appears in all 9 public models whose tokenizers attach the space to the number (up to 12B), but only weakly in models whose tokenizers keep spaces and digits apart. Number-line compression thus reflects \emph{how numbers are laid out} in pretraining data more than how often each one appears.
+\end{abstract}
+
+\input{sections/intro}
+
+\input{sections/background}
+
+\input{sections/experiments}
+
+\input{sections/conclusion}
+
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{sections/appendix_new}
+\input{sections/appendix_aaai}
+
+\end{document}

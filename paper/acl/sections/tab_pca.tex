@@ -1,0 +1,205 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.0pt}
+
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{
+@{}lccccc
+@{\hspace{10pt}}
+lccccc@{}
+}
+\toprule
+\head Model
+& \(L^*\)
+& \(|\rho_s|\)
+& \(\sigma^2\)
+& \(\beta_{\mathrm{NL}}\)
+& \(\beta_{\log}\)
+&
+Model
+& \(L^*\)
+& \(|\rho_s|\)
+& \(\sigma^2\)
+& \(\beta_{\mathrm{NL}}\)
+& \(\beta_{\log}\)
+\\
+\cmidrule(r){1-6}
+\cmidrule(l){7-12}
+
+Falcon-1B
+& 8
+& \(0.94\pm.01\)
+& \(0.30\pm.00\)
+& \(0.73\pm.06\)
+& \(0.62\pm.05\)
+&
+SCB-7B
+& 14
+& \(0.90\pm.01\)
+& \(0.36\pm.02\)
+& \(1.55\pm.12\)
+& \(2.82\pm1.26\)
+\\
+
+Falcon-7B
+& 16
+& \(0.93\pm.01\)
+& \(0.33\pm.01\)
+& \(0.90\pm.10\)
+& \(0.86\pm.12\)
+&
+SCB-15.5B
+& 12
+& \(0.90\pm.01\)
+& \(0.33\pm.01\)
+& \(1.64\pm.12\)
+& \(2.35\pm.63\)
+\\
+
+INCITE-3B
+& 16
+& \(0.94\pm.01\)
+& \(0.40\pm.02\)
+& \(0.94\pm.05\)
+& \(0.92\pm.06\)
+&
+Amber
+& 4
+& \(0.98\pm.01\)
+& \(0.68\pm.01\)
+& \(0.86\pm.05\)
+& \(0.83\pm.03\)
+\\
+
+INCITE-7B
+& 11
+& \(0.95\pm.00\)
+& \(0.38\pm.01\)
+& \(0.93\pm.07\)
+& \(0.89\pm.09\)
+&
+Crystal
+& 7
+& \(0.95\pm.01\)
+& \(0.57\pm.02\)
+& \(0.98\pm.07\)
+& \(0.98\pm.14\)
+\\
+
+OLLaMA-3B
+& 9
+& \(0.93\pm.01\)
+& \(0.52\pm.01\)
+& \(0.74\pm.09\)
+& \(0.58\pm.10\)
+&
+K2
+& 13
+& \(0.96\pm.00\)
+& \(0.58\pm.02\)
+& \(0.83\pm.08\)
+& \(0.81\pm.07\)
+\\
+
+OLLaMA-7B
+& 7
+& \(0.97\pm.00\)
+& \(0.53\pm.01\)
+& \(0.63\pm.06\)
+& \(0.51\pm.04\)
+&
+OLMo-3-32B
+& 26
+& \(0.91\pm.01\)
+& \(0.25\pm.01\)
+& \(1.48\pm.07\)
+& \(1.79\pm.14\)
+\\
+
+OLLaMA-13B
+& 5
+& \(0.98\pm.00\)
+& \(0.46\pm.00\)
+& \(0.77\pm.06\)
+& \(0.70\pm.04\)
+&
+BTLM-3B
+& 14
+& \(0.93\pm.00\)
+& \(0.45\pm.01\)
+& \(0.99\pm.02\)
+& \(0.99\pm.03\)
+\\
+
+OLMo-7B
+& 20
+& \(0.92\pm.01\)
+& \(0.49\pm.01\)
+& \(1.37\pm.07\)
+& \(2.00\pm.43\)
+&
+LLM-JP-1.8B
+& 6
+& \(0.98\pm.00\)
+& \(0.50\pm.01\)
+& \(0.73\pm.08\)
+& \(0.69\pm.07\)
+\\
+
+OLMo-Twin
+& 13
+& \(0.91\pm.02\)
+& \(0.51\pm.01\)
+& \(1.34\pm.10\)
+& \(1.85\pm.52\)
+&
+LLM-JP-3.7B
+& 5
+& \(0.93\pm.01\)
+& \(0.51\pm.01\)
+& \(0.52\pm.05\)
+& \(0.30\pm.05\)
+\\
+
+SCB-1B
+& 12
+& \(0.87\pm.01\)
+& \(0.36\pm.01\)
+& \(2.04\pm.42\)
+& \(8.19\pm9.49\)
+&
+LLM-JP-7.2B
+& 13
+& \(0.92\pm.00\)
+& \(0.46\pm.01\)
+& \(0.87\pm.05\)
+& \(0.81\pm.06\)
+\\
+
+SCB-3B
+& 14
+& \(0.84\pm.01\)
+& \(0.37\pm.01\)
+& \(2.05\pm.32\)
+& \(5.36\pm3.23\)
+&
+LLM-JP-13B
+& 19
+& \(0.90\pm.01\)
+& \(0.43\pm.01\)
+& \(1.13\pm.06\)
+& \(1.29\pm.17\)
+\\
+
+\bottomrule
+\end{tabular}}
+\caption{PCA geometry at the frozen layer \(L^\star\). Values are reported as
+mean \(\pm\) standard deviation. The scaling factor \(\beta\) is fitted from
+log-spaced inputs \(x_i=10^i\); all models have \(\beta<10\), indicating
+compression relative to the raw linear scale. NL and Log denote the nonlinear
+and log-linear estimators, respectively; SCB denotes StarCoderBase, and OLLaMA
+denotes OpenLLaMA.}
+\label{tab:pca-results-all-models}
+
+\end{table*}
