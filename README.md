@@ -5,7 +5,8 @@ numbers sit closer together than smaller ones, so the line is **compressed**. Th
 measures how compressed it is, and asks what in the training data decides that.
 
 The original hypothesis was that compression follows **how often each number appears in the
-training data** (the frequency slope α). After 19 experiments, most of them pre-registered,
+training data** (the frequency slope α). After 20 experiments, most with a written plan and decision rule (see
+[experiments/PLANS_AND_DEVIATIONS.md](experiments/PLANS_AND_DEVIATIONS.md) for how far their timing can be checked),
 the answer is different:
 
 > **Number frequency does not cause compression. Code in the training data does, and the part of code
@@ -13,6 +14,16 @@ the answer is different:
 > blocks learn to read that comma, and they compress the number that follows it.**
 
 Detailed numbers for every claim below are in [RESULTS.md](RESULTS.md).
+
+## Where to start
+
+| Folder | What is in it |
+|---|---|
+| `paper/acl/` | ACL (ARR) submission: LaTeX sources, compiled `main.pdf`, figure and table generators (`make_tikz.py`, `make_review_tables.py`, run on `results/`) |
+| `results/` | every result file the paper uses (`e16`–`e20`, `datadecide`, ...) |
+| `experiments/` | plans and decision rules per experiment (`PREREG*.md`), plus `PLANS_AND_DEVIATIONS.md` |
+| `src/`, `runpod_jobs/` | code and the pod scripts that produced the results (`runpod_jobs/e20.sh` is the latest) |
+| `aaai_stage/` | cross-family stage-1 data, controls and analyses from the AAAI version |
 
 ---
 
@@ -83,6 +94,12 @@ All four conditions are code; only the layout differs.
 | The joined comma is the main causal feature | **Supported (pre-registered, 5/5 seeds at 300M)** | spacing removes ~80% of the effect |
 | The same holds at 1B | **Supported (pre-registered, 3/3 seeds)** | gaps +0.13, +0.35, +0.32; mean +0.27 |
 | A smooth dose-response in the share of joined commas | **Weak** | pre-registered rule passes (ρ = 0.25; E(0.75) > E(0.25)), but the effect saturates at 25% joined; not monotonic |
+| It is the comma, not the number token | **Supported (planned, 5/5 seeds)** | semicolons before numbers (same number tokens as joined commas) give +0.002 |
+| It is the comma, not exposure to a separator format | **Supported (planned E20, 3 seeds)** | semicolon code tested on semicolon prompts: +0.005; joined-comma code lowers compression on comma (+0.106), semicolon (+0.088) and spaced (+0.148) prompts |
+| Code lowers compression only in comma-joined prompts | **No: all formats, most in comma-joined** | 25 recipes, code vs no code: joined comma 0.99 vs 0.49, spaced 1.23 vs 0.91, English 1.13 vs 0.95 |
+| PC1 is a magnitude axis, not token count | **Supported** | equal-token letter strings \|ρ\| ≤ 0.04 vs numerals 0.79–0.95 |
+| Magnitude is decodable in compressed models | **Yes** | a probe fit on the comma prompt reads log n almost linearly (β 0.96–1.00) in every model; code changes the dominant direction, not decodability |
+| Code undoes a thousands-separator reading | **Open** | joined-comma training raises P(another digit) after a joined 3-digit number 0.22 → 0.35; pretrained models with/without code do not differ |
 | The effect lives in blocks 0–3, mostly MLPs | **Supported (2 seeds, 2 donors)** | transplant + activation patching |
 | The comma gate exists in models outside our training | **Supported below 7B** | stable fixed-direction β: joined more compressed than comma + space in 11 of 11 models below 7B, 19 of 23 overall (p = 0.003); 9 of 9 Pythia checkpoints |
 | The comma gate holds at 7–72B | **Weak** | 8 of 12 models (not significant), median effect +0.04 vs +0.16 below 7B; both Llama-3.1 models (8B, 70B) and OLMo-2 32B reverse it |
@@ -100,7 +117,7 @@ All four conditions are code; only the layout differs.
 |---|---|---|
 | DataDecide 1B recipes | 25 | β vs α, code share, all correlational tests |
 | DataDecide matched pairs (5 sizes × 3 seeds × with/without code) | 30 | causal test of code |
-| Our continued-pretraining runs (300M and 1B) | 57 | which part of code; seeds; dose; 1B |
+| Our continued-pretraining runs (300M and 1B) | 66 | which part of code; seeds; dose; 1B |
 | Public models (Pythia 160M–12B, Qwen2.5 0.5–72B, Llama 3.x 1–70B, OLMo / OLMo-2 1–32B, Gemma-2 9B, SmolLM2, GPT-2) | 24 | does the comma gate generalise (23 read with the fixed-direction β, 0.1–72B); behaviour |
 | Pythia training checkpoints | 10 | does the gate appear in natural pretraining |
 | Paloma baselines | 6 | out-of-sample test of frequency formulas |
@@ -122,7 +139,11 @@ All four conditions are code; only the layout differs.
    comparison in large ones. At 1B, counting is near ceiling in every arm (no difference between arms)
    and comparison is at chance, so the large β shift at 1B has no measured behavioural effect yet.
 5. **Exploratory parts.** Patching, the separator and context sweeps, Pythia checkpoints and all
-   models above 3B were not pre-registered.
+   models above 3B were not planned in advance.
+6. **Plans.** Only the E20 plan has a commit timestamp before its results; the E16–E19 plans were first
+   committed together with their results (details in `experiments/PLANS_AND_DEVIATIONS.md`).
+7. **Unexplained arms.** Code with resampled numbers triples the effect with an unchanged layout; code
+   whose numbers became names keeps half; semicolon code lowers compression on spaced prompts (+0.074).
 
 ### Next experiments that would most strengthen the claim
 - Causal training at a scale where comparison is above chance (≥ 7B), or a behaviour task that is

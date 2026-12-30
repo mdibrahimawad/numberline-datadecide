@@ -2,7 +2,8 @@
 
 All results, organised by question. β = compression of the number line: β = 1 is logarithmic,
 lower is more compressed, and higher is closer to linear. "Pre-registered" means the prediction and
-the decision rule were frozen before any result was seen. Everything else is exploratory.
+the decision rule were written down before the run (the paper says "planned"; see
+`experiments/PLANS_AND_DEVIATIONS.md` for how far the timing can be checked). Everything else is exploratory.
 
 Contents
 1. [Measuring β](#1-measuring-β)
@@ -374,3 +375,36 @@ Joined more compressed than each spaced format (sign test, two-sided):
 | Present in public models and natural pretraining | **Supported up to ~3B** (9/11 models; 9/9 Pythia checkpoints) |
 | Visible in 7–72B models | **Weak**: on the stable fixed-direction measure, 8/12 vs comma + space (not significant), with a small median effect; reversed in both Llama-3.1 models. Clear in 11/11 models below 7B. |
 | Behavioural consequence | **Partly**: β-raising training improves counting in small models; the joined format hurts comparison in 8/8 large models |
+
+---
+
+## 10. Second review (E20, planned, 3 seeds at 300M)
+
+Plan: `experiments/E20_review/PREREG_E20.md`, pushed before any end-of-training result. Data: `results/e20/`.
+
+**Format exposure or the comma (W2).** Δβ vs control at the end of training, mean of seeds 0–2 [range]:
+
+| Trained on | test `a,b` | test `a;b` | test `a, b` |
+|---|---|---|---|
+| joined commas `f(2,4)` | +0.106 [+0.09, +0.13] | +0.088 [+0.05, +0.11] | +0.148 [+0.14, +0.16] |
+| semicolons `f(2;4)` | −0.005 [−0.04, +0.02] | +0.005 [−0.08, +0.07] | +0.074 [−0.00, +0.14] |
+
+Rule: comma account if S (semicolon arm on `a;b`) ≤ 0.04 and S < J (joined arm on `a,b`) in ≥ 2/3 seeds.
+S = +0.005, S < J in 3/3 → **comma account supported**. The control reproduces E18 (β on `a,b` 0.37–0.40).
+
+**Prompt dependence across the 25 recipes (W3).** Robust β, recipes with code (7) vs without (18):
+
+| Test prompt | with code | without | Mann–Whitney p | r(code share, β) |
+|---|---|---|---|---|
+| `a,b` (main) | 0.99 | 0.49 | 8e-6 | 0.91 |
+| `a, b` | 1.23 | 0.91 | 0.006 | 0.77 |
+| English | 1.13 | 0.95 | 2e-4 | 0.60 |
+
+**Readout checks (W6, W8).**
+- Non-numeric controls: |ρ(PC1, band)| for numerals 0.79–0.95, token-count-matched letters 0.55–0.61, equal-length letters ≤ 0.04.
+- Probe: a ridge probe for log n fit on the same format, or on a mix of formats, gives β 0.96–1.00 in all four DataDecide models and all nine E20 runs. The prose-fit probe on `a,b` gives 0.74 (no-code 300M) to 0.99 (code 1B), and after training 0.76 (control) vs 0.90 (joined commas).
+
+**Thousands-separator reading (W1), open.**
+- Training data: 77% of digit-comma-digit cases in the control data are thousands separators (428 per M tokens). In the joined-comma code it is 26%, with 952 per M list commas.
+- P(another digit) after a joined 3-digit number: 0.22 (control) → 0.35 (joined commas), with semicolons at 0.29. Public no-code vs code models: 0.20 vs 0.21 at 300M and 0.26 vs 0.19 at 1B.
+- Band positions: joined-comma training shrinks the 2→3-digit step (0.62 → 0.50) and doubles the 3→4-digit step (0.06 → 0.12). Spacing within a length is unchanged.

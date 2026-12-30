@@ -149,6 +149,33 @@ save("comma_seeds", rf"""\begin{{tikzpicture}}
       (r"\kconn", "one seed"), (r"\kbar{inkc}", "mean")], "g c2r1.north east", "4pt")}
 \end{{tikzpicture}}""")
 
+# ======================================================================= Fig: each arm on each test layout (E20)
+e20 = J("e20/b_report.json")["runs"]
+TESTS = [("eq", r"\texttt{a,b}"), ("eqsemi", r"\texttt{a;b}"), ("eqcsp", r"\texttt{a, b}")]
+ARMS20 = [("code_commajoin", -0.17, "joinc"), ("code_semijoin", 0.17, "semic")]
+body = []
+for x, (f, _) in enumerate(TESTS):
+    for arm, dx, col in ARMS20:
+        e = [e20[f"{arm}_s{s}"]["evals"]["t100"][f] - e20[f"control_s{s}"]["evals"]["t100"][f] for s in range(3)]
+        body += [rf"\addplot[dot={col}] coordinates {{{pts([x + dx] * 3, e)}}};",
+                 rf"\draw[{col}, line width=1.3pt] (axis cs:{x + dx - 0.13},{mean(e):.4f}) -- (axis cs:{x + dx + 0.13},{mean(e):.4f});"]
+    if f == "eq":
+        Jm = mean(e20[f"code_commajoin_s{s}"]["evals"]["t100"]["eq"] - e20[f"control_s{s}"]["evals"]["t100"]["eq"] for s in range(3))
+    if f == "eqsemi":
+        Sm = mean(e20[f"code_semijoin_s{s}"]["evals"]["t100"]["eqsemi"] - e20[f"control_s{s}"]["evals"]["t100"]["eqsemi"] for s in range(3))
+assert abs(Jm - 0.106) < 0.002 and abs(Sm - 0.005) < 0.002, (Jm, Sm)
+save("crossformat", rf"""\begin{{tikzpicture}}
+\begin{{axis}}[paper, name=A, width=0.62\columnwidth, height=3.8cm, xmin=-0.55, xmax=2.55, ymin=-0.1, ymax=0.18,
+  xtick={{0,1,2}}, xticklabels={{{','.join('{' + l + '}' for _, l in TESTS)}}}, xtick style={{draw=none}}, xmajorgrids=false,
+  ytick={{-0.1,0,0.1}}, yticklabel style={{/pgf/number format/fixed}}, ylabel={{$\Delta\beta$ vs.\ control}},
+  xlabel={{test prompt}}]
+\draw[zero] (axis cs:-0.55,0) -- (axis cs:2.55,0);
+{NL.join(body)}
+\end{{axis}}
+{key([(r"\kdot{joinc}", r"trained on \texttt{f(2,4)}"), (r"\kdot{semic}", r"trained on \texttt{f(2;4)}"),
+      (r"\kbar{inkc}", "mean of 3 seeds")], "A.north east")}
+\end{{tikzpicture}}""")
+
 # ======================================================================= Fig: all continued-pretraining arms
 GROUPS_ARMS = [("Code", [("code_resample", "numbers resampled"), ("code", "as is"),
                          ("code_nospecial", "no powers of two"), ("code_names", "numbers $\\to$ names")]),

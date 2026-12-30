@@ -150,7 +150,7 @@ for a, lab in (("code_commajoin", r"joined commas \texttt{f(2,4)}"), ("code_semi
         e = [rb[(a, s, f)] - rb[("control", s, f)] for s in range(3)]
         cells.append(f"${np.mean(e):+.3f}$ {{\\scriptsize[{min(e):+.2f}, {max(e):+.2f}]}}")
     rows.append(f"{lab} & " + " & ".join(cells) + r" \\")
-write("tab_review_w2", rf"""\begin{{table}}[t]
+write("tab_review_w2", rf"""\begin{{table*}}[t]
 \centering\small
 \setlength{{\tabcolsep}}{{3pt}}
 \begin{{tabular}}{{@{{}}lccc@{{}}}}
@@ -165,6 +165,6 @@ Training arm (300M) & {' & '.join(l for _, l in FS)} \\
 \caption{{Format exposure or the comma: $\Delta\beta$ vs.\ control on each test prompt, mean over three seeds [range]. The
 planned test compares the semicolon arm on \texttt{{a;b}} with the joined-comma arm on \texttt{{a,b}}.}}
 \label{{tab:review-w2}}
-\end{{table}}
+\end{{table*}}
 """)
 print("ok w2")
