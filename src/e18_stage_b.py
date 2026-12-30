@@ -42,7 +42,10 @@ from pathlib import Path
 import numpy as np
 
 REPO = Path(__file__).resolve().parent.parent
-OUT = REPO / "results" / "e18" / "b"
+OUT = REPO / os.environ.get("E18B_OUT", "results/e18/b")  # E20: a fresh folder for the re-run arms
+# E20: extra test prompts (e.g. eqsemi,eqcsp) measured only at the evaluation tags in E18B_EXTRA_TAGS
+EXTRA_CONDS = tuple(c for c in os.environ.get("E18B_EXTRA_CONDS", "").split(",") if c)
+EXTRA_TAGS = tuple(os.environ.get("E18B_EXTRA_TAGS", "t000,t100").split(","))
 WORK = Path(os.environ.get("E18B_WORK", "/workspace/e18b"))
 SIZE = os.environ.get("E18B_SIZE", "300M")  # E19c: "1B" continues the no-code 1B model on the same data
 BASE_REPO = f"allenai/DataDecide-dolma1_7-no-code-{SIZE}"
@@ -478,7 +481,7 @@ def evaluate(model, tokenizer, device, tag: str, run_name: str, batch: int) -> d
     folder = OUT / run_name
     folder.mkdir(parents=True, exist_ok=True)
     res = {}
-    for cond in ("eq", "prose"):
+    for cond in ("eq", "prose") + (EXTRA_CONDS if tag in EXTRA_TAGS else ()):
         try:
             res[cond] = _eval_one(model, tokenizer, device, folder, f"{cond}_{tag}", cond, True, batch)
         except Exception as e:  # no prompt survived the copy filter
@@ -527,7 +530,8 @@ def train(arm: str, seed: int, device: str, micro: int, accum: int, lr: float, b
                                      **evaluate(model, tokenizer, dev, tag, run_name, batch)}
             (OUT / run_name / "summary.json").write_text(json.dumps(summary, indent=1))
             print(f"[e18b] {run_name} {tag}: {summary['evals'][tag]}", flush=True)
-            if step > 0 and os.environ.get("E18B_SAVE", "1") == "1":  # E19: weights for patching / transplants
+            if (step > 0 and os.environ.get("E18B_SAVE", "1") == "1"  # E19: weights for patching / transplants
+                    and tag in os.environ.get("E18B_SAVE_TAGS", "t033,t066,t100").split(",")):
                 model.save_pretrained(WORK / "ckpt" / run_name / tag, safe_serialization=True)
         if step == n_steps:
             break
@@ -570,12 +574,13 @@ def report() -> dict:
             a, c = runs.get(f"{arm}_s{seed}{sfx}"), runs.get(f"control_s{seed}{sfx}")
             if not a or not c or "t100" not in a["evals"] or "t100" not in c["evals"]:
                 continue
-            e = {cond: a["evals"]["t100"][cond] - c["evals"]["t100"][cond] for cond in ("eq", "prose")}
+            conds = [k for k in a["evals"]["t100"] if k in c["evals"]["t100"] and k not in ("step", "tokens")]
+            e = {cond: a["evals"]["t100"][cond] - c["evals"]["t100"][cond] for cond in conds}
             if a.get("data") and c.get("data"):
                 e.update({f"d_{k}": a["data"]["alpha_mix"][k] - c["data"]["alpha_mix"][k]
                           for k in ("alpha_ols", "alpha_mle")})
             res["effects"][f"{arm}_s{seed}{sfx}"] = e
-    (OUT.parent / "b_report.json").write_text(json.dumps(res, indent=1))
+    (OUT.parent / f"{OUT.name}_report.json").write_text(json.dumps(res, indent=1))
     return res
 
 
