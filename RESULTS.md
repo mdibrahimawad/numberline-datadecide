@@ -427,3 +427,15 @@ Position = where the 3-digit bands sit on the line between the 2-digit bands (0)
 | DataDecide matched pairs | code lowers position in 12/15 (one-sided p = 0.018) | | | |
 
 Reading: the compression differences between layouts and between code and no-code are differences in where a 3-digit number after a comma is placed. This matches a thousands-group reading of `,482` learned from prose (77% of digit-comma-digit cases in the control data are thousands separators). The resample arm is the exception: it also moves the 2-/4-digit bands.
+
+**Recipes and matched pairs without the 3-digit bands (fourth review, W3; post hoc).** Data: `results/e20/w1_recipes.json`, `w1_position.json`.
+
+| Measure | r with code share (25 recipes) | code vs no-code (medians) | Mann–Whitney p |
+|---|---|---|---|
+| β, all 6 bands | 0.91 | 1.04 vs 0.48 | 8e-6 |
+| β without 3-digit bands | 0.62 | 1.15 vs 0.96 | 0.004 |
+| 3-digit position | −0.89 | 0.49 vs 0.74 | 8e-6 |
+
+Matched pairs without the 3-digit bands: code higher in 11/15, median gap +0.11, one-sided p = 0.06. The two 150M fits blow up (β ≈ 58), so medians are reported.
+
+Reading: most of the code effect is the 3-digit parsing effect. A smaller whole-line effect of code remains. The layout arms do not produce it, but number content does (resampled numbers: +0.276 without the 3-digit bands).

@@ -230,12 +230,13 @@ Across public models (Figure~\ref{fig:models23}, Table~\ref{tab:models23}), the 
 
 
 
-Finally, the comparison task asks for \texttt{max} or \texttt{min} of two numbers written as \texttt{max(a,b)} or \texttt{max(a, b)}. Every large model above chance is less accurate in the joined layout (Table~\ref{tab:compare}).
+Finally, the comparison task asks for \texttt{max} or \texttt{min} of two numbers written as \texttt{max(a,b)} or \texttt{max(a, b)}. We use 600 pairs of 1--4 digit numbers and average \texttt{max} and \texttt{min}; chance is 50\%, and an answer counts as correct when it receives the higher log-probability, scored identically in both layouts. Every large model above chance is less accurate in the joined layout (Table~\ref{tab:compare}). On counting (continue $s, s{+}1, s{+}2$), 300M arms that raise $\beta$ count better (code $0.93$ vs.\ control $0.88$); at 1B counting is near ceiling in every arm and comparison is at chance.
 
 
 
 \FloatBarrier
 \section{Cross-Family Analysis: Full Results}
+\label{app:pipeline}
 \begin{figure*}[t]
     \centering
     \includegraphics[width=1.0\linewidth]{figs/arch.pdf}
