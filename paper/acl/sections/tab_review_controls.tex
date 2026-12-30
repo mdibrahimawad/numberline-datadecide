@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & numerals & letters, matched & letters, equal \\
+\midrule
+no-code 300M & 0.79 & 0.59 & 0.04 \\
+code 300M & 0.95 & 0.61 & 0.01 \\
+no-code 1B & 0.93 & 0.55 & 0.01 \\
+code 1B & 0.94 & 0.60 & 0.02 \\
+\bottomrule
+\end{tabular}
+\caption{Non-numeric controls in the copy format: $|\rho|$ between PC1 and band index (layers 5--11, median of three
+prompt seeds). Matched letters have the token count of a numeral of their band; equal letters all have two tokens.}
+\label{tab:review-controls}
+\end{table}

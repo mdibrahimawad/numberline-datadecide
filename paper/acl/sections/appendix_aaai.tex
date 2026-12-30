@@ -1,4 +1,4 @@
-\section{Related Work}
+\section{Related Work: Extended}\label{app:related}
 
 Many previous studies have explored whether language models can understand and
 represent numerical information. Early work on numeracy showed that language
@@ -350,7 +350,7 @@ distribution.}
 \begin{figure}[t]
 \centering
 \includegraphics[width=1.0\columnwidth]{figs/tokenization.pdf}
-\caption{Tokenizer lengths of sampled numeral targets for models 1--11.
+\caption{Tokenizer lengths of sampled numeral targets for all 22 models.
 Distributions are model-specific and generally increase with magnitude,
 motivating token-count-matched nonnumeric controls. Diamonds and bars denote
 means and standard deviations.}
@@ -423,7 +423,7 @@ LLM-JP-3-13B        & .887 & .421 & .617 & .270 & .067 & No  & Fit \\
 \(\rho_{\rm ctrl}\) is the maximum across the three nonnumeric controls.
 ``Fit'' denotes \(R^2_{\mathrm{NL}}\leq0.20\), ``control'' denotes failure of
 Equation~\ref{eq:app-control-criteria}, and ``stage'' denotes a mismatch
-between the counted corpus and the evaluated training stage.}
+between the counted corpus and the evaluated training stage. The numeral probes here are the two of the control experiment (independent and paired contexts), not the standard probe of Table~\ref{tab:pca-results-all-models}, so values differ: for OLMo-3-32B, $|\rho_s|$ is $0.91$ with the standard probe, $0.88$ with independent and $0.74$ with paired contexts, and the table reports the minimum, $0.735$.}
 \label{tab:app-inclusion-audit}
 \end{table*}
 
@@ -712,7 +712,7 @@ evaluation-seed PC1 projections at the frozen layers.
 \centering
 \includegraphics[width=1.0\columnwidth]{figs/layer_profiles_pca_joint.pdf}
 \caption{Layer-wise PC1 explained variance, monotonicity, and scaling factors
-for models 1--11. Curves summarize selection seeds 42--44 and bands show 95\%
+for all 22 models. Curves summarize selection seeds 42--44 and bands show 95\%
 \(t\) intervals. Vertical markers identify the frozen joint-selected layer.}
 \label{fig:app-layer-profiles}
 \end{figure}
@@ -720,7 +720,7 @@ for models 1--11. Curves summarize selection seeds 42--44 and bands show 95\%
 \begin{figure}[hb!]
 \centering
 \includegraphics[width=1.0\columnwidth]{figs/pca_scatter.pdf}
-\caption{PC1 projections at each frozen layer for models 1--11. Colors
+\caption{PC1 projections at each frozen layer for all 22 models. Colors
 identify magnitude groups; titles report evaluation-seed geometry and both
 spacing estimates. PCA-axis reversal does not change \(|\rho_s|\), group
 distances, or \(\beta\).}

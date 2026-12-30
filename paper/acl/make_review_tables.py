@@ -1,0 +1,136 @@
+"""Tables of the review experiments (E20) from the result JSONs of branch numberline-comma-results.
+Usage: python3 make_review_tables.py <repo>/results   (writes sections/tab_review_*.tex)"""
+import glob
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+
+R = Path(sys.argv[1])
+OUT = Path(__file__).parent / "sections"
+NAMES = {"base": "no-code 300M", "dd_code": "code 300M", "base1b": "no-code 1B", "dd_code1b": "code 1B"}
+MODELS = list(NAMES)
+
+
+def J(p):
+    return json.loads((R / p).read_text())
+
+
+def write(name, body):
+    (OUT / f"{name}.tex").write_text(body)
+
+
+# ---------------------------------------------------------------- non-numeric controls (W8)
+c = J("e20/controls.json")
+rows = "\n".join(f"{NAMES[m]} & {c[m]['numeral']['abs_rho']:.2f} & {c[m]['matched']['abs_rho']:.2f} & "
+                 f"{c[m]['equal']['abs_rho']:.2f} \\\\" for m in MODELS if m in c)
+write("tab_review_controls", rf"""\begin{{table}}[t]
+\centering\small
+\begin{{tabular}}{{@{{}}lccc@{{}}}}
+\toprule
+Model & numerals & letters, matched & letters, equal \\
+\midrule
+{rows}
+\bottomrule
+\end{{tabular}}
+\caption{{Non-numeric controls in the copy format: $|\rho|$ between PC1 and band index (layers 5--11, median of three
+prompt seeds). Matched letters have the token count of a numeral of their band; equal letters all have two tokens.}}
+\label{{tab:review-controls}}
+\end{{table}}
+""")
+
+# ---------------------------------------------------------------- probe readouts (W6)
+p = J("e20/probe.json")
+FM = [("eq", r"\texttt{a,b}"), ("eqcsp", r"\texttt{a, b}"), ("eqsemi", r"\texttt{a;b}"), ("prose", "English")]
+rows = []
+for m in MODELS:
+    if m not in p:
+        continue
+    for ref, lab in (("prose", "prose"), ("mix", "mix"), ("same", "same")):
+        cells = " & ".join(f"{p[m][f'{ref}->{f}']['beta']:.2f}" for f, _ in FM)
+        rows.append(f"{NAMES[m] if ref == 'prose' else ''} & {lab} & {cells} \\\\")
+    rows.append(r"\addlinespace[2pt]")
+write("tab_review_probe", rf"""\begin{{table}}[t]
+\centering\small
+\setlength{{\tabcolsep}}{{4pt}}
+\begin{{tabular}}{{@{{}}llcccc@{{}}}}
+\toprule
+Model & probe fit on & {' & '.join(l for _, l in FM)} \\
+\midrule
+{chr(10).join(rows[:-1])}
+\bottomrule
+\end{{tabular}}
+\caption{{$\beta$ of a ridge probe for $\log n$ read out on each test format. The probe is fit on English prompts (prose,
+as in the main text), on a mix of the four formats, or on the same format with another prompt seed.}}
+\label{{tab:review-probe}}
+\end{{table}}
+""")
+
+# ---------------------------------------------------------------- next-token test (W1)
+nt = J("e20/nexttok.json")
+rows = "\n".join(f"{NAMES[m]} & " + " & ".join(f"{nt[m][f]['3']['p_digit']:.2f}" for f in ("eq", "eqsemi", "eqcsp"))
+                 + " & " + " & ".join(f"{nt[m][f]['2']['p_digit']:.2f}" for f in ("eq", "eqcsp")) + r" \\"
+                 for m in MODELS if m in nt)
+write("tab_review_nexttok", rf"""\begin{{table}}[t]
+\centering\small
+\setlength{{\tabcolsep}}{{4pt}}
+\begin{{tabular}}{{@{{}}lccccc@{{}}}}
+\toprule
+& \multicolumn{{3}}{{c}}{{3-digit $n$}} & \multicolumn{{2}}{{c}}{{2-digit $n$}} \\
+\cmidrule(lr){{2-4}}\cmidrule(l){{5-6}}
+Model & \texttt{{a,b}} & \texttt{{a;b}} & \texttt{{a, b}} & \texttt{{a,b}} & \texttt{{a, b}} \\
+\midrule
+{rows}
+\bottomrule
+\end{{tabular}}
+\caption{{Probability of another digit right after the queried number (prompt cut before \texttt{{=}}), 200 prompts per cell.
+A thousands-group reading of \texttt{{482,350}} predicts the lowest value for joined 3-digit $n$ in models without code only.}}
+\label{{tab:review-nexttok}}
+\end{{table}}
+""")
+
+# ---------------------------------------------------------------- band positions along PC1 (W1)
+G = (1, 2, 4, 5, 7, 8)
+
+
+def profile(npz):
+    d = np.load(npz)
+    out = []
+    for s in (45, 46, 47):
+        g, pc = d[f"seed{s}_groups"], d[f"seed{s}_pc_scores"].astype(float)
+        per = []
+        for layer in range(5, 12):
+            m = np.array([pc[layer, g == k, 0].mean() for k in G])
+            m = m if m[-1] > m[0] else -m
+            per.append((m - m[0]) / (m[-1] - m[0]))
+        out.append(np.mean(per, 0))
+    return np.median(out, 0)
+
+
+ARMS = [("control", "control"), ("code_commajoin", r"joined \texttt{a,b}"), ("code_semijoin", r"semicolons \texttt{a;b}"),
+        ("code_commasp", r"spaced \texttt{a, b}")]
+rows = []
+for arm, lab in ARMS:
+    ps = [profile(f) for f in sorted(glob.glob(str(R / f"e18/b/{arm}_s[0-4]/eq_t100.npz")))]
+    m = np.mean(ps, 0)
+    gaps = [m[1] - m[0], m[3] - m[2], m[5] - m[4], m[2] - m[1], m[4] - m[3]]
+    rows.append(f"{lab} & {len(ps)} & " + " & ".join(f"{x:.2f}" for x in gaps) + r" \\")
+write("tab_review_profile", rf"""\begin{{table}}[t]
+\centering\small
+\setlength{{\tabcolsep}}{{3.5pt}}
+\begin{{tabular}}{{@{{}}lcccccc@{{}}}}
+\toprule
+& & \multicolumn{{3}}{{c}}{{within a length}} & \multicolumn{{2}}{{c}}{{across lengths}} \\
+\cmidrule(lr){{3-5}}\cmidrule(l){{6-7}}
+Arm (300M) & seeds & 2d & 3d & 4d & 2$\to$3d & 3$\to$4d \\
+\midrule
+{chr(10).join(rows)}
+\bottomrule
+\end{{tabular}}
+\caption{{Where on the line joined-comma training acts: gaps between the mean PC1 positions of the six bands, with the
+line scaled to $[0,1]$ (comma prompt, end of training).}}
+\label{{tab:review-profile}}
+\end{{table}}
+""")
+print("ok")

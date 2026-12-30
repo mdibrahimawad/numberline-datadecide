@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+& \multicolumn{3}{c}{3-digit $n$} & \multicolumn{2}{c}{2-digit $n$} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Model & \texttt{a,b} & \texttt{a;b} & \texttt{a, b} & \texttt{a,b} & \texttt{a, b} \\
+\midrule
+no-code 300M & 0.20 & 0.30 & 0.41 & 0.91 & 0.88 \\
+code 300M & 0.21 & 0.21 & 0.30 & 0.90 & 0.89 \\
+no-code 1B & 0.26 & 0.24 & 0.29 & 0.88 & 0.82 \\
+code 1B & 0.19 & 0.19 & 0.28 & 0.92 & 0.90 \\
+\bottomrule
+\end{tabular}
+\caption{Probability of another digit right after the queried number (prompt cut before \texttt{=}), 200 prompts per cell.
+A thousands-group reading of \texttt{482,350} predicts the lowest value for joined 3-digit $n$ in models without code only.}
+\label{tab:review-nexttok}
+\end{table}

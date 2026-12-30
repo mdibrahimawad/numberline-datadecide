@@ -88,13 +88,13 @@ This section collects the evidence behind Sections~\ref{sec:step2}--\ref{sec:ste
 Explanation & Key result & Verdict \\
 \midrule
 frequency exponent $\alpha$ & $r=-0.03$ given code & rejected \\
-rarely seen numbers & predicts $\beta\approx2$, observed $0.8$--$1.0$ & rejected \\
+rarely seen numbers$^{\dagger}$ & held out: predicts $\beta\approx2$--$2.6$, observed $0.8$--$1.0$ & rejected \\
 efficient coding$^{*}$ & $r=0.01$ given code & rejected \\
 co-occurrence$^{*}$ & no better than shuffled & rejected \\
 share of source code & $r=0.91$ & supported \\
 \bottomrule
 \end{tabular}
-\caption{Candidate explanations of $\beta$ across the 25 DataDecide recipes. $^{*}$Pre-registered, as was the held-out Paloma test.}
+\caption{Candidate explanations of $\beta$ across the 25 DataDecide recipes. $^{*}$Planned, with prediction and decision rule written down before the run, as was the held-out Paloma test (plans in the supplementary material). $^{\dagger}$$R$, the number of integers in $[0,10^4]$ seen fewer than 4{,}000 times in a recipe's 100B-token sample, was the best of 26 count features in-sample ($\rho=-0.73$); a linear formula for $\beta$ in $R$ was frozen on the 25 recipes and applied to six held-out Paloma baselines.}
 \label{tab:frequency}
 \end{table}
 
@@ -116,7 +116,7 @@ commas spaced & \texttt{f(2, 4)} & $+0.007$ & $+0.041$ \\
 semicolons & \texttt{f(2;4)} & $+0.002$ & -- \\
 \bottomrule
 \end{tabular}
-\caption{Layout arms: the same code with only whitespace or the separator before numbers changed ($\Delta\beta$ vs.\ control). Below the rule: pre-registered contrasts, 5 seeds at 300M and 3 at 1B (above: 3 seeds). Joined and semicolon arms share their number tokens.}
+\caption{Layout arms: the same code with only whitespace or the separator before numbers changed ($\Delta\beta$ vs.\ control). Below the rule: planned contrasts, 5 seeds at 300M and 3 at 1B (above: 3 seeds). Joined and semicolon arms share their number tokens.}
 \label{tab:layout}
 \end{table}
 
@@ -162,6 +162,15 @@ minified & 0.92 & 0.88 & 0.97 \\
 \caption{Fixed-direction $\beta$ of the continued-pretraining models. Joined layouts ($0.84$--$0.97$) stay above spaced ones and the control ($0.69$--$0.82$), so the effect is not a rotation of PC1.}
 \label{tab:fixeddir-arms}
 \end{table}
+
+\section{Readout Checks}
+\label{app:review-controls}
+These checks address whether PC1 is a magnitude axis at all and what the fixed-direction readout measures. Letter strings matched to a numeral's token count line up with band only as far as their token count does (Table~\ref{tab:review-controls}): strings of equal length are not ordered. A probe fit on the comma prompt, or on a mix of formats, reads $\log n$ almost linearly in every model (Table~\ref{tab:review-probe}); the lower values in the main text come from transferring the prose probe. The next-token test (Table~\ref{tab:review-nexttok}) asks whether models read \texttt{482,350} as one number with a thousands separator: a joined comma lowers the chance of another digit in models with and without code alike, so this reading does not separate them. Finally, joined-comma training acts at the digit-length boundaries: on a line scaled to $[0,1]$ the step from two to three digits shrinks from $0.62$ to $0.50$ and the step from three to four digits doubles, while the spacing inside each length stays close to the control; semicolons and spaced commas leave both steps as in the control (Table~\ref{tab:review-profile}).
+
+\input{sections/tab_review_controls}
+\input{sections/tab_review_probe}
+\input{sections/tab_review_nexttok}
+\input{sections/tab_review_profile}
 
 \section{Mechanism and Generalisation}
 \label{app:mech}

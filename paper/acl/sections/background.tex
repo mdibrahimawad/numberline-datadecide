@@ -1,155 +1,58 @@
 \section{Background}
-Previous work has introduced approaches to evaluate compression rate and analyze numerical representations in LLMs through the use of dimensionality reduction techniques and linear probing \citep{alquboj2025numberRepresentations}. The broader idea is investigating whether LLMs encode the number-line in an intuition similar to humans--logarithmic, sublogarithmic, and super-logarithmic. 
-
-As a result, the investigation starts by analyzing the hidden representations across the model layers, examining the geometric structure of numerical magnitudes, and the general underlying trends across these layers. For that reason, Principal Component Analysis (PCA), a dimensionality reduction technique, is being introduced to map the hidden representations to a one-dimensional number-line that best reflects their underlying numerical features. Similarly, using Spearman rank correlation and nonlinear regression, these approaches reveal whether LLM representations exhibit properties of human numerical cognition, including order preservation and a compression effect, where the distances between consecutive numbers decrease with increasing magnitude. The general experimental setup introduced in~\citep{alquboj2025numberRepresentations} for analyzing numerical representations in LLMs serves as the basis, in this paper, for studying the emergence of a number-line structure and the associated compression behavior.
+We follow the setup of \citet{alquboj2025numberRepresentations}, who read a number line out of hidden states with PCA and rank correlation and measure its compression with a scaling index $\beta$.
 
 \subsection{Low-Dimensional Projection and Rank Correlation}
-
-As discussed earlier, analyzing the structure of the hidden representations in the model through PCA is the first stage. Moreover, the input number process in LLMs is a map into a high-dimensional latent space, where each input $x$ is associated with an internal representation $f(x) \in \mathbb{R}^d$. Analyzing the geometry of these representations over a set of inputs $X$ provides insight into how the model organizes numerical magnitudes. In particular, it allows us to examine whether numerical values align along an implicit number-line and whether this representation exhibits uniform spacing or compression. This mapping is denoted by $f_{\mathrm{LLM}}$, which captures the internal encoding of the hidden numerical representations of the model. Extending this idea, projecting the hidden representations onto a one-dimensional space via $T: \mathbb{R}^d \rightarrow \mathbb{R}$, using PCA:
+Each input $x$ has an internal representation $f(x)\in\mathbb{R}^d$ at a given layer. PCA gives a map $T:\mathbb{R}^d\rightarrow\mathbb{R}$ onto the first principal component, and the number line is
 \begin{equation}
     \label{eq:projection function}
     f_{\mathrm{LLM}}(x) := T(f(x)),
 \end{equation}
-\textit{where $f(x)$  denotes the high-dimensional internal representation of the input x, and T maps these representations onto a one-dimensional space.}
-
-For any two inputs $x,y \in X$, the distance between their projections following the mapping $T$ using Euclidean norm~\citep{alquboj2025numberRepresentations}, is as follows:
-\begin{equation}
-    d(x,y) = \left\lVert f_\mathrm{LLM}(x) - f_\mathrm{LLM}(y) \right\rVert
-\end{equation}
-which serves as the basis for evaluating both monotonicity and scaling properties in the following analysis.
-
-To further examine the preservation of the natural order of the numerical values, this is extended by studying the monotonic properties of the function $f_\mathrm{LLM}$. Specifically, for $x_1 < x_2$, this requires $f_\mathrm{LLM}(x_1)<f_{\mathrm{LLM}}(x_2)$, or the reverse inequality if the direction is flipped, ensuring that the numerical magnitudes maintain their relative order after projection~\citep{alquboj2025numberRepresentations}. 
-
-To quantify this property, Spearman rank correlation plays an essential role in obtaining it. Given two vectors $X, Y \in \mathbb{R}^n$, let $R(X)$ and $R(Y)$ denote their rank-transformed version, where each element is replaced by its rank in the sorted sequence. The Spearman correlation coefficient, denoted by $\rho$, is defined as the covariance between the rank vectors normalized by their standard deviations:
+with distances $d(x,y)=\lVert f_\mathrm{LLM}(x)-f_\mathrm{LLM}(y)\rVert$ between projections. The line preserves order if $x_1<x_2$ implies $f_\mathrm{LLM}(x_1)<f_\mathrm{LLM}(x_2)$, or the reverse throughout. We measure this with Spearman's correlation between inputs and projections,
 \begin{equation}
     \label{eq:rho_spearman}
-    \rho = \frac{Cov(R(X), R(Y))}{\sigma(R(X))~\cdot~\sigma(R(Y))}
+    \rho = \frac{\mathrm{Cov}(R(X), R(Y))}{\sigma(R(X))\,\sigma(R(Y))},
 \end{equation}
-Spearman's $\rho$ provides a nonparametric measure of the relationship between two sequences by comparing their relative rankings. It assesses whether the increase/decrease of one variable is contingent on the change of the other. The provided value $\rho$ is the absolute value $|\rho|$, thereby treating both increasing and decreasing monotonic relationships interchangeably.
+where $R(\cdot)$ replaces each element by its rank, and report $|\rho|$, so that increasing and decreasing lines count alike.
 
 \subsection{Variance--Monotonicity Joint Layer Selection}
 \label{sec:joint-layer-selection}
-
-Prior work selects the representative numerical layer primarily by maximizing
-PC1 explained variance~\citep{alquboj2025numberRepresentations}. However,
-explained variance alone does not guarantee that the dominant direction
-preserves numerical ordering. We therefore jointly optimize the previously
-defined PC1 explained variance \(\sigma^2_{s,\ell}\) and absolute Spearman
-coefficient \(|\rho_{s,\ell}|\), where \(s\) indexes the prompt seed and
-\(\ell\) the model layer.
-
-The per-seed joint score and its robust aggregation are
+Prior work selects the layer with the largest PC1 explained variance \citep{alquboj2025numberRepresentations}, which does not guarantee that the dominant direction is ordered. For the cross-family analysis we therefore combine the explained variance $\sigma^2_{s,\ell}$ and $|\rho_{s,\ell}|$ of prompt seed $s$ at layer $\ell$:
 \begin{equation}
 \label{eq:joint-layer-score}
-q_{s,\ell}
-=
-\sqrt{\sigma^2_{s,\ell}|\rho_{s,\ell}|},
+q_{s,\ell}=\sqrt{\sigma^2_{s,\ell}|\rho_{s,\ell}|},
 \qquad
-Q_\ell
-=
-\operatorname{median}_{s\in\mathcal S_{\mathrm{sel}}}
-q_{s,\ell}.
+Q_\ell=\operatorname{median}_{s\in\mathcal S_{\mathrm{sel}}}q_{s,\ell},
 \end{equation}
-
-The representative numerical layer is selected as
 \begin{equation}
 \label{eq:joint-layer-selection}
-\ell^\star
-=
-\arg\max_{\ell}Q_\ell.
+\ell^\star=\arg\max_{\ell}Q_\ell .
 \end{equation}
+The geometric mean is high only when both quantities are, without a weighting hyperparameter \citep{hardy1952inequalities}. The layer is frozen on three selection seeds, and all reported quantities come from three disjoint evaluation seeds.
 
-The geometric mean assigns a high score only when explained variance and
-monotonicity are simultaneously high, preventing one metric from completely
-compensating for a poor value of the other \citep{hardy1952inequalities}. It also treats both quantities
-symmetrically without introducing an additional weighting hyperparameter.
-Formal properties of the objective are provided in Appendix.
-
-To reduce optimism induced by layer selection, the joint score is aggregated
-using the median across three selection seeds to determine the frozen layer
-\(\ell^\star\). All reported explained variance, monotonicity, and scaling
-estimates are subsequently computed using three disjoint evaluation seeds.
-
-\subsection{Number-Line Compressions and $\beta$ Parameter}
-The quantification of numerical representations in LLMs is characterized through the notion of number-line compression, measuring the difference in distance between numerical magnitudes while evolving and increasing. Let $f(x)$ denote the internal representation within the model. To analyze scaling across orders of magnitude, we consider inputs of the form $x_i=10^i$ and define $y_i=f(x_i)$. 
-
-Following prior work, we examine the differences between consecutive representations \citep{alquboj2025numberRepresentations}:
-
+\subsection{Number-Line Compression and the $\beta$ Parameter}
+Let $y_i=f_\mathrm{LLM}(x_i)$ for inputs spaced by orders of magnitude, $x_i=10^i$, $i=1,\ldots,n$. Following \citet{alquboj2025numberRepresentations}, the $n-1$ differences between consecutive projections are modelled as geometric:
 \begin{equation}
 \label{eq:beta setting}
 d_i:=y_{i+1}-y_i=A\beta^i>0,
-\qquad i=1,\ldots,n.
+\qquad i=1,\ldots,n-1 .
 \end{equation}
-
-To estimate the scaling parameter $\beta$, $A$ and $\beta$ are fitted to the observed differences $y_{i+1} - y_i$. Therefore, two minimization objectives are introduced, non-linear and log-linear estimators \citep{1014982,huang2024nonlinear}:
-
-\begin{definition}[Nonlinear least-squares problem]
-The direct nonlinear least-squares problem associated with the
-exponential model is
+We fit $A$ and $\beta$ with two estimators \citep{1014982,huang2024nonlinear}, a nonlinear one with additive errors and a log-linear one with multiplicative errors,
 \begin{equation}
 \label{eq:nonlinear_min}
-\min_{A,\,\beta} \sum_{i=1}^{n} \left(d_i-A\beta^i\right)^2
+\min_{A,\beta}\sum_{i=1}^{n-1}\left(d_i-A\beta^i\right)^2,
 \end{equation}
-Although the model is linear in \(A\) when \(\beta\) is fixed, it is
-not jointly linear in the parameters \((A,\beta)\), since \(\beta\)
-appears through the nonlinear term \(\beta^i\).
-\end{definition}
-
-\begin{definition}[Log-linear least-squares problem]
-Since \(d_i>0\) for every \(i\), the logarithm of \(d_i\) is well
-defined. The corresponding log-linear least-squares problem is:
 \begin{equation}
 \label{eq:linear_min}
-\min_{A,\,\beta} \sum_{i=1}^{n} \left(\log d_i-\log A-i\log\beta\right)^2
+\min_{A,\beta}\sum_{i=1}^{n-1}\left(\log d_i-\log A-i\log\beta\right)^2,
 \end{equation}
-
-\end{definition}
-
-\begin{remark}[Difference between the two formulations]
-The nonlinear and log-linear formulations minimize different objective functions. The nonlinear problem minimizes squared residuals on the original scale, whereas the log-linear problem minimizes squared residuals on the logarithmic scale. 
-
-Consequently, the two problems generally yield different parameter estimates. The direct nonlinear formulation is naturally associated with additive errors on the original scale, while the log-linear formulation is naturally associated with multiplicative errors. In the present setting, \textbf{both objectives are being utilized and their scaling parameter $\beta$ are reported}. 
-
-\end{remark}
-These objectives in Equations~\ref{eq:nonlinear_min} and \ref{eq:linear_min} model how the difference between representations of consecutive inputs vary across scaled, or similarly, according to the numerical scaling regime. Therefore, to capture the spacing and the geometric structure, the scaling parameter $\beta$, obtained via geometric regression, characterizes how the spacing between consecutive representations evolves along a monotonic sequence. 
-
-To elucidate, The scaling parameter $\beta$ governs the evolving of spacing between representations across scales. 
-\begin{itemize}
-    \item if $\beta =1$, the differences $y_{i+1} - y_i$ remain approximately constant, implying that equal multiplicative changes in input, for example $10^i$ to $10^{i+1}$, correspond to equal additive distances in the representation space. \\ \textit{Therefore, $f$ is a \textbf{logarithmic} function on $x_i$}
-    
-    \item if $\beta > 1$, the differences increase with $i$, indicating that the distances between larger numbers expand, meaning super-logarithmic behavior. \\ \textit{Therefore, $f$ is a \textbf{super-logarithmic} function on $x_i$}
-    
-    \item Conversely, if $\beta < 1$, the differences decrease with $i$, indicating compression in which the distances between larger numbers become increasingly packed, which means sub-logarithmic behavior. \\ \textit{Therefore, $f$ is a \textbf{sub-logarithmic} function on $x_i$}
-\end{itemize}
-
-For a better understanding of the role of the scaling parameter $\beta$, the study of the mapping $f_\mathrm{LLM}$ is carried out on exponentially spaced inputs. Recall that $x_i=10^{i}$, the index $i$ corresponds to logarithmic scale of the input. From Equation~\ref{eq:beta setting}, we have $d_i = A \beta^i$, and hence $d_i \propto \beta^i$. Reformulating this in terms of $x_i$, we obtain the following.
-
+and report both, since they generally give different estimates. Because $\beta^i=\beta^{\log_{10}x_i}=x_i^{\log_{10}\beta}$,
 \begin{equation}
     \label{eq:x_setting}
-    \beta^i = \beta^{log_{10}(x)} = x^{log_{10}(\beta)}
+    d_i \propto x_i^{\log_{10}\beta},
 \end{equation}
-
-Thorough analysis of Equation~\ref{eq:x_setting} gives an intuitively clear understanding of different scaling regimes:
-
-\begin{itemize}
-    \item if $\beta = 1$, the difference remains constant, producing a logarithmic scaling as shown in Equation~\ref{eq:beta setting}
-    \item if $1 < \beta < 10$, the mapping results in faster than logarithmic but slower than linear, corresponding to sublinear behavior (i.e., super-logarithmic but sublinear).
-    \item if $\beta = 10$, this results in a linear mapping:
-                \begin{equation}
-                \label{eq:beta_10}
-                \begin{split}
-                        \beta^i = 10^i = 10^{\log_{10}(x_i)} = x_i^{\log_{10}(10)} = x_i
-                \end{split}
-                \end{equation}
-    \item if $\beta > 10$, the growth becomes faster than linear, indicating superlinear behavior, where the distances between the representations expand at an increasing rate.
-    
-\end{itemize}
-Building upon this and to further interpret the behavior of compression and scaling in a more conventional setting, consider the case where inputs are linearly spaced, i.e., $x_i=i$. Under the same formulation of Equation~\ref{eq:beta setting}, the parameter $\beta$ characterizes the growth of the sequence directly. 
-\begin{itemize}
-    \item $\beta = 1$ corresponds to linear growth. 
-    \item $\beta < 1$ corresponds to sublinear (concave~\citep{rockafellar2015convex}) behavior in which increments decrease. 
-    \item $\beta > 1$ corresponds to superlinear (convex~\citep{rockafellar2015convex}) in which increments increase.
-\end{itemize}
-
-This complements the previous analysis in Equation~\ref{eq:beta_10} by providing an interpretation of $\beta$ in terms of a standard growth regime.
-
+so $\beta$ places the line on one scale. At $\beta=1$ equal ratios of inputs get equal distances and the line is logarithmic. Below 1 the gaps shrink with magnitude, a sub-logarithmic, compressed line. Between 1 and 10 the line is super-logarithmic but sublinear, at
+\begin{equation}
+\label{eq:beta_10}
+\beta=10:\quad \beta^i=10^{\log_{10}x_i}=x_i
+\end{equation}
+it is linear, and above 10 it is superlinear.

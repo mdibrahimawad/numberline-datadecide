@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Model & probe fit on & \texttt{a,b} & \texttt{a, b} & \texttt{a;b} & English \\
+\midrule
+no-code 300M & prose & 0.74 & 1.20 & 1.22 & 0.99 \\
+ & mix & 0.96 & 0.99 & 0.98 & 0.98 \\
+ & same & 0.98 & 0.99 & 1.00 & 0.99 \\
+\addlinespace[2pt]
+code 300M & prose & 0.92 & 1.04 & 1.10 & 1.00 \\
+ & mix & 0.98 & 0.99 & 0.99 & 1.00 \\
+ & same & 0.99 & 1.00 & 0.99 & 1.00 \\
+\addlinespace[2pt]
+no-code 1B & prose & 0.85 & 1.06 & 0.90 & 1.00 \\
+ & mix & 0.97 & 0.99 & 0.98 & 0.98 \\
+ & same & 0.99 & 1.00 & 0.99 & 1.00 \\
+\addlinespace[2pt]
+code 1B & prose & 0.99 & 1.10 & 1.07 & 1.00 \\
+ & mix & 0.99 & 1.00 & 1.00 & 0.99 \\
+ & same & 0.99 & 1.00 & 1.00 & 1.00 \\
+\bottomrule
+\end{tabular}
+\caption{$\beta$ of a ridge probe for $\log n$ read out on each test format. The probe is fit on English prompts (prose,
+as in the main text), on a mix of the four formats, or on the same format with another prompt seed.}
+\label{tab:review-probe}
+\end{table}
