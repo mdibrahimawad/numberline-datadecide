@@ -1,0 +1,29 @@
+{
+ "arm": "code_semijoin",
+ "seed": 3,
+ "tokens": 299999232,
+ "arm_tokens": 99999744,
+ "replay_tokens": 199999488,
+ "alpha_arm": {
+  "alpha_ols": -1.0394791759283932,
+  "alpha_mle": -1.2409242733129295,
+  "numbers": 517390.0,
+  "share_0_1": 0.38148978526836624,
+  "tokens_counted": 30000000
+ },
+ "alpha_mix": {
+  "alpha_ols": -1.1701837761251754,
+  "alpha_mle": -1.1331542181828158,
+  "numbers": 493072.0,
+  "share_0_1": 0.21898627380991012,
+  "tokens_counted": 30000000
+ },
+ "layout_arm": {
+  "numbers": 117549,
+  "per_1k_after_digit_comma": 0.0,
+  "per_1k_glued_left": 660.8222953832019,
+  "comma_space_share": 0.0
+ },
+ "example_arm_text": "<issue_start><issue_comment>Title: lots of redirect errors\nusername_0: ```\r\n{ host: 'vancouver.craigslist.org',\r\n     method: 'GET',\r\n     path: '//vancouver.craigslist.ca/vancouver.craigslist.ca/vancouver.craigslist.ca/vancouver.craigslist.ca/vancouver.craigslist.ca/search/sss?sort=rel&query=xbox',\r\n     pathname: '//vancouver.craigslist.ca/vancouver.craigslist.ca/vancouver.craigslist.ca/vancouver.craigslist.ca/vancouver.craigslist.ca/search/sss',\r\n     rawStream: false,\r\n     secure: true },\r\n```\n<issue_comment>username_1: @username_0,thank you for the issue report. This is reproduced and now I have a test to validate that when `baseHost` is omitted for cities that are in both the US and another country (i.e. Vancouver,WA,USA vs. Vancouver,BC),the redirect limit is exceeded. Issue assigned and in progress.\r\n\r\n```\r\n  craigslist setting request options: { hostname: 'vancouver.craigslist.org',path: '/search/sss?sort=rel&query=xbox',secure: true } +1ms\r\n  craigslist request options set to: { hostname: 'vancouver.craigslist.org',path: '/search/sss?sort=rel&query=xbox',secure: true } +0ms\r\n  craigslist performing GET ({ hostname: 'vancouver.craigslist.org',path:",
+ "seconds": 689.9506363868713
+}

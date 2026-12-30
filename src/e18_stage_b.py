@@ -62,7 +62,9 @@ ARMS = ("control", "code", "code_names", "code_resample", "text_codemix", "synth
         # E19 programming arms: same code, only spacing around ',' and '=' changes
         "code_commasp", "code_commajoin", "code_pretty", "code_minify",
         # E19c dose arms: commas spaced, then each comma joined with probability p
-        "code_join25", "code_join50", "code_join75")
+        "code_join25", "code_join50", "code_join75",
+        # E19f token-identity control: commas joined, then the comma before a number -> ';'
+        "code_semijoin")
 NUM = re.compile(r"(?<![0-9A-Za-z_.])[0-9]+(?![0-9A-Za-z_])")
 CODE_LINE = re.compile(r"^\s*(import |from \S+ import|def |class |#include|public |private |return\b|\}|\{|//|"
                        r"if \(|for \(|var |let |const |function\b)|[;{]\s*$")
@@ -246,6 +248,15 @@ def comma_join(text: str, rng=None, pool=None) -> str:
     return COMMA_SPACED.sub(",", text)
 
 
+COMMA_BEFORE_NUM = re.compile(r",(?=-?[0-9])")
+
+
+def semi_join(text: str, rng=None, pool=None) -> str:
+    """E19f: as code_commajoin, but a comma right before a number becomes ';' (f(2,4) -> f(2;4)).
+    The number tokens match code_commajoin exactly (no leading space); only the separator differs."""
+    return COMMA_BEFORE_NUM.sub(";", comma_join(text))
+
+
 def pretty(text: str, rng=None, pool=None) -> str:
     """E19: commas spaced and a=b -> a = b."""
     return EQ_TIGHT.sub(" = ", comma_sp(text))
@@ -277,13 +288,13 @@ def layout_stats(tokens: np.ndarray, tok, max_tokens: int = 5_000_000) -> dict:
 
 TRANSFORM = {"code_commasp": comma_sp, "code_commajoin": comma_join, "code_pretty": pretty, "code_minify": minify,
              "code_join25": join_p(0.25), "code_join50": join_p(0.5), "code_join75": join_p(0.75),
-             "code_names": code_names, "code_resample": resample, "text_codemix": resample,
+             "code_semijoin": semi_join, "code_names": code_names, "code_resample": resample, "text_codemix": resample,
              "text_shuffle": shuffle_within, "code_nospecial": no_special, "text_eq": text_eq}
 SOURCE = {"control": "replay", "code": "code", "code_names": "code", "code_resample": "code",
           "text_codemix": "replay", "synth_ops": None, "synth_count": None, "math": "math",
           "code_nospecial": "code", "text_shuffle": "replay", "text_eq": "replay",
           "code_commasp": "code", "code_commajoin": "code", "code_pretty": "code", "code_minify": "code",
-          "code_join25": "code", "code_join50": "code", "code_join75": "code"}
+          "code_join25": "code", "code_join50": "code", "code_join75": "code", "code_semijoin": "code"}
 
 
 # --------------------------------------------------------------------------- #

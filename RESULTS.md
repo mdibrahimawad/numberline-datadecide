@@ -129,10 +129,12 @@ All arms use the same code. Only whitespace differs.
 | **commas joined** `a,b` | +0.074 | +0.085 | +0.136 | +0.052 | +0.087 | **+0.087** |
 | **commas spaced** `a, b` | +0.020 | +0.030 | +0.016 | +0.010 | −0.042 | **+0.007** |
 | pretty-printed | +0.025 | +0.042 | +0.044 | | | +0.037 |
+| semicolons `a;b` (same number tokens as joined) | +0.032 | −0.012 | −0.035 | +0.013 | +0.013 | +0.002 |
 
 - Joined beats spaced in **5 of 5 seeds**. Per-seed gaps: 0.054, 0.055, 0.120, 0.042, 0.129; mean 0.080.
 - Both pre-registered criteria are met (≥ 4/5 seeds and mean ≥ 0.03).
-- Over seeds 0–2, spacing removes 81% of the code effect.
+- Over seeds 0–2, spacing removes 82% of the code effect.
+- **Token-identity control (pre-registered 2026-12-30).** In this tokenizer `, 15` and `,15` give different number tokens, so spacing also changes which number tokens are trained. The semicolon arm replaces each comma before a number in the joined code with `;`; its number tokens match the joined arm exactly (numbers glued on the left: 709 vs 709 per 1k; numbers after `digits,`: 0 vs 134 per 1k). It has no effect (mean +0.002) and is below the joined arm in 5 of 5 seeds. Verdict: **comma account supported**; the number token alone does not carry the effect.
 
 ### 5.2 Fixed-direction β (rules out a PC1 artefact)
 

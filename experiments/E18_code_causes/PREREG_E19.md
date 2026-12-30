@@ -85,3 +85,14 @@ With one seed this is reported as consistent / not consistent with the 300M resu
 - residual patching at n's digits / the separator before n, block by block (eq run, eqsemi donor).
 - Pythia 1.4B / 6.9B training checkpoints: when the eq < eqlastsp gap appears.
 - 30-72B models in bf16.
+
+## Addendum, 2026-12-30, written before any E19f run: token identity vs the comma
+Reviewer concern: in the DataDecide (GPT-NeoX) tokenizer `, 15` gives the token `Ġ15` and `,15` gives `15`, so
+code_commasp vs code_commajoin also changes which number tokens are trained. New arm **code_semijoin**: the
+code_commajoin text with every comma directly before a number replaced by `;` (`f(2,4)` → `f(2;4)`). Its number
+tokens are identical to code_commajoin; only the separator differs. Same recipe, seeds 0–4, 300M,
+E = β_eq(arm) − β_eq(control), same seed, end of training. References (5 seeds): E(commajoin) = +0.087,
+E(commasp) = +0.007.
+- **Comma account supported**: mean E(semijoin) ≤ 0.040 and E(semijoin) < E(commajoin) in ≥ 4/5 seeds.
+- **Token account supported**: mean E(semijoin) ≥ 0.065 and E(semijoin) < E(commajoin) in ≤ 2/5 seeds.
+- Otherwise: partial (both contribute); report the mean with its seed range.
