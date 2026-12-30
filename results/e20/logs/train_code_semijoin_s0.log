@@ -125,3 +125,21 @@
 [e18b] code_semijoin_s0 step 2200/2288 loss 2.366 94k tok/s
 [e18b] code_semijoin_s0 step 2225/2288 loss 2.437 94k tok/s
 [e18b] code_semijoin_s0 step 2250/2288 loss 2.554 94k tok/s
+[e18b] code_semijoin_s0 step 2275/2288 loss 2.404 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1043 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1051 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1049 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1020 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1017 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1023 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1003 tried) in 2s
+[beta-fine] seed 46: 1000 prompts kept (1002 tried) in 2s
+[beta-fine] seed 47: 1000 prompts kept (1005 tried) in 2s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1115 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1112 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1102 tried) in 3s
+[e18b] code_semijoin_s0 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.4077099080346279, 'prose': 0.8860410683538559, 'eqsemi': 0.689028398895931, 'eqcsp': 0.7042842381311337}

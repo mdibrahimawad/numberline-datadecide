@@ -1,0 +1,657 @@
+{
+ "runs": {
+  "code_commajoin_s0": {
+   "arm": "code_commajoin",
+   "seed": 0,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.4786533865352745,
+     "prose": 0.9034961369767496
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.50854712848992,
+     "prose": 0.9449069383637723
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.4783013020071453,
+     "prose": 0.9050648718755446,
+     "eqsemi": 0.7183609373856825,
+     "eqcsp": 0.7237290862708029
+    }
+   },
+   "seconds": 3215.4267506599426,
+   "data": {
+    "arm": "code_commajoin",
+    "seed": 0,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.0430734930113796,
+     "alpha_mle": -1.2370748025859037,
+     "numbers": 538306.0,
+     "share_0_1": 0.3928323295671978,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1471297960575026,
+     "alpha_mle": -1.141606983466036,
+     "numbers": 488654.0,
+     "share_0_1": 0.2245269659104397,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 106849,
+     "per_1k_after_digit_comma": 134.2736010631826,
+     "per_1k_glued_left": 708.7197821224345,
+     "comma_space_share": 0.0
+    },
+    "example_arm_text": "<filename>src/main/java/seedu/eylah/diettracker/storage/JsonSerializableFoodBook.java<gh_stars>0\npackage seedu.eylah.diettracker.storage;\n\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\nimport com.fasterxml.jackson.annotation.JsonCreator;\nimport com.fasterxml.jackson.annotation.JsonProperty;\nimport com.fasterxml.jackson.annotation.JsonRootName;\n\nimport seedu.eylah.commons.exceptions.IllegalValueException;\nimport seedu.eylah.diettracker.model.FoodBook;\nimport seedu.eylah.diettracker.model.ReadOnlyFoodBook;\nimport seedu.eylah.diettracker.model.food.Food;\n\n/**\n * An Immutable FoodBook that is serializable to JSON format.\n */\n@JsonRootName(value = \"foodbook\")\nclass JsonSerializableFoodBook {\n\n    public static final String MESSAGE_DUPLICATE_FOOD = \"Food list contains duplicate food(s).\";\n\n    private final List<JsonAdaptedFood> foods = new ArrayList<>();\n\n    /**\n     * Constructs a {@code JsonSerializableFoodBook} with the given persons.\n     */\n    @JsonCreator\n    public JsonSerializableFoodBook(@JsonProperty(\"foods\") List<JsonAdaptedFood> foods) {\n        this.foods.addAll(foods);\n    }\n\n    /**\n     * Converts a given {@code ReadOnlyFoodBook} into this class for Jackson use.\n     *\n     * @param source future changes to this will not affect the created {@",
+    "seconds": 167.03112602233887
+   }
+  },
+  "code_commajoin_s1": {
+   "arm": "code_commajoin",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.3285563406982323,
+     "prose": 0.8890833210829954
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.4975701226458019,
+     "prose": 0.8565465908696444
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.4661334615614613,
+     "prose": 0.8885378359526193,
+     "eqsemi": 0.6940651535034419,
+     "eqcsp": 0.674344477538252
+    }
+   },
+   "seconds": 3215.3947603702545,
+   "data": {
+    "arm": "code_commajoin",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.034134104229943,
+     "alpha_mle": -1.236228361503582,
+     "numbers": 602926.0,
+     "share_0_1": 0.38412342476522826,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.156365423654739,
+     "alpha_mle": -1.1435429239533301,
+     "numbers": 504831.0,
+     "share_0_1": 0.22934011580112948,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 88639,
+     "per_1k_after_digit_comma": 107.65013143198817,
+     "per_1k_glued_left": 662.3269666850935,
+     "comma_space_share": 0.0
+    },
+    "example_arm_text": "---\nlayout: post\ndate: '2015-09-19'\ntitle: \"Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\"\ncategory: Sleeves\ntags: [Sleeves]\n---\n### Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\nJust **$214.99**\n### \n\n&nbsp;\n<a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6343-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\n\n<!-- break --><a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6342-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\nBuy it: [https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html](https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesma",
+    "seconds": 164.51852297782898
+   }
+  },
+  "code_commajoin_s2": {
+   "arm": "code_commajoin",
+   "seed": 2,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.49082038356048824,
+     "prose": 0.8113977616954636
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.546876341302014,
+     "prose": 0.7895753452980588
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.5261180948685399,
+     "prose": 0.8179610565536608,
+     "eqsemi": 0.6903088905810408,
+     "eqcsp": 0.7505186070282672
+    }
+   },
+   "seconds": 3211.487467765808,
+   "data": {
+    "arm": "code_commajoin",
+    "seed": 2,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.004732019655129,
+     "alpha_mle": -1.2086750416184167,
+     "numbers": 509645.0,
+     "share_0_1": 0.38765611356924917,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1686274581288028,
+     "alpha_mle": -1.1334929603445578,
+     "numbers": 496875.0,
+     "share_0_1": 0.21892830188679246,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 77631,
+     "per_1k_after_digit_comma": 130.47622728033903,
+     "per_1k_glued_left": 619.6107225206425,
+     "comma_space_share": 0.0
+    },
+    "example_arm_text": "<issue_start><issue_comment>Title: Add build steps\nusername_0: Hey there! I was wanting to test out Boostnote Next in its current state,but I'm not entirely sure how to get all the dependencies setup. I've never worked with Electron or Yarn before,so it's a bit of a pain to stumble through the build process unguided.  \r\nAre there plans to add build instructions soon?  \r\nThanks!\n<issue_comment>username_1: We'll clean up all scripts soon! For now,`npm install && npm start` should just work.<issue_closed><issue_start><issue_comment>Title: Allow users to just set monitoring.cluster_uuid\nusername_0: Currently there is a bug in libbeat which allows users to set `monitoring.cluster_uuid` only if there is also a monitoring reporter configured. This does not allow Metricbeat's `beat` module to monitor a beat that wants to specify this setting.\r\n\r\nThis PR fixes this bug by:\r\n- parsing out the `monitoring.cluster_uuid` setting before the reporter configuration is done;\r\n- exposing the parsed out value via the monitoring registry,regardless of whether monitoring is enabled or not. This allows the `GET state` API to use,so Metricbeat's `beat` module may be able to fetch it; and\r\n- considering monitoring as disabled if the only setting under `monitoring` is `cluster_uuid`,as we expect the other settings to be related to the reporter (`monitoring.elasticsearch.*`).\r\n\r\nThis PR also does a bit of cleanup by extracting the monitoring setup code out of `(*Beat).launch` and into its own method.\n<issue_comment>username_1: Pinging @elastic/stack-monitoring (Stack monitoring)\n<issue_comment>username_2",
+    "seconds": 155.1267421245575
+   }
+  },
+  "code_semijoin_s0": {
+   "arm": "code_semijoin",
+   "seed": 0,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.3873882349941327,
+     "prose": 0.8257370067553083
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.41865181072546725,
+     "prose": 0.9056775778829749
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.4077099080346279,
+     "prose": 0.8860410683538559,
+     "eqsemi": 0.689028398895931,
+     "eqcsp": 0.7042842381311337
+    }
+   },
+   "seconds": 3220.6251595020294,
+   "data": {
+    "arm": "code_semijoin",
+    "seed": 0,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.043073203914117,
+     "alpha_mle": -1.2370662527171523,
+     "numbers": 538283.0,
+     "share_0_1": 0.3928175327847991,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1546752738929473,
+     "alpha_mle": -1.139942632395247,
+     "numbers": 488400.0,
+     "share_0_1": 0.22163185913185912,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 106742,
+     "per_1k_after_digit_comma": 0.0,
+     "per_1k_glued_left": 708.5402184707051,
+     "comma_space_share": 0.0
+    },
+    "example_arm_text": "<filename>src/main/java/seedu/eylah/diettracker/storage/JsonSerializableFoodBook.java<gh_stars>0\npackage seedu.eylah.diettracker.storage;\n\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\nimport com.fasterxml.jackson.annotation.JsonCreator;\nimport com.fasterxml.jackson.annotation.JsonProperty;\nimport com.fasterxml.jackson.annotation.JsonRootName;\n\nimport seedu.eylah.commons.exceptions.IllegalValueException;\nimport seedu.eylah.diettracker.model.FoodBook;\nimport seedu.eylah.diettracker.model.ReadOnlyFoodBook;\nimport seedu.eylah.diettracker.model.food.Food;\n\n/**\n * An Immutable FoodBook that is serializable to JSON format.\n */\n@JsonRootName(value = \"foodbook\")\nclass JsonSerializableFoodBook {\n\n    public static final String MESSAGE_DUPLICATE_FOOD = \"Food list contains duplicate food(s).\";\n\n    private final List<JsonAdaptedFood> foods = new ArrayList<>();\n\n    /**\n     * Constructs a {@code JsonSerializableFoodBook} with the given persons.\n     */\n    @JsonCreator\n    public JsonSerializableFoodBook(@JsonProperty(\"foods\") List<JsonAdaptedFood> foods) {\n        this.foods.addAll(foods);\n    }\n\n    /**\n     * Converts a given {@code ReadOnlyFoodBook} into this class for Jackson use.\n     *\n     * @param source future changes to this will not affect the created {@",
+    "seconds": 96.00543427467346
+   }
+  },
+  "code_semijoin_s1": {
+   "arm": "code_semijoin",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.27293145233986754,
+     "prose": 0.7706472617204045
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.36411016029787174,
+     "prose": 0.8390342736252566
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.3657482845460526,
+     "prose": 0.8653222329725281,
+     "eqsemi": 0.6119164663705025,
+     "eqcsp": 0.6140070704073428
+    }
+   },
+   "seconds": 3221.5492775440216,
+   "data": {
+    "arm": "code_semijoin",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.0340897599111483,
+     "alpha_mle": -1.236215325902962,
+     "numbers": 602855.0,
+     "share_0_1": 0.38411392457556126,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1722186608352934,
+     "alpha_mle": -1.1435425034107731,
+     "numbers": 506227.0,
+     "share_0_1": 0.22758169753885116,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 88624,
+     "per_1k_after_digit_comma": 0.0,
+     "per_1k_glued_left": 662.3375157970753,
+     "comma_space_share": 0.0
+    },
+    "example_arm_text": "---\nlayout: post\ndate: '2015-09-19'\ntitle: \"Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\"\ncategory: Sleeves\ntags: [Sleeves]\n---\n### Sleeves After Six Lux Chiffon Bridesmaids Dress 6676\nJust **$214.99**\n### \n\n&nbsp;\n<a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6343-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\n\n<!-- break --><a href=\"https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html\"><img src=\"//www.eudances.com/6342-thickbox_default/after-six-lux-chiffon-bridesmaids-dress-6676.jpg\" alt=\"After Six Lux Chiffon Bridesmaids Dress 6676\" style=\"width:100%;\" /></a>\nBuy it: [https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesmaids-dress-6676.html](https://www.eudances.com/en/sleeves/2298-after-six-lux-chiffon-bridesma",
+    "seconds": 94.80151700973511
+   }
+  },
+  "code_semijoin_s2": {
+   "arm": "code_semijoin",
+   "seed": 2,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.31378567556366793,
+     "prose": 0.8147368837177
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.3187577804140789,
+     "prose": 0.7710551843563866
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.36339688823677835,
+     "prose": 0.8262945371753829,
+     "eqsemi": 0.5536979309170119,
+     "eqcsp": 0.6088192666332467
+    }
+   },
+   "seconds": 3212.937560081482,
+   "data": {
+    "arm": "code_semijoin",
+    "seed": 2,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.0047316272994997,
+     "alpha_mle": -1.2086711617913182,
+     "numbers": 509636.0,
+     "share_0_1": 0.38764726196736493,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.163655038860172,
+     "alpha_mle": -1.134205177126723,
+     "numbers": 496556.0,
+     "share_0_1": 0.21712354699167868,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 77624,
+     "per_1k_after_digit_comma": 0.0,
+     "per_1k_glued_left": 619.666597959394,
+     "comma_space_share": 0.0
+    },
+    "example_arm_text": "<issue_start><issue_comment>Title: Add build steps\nusername_0: Hey there! I was wanting to test out Boostnote Next in its current state,but I'm not entirely sure how to get all the dependencies setup. I've never worked with Electron or Yarn before,so it's a bit of a pain to stumble through the build process unguided.  \r\nAre there plans to add build instructions soon?  \r\nThanks!\n<issue_comment>username_1: We'll clean up all scripts soon! For now,`npm install && npm start` should just work.<issue_closed><issue_start><issue_comment>Title: Allow users to just set monitoring.cluster_uuid\nusername_0: Currently there is a bug in libbeat which allows users to set `monitoring.cluster_uuid` only if there is also a monitoring reporter configured. This does not allow Metricbeat's `beat` module to monitor a beat that wants to specify this setting.\r\n\r\nThis PR fixes this bug by:\r\n- parsing out the `monitoring.cluster_uuid` setting before the reporter configuration is done;\r\n- exposing the parsed out value via the monitoring registry,regardless of whether monitoring is enabled or not. This allows the `GET state` API to use,so Metricbeat's `beat` module may be able to fetch it; and\r\n- considering monitoring as disabled if the only setting under `monitoring` is `cluster_uuid`,as we expect the other settings to be related to the reporter (`monitoring.elasticsearch.*`).\r\n\r\nThis PR also does a bit of cleanup by extracting the monitoring setup code out of `(*Beat).launch` and into its own method.\n<issue_comment>username_1: Pinging @elastic/stack-monitoring (Stack monitoring)\n<issue_comment>username_2",
+    "seconds": 96.62609267234802
+   }
+  },
+  "control_s0": {
+   "arm": "control",
+   "seed": 0,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.37330017309878505,
+     "prose": 0.9640677621293615
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.43301882362875693,
+     "prose": 0.9715971958778431
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.3842959156403715,
+     "prose": 0.933964955019852,
+     "eqsemi": 0.6183051496439224,
+     "eqcsp": 0.5664803867276181
+    }
+   },
+   "seconds": 3840.8352160453796,
+   "data": {
+    "arm": "control",
+    "seed": 0,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.2013795988181493,
+     "alpha_mle": -1.0911350654044127,
+     "numbers": 471686.0,
+     "share_0_1": 0.12602239625513584,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1946596023671454,
+     "alpha_mle": -1.0961477255184249,
+     "numbers": 471733.0,
+     "share_0_1": 0.13014565442739856,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 88703,
+     "per_1k_after_digit_comma": 32.87374722388194,
+     "per_1k_glued_left": 340.02232168021374,
+     "comma_space_share": 0.9468892261001517
+    },
+    "example_arm_text": "An Internet-of-Things (IoT) and M2M professional services & technology consultancy, and hardware and software development company. We have specialist skills in working with IoT Application Enablement Platform\u2019s (AEP\u2019s), analytics, and many different types of embedded hardware, sensor, and wireless solutions. We also advise businesses in M2M & IoT verticals on new products and services strategies, as well as corporate, enterprise, and government entities looking for real-time sensor information to power advanced analytics insights and decision making capabilities.\nWe specialise as an Internet-of-Things (IoT) & M2M professional services consultancy, and in IoT software & hardware development guidance. We\u2019ll help with the high-level strategy, and the detailed technical views - and yes, the details are important!\nAssistance with the development of rapid M2M & IoT Proof-of-Concepts (PoC\u2019s) \u2014 lower business risks by testing the validity of ideas, before production run commitments. This is end-to-end solutions also, not just connecting devices.\nWe can provide professional software development for Libelium\u2019s WaspMote based Plug & Sense sensors and Meshlium embedded Linux OS gateway hubs. There are cost-effective wireless Smart-City, Smart-Ag, Smart-Water, Smart-Metering, Smart-Parking, Smart-Security, and Smart-Environment sensors.\nProviding consulting and software API integration development skills for customers using the global Jasper Wireless IoT platform. Jasper\u2019s API\u2019s allow detailed cellular M2M device and plan management. M2M DevKits are available also.\nWe provide full-spectrum M2M & IoT consultancy and professional services to businesses and start-ups seeking guidance and advice on their IoT product development and transition strategies. We show how to enable real-time connected smart products and services.\nNeed to submit your",
+    "seconds": 104.67575669288635
+   }
+  },
+  "control_s1": {
+   "arm": "control",
+   "seed": 1,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.2904024901614452,
+     "prose": 0.7409382734690405
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.3478994329487515,
+     "prose": 0.8438606121605784
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.36901403952320433,
+     "prose": 0.9084633261573343,
+     "eqsemi": 0.5842039097082093,
+     "eqcsp": 0.5262500323239724
+    }
+   },
+   "seconds": 3439.4401757717133,
+   "data": {
+    "arm": "control",
+    "seed": 1,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.2013795988181493,
+     "alpha_mle": -1.0911350654044127,
+     "numbers": 471686.0,
+     "share_0_1": 0.12602239625513584,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.2070257556342008,
+     "alpha_mle": -1.0990240183859317,
+     "numbers": 473703.0,
+     "share_0_1": 0.1325281874930072,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 88703,
+     "per_1k_after_digit_comma": 32.87374722388194,
+     "per_1k_glued_left": 340.02232168021374,
+     "comma_space_share": 0.9468892261001517
+    },
+    "example_arm_text": "An Internet-of-Things (IoT) and M2M professional services & technology consultancy, and hardware and software development company. We have specialist skills in working with IoT Application Enablement Platform\u2019s (AEP\u2019s), analytics, and many different types of embedded hardware, sensor, and wireless solutions. We also advise businesses in M2M & IoT verticals on new products and services strategies, as well as corporate, enterprise, and government entities looking for real-time sensor information to power advanced analytics insights and decision making capabilities.\nWe specialise as an Internet-of-Things (IoT) & M2M professional services consultancy, and in IoT software & hardware development guidance. We\u2019ll help with the high-level strategy, and the detailed technical views - and yes, the details are important!\nAssistance with the development of rapid M2M & IoT Proof-of-Concepts (PoC\u2019s) \u2014 lower business risks by testing the validity of ideas, before production run commitments. This is end-to-end solutions also, not just connecting devices.\nWe can provide professional software development for Libelium\u2019s WaspMote based Plug & Sense sensors and Meshlium embedded Linux OS gateway hubs. There are cost-effective wireless Smart-City, Smart-Ag, Smart-Water, Smart-Metering, Smart-Parking, Smart-Security, and Smart-Environment sensors.\nProviding consulting and software API integration development skills for customers using the global Jasper Wireless IoT platform. Jasper\u2019s API\u2019s allow detailed cellular M2M device and plan management. M2M DevKits are available also.\nWe provide full-spectrum M2M & IoT consultancy and professional services to businesses and start-ups seeking guidance and advice on their IoT product development and transition strategies. We show how to enable real-time connected smart products and services.\nNeed to submit your",
+    "seconds": 104.75498843193054
+   }
+  },
+  "control_s2": {
+   "arm": "control",
+   "seed": 2,
+   "steps": 2288,
+   "tokens_per_step": 131072,
+   "lr": 0.0003,
+   "evals": {
+    "t000": {
+     "step": 0,
+     "tokens": 0,
+     "eq": 0.37440025084370004,
+     "prose": 0.9005979083856382,
+     "eqsemi": 0.6711283106071916,
+     "eqcsp": 0.5986491051487077
+    },
+    "t033": {
+     "step": 763,
+     "tokens": 100007936,
+     "eq": 0.38406011606322454,
+     "prose": 0.9287239491002269
+    },
+    "t066": {
+     "step": 1525,
+     "tokens": 199884800,
+     "eq": 0.40222785321836385,
+     "prose": 0.9229711108703612
+    },
+    "t100": {
+     "step": 2288,
+     "tokens": 299892736,
+     "eq": 0.39864337730341043,
+     "prose": 0.9309017702612817,
+     "eqsemi": 0.6361468077567691,
+     "eqcsp": 0.6125291575229473
+    }
+   },
+   "seconds": 3284.312258720398,
+   "data": {
+    "arm": "control",
+    "seed": 2,
+    "tokens": 299999232,
+    "arm_tokens": 99999744,
+    "replay_tokens": 199999488,
+    "alpha_arm": {
+     "alpha_ols": -1.2013795988181493,
+     "alpha_mle": -1.0911350654044127,
+     "numbers": 471686.0,
+     "share_0_1": 0.12602239625513584,
+     "tokens_counted": 30000000
+    },
+    "alpha_mix": {
+     "alpha_ols": -1.1863918426125184,
+     "alpha_mle": -1.0986156309233734,
+     "numbers": 468444.0,
+     "share_0_1": 0.1302631691301415,
+     "tokens_counted": 30000000
+    },
+    "layout_arm": {
+     "numbers": 88703,
+     "per_1k_after_digit_comma": 32.87374722388194,
+     "per_1k_glued_left": 340.02232168021374,
+     "comma_space_share": 0.9468892261001517
+    },
+    "example_arm_text": "An Internet-of-Things (IoT) and M2M professional services & technology consultancy, and hardware and software development company. We have specialist skills in working with IoT Application Enablement Platform\u2019s (AEP\u2019s), analytics, and many different types of embedded hardware, sensor, and wireless solutions. We also advise businesses in M2M & IoT verticals on new products and services strategies, as well as corporate, enterprise, and government entities looking for real-time sensor information to power advanced analytics insights and decision making capabilities.\nWe specialise as an Internet-of-Things (IoT) & M2M professional services consultancy, and in IoT software & hardware development guidance. We\u2019ll help with the high-level strategy, and the detailed technical views - and yes, the details are important!\nAssistance with the development of rapid M2M & IoT Proof-of-Concepts (PoC\u2019s) \u2014 lower business risks by testing the validity of ideas, before production run commitments. This is end-to-end solutions also, not just connecting devices.\nWe can provide professional software development for Libelium\u2019s WaspMote based Plug & Sense sensors and Meshlium embedded Linux OS gateway hubs. There are cost-effective wireless Smart-City, Smart-Ag, Smart-Water, Smart-Metering, Smart-Parking, Smart-Security, and Smart-Environment sensors.\nProviding consulting and software API integration development skills for customers using the global Jasper Wireless IoT platform. Jasper\u2019s API\u2019s allow detailed cellular M2M device and plan management. M2M DevKits are available also.\nWe provide full-spectrum M2M & IoT consultancy and professional services to businesses and start-ups seeking guidance and advice on their IoT product development and transition strategies. We show how to enable real-time connected smart products and services.\nNeed to submit your",
+    "seconds": 104.40432810783386
+   }
+  }
+ },
+ "effects": {
+  "code_commajoin_s0": {
+   "eq": 0.0940053863667738,
+   "prose": -0.028900083144307365,
+   "eqsemi": 0.10005578774176016,
+   "eqcsp": 0.15724869954318477,
+   "d_alpha_ols": 0.047529806309642764,
+   "d_alpha_mle": -0.04545925794761119
+  },
+  "code_commajoin_s1": {
+   "eq": 0.09711942203825696,
+   "prose": -0.019925490204715013,
+   "eqsemi": 0.10986124379523254,
+   "eqcsp": 0.1480944452142796,
+   "d_alpha_ols": 0.05066033197946185,
+   "d_alpha_mle": -0.04451890556739846
+  },
+  "code_commajoin_s2": {
+   "eq": 0.12747471756512946,
+   "prose": -0.11294071370762093,
+   "eqsemi": 0.05416208282427171,
+   "eqcsp": 0.13798944950531988,
+   "d_alpha_ols": 0.017764384483715645,
+   "d_alpha_mle": -0.03487732942118438
+  },
+  "code_semijoin_s0": {
+   "eq": 0.0234139923942564,
+   "prose": -0.04792388666599612,
+   "eqsemi": 0.07072324925200868,
+   "eqcsp": 0.1378038514035156,
+   "d_alpha_ols": 0.03998432847419808,
+   "d_alpha_mle": -0.04379490687682219
+  },
+  "code_semijoin_s1": {
+   "eq": -0.0032657549771517025,
+   "prose": -0.04314109318480619,
+   "eqsemi": 0.02771255666229311,
+   "eqcsp": 0.08775703808337043,
+   "d_alpha_ols": 0.03480709479890742,
+   "d_alpha_mle": -0.04451848502484146
+  },
+  "code_semijoin_s2": {
+   "eq": -0.03524648906663208,
+   "prose": -0.10460723308589881,
+   "eqsemi": -0.08244887683975721,
+   "eqcsp": -0.00370989088970064,
+   "d_alpha_ols": 0.022736803752346324,
+   "d_alpha_mle": -0.03558954620334953
+  }
+ }
+}
