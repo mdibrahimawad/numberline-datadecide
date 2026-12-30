@@ -9,9 +9,11 @@ training data** (the frequency slope α). After 20 experiments, most with a writ
 [experiments/PLANS_AND_DEVIATIONS.md](experiments/PLANS_AND_DEVIATIONS.md) for how far their timing can be checked),
 the answer is different:
 
-> **Number frequency does not cause compression. Code in the training data does, and the part of code
-> that matters most is a layout detail: commas directly touching digits (`3,14,15`). Early transformer
-> blocks learn to read that comma, and they compress the number that follows it.**
+> **We find no effect of number frequency once code is controlled. Code in the training data lowers compression, and the
+> part of code that matters is a layout detail: commas directly touching digits (`f(2,482)`). The comma acts through
+> parsing: models trained mostly on prose read a 3-digit number after a joined comma partly as a thousands group
+> (`1,482`) and place it near 4-digit numbers. Code, where the comma separates list items, moves it back. 2- and
+> 4-digit numbers are unaffected. Early transformer blocks read the comma.**
 
 Detailed numbers for every claim below are in [RESULTS.md](RESULTS.md).
 
@@ -99,7 +101,8 @@ All four conditions are code; only the layout differs.
 | Code lowers compression only in comma-joined prompts | **No: all formats, most in comma-joined** | 25 recipes, code vs no code: joined comma 0.99 vs 0.49, spaced 1.23 vs 0.91, English 1.13 vs 0.95 |
 | PC1 is a magnitude axis, not token count | **Supported** | equal-token letter strings \|ρ\| ≤ 0.04 vs numerals 0.79–0.95 |
 | Magnitude is decodable in compressed models | **Yes** | a probe fit on the comma prompt reads log n almost linearly (β 0.96–1.00) in every model; code changes the dominant direction, not decodability |
-| Code undoes a thousands-separator reading | **Open** | joined-comma training raises P(another digit) after a joined 3-digit number 0.22 → 0.35; pretrained models with/without code do not differ |
+| The comma effect is a thousands-group reading of 3-digit numbers | **Supported (exploratory, review W1)** | 3-digit bands sit at 0.85 of the way from 2- to 4-digit after a joined comma (log line 0.5), 0.64–0.67 after `;` or `, `. Joined-comma code moves them to 0.73 (5/5 seeds; 1B 0.73 → 0.58, 3/3) and code to 0.72; spaced commas and semicolons do not. Matched pairs 12/15. Without the 3-digit bands no layout effect remains |
+| ...but it is not the whole story | **Open** | pretrained models with/without code do not differ on the next-digit test; `12 ,34` and tab also compress; resampled numbers shift the 2-/4-digit bands too |
 | The effect lives in blocks 0–3, mostly MLPs | **Supported (2 seeds, 2 donors)** | transplant + activation patching |
 | The comma gate exists in models outside our training | **Supported below 7B** | stable fixed-direction β: joined more compressed than comma + space in 11 of 11 models below 7B, 19 of 23 overall (p = 0.003); 9 of 9 Pythia checkpoints |
 | The comma gate holds at 7–72B | **Weak** | 8 of 12 models (not significant), median effect +0.04 vs +0.16 below 7B; both Llama-3.1 models (8B, 70B) and OLMo-2 32B reverse it |

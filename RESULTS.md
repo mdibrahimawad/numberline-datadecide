@@ -408,3 +408,22 @@ S = +0.005, S < J in 3/3 → **comma account supported**. The control reproduces
 - Training data: 77% of digit-comma-digit cases in the control data are thousands separators (428 per M tokens). In the joined-comma code it is 26%, with 952 per M list commas.
 - P(another digit) after a joined 3-digit number: 0.22 (control) → 0.35 (joined commas), with semicolons at 0.29. Public no-code vs code models: 0.20 vs 0.21 at 300M and 0.26 vs 0.19 at 1B.
 - Band positions: joined-comma training shrinks the 2→3-digit step (0.62 → 0.50) and doubles the 3→4-digit step (0.06 → 0.12). Spacing within a length is unchanged.
+
+### 10.1 Where the effect lives: 3-digit numbers (third review, W1; exploratory)
+
+Code: `src/e20_position.py`, data: `results/e20/w1_position.json`, `results/e20/w1_no3digit.json`.
+Position = where the 3-digit bands sit on the line between the 2-digit bands (0) and the 4-digit bands (1). It uses layers 5–11 and the median of three prompt seeds. A logarithmic line gives 0.5.
+
+| Model / arm | 3-digit position | Δposition vs control | Δβ, 6 bands | Δβ without 3-digit bands |
+|---|---|---|---|---|
+| no-code 300M, `a;b` / `a, b` / `a,b` prompt | 0.64 / 0.67 / 0.85 | | | |
+| + control text (5 seeds) | 0.81 | 0 | 0 | 0 (β_no3 = 0.84 ± 0.04) |
+| + joined commas (5) | 0.73 | −0.083 (5/5 negative) | +0.087 | −0.048 |
+| + spaced commas (5) | 0.81 | −0.008 | +0.007 | +0.035 |
+| + semicolons (5) | 0.80 | −0.014 | +0.002 | −0.041 |
+| + code as found (3) | 0.72 | −0.099 | +0.119 | +0.002 |
+| + code, numbers resampled (2) | 0.61 | −0.217 | +0.374 | +0.276 |
+| 1B: joined / spaced commas (3) | 0.58 / 0.70 (control 0.73) | −0.156 / −0.028 | +0.309 / +0.042 | +0.013 / −0.015 |
+| DataDecide matched pairs | code lowers position in 12/15 (one-sided p = 0.018) | | | |
+
+Reading: the compression differences between layouts and between code and no-code are differences in where a 3-digit number after a comma is placed. This matches a thousands-group reading of `,482` learned from prose (77% of digit-comma-digit cases in the control data are thousands separators). The resample arm is the exception: it also moves the 2-/4-digit bands.

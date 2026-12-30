@@ -176,6 +176,40 @@ save("crossformat", rf"""\begin{{tikzpicture}}
       (r"\kbar{inkc}", "mean of 3 seeds")], "A.north east")}
 \end{{tikzpicture}}""")
 
+# ======================================================================= Fig: where three-digit numbers sit (review W1)
+P3 = J("e20/w1_position.json")
+pos = lambda k: P3[k]["position3"]
+ROWS3 = [(r"\texttt{a;b} prompt", [f"e20/control_s0/eqsemi_t000"], "ctrlc", "start"),
+         (r"\texttt{a, b} prompt", [f"e20/control_s0/eqcsp_t000"], "ctrlc", "start"),
+         (r"\texttt{a,b} prompt", [f"e20/control_s0/eq_t000"], "inkc", "start"),
+         (r"+ no-code text", [f"e18/control_s{s}/eq_t100" for s in range(5)], "ctrlc", "arm"),
+         (r"+ spaced commas", [f"e18/code_commasp_s{s}/eq_t100" for s in range(5)], "spacec", "arm"),
+         (r"+ semicolons", [f"e18/code_semijoin_s{s}/eq_t100" for s in range(5)], "semic", "arm"),
+         (r"+ joined commas", [f"e18/code_commajoin_s{s}/eq_t100" for s in range(5)], "joinc", "arm"),
+         (r"+ code as found", [f"e18/code_s{s}/eq_t100" for s in range(3)], "joinc", "arm")]
+body, yy = [], 0
+body.append(rf"\node[lab, anchor=east, font=\figfont\footnotesize\bfseries] at (axis cs:0.435,{yy}) {{no-code 300M}};"); yy += 1
+for lab, ks, col, kind in ROWS3:
+    if kind == "arm" and lab == "+ no-code text":
+        yy += 0.3
+        body.append(rf"\node[lab, anchor=east, font=\figfont\footnotesize\bfseries] at (axis cs:0.435,{yy}) {{after training, \texttt{{a,b}}}};"); yy += 1
+    v = [pos(k) for k in ks]
+    body += [rf"\node[lab, anchor=east, font=\figfont\footnotesize] at (axis cs:0.435,{yy}) {{{lab}}};",
+             rf"\addplot[seed] coordinates {{{pts(v, [yy] * len(v))}}};" if len(v) > 1 else "",
+             rf"\addplot[dot={col}] coordinates {{({mean(v):.4f},{yy})}};"]
+    yy += 1
+assert abs(pos("e20/control_s0/eq_t000") - 0.85) < 0.01
+save("thousands", rf"""\begin{{tikzpicture}}
+\begin{{axis}}[paper, name=A, width=0.46\columnwidth, height=5.4cm, y dir=reverse, ticklabel style={{font=\figfont\scriptsize}}, ymajorgrids=false, xmajorgrids,
+  xmin=0.44, xmax=0.92, ymin=-0.6, ymax={yy - 0.4:.1f}, xtick={{0.5,0.6,0.7,0.8,0.9}},
+  xticklabel style={{/pgf/number format/fixed}}, ytick=\empty, axis y line=none,
+  xlabel={{position of 3-digit $n$}}]
+\draw[zero, dashed] (axis cs:0.5,-0.6) -- (axis cs:0.5,{yy - 0.4:.1f});
+\node[lab, font=\figfont\scriptsize, anchor=south] at (axis cs:0.5,-0.6) {{log line}};
+{NL.join(b for b in body if b)}
+\end{{axis}}
+\end{{tikzpicture}}""")
+
 # ======================================================================= Fig: all continued-pretraining arms
 GROUPS_ARMS = [("Code", [("code_resample", "numbers resampled"), ("code", "as is"),
                          ("code_nospecial", "no powers of two"), ("code_names", "numbers $\\to$ names")]),

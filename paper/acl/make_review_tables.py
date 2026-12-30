@@ -168,3 +168,39 @@ planned test compares the semicolon arm on \texttt{{a;b}} with the joined-comma 
 \end{{table*}}
 """)
 print("ok w2")
+
+# ---------------------------------------------------------------- without the three-digit bands (review W1)
+P3 = J("e20/w1_position.json")
+NO3_ARMS = [("code", 3, "", "code as found"), ("code_resample", 2, "", "code, numbers resampled"),
+            ("code_commajoin", 5, "", r"joined commas \texttt{a,b}"), ("code_commasp", 5, "", r"spaced commas \texttt{a, b}"),
+            ("code_semijoin", 5, "", r"semicolons \texttt{a;b}"), ("code_commajoin", 3, "_1B", r"joined commas, 1B"),
+            ("code_commasp", 3, "_1B", r"spaced commas, 1B")]
+E18B = R / "e18/b"
+rows = []
+for arm, n, size, lab in NO3_ARMS:
+    d_all, d_no3, d_pos = [], [], []
+    for s in range(n):
+        a, c = f"e18/{arm}_s{s}{size}/eq_t100", f"e18/control_s{s}{size}/eq_t100"
+        d_all.append(robust_beta(E18B / f"{arm}_s{s}{size}/eq_t100.npz")["beta"] - robust_beta(E18B / f"control_s{s}{size}/eq_t100.npz")["beta"])
+        d_no3.append(P3[a]["beta_no3"] - P3[c]["beta_no3"])
+        d_pos.append(P3[a]["position3"] - P3[c]["position3"])
+    rows.append(f"{lab} & {n} & ${np.mean(d_all):+.3f}$ & ${np.mean(d_no3):+.3f}$ & ${np.mean(d_pos):+.3f}$ \\\\")
+write("tab_review_no3", rf"""\begin{{table}}[t]
+\centering\small
+\setlength{{\tabcolsep}}{{3pt}}
+\begin{{tabular}}{{@{{}}lcccc@{{}}}}
+\toprule
+& & \multicolumn{{2}}{{c}}{{$\Delta\beta$}} & \\
+\cmidrule(lr){{3-4}}
+Arm (300M unless noted) & seeds & 6 bands & no 3-digit & $\Delta$position \\
+\midrule
+{chr(10).join(rows)}
+\bottomrule
+\end{{tabular}}
+\caption{{Effects with and without the three-digit bands (vs.\ control, same seed, comma prompt). Position: where the
+3-digit bands sit between the 2-digit (0) and 4-digit (1) bands. Without them, $\beta$ is fit on 2- and 4-digit numbers only
+(control $\beta=0.84\pm0.04$ over seeds) and no layout effect remains; resampled numbers still shift the whole line.}}
+\label{{tab:review-no3}}
+\end{{table}}
+""")
+print("ok no3")

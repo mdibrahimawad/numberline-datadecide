@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& & \multicolumn{2}{c}{$\Delta\beta$} & \\
+\cmidrule(lr){3-4}
+Arm (300M unless noted) & seeds & 6 bands & no 3-digit & $\Delta$position \\
+\midrule
+code as found & 3 & $+0.119$ & $+0.002$ & $-0.099$ \\
+code, numbers resampled & 2 & $+0.374$ & $+0.276$ & $-0.217$ \\
+joined commas \texttt{a,b} & 5 & $+0.087$ & $-0.048$ & $-0.083$ \\
+spaced commas \texttt{a, b} & 5 & $+0.007$ & $+0.035$ & $-0.008$ \\
+semicolons \texttt{a;b} & 5 & $+0.002$ & $-0.041$ & $-0.014$ \\
+joined commas, 1B & 3 & $+0.309$ & $+0.013$ & $-0.156$ \\
+spaced commas, 1B & 3 & $+0.042$ & $-0.015$ & $-0.028$ \\
+\bottomrule
+\end{tabular}
+\caption{Effects with and without the three-digit bands (vs.\ control, same seed, comma prompt). Position: where the
+3-digit bands sit between the 2-digit (0) and 4-digit (1) bands. Without them, $\beta$ is fit on 2- and 4-digit numbers only
+(control $\beta=0.84\pm0.04$ over seeds) and no layout effect remains; resampled numbers still shift the whole line.}
+\label{tab:review-no3}
+\end{table}
