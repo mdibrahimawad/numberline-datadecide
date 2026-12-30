@@ -1,0 +1,1 @@
+[e18b] built code_semijoin s2: 300M tokens, α arm {'alpha_ols': -1.0047316272994997, 'alpha_mle': -1.2086711617913182, 'numbers': 509636.0, 'share_0_1': 0.38764726196736493, 'tokens_counted': 30000000}

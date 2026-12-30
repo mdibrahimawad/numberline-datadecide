@@ -1,0 +1,145 @@
+[e18b] code_commajoin_s0: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1010 tried) in 2s
+[beta-fine] seed 46: 1000 prompts kept (1013 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1015 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1150 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1163 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1157 tried) in 3s
+[e18b] code_commajoin_s0 t000: {'step': 0, 'tokens': 0, 'eq': 0.37440025084370004, 'prose': 0.9005979083856382, 'eqsemi': 0.6711283106071916, 'eqcsp': 0.5986491051487077}
+[e18b] code_commajoin_s0 step 0/2288 loss 2.666 3k tok/s
+[e18b] code_commajoin_s0 step 25/2288 loss 2.471 47k tok/s
+[e18b] code_commajoin_s0 step 50/2288 loss 2.474 63k tok/s
+[e18b] code_commajoin_s0 step 75/2288 loss 2.496 71k tok/s
+[e18b] code_commajoin_s0 step 100/2288 loss 2.389 76k tok/s
+[e18b] code_commajoin_s0 step 125/2288 loss 2.758 79k tok/s
+[e18b] code_commajoin_s0 step 150/2288 loss 2.534 82k tok/s
+[e18b] code_commajoin_s0 step 175/2288 loss 2.644 84k tok/s
+[e18b] code_commajoin_s0 step 200/2288 loss 2.688 85k tok/s
+[e18b] code_commajoin_s0 step 225/2288 loss 2.606 86k tok/s
+[e18b] code_commajoin_s0 step 250/2288 loss 2.683 87k tok/s
+[e18b] code_commajoin_s0 step 275/2288 loss 2.490 88k tok/s
+[e18b] code_commajoin_s0 step 300/2288 loss 2.420 89k tok/s
+[e18b] code_commajoin_s0 step 325/2288 loss 2.639 89k tok/s
+[e18b] code_commajoin_s0 step 350/2288 loss 2.659 90k tok/s
+[e18b] code_commajoin_s0 step 375/2288 loss 2.552 90k tok/s
+[e18b] code_commajoin_s0 step 400/2288 loss 2.600 90k tok/s
+[e18b] code_commajoin_s0 step 425/2288 loss 2.456 91k tok/s
+[e18b] code_commajoin_s0 step 450/2288 loss 2.589 91k tok/s
+[e18b] code_commajoin_s0 step 475/2288 loss 2.542 91k tok/s
+[e18b] code_commajoin_s0 step 500/2288 loss 2.638 92k tok/s
+[e18b] code_commajoin_s0 step 525/2288 loss 2.497 92k tok/s
+[e18b] code_commajoin_s0 step 550/2288 loss 2.511 92k tok/s
+[e18b] code_commajoin_s0 step 575/2288 loss 2.487 92k tok/s
+[e18b] code_commajoin_s0 step 600/2288 loss 2.420 92k tok/s
+[e18b] code_commajoin_s0 step 625/2288 loss 2.514 92k tok/s
+[e18b] code_commajoin_s0 step 650/2288 loss 2.473 93k tok/s
+[e18b] code_commajoin_s0 step 675/2288 loss 2.255 93k tok/s
+[e18b] code_commajoin_s0 step 700/2288 loss 2.462 93k tok/s
+[e18b] code_commajoin_s0 step 725/2288 loss 2.451 93k tok/s
+[e18b] code_commajoin_s0 step 750/2288 loss 2.292 93k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1122 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1106 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1130 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1105 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1106 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1105 tried) in 3s
+[e18b] code_commajoin_s0 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.4786533865352745, 'prose': 0.9034961369767496}
+[e18b] code_commajoin_s0 step 775/2288 loss 2.690 92k tok/s
+[e18b] code_commajoin_s0 step 800/2288 loss 2.338 92k tok/s
+[e18b] code_commajoin_s0 step 825/2288 loss 2.621 92k tok/s
+[e18b] code_commajoin_s0 step 850/2288 loss 2.519 92k tok/s
+[e18b] code_commajoin_s0 step 875/2288 loss 2.487 92k tok/s
+[e18b] code_commajoin_s0 step 900/2288 loss 2.723 92k tok/s
+[e18b] code_commajoin_s0 step 925/2288 loss 2.581 92k tok/s
+[e18b] code_commajoin_s0 step 950/2288 loss 2.582 92k tok/s
+[e18b] code_commajoin_s0 step 975/2288 loss 2.436 93k tok/s
+[e18b] code_commajoin_s0 step 1000/2288 loss 2.499 93k tok/s
+[e18b] code_commajoin_s0 step 1025/2288 loss 2.617 93k tok/s
+[e18b] code_commajoin_s0 step 1050/2288 loss 2.497 93k tok/s
+[e18b] code_commajoin_s0 step 1075/2288 loss 2.511 93k tok/s
+[e18b] code_commajoin_s0 step 1100/2288 loss 2.384 93k tok/s
+[e18b] code_commajoin_s0 step 1125/2288 loss 2.627 93k tok/s
+[e18b] code_commajoin_s0 step 1150/2288 loss 2.558 93k tok/s
+[e18b] code_commajoin_s0 step 1175/2288 loss 2.295 93k tok/s
+[e18b] code_commajoin_s0 step 1200/2288 loss 2.491 93k tok/s
+[e18b] code_commajoin_s0 step 1225/2288 loss 2.586 93k tok/s
+[e18b] code_commajoin_s0 step 1250/2288 loss 2.437 93k tok/s
+[e18b] code_commajoin_s0 step 1275/2288 loss 2.489 93k tok/s
+[e18b] code_commajoin_s0 step 1300/2288 loss 2.508 93k tok/s
+[e18b] code_commajoin_s0 step 1325/2288 loss 2.429 94k tok/s
+[e18b] code_commajoin_s0 step 1350/2288 loss 2.524 94k tok/s
+[e18b] code_commajoin_s0 step 1375/2288 loss 2.697 94k tok/s
+[e18b] code_commajoin_s0 step 1400/2288 loss 2.480 94k tok/s
+[e18b] code_commajoin_s0 step 1425/2288 loss 2.552 94k tok/s
+[e18b] code_commajoin_s0 step 1450/2288 loss 2.392 94k tok/s
+[e18b] code_commajoin_s0 step 1475/2288 loss 2.648 94k tok/s
+[e18b] code_commajoin_s0 step 1500/2288 loss 2.529 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1017 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1019 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1020 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1026 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1015 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1021 tried) in 3s
+[e18b] code_commajoin_s0 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.50854712848992, 'prose': 0.9449069383637723}
+[e18b] code_commajoin_s0 step 1525/2288 loss 2.338 93k tok/s
+[e18b] code_commajoin_s0 step 1550/2288 loss 2.444 93k tok/s
+[e18b] code_commajoin_s0 step 1575/2288 loss 2.580 93k tok/s
+[e18b] code_commajoin_s0 step 1600/2288 loss 2.550 93k tok/s
+[e18b] code_commajoin_s0 step 1625/2288 loss 2.293 93k tok/s
+[e18b] code_commajoin_s0 step 1650/2288 loss 2.420 93k tok/s
+[e18b] code_commajoin_s0 step 1675/2288 loss 2.464 94k tok/s
+[e18b] code_commajoin_s0 step 1700/2288 loss 2.592 94k tok/s
+[e18b] code_commajoin_s0 step 1725/2288 loss 2.568 94k tok/s
+[e18b] code_commajoin_s0 step 1750/2288 loss 2.701 94k tok/s
+[e18b] code_commajoin_s0 step 1775/2288 loss 2.407 94k tok/s
+[e18b] code_commajoin_s0 step 1800/2288 loss 2.610 94k tok/s
+[e18b] code_commajoin_s0 step 1825/2288 loss 2.451 94k tok/s
+[e18b] code_commajoin_s0 step 1850/2288 loss 2.606 94k tok/s
+[e18b] code_commajoin_s0 step 1875/2288 loss 2.410 94k tok/s
+[e18b] code_commajoin_s0 step 1900/2288 loss 2.473 94k tok/s
+[e18b] code_commajoin_s0 step 1925/2288 loss 2.323 94k tok/s
+[e18b] code_commajoin_s0 step 1950/2288 loss 2.461 94k tok/s
+[e18b] code_commajoin_s0 step 1975/2288 loss 2.524 94k tok/s
+[e18b] code_commajoin_s0 step 2000/2288 loss 2.539 94k tok/s
+[e18b] code_commajoin_s0 step 2025/2288 loss 2.663 94k tok/s
+[e18b] code_commajoin_s0 step 2050/2288 loss 2.427 94k tok/s
+[e18b] code_commajoin_s0 step 2075/2288 loss 2.403 94k tok/s
+[e18b] code_commajoin_s0 step 2100/2288 loss 2.445 94k tok/s
+[e18b] code_commajoin_s0 step 2125/2288 loss 2.428 94k tok/s
+[e18b] code_commajoin_s0 step 2150/2288 loss 2.672 94k tok/s
+[e18b] code_commajoin_s0 step 2175/2288 loss 2.313 94k tok/s
+[e18b] code_commajoin_s0 step 2200/2288 loss 2.386 94k tok/s
+[e18b] code_commajoin_s0 step 2225/2288 loss 2.436 94k tok/s
+[e18b] code_commajoin_s0 step 2250/2288 loss 2.549 94k tok/s
+[e18b] code_commajoin_s0 step 2275/2288 loss 2.378 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1026 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1029 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1026 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1028 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1027 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1026 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1005 tried) in 2s
+[beta-fine] seed 46: 1000 prompts kept (1006 tried) in 2s
+[beta-fine] seed 47: 1000 prompts kept (1006 tried) in 2s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1108 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1097 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1105 tried) in 3s
+[e18b] code_commajoin_s0 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.4783013020071453, 'prose': 0.9050648718755446, 'eqsemi': 0.7183609373856825, 'eqcsp': 0.7237290862708029}

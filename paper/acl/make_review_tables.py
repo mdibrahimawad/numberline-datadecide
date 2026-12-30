@@ -134,3 +134,37 @@ line scaled to $[0,1]$ (comma prompt, end of training).}}
 \end{{table}}
 """)
 print("ok")
+
+# ---------------------------------------------------------------- format exposure vs. comma (W2, planned in E20)
+sys.path[:0] = [str(R.parent), str(R.parent / "src")]
+from e16_analysis import robust_beta  # noqa: E402
+
+B = R / "e20/b"
+FS = [("eq", r"\texttt{a,b}"), ("eqsemi", r"\texttt{a;b}"), ("eqcsp", r"\texttt{a, b}")]
+rb = {(a, s, f): robust_beta(B / f"{a}_s{s}" / f"{f}_t100.npz")["beta"]
+      for a in ("control", "code_commajoin", "code_semijoin") for s in range(3) for f, _ in FS}
+rows = []
+for a, lab in (("code_commajoin", r"joined commas \texttt{f(2,4)}"), ("code_semijoin", r"semicolons \texttt{f(2;4)}")):
+    cells = []
+    for f, _ in FS:
+        e = [rb[(a, s, f)] - rb[("control", s, f)] for s in range(3)]
+        cells.append(f"${np.mean(e):+.3f}$ {{\\scriptsize[{min(e):+.2f}, {max(e):+.2f}]}}")
+    rows.append(f"{lab} & " + " & ".join(cells) + r" \\")
+write("tab_review_w2", rf"""\begin{{table}}[t]
+\centering\small
+\setlength{{\tabcolsep}}{{3pt}}
+\begin{{tabular}}{{@{{}}lccc@{{}}}}
+\toprule
+& \multicolumn{{3}}{{c}}{{test prompt}} \\
+\cmidrule(l){{2-4}}
+Training arm (300M) & {' & '.join(l for _, l in FS)} \\
+\midrule
+{chr(10).join(rows)}
+\bottomrule
+\end{{tabular}}
+\caption{{Format exposure or the comma: $\Delta\beta$ vs.\ control on each test prompt, mean over three seeds [range]. The
+planned test compares the semicolon arm on \texttt{{a;b}} with the joined-comma arm on \texttt{{a,b}}.}}
+\label{{tab:review-w2}}
+\end{{table}}
+""")
+print("ok w2")

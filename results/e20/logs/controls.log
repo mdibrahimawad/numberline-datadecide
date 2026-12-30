@@ -1,0 +1,6 @@
+[e20] controls base: numeral |rho|=0.790 matched |rho|=0.594 equal |rho|=0.036
+[e20] controls dd_code: numeral |rho|=0.954 matched |rho|=0.611 equal |rho|=0.013
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.51it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.43it/s]
+[e20] controls base1b: numeral |rho|=0.926 matched |rho|=0.551 equal |rho|=0.010
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.49it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.36it/s]
+[e20] controls dd_code1b: numeral |rho|=0.942 matched |rho|=0.602 equal |rho|=0.025

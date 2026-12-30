@@ -1,0 +1,127 @@
+[e18b] code_semijoin_s0: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 4s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1010 tried) in 2s
+[beta-fine] seed 46: 1000 prompts kept (1013 tried) in 2s
+[beta-fine] seed 47: 1000 prompts kept (1015 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1150 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1163 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1157 tried) in 3s
+[e18b] code_semijoin_s0 t000: {'step': 0, 'tokens': 0, 'eq': 0.37440025084370004, 'prose': 0.9005979083856382, 'eqsemi': 0.6711283106071916, 'eqcsp': 0.5986491051487077}
+[e18b] code_semijoin_s0 step 0/2288 loss 2.662 3k tok/s
+[e18b] code_semijoin_s0 step 25/2288 loss 2.468 47k tok/s
+[e18b] code_semijoin_s0 step 50/2288 loss 2.510 63k tok/s
+[e18b] code_semijoin_s0 step 75/2288 loss 2.449 71k tok/s
+[e18b] code_semijoin_s0 step 100/2288 loss 2.364 76k tok/s
+[e18b] code_semijoin_s0 step 125/2288 loss 2.750 79k tok/s
+[e18b] code_semijoin_s0 step 150/2288 loss 2.470 82k tok/s
+[e18b] code_semijoin_s0 step 175/2288 loss 2.591 83k tok/s
+[e18b] code_semijoin_s0 step 200/2288 loss 2.672 85k tok/s
+[e18b] code_semijoin_s0 step 225/2288 loss 2.644 86k tok/s
+[e18b] code_semijoin_s0 step 250/2288 loss 2.654 87k tok/s
+[e18b] code_semijoin_s0 step 275/2288 loss 2.503 88k tok/s
+[e18b] code_semijoin_s0 step 300/2288 loss 2.432 88k tok/s
+[e18b] code_semijoin_s0 step 325/2288 loss 2.624 89k tok/s
+[e18b] code_semijoin_s0 step 350/2288 loss 2.618 89k tok/s
+[e18b] code_semijoin_s0 step 375/2288 loss 2.546 90k tok/s
+[e18b] code_semijoin_s0 step 400/2288 loss 2.590 90k tok/s
+[e18b] code_semijoin_s0 step 425/2288 loss 2.457 90k tok/s
+[e18b] code_semijoin_s0 step 450/2288 loss 2.586 91k tok/s
+[e18b] code_semijoin_s0 step 475/2288 loss 2.467 91k tok/s
+[e18b] code_semijoin_s0 step 500/2288 loss 2.640 91k tok/s
+[e18b] code_semijoin_s0 step 525/2288 loss 2.520 92k tok/s
+[e18b] code_semijoin_s0 step 550/2288 loss 2.496 92k tok/s
+[e18b] code_semijoin_s0 step 575/2288 loss 2.621 92k tok/s
+[e18b] code_semijoin_s0 step 600/2288 loss 2.468 92k tok/s
+[e18b] code_semijoin_s0 step 625/2288 loss 2.522 92k tok/s
+[e18b] code_semijoin_s0 step 650/2288 loss 2.495 92k tok/s
+[e18b] code_semijoin_s0 step 675/2288 loss 2.290 93k tok/s
+[e18b] code_semijoin_s0 step 700/2288 loss 2.427 93k tok/s
+[e18b] code_semijoin_s0 step 725/2288 loss 2.486 93k tok/s
+[e18b] code_semijoin_s0 step 750/2288 loss 2.247 93k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1155 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1188 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1170 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1054 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1066 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1056 tried) in 3s
+[e18b] code_semijoin_s0 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.3873882349941327, 'prose': 0.8257370067553083}
+[e18b] code_semijoin_s0 step 775/2288 loss 2.672 91k tok/s
+[e18b] code_semijoin_s0 step 800/2288 loss 2.370 92k tok/s
+[e18b] code_semijoin_s0 step 825/2288 loss 2.566 92k tok/s
+[e18b] code_semijoin_s0 step 850/2288 loss 2.498 92k tok/s
+[e18b] code_semijoin_s0 step 875/2288 loss 2.427 92k tok/s
+[e18b] code_semijoin_s0 step 900/2288 loss 2.718 92k tok/s
+[e18b] code_semijoin_s0 step 925/2288 loss 2.536 92k tok/s
+[e18b] code_semijoin_s0 step 950/2288 loss 2.612 92k tok/s
+[e18b] code_semijoin_s0 step 975/2288 loss 2.469 92k tok/s
+[e18b] code_semijoin_s0 step 1000/2288 loss 2.485 93k tok/s
+[e18b] code_semijoin_s0 step 1025/2288 loss 2.561 93k tok/s
+[e18b] code_semijoin_s0 step 1050/2288 loss 2.500 93k tok/s
+[e18b] code_semijoin_s0 step 1075/2288 loss 2.455 93k tok/s
+[e18b] code_semijoin_s0 step 1100/2288 loss 2.374 93k tok/s
+[e18b] code_semijoin_s0 step 1125/2288 loss 2.645 93k tok/s
+[e18b] code_semijoin_s0 step 1150/2288 loss 2.590 93k tok/s
+[e18b] code_semijoin_s0 step 1175/2288 loss 2.359 93k tok/s
+[e18b] code_semijoin_s0 step 1200/2288 loss 2.574 93k tok/s
+[e18b] code_semijoin_s0 step 1225/2288 loss 2.628 93k tok/s
+[e18b] code_semijoin_s0 step 1250/2288 loss 2.413 93k tok/s
+[e18b] code_semijoin_s0 step 1275/2288 loss 2.483 93k tok/s
+[e18b] code_semijoin_s0 step 1300/2288 loss 2.494 93k tok/s
+[e18b] code_semijoin_s0 step 1325/2288 loss 2.454 93k tok/s
+[e18b] code_semijoin_s0 step 1350/2288 loss 2.558 93k tok/s
+[e18b] code_semijoin_s0 step 1375/2288 loss 2.686 94k tok/s
+[e18b] code_semijoin_s0 step 1400/2288 loss 2.492 94k tok/s
+[e18b] code_semijoin_s0 step 1425/2288 loss 2.483 94k tok/s
+[e18b] code_semijoin_s0 step 1450/2288 loss 2.402 94k tok/s
+[e18b] code_semijoin_s0 step 1475/2288 loss 2.639 94k tok/s
+[e18b] code_semijoin_s0 step 1500/2288 loss 2.559 94k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1068 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1079 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1089 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1021 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1014 tried) in 2s
+[beta-fine] seed 47: 1000 prompts kept (1027 tried) in 3s
+[e18b] code_semijoin_s0 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.41865181072546725, 'prose': 0.9056775778829749}
+[e18b] code_semijoin_s0 step 1525/2288 loss 2.349 93k tok/s
+[e18b] code_semijoin_s0 step 1550/2288 loss 2.480 93k tok/s
+[e18b] code_semijoin_s0 step 1575/2288 loss 2.609 93k tok/s
+[e18b] code_semijoin_s0 step 1600/2288 loss 2.488 93k tok/s
+[e18b] code_semijoin_s0 step 1625/2288 loss 2.300 93k tok/s
+[e18b] code_semijoin_s0 step 1650/2288 loss 2.402 93k tok/s
+[e18b] code_semijoin_s0 step 1675/2288 loss 2.438 93k tok/s
+[e18b] code_semijoin_s0 step 1700/2288 loss 2.548 93k tok/s
+[e18b] code_semijoin_s0 step 1725/2288 loss 2.551 93k tok/s
+[e18b] code_semijoin_s0 step 1750/2288 loss 2.694 93k tok/s
+[e18b] code_semijoin_s0 step 1775/2288 loss 2.438 94k tok/s
+[e18b] code_semijoin_s0 step 1800/2288 loss 2.586 94k tok/s
+[e18b] code_semijoin_s0 step 1825/2288 loss 2.503 94k tok/s
+[e18b] code_semijoin_s0 step 1850/2288 loss 2.580 94k tok/s
+[e18b] code_semijoin_s0 step 1875/2288 loss 2.425 94k tok/s
+[e18b] code_semijoin_s0 step 1900/2288 loss 2.501 94k tok/s
+[e18b] code_semijoin_s0 step 1925/2288 loss 2.422 94k tok/s
+[e18b] code_semijoin_s0 step 1950/2288 loss 2.486 94k tok/s
+[e18b] code_semijoin_s0 step 1975/2288 loss 2.570 94k tok/s
+[e18b] code_semijoin_s0 step 2000/2288 loss 2.559 94k tok/s
+[e18b] code_semijoin_s0 step 2025/2288 loss 2.638 94k tok/s
+[e18b] code_semijoin_s0 step 2050/2288 loss 2.443 94k tok/s
+[e18b] code_semijoin_s0 step 2075/2288 loss 2.481 94k tok/s
+[e18b] code_semijoin_s0 step 2100/2288 loss 2.456 94k tok/s
+[e18b] code_semijoin_s0 step 2125/2288 loss 2.431 94k tok/s
+[e18b] code_semijoin_s0 step 2150/2288 loss 2.733 94k tok/s
+[e18b] code_semijoin_s0 step 2175/2288 loss 2.359 94k tok/s
+[e18b] code_semijoin_s0 step 2200/2288 loss 2.366 94k tok/s
+[e18b] code_semijoin_s0 step 2225/2288 loss 2.437 94k tok/s
+[e18b] code_semijoin_s0 step 2250/2288 loss 2.554 94k tok/s

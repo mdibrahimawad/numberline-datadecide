@@ -1,0 +1,15 @@
+[e20] nexttok base eq: 1d p_digit=0.890 p_eq=0.031 2d p_digit=0.911 p_eq=0.038 3d p_digit=0.196 p_eq=0.632 4d p_digit=0.020 p_eq=0.912
+[e20] nexttok base eqcsp: 1d p_digit=0.943 p_eq=0.012 2d p_digit=0.879 p_eq=0.070 3d p_digit=0.414 p_eq=0.512 4d p_digit=0.019 p_eq=0.937
+[e20] nexttok base eqsemi: 1d p_digit=0.897 p_eq=0.030 2d p_digit=0.886 p_eq=0.072 3d p_digit=0.302 p_eq=0.613 4d p_digit=0.018 p_eq=0.931
+[e20] nexttok dd_code eq: 1d p_digit=0.911 p_eq=0.041 2d p_digit=0.898 p_eq=0.082 3d p_digit=0.210 p_eq=0.740 4d p_digit=0.011 p_eq=0.970
+[e20] nexttok dd_code eqcsp: 1d p_digit=0.950 p_eq=0.013 2d p_digit=0.889 p_eq=0.078 3d p_digit=0.304 p_eq=0.648 4d p_digit=0.013 p_eq=0.963
+[e20] nexttok dd_code eqsemi: 1d p_digit=0.867 p_eq=0.064 2d p_digit=0.876 p_eq=0.092 3d p_digit=0.214 p_eq=0.736 4d p_digit=0.010 p_eq=0.969
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  3.11it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.42it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  4.15it/s]
+[e20] nexttok base1b eq: 1d p_digit=0.833 p_eq=0.101 2d p_digit=0.879 p_eq=0.092 3d p_digit=0.262 p_eq=0.667 4d p_digit=0.015 p_eq=0.949
+[e20] nexttok base1b eqcsp: 1d p_digit=0.866 p_eq=0.067 2d p_digit=0.820 p_eq=0.135 3d p_digit=0.288 p_eq=0.648 4d p_digit=0.016 p_eq=0.946
+[e20] nexttok base1b eqsemi: 1d p_digit=0.808 p_eq=0.108 2d p_digit=0.860 p_eq=0.106 3d p_digit=0.241 p_eq=0.688 4d p_digit=0.015 p_eq=0.953
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards: 100%|██████████| 2/2 [00:04<00:00,  2.19s/it]Downloading shards: 100%|██████████| 2/2 [00:04<00:00,  2.19s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.58it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.40it/s]
+[e20] nexttok dd_code1b eq: 1d p_digit=0.898 p_eq=0.054 2d p_digit=0.920 p_eq=0.064 3d p_digit=0.193 p_eq=0.763 4d p_digit=0.007 p_eq=0.981
+[e20] nexttok dd_code1b eqcsp: 1d p_digit=0.933 p_eq=0.029 2d p_digit=0.897 p_eq=0.077 3d p_digit=0.277 p_eq=0.681 4d p_digit=0.008 p_eq=0.975
+[e20] nexttok dd_code1b eqsemi: 1d p_digit=0.882 p_eq=0.062 2d p_digit=0.912 p_eq=0.068 3d p_digit=0.189 p_eq=0.767 4d p_digit=0.007 p_eq=0.981

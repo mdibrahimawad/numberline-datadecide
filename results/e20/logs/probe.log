@@ -1,0 +1,6 @@
+[e20] probe base: prose->eq 0.74 prose->eqcsp 1.20 prose->eqsemi 1.22 prose->prose 0.99 mix->eq 0.96 mix->eqcsp 0.99 mix->eqsemi 0.98 mix->prose 0.98 same->eq 0.98 same->eqcsp 0.99 same->eqsemi 1.00 same->prose 0.99
+[e20] probe dd_code: prose->eq 0.92 prose->eqcsp 1.04 prose->eqsemi 1.10 prose->prose 1.00 mix->eq 0.98 mix->eqcsp 0.99 mix->eqsemi 0.99 mix->prose 1.00 same->eq 0.99 same->eqcsp 1.00 same->eqsemi 0.99 same->prose 1.00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  5.54it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  7.46it/s]
+[e20] probe base1b: prose->eq 0.85 prose->eqcsp 1.06 prose->eqsemi 0.90 prose->prose 1.00 mix->eq 0.97 mix->eqcsp 0.99 mix->eqsemi 0.98 mix->prose 0.98 same->eq 0.99 same->eqcsp 1.00 same->eqsemi 0.99 same->prose 1.00
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  6.35it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  8.18it/s]
+[e20] probe dd_code1b: prose->eq 0.99 prose->eqcsp 1.10 prose->eqsemi 1.07 prose->prose 1.00 mix->eq 0.99 mix->eqcsp 1.00 mix->eqsemi 1.00 mix->prose 0.99 same->eq 0.99 same->eqcsp 1.00 same->eqsemi 1.00 same->prose 1.00

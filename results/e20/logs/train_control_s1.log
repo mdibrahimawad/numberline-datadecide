@@ -1,0 +1,145 @@
+[e18b] control_s1: waiting for the training lock
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1299 tried) in 10s
+[beta-fine] seed 46: 1000 prompts kept (1306 tried) in 6s
+[beta-fine] seed 47: 1000 prompts kept (1283 tried) in 6s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1015 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1012 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1019 tried) in 4s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1010 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1013 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1015 tried) in 4s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1150 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1163 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1157 tried) in 4s
+[e18b] control_s1 t000: {'step': 0, 'tokens': 0, 'eq': 0.37440025084370004, 'prose': 0.9005979083856382, 'eqsemi': 0.6711283106071916, 'eqcsp': 0.5986491051487077}
+[e18b] control_s1 step 0/2288 loss 2.994 2k tok/s
+[e18b] control_s1 step 25/2288 loss 2.950 35k tok/s
+[e18b] control_s1 step 50/2288 loss 2.956 51k tok/s
+[e18b] control_s1 step 75/2288 loss 3.011 60k tok/s
+[e18b] control_s1 step 100/2288 loss 2.946 66k tok/s
+[e18b] control_s1 step 125/2288 loss 3.028 70k tok/s
+[e18b] control_s1 step 150/2288 loss 2.915 73k tok/s
+[e18b] control_s1 step 175/2288 loss 3.000 76k tok/s
+[e18b] control_s1 step 200/2288 loss 3.001 78k tok/s
+[e18b] control_s1 step 225/2288 loss 3.032 80k tok/s
+[e18b] control_s1 step 250/2288 loss 2.986 81k tok/s
+[e18b] control_s1 step 275/2288 loss 3.106 82k tok/s
+[e18b] control_s1 step 300/2288 loss 3.063 83k tok/s
+[e18b] control_s1 step 325/2288 loss 2.993 84k tok/s
+[e18b] control_s1 step 350/2288 loss 3.042 85k tok/s
+[e18b] control_s1 step 375/2288 loss 3.023 86k tok/s
+[e18b] control_s1 step 400/2288 loss 2.986 86k tok/s
+[e18b] control_s1 step 425/2288 loss 3.040 87k tok/s
+[e18b] control_s1 step 450/2288 loss 3.030 87k tok/s
+[e18b] control_s1 step 475/2288 loss 2.998 88k tok/s
+[e18b] control_s1 step 500/2288 loss 2.964 88k tok/s
+[e18b] control_s1 step 525/2288 loss 3.031 88k tok/s
+[e18b] control_s1 step 550/2288 loss 3.028 88k tok/s
+[e18b] control_s1 step 575/2288 loss 2.989 87k tok/s
+[e18b] control_s1 step 600/2288 loss 3.024 85k tok/s
+[e18b] control_s1 step 625/2288 loss 3.020 84k tok/s
+[e18b] control_s1 step 650/2288 loss 2.999 83k tok/s
+[e18b] control_s1 step 675/2288 loss 2.964 83k tok/s
+[e18b] control_s1 step 700/2288 loss 3.065 83k tok/s
+[e18b] control_s1 step 725/2288 loss 3.020 83k tok/s
+[e18b] control_s1 step 750/2288 loss 2.944 82k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1344 tried) in 6s
+[beta-fine] seed 46: 1000 prompts kept (1349 tried) in 6s
+[beta-fine] seed 47: 1000 prompts kept (1354 tried) in 5s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1056 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1059 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1066 tried) in 4s
+[e18b] control_s1 t033: {'step': 763, 'tokens': 100007936, 'eq': 0.2904024901614452, 'prose': 0.7409382734690405}
+[e18b] control_s1 step 775/2288 loss 3.012 80k tok/s
+[e18b] control_s1 step 800/2288 loss 2.966 80k tok/s
+[e18b] control_s1 step 825/2288 loss 2.986 79k tok/s
+[e18b] control_s1 step 850/2288 loss 3.013 79k tok/s
+[e18b] control_s1 step 875/2288 loss 2.989 80k tok/s
+[e18b] control_s1 step 900/2288 loss 3.000 80k tok/s
+[e18b] control_s1 step 925/2288 loss 2.860 81k tok/s
+[e18b] control_s1 step 950/2288 loss 2.894 81k tok/s
+[e18b] control_s1 step 975/2288 loss 3.028 81k tok/s
+[e18b] control_s1 step 1000/2288 loss 3.004 81k tok/s
+[e18b] control_s1 step 1025/2288 loss 3.041 82k tok/s
+[e18b] control_s1 step 1050/2288 loss 3.047 82k tok/s
+[e18b] control_s1 step 1075/2288 loss 3.014 82k tok/s
+[e18b] control_s1 step 1100/2288 loss 2.989 83k tok/s
+[e18b] control_s1 step 1125/2288 loss 3.028 83k tok/s
+[e18b] control_s1 step 1150/2288 loss 3.046 83k tok/s
+[e18b] control_s1 step 1175/2288 loss 3.039 83k tok/s
+[e18b] control_s1 step 1200/2288 loss 3.020 84k tok/s
+[e18b] control_s1 step 1225/2288 loss 3.070 84k tok/s
+[e18b] control_s1 step 1250/2288 loss 3.019 84k tok/s
+[e18b] control_s1 step 1275/2288 loss 2.962 84k tok/s
+[e18b] control_s1 step 1300/2288 loss 3.042 84k tok/s
+[e18b] control_s1 step 1325/2288 loss 2.991 85k tok/s
+[e18b] control_s1 step 1350/2288 loss 3.016 85k tok/s
+[e18b] control_s1 step 1375/2288 loss 2.900 85k tok/s
+[e18b] control_s1 step 1400/2288 loss 2.947 85k tok/s
+[e18b] control_s1 step 1425/2288 loss 2.961 85k tok/s
+[e18b] control_s1 step 1450/2288 loss 2.977 85k tok/s
+[e18b] control_s1 step 1475/2288 loss 3.004 86k tok/s
+[e18b] control_s1 step 1500/2288 loss 2.960 86k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1372 tried) in 5s
+[beta-fine] seed 46: 1000 prompts kept (1361 tried) in 5s
+[beta-fine] seed 47: 1000 prompts kept (1353 tried) in 5s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1022 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1025 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1033 tried) in 3s
+[e18b] control_s1 t066: {'step': 1525, 'tokens': 199884800, 'eq': 0.3478994329487515, 'prose': 0.8438606121605784}
+[e18b] control_s1 step 1525/2288 loss 2.973 85k tok/s
+[e18b] control_s1 step 1550/2288 loss 3.009 85k tok/s
+[e18b] control_s1 step 1575/2288 loss 2.958 85k tok/s
+[e18b] control_s1 step 1600/2288 loss 2.789 85k tok/s
+[e18b] control_s1 step 1625/2288 loss 2.988 86k tok/s
+[e18b] control_s1 step 1650/2288 loss 2.970 86k tok/s
+[e18b] control_s1 step 1675/2288 loss 3.026 86k tok/s
+[e18b] control_s1 step 1700/2288 loss 2.939 86k tok/s
+[e18b] control_s1 step 1725/2288 loss 2.919 86k tok/s
+[e18b] control_s1 step 1750/2288 loss 2.919 86k tok/s
+[e18b] control_s1 step 1775/2288 loss 3.041 86k tok/s
+[e18b] control_s1 step 1800/2288 loss 3.024 86k tok/s
+[e18b] control_s1 step 1825/2288 loss 2.984 87k tok/s
+[e18b] control_s1 step 1850/2288 loss 2.997 87k tok/s
+[e18b] control_s1 step 1875/2288 loss 2.930 87k tok/s
+[e18b] control_s1 step 1900/2288 loss 2.918 87k tok/s
+[e18b] control_s1 step 1925/2288 loss 2.994 87k tok/s
+[e18b] control_s1 step 1950/2288 loss 2.965 87k tok/s
+[e18b] control_s1 step 1975/2288 loss 2.980 87k tok/s
+[e18b] control_s1 step 2000/2288 loss 2.984 87k tok/s
+[e18b] control_s1 step 2025/2288 loss 2.910 87k tok/s
+[e18b] control_s1 step 2050/2288 loss 2.945 87k tok/s
+[e18b] control_s1 step 2075/2288 loss 2.974 88k tok/s
+[e18b] control_s1 step 2100/2288 loss 2.960 88k tok/s
+[e18b] control_s1 step 2125/2288 loss 2.998 88k tok/s
+[e18b] control_s1 step 2150/2288 loss 2.903 88k tok/s
+[e18b] control_s1 step 2175/2288 loss 3.030 88k tok/s
+[e18b] control_s1 step 2200/2288 loss 3.035 88k tok/s
+[e18b] control_s1 step 2225/2288 loss 3.148 88k tok/s
+[e18b] control_s1 step 2250/2288 loss 2.963 88k tok/s
+[e18b] control_s1 step 2275/2288 loss 2.968 88k tok/s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1316 tried) in 4s
+[beta-fine] seed 46: 1000 prompts kept (1387 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1334 tried) in 5s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1024 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1025 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1037 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1026 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1019 tried) in 3s
+[beta-fine] seed 47: 1000 prompts kept (1027 tried) in 3s
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-300M@step45787-seed-default in 0s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1128 tried) in 3s
+[beta-fine] seed 46: 1000 prompts kept (1126 tried) in 4s
+[beta-fine] seed 47: 1000 prompts kept (1133 tried) in 3s
+[e18b] control_s1 t100: {'step': 2288, 'tokens': 299892736, 'eq': 0.36901403952320433, 'prose': 0.9084633261573343, 'eqsemi': 0.5842039097082093, 'eqcsp': 0.5262500323239724}
