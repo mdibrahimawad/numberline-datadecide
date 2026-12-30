@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 from pathlib import Path
 
@@ -27,12 +28,12 @@ from src.beta_fine import FORMATS, band, fit_continuous, last_token_states
 from src.e18_stage_a import INSIDE_GROUPS, layer_range
 
 REPO = Path(__file__).resolve().parent.parent
-OUT = REPO / "results" / "e19"
+OUT = REPO / os.environ.get("E19_OUT", "results/e19")
 BASE = ("allenai/DataDecide-dolma1_7-no-code-300M", "step45787-seed-default")
 DD_CODE = ("allenai/DataDecide-dolma1_7-300M", "step45787-seed-default")
 BASE_1B = ("allenai/DataDecide-dolma1_7-no-code-1B", "step69369-seed-default")
 CKPT = Path("/workspace/e18b/ckpt")
-SEEDS = (45, 46, 47)
+SEEDS = tuple(int(s) for s in os.environ.get("E19_SEEDS", "45,46,47").split(","))  # E21: 45..49
 K = 150  # prompts per inside group per seed
 
 
@@ -134,7 +135,7 @@ def fixeddir_one(model, tok, dev, fmt: str = "eq", ref: str = "prose", batch: in
                         "r2_transfer": float(np.corrcoef(proj, np.log10(ne))[0, 1] ** 2),
                         "beta_pc1": fit_continuous(np.log10(ne) - 1, _pc1(xe, np.log10(ne)))[0]})
         out.append({k: float(np.mean([p[k] for p in per])) for k in per[0]})
-    return {k: float(np.median([r[k] for r in out])) for k in out[0]}
+    return {**{k: float(np.median([r[k] for r in out])) for k in out[0]}, "per_seed": out, "seeds": list(SEEDS)}
 
 
 def cmd_leak(models: list[str], fmts: list[str], device: str, tag: str = "", fixed_fmts: tuple = ("eq",)) -> dict:
@@ -285,7 +286,7 @@ def main(argv=None) -> int:
     ap.add_argument("--donor-format", default="eqsemi")
     ap.add_argument("--fixed-formats", default="eq", help="formats read out along the prose probe")
     a = ap.parse_args(argv)
-    fmts = a.formats.split(",")
+    fmts = [f for f in a.formats.split(",") if f]  # "" = fixed-direction readouts only
     if a.step == "leak":
         cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
     elif a.step == "patch":
