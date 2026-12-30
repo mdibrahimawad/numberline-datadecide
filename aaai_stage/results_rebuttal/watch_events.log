@@ -1,0 +1,121 @@
+2026-10-28T14:26:21Z [new] progress 6/24
+2026-10-28T14:26:29Z [paper] progress 10/50
+2026-10-28T14:28:10Z [new] progress 7/24
+2026-10-28T14:28:18Z [paper] progress 11/50
+2026-10-28T14:30:02Z [new] progress 9/24
+2026-10-28T14:31:52Z [new] progress 12/24
+2026-10-28T14:32:00Z [paper] progress 12/50
+2026-10-28T14:32:10Z [k2] progress 1/2
+2026-10-28T14:33:42Z [new] GPU IDLE (0%) for 3 checks
+2026-10-28T14:33:42Z [new] progress 15/24
+2026-10-28T14:33:50Z [paper] GPU IDLE (0%) for 3 checks
+2026-10-28T14:35:35Z [new] progress 17/24
+2026-10-28T14:37:32Z [paper] progress 13/50
+2026-10-28T14:39:04Z [paper] progress 14/50
+2026-10-28T14:40:47Z [new] progress 18/24
+2026-10-28T14:41:01Z [dd_seeds] progress 2/27
+2026-10-28T14:42:48Z [paper] progress 15/50
+2026-10-28T14:46:33Z [paper] progress 17/50
+2026-10-28T14:46:36Z [dd_seeds] progress 3/27
+2026-10-28T14:48:17Z [new] progress 19/24
+2026-10-28T14:48:24Z [paper] progress 18/50
+2026-10-28T14:50:06Z [new] GPU IDLE (0%) for 3 checks
+2026-10-28T14:50:11Z [dd_ckpt] progress 1/6
+2026-10-28T14:50:15Z [paper] progress 19/50
+2026-10-28T14:52:10Z [paper] progress 20/50
+2026-10-28T14:52:14Z [dd_seeds] progress 4/27
+2026-10-28T14:53:53Z [new] progress 17/24
+2026-10-28T14:54:00Z [paper] progress 21/50
+2026-10-28T14:55:46Z [new] progress 18/24
+2026-10-28T14:57:40Z [new] progress 19/24
+2026-10-28T14:57:46Z [paper] progress 22/50
+2026-10-28T14:59:41Z [dd_seeds] progress 5/27
+2026-10-28T15:05:03Z [new] GPU IDLE (0%) for 3 checks
+2026-10-28T15:05:15Z [dd_seeds] progress 6/27
+2026-10-28T15:06:55Z [new] progress 20/24
+2026-10-28T15:10:52Z [new] progress 21/24
+2026-10-28T15:10:56Z [dd_ckpt] progress 2/6
+2026-10-28T15:10:59Z [paper] progress 24/50
+2026-10-28T15:11:03Z [dd_seeds] progress 7/27
+2026-10-28T15:12:51Z [paper] progress 26/50
+2026-10-28T15:14:35Z [new] progress 22/24
+2026-10-28T15:14:42Z [paper] progress 28/50
+2026-10-28T15:14:56Z [k2] DONE
+2026-10-28T15:14:56Z [k2] FAILED_JOBS 1
+2026-10-28T15:14:56Z [k2] progress 2/2
+2026-10-28T15:14:56Z [k2] TMUX_GONE
+2026-10-28T15:16:39Z [dd_seeds] progress 8/27
+2026-10-28T15:16:46Z [k2] progress 49/50
+2026-10-28T15:18:18Z [new] progress 23/24
+2026-10-28T15:20:09Z [new] DONE
+2026-10-28T15:20:09Z [new] FAILED_JOBS 1
+2026-10-28T15:20:09Z [new] progress 24/24
+2026-10-28T15:20:09Z [new] TMUX_GONE
+2026-10-28T15:20:26Z [k2] progress 46/50
+2026-10-28T15:22:11Z [dd_seeds] progress 9/27
+2026-10-28T15:22:17Z [k2] progress 45/50
+2026-10-28T15:24:06Z [k2] progress 44/50
+2026-10-28T15:25:43Z [paper] progress 29/50
+2026-10-28T15:25:52Z [k2] progress 43/50
+2026-10-28T15:27:28Z [dd_ckpt] progress 3/6
+2026-10-28T15:29:13Z [new] progress 38/50
+2026-10-28T15:29:21Z [dd_seeds] progress 10/27
+2026-10-28T15:29:28Z [k2] progress 50/50
+2026-10-28T15:33:10Z [k2] progress 49/50
+2026-10-28T15:34:51Z [paper] progress 8/50
+2026-10-28T15:34:55Z [dd_seeds] progress 11/27
+2026-10-28T15:36:42Z [paper] progress 23/50
+2026-10-28T15:36:53Z [k2] progress 48/50
+2026-10-28T15:39:13Z [dd_ckpt] progress 4/6
+2026-10-28T15:41:05Z [paper] progress 24/50
+2026-10-28T15:41:09Z [dd_seeds] progress 12/27
+2026-10-28T15:41:15Z [k2] progress 47/50
+2026-10-28T15:44:57Z [k2] progress 46/50
+2026-10-28T15:46:43Z [dd_seeds] progress 13/27
+2026-10-28T15:48:26Z [new] progress 29/50
+2026-10-28T15:48:31Z [dd_ckpt] progress 5/6
+2026-10-28T15:48:46Z [k2] progress 45/50
+2026-10-28T15:50:24Z [paper] progress 25/50
+2026-10-28T15:50:34Z [k2] progress 44/50
+2026-10-28T15:52:17Z [dd_seeds] progress 14/27
+2026-10-28T15:54:14Z [k2] progress 43/50
+2026-10-28T15:57:41Z [dd_ckpt] DONE
+2026-10-28T15:57:41Z [dd_ckpt] FAILED_JOBS 1
+2026-10-28T15:57:41Z [dd_ckpt] progress 6/6
+2026-10-28T15:57:41Z [dd_ckpt] TMUX_GONE
+2026-10-28T15:57:49Z [dd_seeds] progress 15/27
+2026-10-28T15:59:34Z [paper] progress 26/50
+2026-10-28T16:01:17Z [new] progress 35/50
+2026-10-28T16:05:02Z [dd_ckpt] progress 27/27
+2026-10-28T16:05:08Z [dd_seeds] progress 16/27
+2026-10-28T16:08:40Z [dd_ckpt] progress 26/27
+2026-10-28T16:11:16Z [dd_seeds] progress 17/27
+2026-10-28T16:13:10Z [paper] progress 27/50
+2026-10-28T16:14:58Z [dd_ckpt] progress 25/27
+2026-10-28T16:17:00Z [dd_seeds] progress 18/27
+2026-10-28T16:20:29Z [new] progress 34/50
+2026-10-28T16:20:32Z [dd_ckpt] progress 24/27
+2026-10-28T16:22:28Z [dd_seeds] progress 19/27
+2026-10-28T16:24:10Z [dd_ckpt] progress 23/27
+2026-10-28T16:26:20Z [k2] progress 42/50
+2026-10-28T16:28:04Z [dd_seeds] progress 20/27
+2026-10-28T16:29:41Z [new] progress 33/50
+2026-10-28T16:29:45Z [dd_ckpt] progress 22/27
+2026-10-28T16:29:47Z [paper] progress 30/50
+2026-10-28T16:31:36Z [paper] progress 31/50
+2026-10-28T16:33:28Z [dd_seeds] DONE
+2026-10-28T16:33:29Z [dd_seeds] FAILED_JOBS 1
+2026-10-28T16:33:29Z [dd_seeds] progress 27/27
+2026-10-28T16:33:29Z [dd_seeds] TMUX_GONE
+2026-10-28T16:35:06Z [new] progress 32/50
+2026-10-28T16:35:23Z [k2] progress 41/50
+2026-10-28T16:36:54Z [new] progress 31/50
+2026-10-28T16:37:01Z [paper] progress 38/50
+2026-10-28T16:39:27Z [paper] progress 39/50
+2026-10-28T16:41:06Z [paper] DONE
+2026-10-28T16:41:06Z [paper] FAILED_JOBS 1
+2026-10-28T16:41:06Z [paper] progress 50/50
+2026-10-28T16:41:06Z [paper] TMUX_GONE
+2026-10-28T16:41:28Z [k2] progress 39/50
+2026-10-28T16:51:12Z [k2] progress 28/50
+2026-10-28T16:52:48Z [k2] DISK 88%

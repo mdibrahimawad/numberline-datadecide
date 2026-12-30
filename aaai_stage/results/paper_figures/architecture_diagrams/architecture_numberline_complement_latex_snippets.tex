@@ -1,0 +1,21 @@
+% Prompt-construction table
+\begin{tabular}{@{}lll@{}}
+\toprule
+Group & Range & Prompt example \\
+\midrule
+$\mathcal{G}_1$ & $[1,20]$ & \texttt{4=4,54=54,432=432,3=} \\
+$\mathcal{G}_2$ & $[81,120]$ & \texttt{4=4,54=54,432=432,86=} \\
+$\mathcal{G}_3$ & $[981,1020]$ & \texttt{4=4,54=54,432=432,984=} \\
+$\mathcal{G}_4$ & $[9981,10020]$ & \texttt{4=4,54=54,432=432,9988=} \\
+\bottomrule
+\end{tabular}
+
+% Layer/PCA definitions
+\[
+f_\ell(x)=h_\ell[-1],\qquad
+T_\ell(x)=\mathrm{PC}_1(f_\ell(x)),\qquad
+\ell^\star=\arg\max_\ell \sigma_\ell^2.
+\]
+\[
+d_i=\bar{T}_{i+1}-\bar{T}_i,\qquad d_i=\alpha\beta^i.
+\]

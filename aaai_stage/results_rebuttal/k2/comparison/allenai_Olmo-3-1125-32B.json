@@ -1,0 +1,35 @@
+{
+ "model": "allenai/Olmo-3-1125-32B",
+ "revision": null,
+ "backend": "hf",
+ "family": "fixed_gap_wide_sg_mg",
+ "answer_mode": "number",
+ "n_sequences": 40960,
+ "seconds": 392.4276294708252,
+ "shots": {
+  "0": {
+   "accuracy": 1.0,
+   "n": 5120,
+   "by_group": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0
+   },
+   "small_gap_1_5": 1.0,
+   "medium_gap_6_10": 1.0
+  },
+  "1": {
+   "accuracy": 1.0,
+   "n": 15360,
+   "by_group": {
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0
+   },
+   "small_gap_1_5": 1.0,
+   "medium_gap_6_10": 1.0
+  }
+ }
+}

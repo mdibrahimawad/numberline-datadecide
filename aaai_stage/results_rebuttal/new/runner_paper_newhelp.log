@@ -1,0 +1,4 @@
+[jobs] 15:27:18 38: exit 0 (501s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model KnutJaegersberg/btlm-3b-8k-base --out
+[jobs] 15:46:04 36: exit 0 (1096s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model LLM360/Crystal --out /workspace/out -
+[jobs] 15:47:37 30: exit -15 (63s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/OLMo-7B-Twin-2T --out /worksp
+[jobs] 15:48:13 29: exit 0 (5s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/OLMo-7B --out /workspace/out 

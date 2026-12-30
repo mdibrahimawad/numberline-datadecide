@@ -1,0 +1,27 @@
+
+=== [38/50] 2026-10-28 15:18:57 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model KnutJaegersberg/btlm-3b-8k-base --out /workspace/out --trust-remote-code
+A new version of the following files was downloaded from https://huggingface.co/KnutJaegersberg/btlm-3b-8k-base:
+- configuration_btlm.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+A new version of the following files was downloaded from https://huggingface.co/KnutJaegersberg/btlm-3b-8k-base:
+- modeling_btlm.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:26<00:26, 26.54s/it]Downloading shards: 100%|██████████| 2/2 [00:33<00:00, 15.22s/it]Downloading shards: 100%|██████████| 2/2 [00:33<00:00, 16.92s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.01it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.10s/it]
+{"0": 0.5408203125, "1": 0.6784505208333333, "2": 0.633203125, "3": 0.6387369791666667, "4": 0.602734375} (490s)
+=== exit 0 after 501s
+
+=== [36/50] 2026-10-28 15:27:48 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model LLM360/Crystal --out /workspace/out --trust-remote-code
+A new version of the following files was downloaded from https://huggingface.co/LLM360/CrystalCoder:
+- tokenization_crystalcoder_fast.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.74s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.52s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.13s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.25s/it]
+{"0": 0.8685546875, "1": 0.9791666666666666, "2": 0.9900390625, "3": 0.9787760416666667, "4": 0.9965494791666667} (1086s)
+=== exit 0 after 1096s
+
+=== [30/50] 2026-10-28 15:46:34 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/OLMo-7B-Twin-2T --out /workspace/out --trust-remote-code
+=== exit -15 after 63s
+
+=== [29/50] 2026-10-28 15:48:08 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/OLMo-7B --out /workspace/out --trust-remote-code --revision step452000-tokens2000B
+[comparison] /workspace/out/comparison/allenai_OLMo-7B@step452000-tokens2000B.json exists, skipping
+=== exit 0 after 5s

@@ -1,0 +1,5 @@
+[jobs] 15:59:29 35: exit 0 (673s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model LLM360/Amber --out /workspace/out  --
+[jobs] 16:18:42 34: exit 0 (1154s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model bigcode/starcoderbase --out /workspac
+[jobs] 16:28:27 33: exit 0 (585s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model bigcode/starcoderbase-7b --out /works
+[jobs] 16:33:23 32: exit 0 (296s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model bigcode/starcoderbase-3b --out /works
+[jobs] 16:35:20 31: exit -15 (117s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model bigcode/starcoderbase-1b --out /works

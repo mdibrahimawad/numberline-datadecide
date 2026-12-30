@@ -1,0 +1,11 @@
+{
+  "corpus": "OLMo-3 Long-context",
+  "method": "full_pass",
+  "tasks": 59126,
+  "documents": 141511693,
+  "decoded_tokens": 0,
+  "input_bytes": 0,
+  "integer_matches": 3837300891,
+  "alpha": -1.492961849676064,
+  "r2": 0.8017375981123536
+}

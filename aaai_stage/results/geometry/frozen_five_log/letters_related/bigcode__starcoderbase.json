@@ -1,0 +1,6370 @@
+{
+  "method": "frozen-layer evaluation on unseen prompt seeds",
+  "target_layer": 5,
+  "spacing_fit": "log",
+  "spacing_log": "per-seed PC1 group means, absolute gaps, and positions",
+  "config": {
+    "model_name": "bigcode/starcoderbase",
+    "model_revision": null,
+    "trust_remote_code": true,
+    "data": "symbols",
+    "groups": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "k": 40,
+    "num_examples": 3,
+    "context": "random",
+    "transform_dim": 1,
+    "runs": 3,
+    "upper_bound": null,
+    "seed": 45,
+    "device": "cuda",
+    "dtype": "float16",
+    "device_map": "auto",
+    "save_projections": false,
+    "target_min": null,
+    "target_max": null,
+    "tokenizer_use_fast": true,
+    "prepend_bos": false,
+    "spacing_fit": "log",
+    "filter_correct": true,
+    "token_matched_control": false,
+    "shared_context_control": false,
+    "symbol_control": "related",
+    "half_decade_groups": false
+  },
+  "runs": [
+    {
+      "run": 0,
+      "seed": 45,
+      "target_hash": "171d0ef64f29dbb8f29efe7f2b0063970953e9f5e0d600d59f5f43141e51c2ae",
+      "targets": [
+        18.0,
+        27.0,
+        32.0,
+        17.0,
+        6.0,
+        20.0,
+        22.0,
+        2.0,
+        5.0,
+        31.0,
+        1.0,
+        8.0,
+        19.0,
+        8.0,
+        20.0,
+        3.0,
+        40.0,
+        5.0,
+        9.0,
+        18.0,
+        10.0,
+        14.0,
+        28.0,
+        5.0,
+        40.0,
+        27.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        21.0,
+        17.0,
+        23.0,
+        21.0,
+        7.0,
+        27.0,
+        6.0,
+        2.0,
+        22.0,
+        21.0,
+        104.0,
+        113.0,
+        114.0,
+        119.0,
+        96.0,
+        117.0,
+        83.0,
+        111.0,
+        103.0,
+        93.0,
+        102.0,
+        89.0,
+        81.0,
+        95.0,
+        111.0,
+        119.0,
+        107.0,
+        98.0,
+        93.0,
+        106.0,
+        104.0,
+        104.0,
+        89.0,
+        117.0,
+        109.0,
+        115.0,
+        85.0,
+        115.0,
+        104.0,
+        83.0,
+        112.0,
+        119.0,
+        81.0,
+        119.0,
+        114.0,
+        113.0,
+        98.0,
+        100.0,
+        99.0,
+        90.0,
+        991.0,
+        980.0,
+        1019.0,
+        997.0,
+        983.0,
+        1005.0,
+        986.0,
+        980.0,
+        1019.0,
+        1016.0,
+        1003.0,
+        1019.0,
+        997.0,
+        1009.0,
+        1008.0,
+        992.0,
+        1001.0,
+        997.0,
+        995.0,
+        1013.0,
+        994.0,
+        1011.0,
+        981.0,
+        989.0,
+        981.0,
+        1018.0,
+        996.0,
+        1010.0,
+        986.0,
+        991.0,
+        1019.0,
+        993.0,
+        984.0,
+        985.0,
+        984.0,
+        988.0,
+        1005.0,
+        1018.0,
+        990.0,
+        985.0,
+        10008.0,
+        10004.0,
+        9997.0,
+        10004.0,
+        10005.0,
+        10004.0,
+        9990.0,
+        10013.0,
+        9981.0,
+        9984.0,
+        10000.0,
+        10017.0,
+        10006.0,
+        9994.0,
+        10000.0,
+        10003.0,
+        10008.0,
+        10016.0,
+        9993.0,
+        10005.0,
+        10013.0,
+        10014.0,
+        9980.0,
+        10006.0,
+        10017.0,
+        9982.0,
+        10009.0,
+        10017.0,
+        9983.0,
+        9994.0,
+        10016.0,
+        9994.0,
+        9994.0,
+        9983.0,
+        9983.0,
+        9985.0,
+        10019.0,
+        10003.0,
+        10016.0,
+        9998.0
+      ],
+      "targets_by_group": {
+        "1": [
+          18.0,
+          27.0,
+          32.0,
+          17.0,
+          6.0,
+          20.0,
+          22.0,
+          2.0,
+          5.0,
+          31.0,
+          1.0,
+          8.0,
+          19.0,
+          8.0,
+          20.0,
+          3.0,
+          40.0,
+          5.0,
+          9.0,
+          18.0,
+          10.0,
+          14.0,
+          28.0,
+          5.0,
+          40.0,
+          27.0,
+          10.0,
+          4.0,
+          3.0,
+          12.0,
+          21.0,
+          17.0,
+          23.0,
+          21.0,
+          7.0,
+          27.0,
+          6.0,
+          2.0,
+          22.0,
+          21.0
+        ],
+        "2": [
+          104.0,
+          113.0,
+          114.0,
+          119.0,
+          96.0,
+          117.0,
+          83.0,
+          111.0,
+          103.0,
+          93.0,
+          102.0,
+          89.0,
+          81.0,
+          95.0,
+          111.0,
+          119.0,
+          107.0,
+          98.0,
+          93.0,
+          106.0,
+          104.0,
+          104.0,
+          89.0,
+          117.0,
+          109.0,
+          115.0,
+          85.0,
+          115.0,
+          104.0,
+          83.0,
+          112.0,
+          119.0,
+          81.0,
+          119.0,
+          114.0,
+          113.0,
+          98.0,
+          100.0,
+          99.0,
+          90.0
+        ],
+        "3": [
+          991.0,
+          980.0,
+          1019.0,
+          997.0,
+          983.0,
+          1005.0,
+          986.0,
+          980.0,
+          1019.0,
+          1016.0,
+          1003.0,
+          1019.0,
+          997.0,
+          1009.0,
+          1008.0,
+          992.0,
+          1001.0,
+          997.0,
+          995.0,
+          1013.0,
+          994.0,
+          1011.0,
+          981.0,
+          989.0,
+          981.0,
+          1018.0,
+          996.0,
+          1010.0,
+          986.0,
+          991.0,
+          1019.0,
+          993.0,
+          984.0,
+          985.0,
+          984.0,
+          988.0,
+          1005.0,
+          1018.0,
+          990.0,
+          985.0
+        ],
+        "4": [
+          10008.0,
+          10004.0,
+          9997.0,
+          10004.0,
+          10005.0,
+          10004.0,
+          9990.0,
+          10013.0,
+          9981.0,
+          9984.0,
+          10000.0,
+          10017.0,
+          10006.0,
+          9994.0,
+          10000.0,
+          10003.0,
+          10008.0,
+          10016.0,
+          9993.0,
+          10005.0,
+          10013.0,
+          10014.0,
+          9980.0,
+          10006.0,
+          10017.0,
+          9982.0,
+          10009.0,
+          10017.0,
+          9983.0,
+          9994.0,
+          10016.0,
+          9994.0,
+          9994.0,
+          9983.0,
+          9983.0,
+          9985.0,
+          10019.0,
+          10003.0,
+          10016.0,
+          9998.0
+        ]
+      },
+      "tokenization_diagnostics": {
+        "tokenizer_class": "GPT2TokenizerFast",
+        "tokenizer_is_fast": true,
+        "configured_use_fast": true,
+        "prepend_bos": false,
+        "bos_token_id": 0,
+        "eos_token_id": 0,
+        "standalone_equals_token_ids": [
+          47
+        ],
+        "prompt_count": 176,
+        "prompts_starting_bos": 0,
+        "prompts_with_duplicate_bos": 0,
+        "prompts_ending_equals_token": 176,
+        "target_token_length_histogram": {},
+        "standalone_numeral_token_length_histogram": {},
+        "correctness_filter": {
+          "enabled": true,
+          "groups": {
+            "1": {
+              "candidate": 42,
+              "kept": 40
+            },
+            "2": {
+              "candidate": 43,
+              "kept": 40
+            },
+            "3": {
+              "candidate": 48,
+              "kept": 40
+            },
+            "4": {
+              "candidate": 43,
+              "kept": 40
+            }
+          },
+          "samples": [
+            {
+              "group": 1,
+              "target": 18,
+              "response": "black white,blue white=blue white",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 27,
+              "response": "black white,white black=white black",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 32,
+              "response": "green red,green yellow=green yellow",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 17,
+              "response": "black white,black=black,black",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 6,
+              "response": "green green,blue=blue blue,",
+              "kept": false
+            },
+            {
+              "group": 1,
+              "target": 6,
+              "response": "green,black=black,red=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 20,
+              "response": "white yellow,yellow=yellow,yellow",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 22,
+              "response": "green black,black white=black white",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 2,
+              "response": "red,blue=blue,white=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 5,
+              "response": "green,blue=blue,yellow=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 31,
+              "response": "black red,red red=red red",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 1,
+              "response": "yellow,black=black,red=",
+              "kept": true
+            }
+          ]
+        },
+        "token_matched_control": {
+          "enabled": false
+        },
+        "shared_context_control": {
+          "enabled": false
+        },
+        "symbol_control": {
+          "kind": "symbol_control",
+          "mode": "related",
+          "related": true,
+          "labels": {
+            "1": [
+              18,
+              27,
+              32,
+              17,
+              6,
+              20,
+              22,
+              2,
+              5,
+              31,
+              1,
+              8,
+              19,
+              8,
+              20,
+              3,
+              40,
+              5,
+              9,
+              18,
+              10,
+              14,
+              28,
+              5,
+              40,
+              27,
+              10,
+              4,
+              3,
+              12,
+              21,
+              17,
+              23,
+              21,
+              7,
+              27,
+              6,
+              2,
+              22,
+              21
+            ],
+            "2": [
+              104,
+              113,
+              114,
+              119,
+              96,
+              117,
+              83,
+              111,
+              103,
+              93,
+              102,
+              89,
+              81,
+              95,
+              111,
+              119,
+              107,
+              98,
+              93,
+              106,
+              104,
+              104,
+              89,
+              117,
+              109,
+              115,
+              85,
+              115,
+              104,
+              83,
+              112,
+              119,
+              81,
+              119,
+              114,
+              113,
+              98,
+              100,
+              99,
+              90
+            ],
+            "3": [
+              991,
+              980,
+              1019,
+              997,
+              983,
+              1005,
+              986,
+              980,
+              1019,
+              1016,
+              1003,
+              1019,
+              997,
+              1009,
+              1008,
+              992,
+              1001,
+              997,
+              995,
+              1013,
+              994,
+              1011,
+              981,
+              989,
+              981,
+              1018,
+              996,
+              1010,
+              986,
+              991,
+              1019,
+              993,
+              984,
+              985,
+              984,
+              988,
+              1005,
+              1018,
+              990,
+              985
+            ],
+            "4": [
+              10008,
+              10004,
+              9997,
+              10004,
+              10005,
+              10004,
+              9990,
+              10013,
+              9981,
+              9984,
+              10000,
+              10017,
+              10006,
+              9994,
+              10000,
+              10003,
+              10008,
+              10016,
+              9993,
+              10005,
+              10013,
+              10014,
+              9980,
+              10006,
+              10017,
+              9982,
+              10009,
+              10017,
+              9983,
+              9994,
+              10016,
+              9994,
+              9994,
+              9983,
+              9983,
+              9985,
+              10019,
+              10003,
+              10016,
+              9998
+            ]
+          },
+          "target_token_lengths": {
+            "1": [
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              2
+            ],
+            "2": [
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2,
+              3,
+              3,
+              2,
+              3,
+              2,
+              2,
+              2,
+              3,
+              3,
+              3,
+              2,
+              2,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              2,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2,
+              2
+            ],
+            "3": [
+              3,
+              3,
+              4,
+              3,
+              3,
+              4,
+              3,
+              3,
+              4,
+              4,
+              4,
+              4,
+              3,
+              4,
+              4,
+              3,
+              4,
+              3,
+              3,
+              4,
+              3,
+              4,
+              3,
+              3,
+              3,
+              4,
+              3,
+              4,
+              3,
+              3,
+              4,
+              3,
+              3,
+              3,
+              3,
+              3,
+              4,
+              4,
+              3,
+              3
+            ],
+            "4": [
+              5,
+              5,
+              4,
+              5,
+              5,
+              5,
+              4,
+              5,
+              4,
+              4,
+              5,
+              5,
+              5,
+              4,
+              5,
+              5,
+              5,
+              5,
+              4,
+              5,
+              5,
+              5,
+              4,
+              5,
+              5,
+              4,
+              5,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4,
+              4,
+              5,
+              5,
+              5,
+              4
+            ]
+          },
+          "targets": {
+            "1": [
+              "black white",
+              "black white",
+              "green red",
+              "black white",
+              "green",
+              "white yellow",
+              "green black",
+              "red",
+              "green",
+              "black red",
+              "yellow",
+              "green",
+              "blue green",
+              "black",
+              "blue white",
+              "black",
+              "green yellow",
+              "red",
+              "yellow",
+              "black yellow",
+              "black white",
+              "black white",
+              "yellow blue",
+              "white",
+              "black yellow",
+              "red yellow",
+              "green yellow",
+              "white",
+              "green",
+              "red red",
+              "yellow white",
+              "red green",
+              "green green",
+              "yellow yellow",
+              "blue",
+              "white black",
+              "white",
+              "red",
+              "yellow blue",
+              "red white"
+            ],
+            "2": [
+              "yellow green black",
+              "white green red",
+              "white yellow green",
+              "blue yellow white",
+              "white red",
+              "red white yellow",
+              "yellow black",
+              "green green white",
+              "yellow red red",
+              "white yellow",
+              "blue red white",
+              "green green",
+              "green blue",
+              "white white",
+              "yellow red white",
+              "black yellow white",
+              "black yellow green",
+              "yellow green",
+              "blue red",
+              "red black green",
+              "white white blue",
+              "red black white",
+              "green black",
+              "white green green",
+              "yellow white black",
+              "white red red",
+              "red white",
+              "blue red red",
+              "red yellow yellow",
+              "black black",
+              "white green green",
+              "blue green green",
+              "white white",
+              "yellow yellow green",
+              "yellow red blue",
+              "black green green",
+              "black yellow",
+              "blue green white",
+              "green white",
+              "blue green"
+            ],
+            "3": [
+              "blue blue blue",
+              "yellow black white",
+              "red white black blue",
+              "black yellow green",
+              "blue red blue",
+              "green yellow red yellow",
+              "blue green blue",
+              "green blue red",
+              "black blue black white",
+              "white white green yellow",
+              "red black yellow green",
+              "white black black green",
+              "yellow black white",
+              "green black yellow blue",
+              "white yellow yellow blue",
+              "red yellow blue",
+              "yellow red black yellow",
+              "green green white",
+              "blue yellow green",
+              "white green red green",
+              "yellow black yellow",
+              "black blue yellow yellow",
+              "white black yellow",
+              "blue white yellow",
+              "green yellow blue",
+              "black green black green",
+              "green white red",
+              "white black blue yellow",
+              "blue white blue",
+              "black white blue",
+              "yellow green white blue",
+              "black black green",
+              "white white blue",
+              "blue yellow red",
+              "blue red black",
+              "green red white",
+              "yellow yellow blue black",
+              "green white red red",
+              "green red red",
+              "black yellow black"
+            ],
+            "4": [
+              "blue yellow black red blue",
+              "green blue white yellow green",
+              "green blue blue blue",
+              "red red yellow yellow green",
+              "yellow yellow white yellow black",
+              "blue black yellow white white",
+              "blue blue yellow white",
+              "red white black white blue",
+              "blue yellow green yellow",
+              "white green white white",
+              "black white red yellow white",
+              "green yellow red black blue",
+              "white yellow red yellow red",
+              "blue black red black",
+              "black black blue red yellow",
+              "black white yellow black green",
+              "blue yellow white yellow red",
+              "yellow white green black red",
+              "black yellow black green",
+              "green green white white yellow",
+              "blue black blue white red",
+              "green white red black yellow",
+              "black red black white",
+              "red blue black black yellow",
+              "white yellow blue black blue",
+              "blue blue red blue",
+              "black green red white red",
+              "blue yellow green white black",
+              "white green red blue",
+              "red red green blue",
+              "blue red blue white green",
+              "black green blue green",
+              "green green white red",
+              "black black white black",
+              "white red green yellow",
+              "white red green blue",
+              "yellow blue green white green",
+              "red blue green red black",
+              "white white red black white",
+              "blue blue blue green"
+            ]
+          },
+          "contexts": {
+            "1": [
+              [
+                "black red",
+                "blue",
+                "white"
+              ],
+              [
+                "blue yellow",
+                "white green yellow",
+                "red red green blue white"
+              ],
+              [
+                "yellow blue",
+                "black",
+                "green blue"
+              ],
+              [
+                "red white red white",
+                "green",
+                "green red white yellow green"
+              ],
+              [
+                "red green black red",
+                "green red",
+                "white green blue black red"
+              ],
+              [
+                "green",
+                "green red green white",
+                "black"
+              ],
+              [
+                "green red black black",
+                "white yellow white blue white",
+                "blue yellow yellow white"
+              ],
+              [
+                "black red red blue",
+                "blue white red white yellow",
+                "blue white black white"
+              ],
+              [
+                "blue blue blue yellow yellow",
+                "black",
+                "yellow blue white"
+              ],
+              [
+                "green white",
+                "black",
+                "blue blue"
+              ],
+              [
+                "white yellow black yellow",
+                "black red",
+                "black green"
+              ],
+              [
+                "green black green",
+                "white yellow blue yellow green",
+                "red blue"
+              ],
+              [
+                "white green green",
+                "yellow blue",
+                "red black yellow"
+              ],
+              [
+                "blue white",
+                "yellow",
+                "black"
+              ],
+              [
+                "white red",
+                "red blue",
+                "green blue black green black"
+              ],
+              [
+                "white yellow black",
+                "yellow blue black green",
+                "black blue white yellow"
+              ],
+              [
+                "black white green",
+                "green black yellow yellow black",
+                "red white yellow yellow green"
+              ],
+              [
+                "blue red",
+                "blue white",
+                "green"
+              ],
+              [
+                "black",
+                "blue white white blue green",
+                "green blue green blue"
+              ],
+              [
+                "red red",
+                "red blue",
+                "white"
+              ],
+              [
+                "red green red blue red",
+                "blue yellow",
+                "yellow yellow black blue yellow"
+              ],
+              [
+                "green yellow black black",
+                "blue red yellow blue red",
+                "black red green"
+              ],
+              [
+                "green white green yellow",
+                "green green yellow",
+                "yellow red white"
+              ],
+              [
+                "blue red white",
+                "white blue red yellow white",
+                "yellow yellow black green"
+              ],
+              [
+                "yellow black yellow green",
+                "green green red",
+                "red yellow white blue black"
+              ],
+              [
+                "blue blue green",
+                "blue yellow blue white",
+                "green"
+              ],
+              [
+                "red yellow blue black green",
+                "white blue",
+                "green white white blue white"
+              ],
+              [
+                "green white yellow blue",
+                "green red black white",
+                "red green red yellow red"
+              ],
+              [
+                "black white blue green white",
+                "blue white",
+                "red yellow"
+              ],
+              [
+                "green yellow",
+                "white blue yellow",
+                "white white black green white"
+              ],
+              [
+                "red red yellow yellow red",
+                "red",
+                "green black"
+              ],
+              [
+                "black white blue yellow",
+                "white white",
+                "green black blue"
+              ],
+              [
+                "green",
+                "red green black white red",
+                "blue red blue yellow white"
+              ],
+              [
+                "white",
+                "yellow",
+                "red white blue"
+              ],
+              [
+                "green yellow black",
+                "blue blue yellow",
+                "green"
+              ],
+              [
+                "red white",
+                "red blue yellow yellow",
+                "white green black"
+              ],
+              [
+                "yellow",
+                "green red yellow blue black",
+                "green red blue red"
+              ],
+              [
+                "red white white white red",
+                "blue",
+                "yellow blue black black red"
+              ],
+              [
+                "red black yellow red",
+                "black white red",
+                "yellow red white"
+              ],
+              [
+                "yellow white black green",
+                "red white",
+                "red white"
+              ]
+            ],
+            "2": [
+              [
+                "red",
+                "green yellow",
+                "yellow red white blue blue"
+              ],
+              [
+                "black",
+                "yellow blue green yellow",
+                "blue yellow"
+              ],
+              [
+                "red green yellow white red",
+                "red blue yellow green green",
+                "black red"
+              ],
+              [
+                "blue green white",
+                "black red blue blue yellow",
+                "white green blue green green"
+              ],
+              [
+                "green black",
+                "red red white blue blue",
+                "white red"
+              ],
+              [
+                "yellow black green",
+                "red red green blue",
+                "blue blue yellow black white"
+              ],
+              [
+                "green green",
+                "blue black",
+                "red green green black"
+              ],
+              [
+                "green green yellow",
+                "blue",
+                "blue red yellow"
+              ],
+              [
+                "blue green red yellow",
+                "red",
+                "red yellow black black"
+              ],
+              [
+                "black yellow",
+                "yellow white blue white red",
+                "yellow white blue red"
+              ],
+              [
+                "black black",
+                "yellow white green",
+                "black red red green green"
+              ],
+              [
+                "black yellow black black black",
+                "black green red green",
+                "green red"
+              ],
+              [
+                "red blue white green red",
+                "red green blue yellow",
+                "yellow black"
+              ],
+              [
+                "white red red blue green",
+                "red",
+                "white blue"
+              ],
+              [
+                "green blue",
+                "blue red green black yellow",
+                "black blue white black"
+              ],
+              [
+                "black green black white",
+                "yellow red",
+                "blue green"
+              ],
+              [
+                "blue",
+                "blue yellow",
+                "black"
+              ],
+              [
+                "yellow",
+                "black white white yellow yellow",
+                "green"
+              ],
+              [
+                "yellow green red",
+                "red white yellow red",
+                "black yellow"
+              ],
+              [
+                "red blue",
+                "green black black yellow red",
+                "blue blue red yellow"
+              ],
+              [
+                "blue blue green yellow",
+                "blue black white yellow",
+                "white black black yellow red"
+              ],
+              [
+                "red white",
+                "blue white white",
+                "white yellow"
+              ],
+              [
+                "green black yellow white white",
+                "blue blue red red green",
+                "blue red blue red"
+              ],
+              [
+                "blue white black",
+                "yellow",
+                "green white yellow green yellow"
+              ],
+              [
+                "black",
+                "blue blue white white white",
+                "red white yellow blue white"
+              ],
+              [
+                "black",
+                "red",
+                "black blue yellow blue black"
+              ],
+              [
+                "black",
+                "black green",
+                "black red white"
+              ],
+              [
+                "white yellow",
+                "yellow black yellow black",
+                "red black"
+              ],
+              [
+                "blue white yellow red",
+                "red green",
+                "red black red"
+              ],
+              [
+                "blue yellow red",
+                "yellow red red",
+                "blue black yellow"
+              ],
+              [
+                "red",
+                "black white",
+                "green"
+              ],
+              [
+                "white white red",
+                "yellow green blue blue black",
+                "green black green"
+              ],
+              [
+                "blue",
+                "yellow yellow blue",
+                "green red blue blue"
+              ],
+              [
+                "black black black",
+                "red yellow black",
+                "blue blue red"
+              ],
+              [
+                "red green black black yellow",
+                "green blue green red green",
+                "red white green"
+              ],
+              [
+                "white yellow black",
+                "yellow green black",
+                "red black green red red"
+              ],
+              [
+                "blue",
+                "yellow yellow yellow black black",
+                "black black"
+              ],
+              [
+                "white green yellow blue yellow",
+                "black red",
+                "yellow red white yellow"
+              ],
+              [
+                "blue red",
+                "red white red yellow black",
+                "red black red"
+              ],
+              [
+                "blue yellow",
+                "blue yellow blue",
+                "white blue red red"
+              ]
+            ],
+            "3": [
+              [
+                "black green blue",
+                "green blue green",
+                "black yellow red blue"
+              ],
+              [
+                "black red green",
+                "blue",
+                "green white"
+              ],
+              [
+                "white blue",
+                "green green",
+                "white"
+              ],
+              [
+                "red red red",
+                "green black white yellow",
+                "white yellow red yellow yellow"
+              ],
+              [
+                "blue black black yellow",
+                "yellow black green black black",
+                "black blue green"
+              ],
+              [
+                "green black",
+                "white yellow green",
+                "yellow red red"
+              ],
+              [
+                "green green blue",
+                "blue",
+                "yellow green black"
+              ],
+              [
+                "green",
+                "yellow black black",
+                "red red black blue"
+              ],
+              [
+                "red yellow blue blue",
+                "white green red yellow",
+                "black yellow white red"
+              ],
+              [
+                "black green yellow white",
+                "green yellow white",
+                "green blue white"
+              ],
+              [
+                "yellow blue blue",
+                "blue green",
+                "green yellow"
+              ],
+              [
+                "white yellow yellow blue green",
+                "red red",
+                "blue blue yellow white"
+              ],
+              [
+                "green white",
+                "red red white green black",
+                "black red"
+              ],
+              [
+                "blue yellow red",
+                "green black blue",
+                "green red"
+              ],
+              [
+                "blue black yellow blue",
+                "yellow black green",
+                "yellow"
+              ],
+              [
+                "black black red red",
+                "white yellow white",
+                "black yellow green"
+              ],
+              [
+                "white white white green",
+                "red green blue black",
+                "blue white blue"
+              ],
+              [
+                "green blue blue blue",
+                "green blue red black",
+                "black"
+              ],
+              [
+                "yellow",
+                "black black",
+                "black green"
+              ],
+              [
+                "red green black green",
+                "white blue",
+                "blue yellow black"
+              ],
+              [
+                "green",
+                "black",
+                "green"
+              ],
+              [
+                "white",
+                "yellow yellow",
+                "black yellow"
+              ],
+              [
+                "red yellow white yellow black",
+                "green blue yellow",
+                "red"
+              ],
+              [
+                "blue white white red",
+                "white",
+                "yellow blue green blue"
+              ],
+              [
+                "red black blue",
+                "red",
+                "blue yellow"
+              ],
+              [
+                "yellow white green yellow yellow",
+                "blue",
+                "black yellow blue green"
+              ],
+              [
+                "blue green red",
+                "white green",
+                "black yellow"
+              ],
+              [
+                "yellow red yellow green",
+                "yellow yellow",
+                "white yellow red green"
+              ],
+              [
+                "blue yellow",
+                "blue",
+                "green green white blue"
+              ],
+              [
+                "red white black black green",
+                "yellow black yellow black",
+                "yellow green"
+              ],
+              [
+                "yellow yellow black",
+                "green red green green",
+                "black black red white black"
+              ],
+              [
+                "green white green red red",
+                "white black green white blue",
+                "green white black black white"
+              ],
+              [
+                "green yellow yellow blue green",
+                "white black",
+                "white white"
+              ],
+              [
+                "green red",
+                "yellow red blue blue red",
+                "yellow blue"
+              ],
+              [
+                "red green blue",
+                "green yellow green blue yellow",
+                "green red green"
+              ],
+              [
+                "red white white blue white",
+                "red red yellow yellow black",
+                "yellow"
+              ],
+              [
+                "yellow",
+                "green yellow white black red",
+                "yellow red red black red"
+              ],
+              [
+                "red yellow",
+                "green black",
+                "green yellow blue yellow"
+              ],
+              [
+                "green green white red black",
+                "yellow yellow black yellow",
+                "red blue red blue"
+              ],
+              [
+                "red blue white",
+                "yellow blue white blue red",
+                "blue red yellow yellow"
+              ]
+            ],
+            "4": [
+              [
+                "yellow white green",
+                "white green green blue black",
+                "green red green"
+              ],
+              [
+                "black white white red",
+                "blue red white",
+                "red yellow"
+              ],
+              [
+                "black black yellow",
+                "yellow blue",
+                "green"
+              ],
+              [
+                "blue red white green yellow",
+                "green blue yellow white",
+                "black black green"
+              ],
+              [
+                "white black blue",
+                "yellow white yellow",
+                "black black yellow yellow black"
+              ],
+              [
+                "white green green blue",
+                "yellow green red green red",
+                "white blue blue white"
+              ],
+              [
+                "yellow white black yellow white",
+                "green green white green",
+                "red yellow white green"
+              ],
+              [
+                "black red white green",
+                "red red yellow",
+                "green"
+              ],
+              [
+                "blue white black",
+                "blue",
+                "yellow"
+              ],
+              [
+                "red blue",
+                "red black yellow",
+                "green white white"
+              ],
+              [
+                "yellow green",
+                "yellow yellow",
+                "red blue yellow green"
+              ],
+              [
+                "blue red",
+                "white white yellow",
+                "red black"
+              ],
+              [
+                "yellow blue white red black",
+                "yellow blue",
+                "red white red"
+              ],
+              [
+                "black",
+                "white blue blue white white",
+                "yellow"
+              ],
+              [
+                "black white",
+                "red black",
+                "green green yellow"
+              ],
+              [
+                "white yellow green",
+                "white",
+                "black white yellow"
+              ],
+              [
+                "red black",
+                "green white",
+                "white"
+              ],
+              [
+                "red blue white blue white",
+                "green blue red",
+                "blue"
+              ],
+              [
+                "green yellow black green white",
+                "black yellow black yellow",
+                "white red red black"
+              ],
+              [
+                "black",
+                "red",
+                "black white red"
+              ],
+              [
+                "yellow red",
+                "green red",
+                "red red yellow"
+              ],
+              [
+                "blue black black blue",
+                "white red green red red",
+                "black red blue"
+              ],
+              [
+                "black yellow yellow green black",
+                "white black",
+                "yellow red"
+              ],
+              [
+                "red red red",
+                "white white",
+                "black black blue red red"
+              ],
+              [
+                "blue blue",
+                "blue yellow",
+                "green green black green black"
+              ],
+              [
+                "white",
+                "white blue green white",
+                "white white blue"
+              ],
+              [
+                "yellow yellow green red",
+                "blue blue green black",
+                "blue white red blue"
+              ],
+              [
+                "green blue yellow blue red",
+                "yellow blue black",
+                "yellow blue white green red"
+              ],
+              [
+                "black",
+                "green white yellow red",
+                "white green"
+              ],
+              [
+                "white black",
+                "black",
+                "yellow white blue white blue"
+              ],
+              [
+                "black red blue yellow",
+                "white green green",
+                "green red green green green"
+              ],
+              [
+                "blue red blue green yellow",
+                "blue yellow",
+                "blue yellow black"
+              ],
+              [
+                "yellow white blue black red",
+                "white",
+                "black blue blue yellow green"
+              ],
+              [
+                "red white red blue yellow",
+                "green red",
+                "green black black"
+              ],
+              [
+                "blue green yellow red white",
+                "white blue",
+                "white"
+              ],
+              [
+                "green red black blue",
+                "black black black red",
+                "red yellow"
+              ],
+              [
+                "white yellow white",
+                "yellow",
+                "green yellow yellow"
+              ],
+              [
+                "white red",
+                "green red",
+                "green black yellow white"
+              ],
+              [
+                "blue blue",
+                "blue",
+                "white yellow green"
+              ],
+              [
+                "blue green red",
+                "red yellow",
+                "white"
+              ]
+            ]
+          },
+          "max_context_token_length": 5,
+          "accepted_targets": {
+            "1": [
+              18,
+              27,
+              32,
+              17,
+              6,
+              20,
+              22,
+              2,
+              5,
+              31,
+              1,
+              8,
+              19,
+              8,
+              20,
+              3,
+              40,
+              5,
+              9,
+              18,
+              10,
+              14,
+              28,
+              5,
+              40,
+              27,
+              10,
+              4,
+              3,
+              12,
+              21,
+              17,
+              23,
+              21,
+              7,
+              27,
+              6,
+              2,
+              22,
+              21
+            ],
+            "2": [
+              104,
+              113,
+              114,
+              119,
+              96,
+              117,
+              83,
+              111,
+              103,
+              93,
+              102,
+              89,
+              81,
+              95,
+              111,
+              119,
+              107,
+              98,
+              93,
+              106,
+              104,
+              104,
+              89,
+              117,
+              109,
+              115,
+              85,
+              115,
+              104,
+              83,
+              112,
+              119,
+              81,
+              119,
+              114,
+              113,
+              98,
+              100,
+              99,
+              90
+            ],
+            "3": [
+              991,
+              980,
+              1019,
+              997,
+              983,
+              1005,
+              986,
+              980,
+              1019,
+              1016,
+              1003,
+              1019,
+              997,
+              1009,
+              1008,
+              992,
+              1001,
+              997,
+              995,
+              1013,
+              994,
+              1011,
+              981,
+              989,
+              981,
+              1018,
+              996,
+              1010,
+              986,
+              991,
+              1019,
+              993,
+              984,
+              985,
+              984,
+              988,
+              1005,
+              1018,
+              990,
+              985
+            ],
+            "4": [
+              10008,
+              10004,
+              9997,
+              10004,
+              10005,
+              10004,
+              9990,
+              10013,
+              9981,
+              9984,
+              10000,
+              10017,
+              10006,
+              9994,
+              10000,
+              10003,
+              10008,
+              10016,
+              9993,
+              10005,
+              10013,
+              10014,
+              9980,
+              10006,
+              10017,
+              9982,
+              10009,
+              10017,
+              9983,
+              9994,
+              10016,
+              9994,
+              9994,
+              9983,
+              9983,
+              9985,
+              10019,
+              10003,
+              10016,
+              9998
+            ]
+          }
+        },
+        "samples": [
+          {
+            "group": 1,
+            "target": 18,
+            "prompt": "black red=black red,blue=blue,white=white,black white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 27,
+            "prompt": "blue yellow=blue yellow,white green yellow=white green yellow,red red green blue white=red red green blue white,black white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 32,
+            "prompt": "yellow blue=yellow blue,black=black,green blue=green blue,green red=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 17,
+            "prompt": "red white red white=red white red white,green=green,green red white yellow green=green red white yellow green,black white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 6,
+            "prompt": "red black=red black,red=red,yellow white=yellow white,green=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 6,
+            "prompt": "red green black red=red green black red,green red=green red,white green blue black red=white green blue black red,green=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 20,
+            "prompt": "green=green,green red green white=green red green white,black=black,white yellow=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 22,
+            "prompt": "green red black black=green red black black,white yellow white blue white=white yellow white blue white,blue yellow yellow white=blue yellow yellow white,green black=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 2,
+            "prompt": "black red red blue=black red red blue,blue white red white yellow=blue white red white yellow,blue white black white=blue white black white,red=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 5,
+            "prompt": "blue blue blue yellow yellow=blue blue blue yellow yellow,black=black,yellow blue white=yellow blue white,green=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 31,
+            "prompt": "green white=green white,black=black,blue blue=blue blue,black red=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 1,
+            "prompt": "white yellow black yellow=white yellow black yellow,black red=black red,black green=black green,yellow=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          }
+        ]
+      },
+      "rho": 0.39929122708400083,
+      "beta": 0.7613539155296629,
+      "explained_variance": 0.24677244162988432,
+      "r2_beta": 0.6074092250852654,
+      "r2_beta_log": 0.4877400992642854,
+      "beta_scale": 2.3495804455507163,
+      "group_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "group_means_pc1": [
+        -2.3743255176049485,
+        -0.27228875339922676,
+        0.7140740464246426,
+        1.9325402245795338
+      ],
+      "group_gaps_pc1": [
+        2.102036764205722,
+        0.9863627998238693,
+        1.218466178154891
+      ],
+      "spacing_positions": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "run": 1,
+      "seed": 46,
+      "target_hash": "6e799ab87fd52b7f1467c3e4070afecaac1337912685887ed3702eb0f3290f15",
+      "targets": [
+        5.0,
+        26.0,
+        3.0,
+        38.0,
+        38.0,
+        15.0,
+        34.0,
+        10.0,
+        38.0,
+        35.0,
+        3.0,
+        2.0,
+        5.0,
+        21.0,
+        4.0,
+        2.0,
+        9.0,
+        36.0,
+        19.0,
+        34.0,
+        22.0,
+        6.0,
+        26.0,
+        31.0,
+        24.0,
+        10.0,
+        31.0,
+        30.0,
+        5.0,
+        30.0,
+        35.0,
+        40.0,
+        8.0,
+        28.0,
+        15.0,
+        22.0,
+        33.0,
+        29.0,
+        18.0,
+        10.0,
+        86.0,
+        118.0,
+        102.0,
+        84.0,
+        118.0,
+        101.0,
+        109.0,
+        105.0,
+        91.0,
+        104.0,
+        99.0,
+        102.0,
+        93.0,
+        87.0,
+        117.0,
+        95.0,
+        119.0,
+        100.0,
+        84.0,
+        98.0,
+        87.0,
+        103.0,
+        115.0,
+        91.0,
+        103.0,
+        113.0,
+        116.0,
+        117.0,
+        90.0,
+        114.0,
+        92.0,
+        84.0,
+        105.0,
+        86.0,
+        101.0,
+        91.0,
+        116.0,
+        80.0,
+        91.0,
+        99.0,
+        1005.0,
+        1016.0,
+        981.0,
+        1013.0,
+        982.0,
+        992.0,
+        995.0,
+        1003.0,
+        985.0,
+        984.0,
+        1005.0,
+        1008.0,
+        991.0,
+        988.0,
+        1004.0,
+        1014.0,
+        997.0,
+        1010.0,
+        1004.0,
+        989.0,
+        1004.0,
+        999.0,
+        1004.0,
+        988.0,
+        1004.0,
+        982.0,
+        986.0,
+        983.0,
+        992.0,
+        987.0,
+        1004.0,
+        1000.0,
+        997.0,
+        1019.0,
+        1012.0,
+        1000.0,
+        983.0,
+        1005.0,
+        995.0,
+        997.0,
+        10004.0,
+        10011.0,
+        9999.0,
+        9998.0,
+        10015.0,
+        9982.0,
+        9995.0,
+        9980.0,
+        10019.0,
+        10001.0,
+        10005.0,
+        9997.0,
+        9983.0,
+        10018.0,
+        10013.0,
+        10011.0,
+        9983.0,
+        10001.0,
+        9998.0,
+        10007.0,
+        10015.0,
+        9980.0,
+        9984.0,
+        9989.0,
+        10018.0,
+        10018.0,
+        9993.0,
+        9981.0,
+        10003.0,
+        9998.0,
+        9990.0,
+        9980.0,
+        9981.0,
+        10015.0,
+        10005.0,
+        9985.0,
+        10018.0,
+        9994.0,
+        10014.0,
+        9987.0
+      ],
+      "targets_by_group": {
+        "1": [
+          5.0,
+          26.0,
+          3.0,
+          38.0,
+          38.0,
+          15.0,
+          34.0,
+          10.0,
+          38.0,
+          35.0,
+          3.0,
+          2.0,
+          5.0,
+          21.0,
+          4.0,
+          2.0,
+          9.0,
+          36.0,
+          19.0,
+          34.0,
+          22.0,
+          6.0,
+          26.0,
+          31.0,
+          24.0,
+          10.0,
+          31.0,
+          30.0,
+          5.0,
+          30.0,
+          35.0,
+          40.0,
+          8.0,
+          28.0,
+          15.0,
+          22.0,
+          33.0,
+          29.0,
+          18.0,
+          10.0
+        ],
+        "2": [
+          86.0,
+          118.0,
+          102.0,
+          84.0,
+          118.0,
+          101.0,
+          109.0,
+          105.0,
+          91.0,
+          104.0,
+          99.0,
+          102.0,
+          93.0,
+          87.0,
+          117.0,
+          95.0,
+          119.0,
+          100.0,
+          84.0,
+          98.0,
+          87.0,
+          103.0,
+          115.0,
+          91.0,
+          103.0,
+          113.0,
+          116.0,
+          117.0,
+          90.0,
+          114.0,
+          92.0,
+          84.0,
+          105.0,
+          86.0,
+          101.0,
+          91.0,
+          116.0,
+          80.0,
+          91.0,
+          99.0
+        ],
+        "3": [
+          1005.0,
+          1016.0,
+          981.0,
+          1013.0,
+          982.0,
+          992.0,
+          995.0,
+          1003.0,
+          985.0,
+          984.0,
+          1005.0,
+          1008.0,
+          991.0,
+          988.0,
+          1004.0,
+          1014.0,
+          997.0,
+          1010.0,
+          1004.0,
+          989.0,
+          1004.0,
+          999.0,
+          1004.0,
+          988.0,
+          1004.0,
+          982.0,
+          986.0,
+          983.0,
+          992.0,
+          987.0,
+          1004.0,
+          1000.0,
+          997.0,
+          1019.0,
+          1012.0,
+          1000.0,
+          983.0,
+          1005.0,
+          995.0,
+          997.0
+        ],
+        "4": [
+          10004.0,
+          10011.0,
+          9999.0,
+          9998.0,
+          10015.0,
+          9982.0,
+          9995.0,
+          9980.0,
+          10019.0,
+          10001.0,
+          10005.0,
+          9997.0,
+          9983.0,
+          10018.0,
+          10013.0,
+          10011.0,
+          9983.0,
+          10001.0,
+          9998.0,
+          10007.0,
+          10015.0,
+          9980.0,
+          9984.0,
+          9989.0,
+          10018.0,
+          10018.0,
+          9993.0,
+          9981.0,
+          10003.0,
+          9998.0,
+          9990.0,
+          9980.0,
+          9981.0,
+          10015.0,
+          10005.0,
+          9985.0,
+          10018.0,
+          9994.0,
+          10014.0,
+          9987.0
+        ]
+      },
+      "tokenization_diagnostics": {
+        "tokenizer_class": "GPT2TokenizerFast",
+        "tokenizer_is_fast": true,
+        "configured_use_fast": true,
+        "prepend_bos": false,
+        "bos_token_id": 0,
+        "eos_token_id": 0,
+        "standalone_equals_token_ids": [
+          47
+        ],
+        "prompt_count": 169,
+        "prompts_starting_bos": 0,
+        "prompts_with_duplicate_bos": 0,
+        "prompts_ending_equals_token": 169,
+        "target_token_length_histogram": {},
+        "standalone_numeral_token_length_histogram": {},
+        "correctness_filter": {
+          "enabled": true,
+          "groups": {
+            "1": {
+              "candidate": 44,
+              "kept": 40
+            },
+            "2": {
+              "candidate": 41,
+              "kept": 40
+            },
+            "3": {
+              "candidate": 42,
+              "kept": 40
+            },
+            "4": {
+              "candidate": 42,
+              "kept": 40
+            }
+          },
+          "samples": [
+            {
+              "group": 1,
+              "target": 5,
+              "response": "yellow,green=green,black=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 26,
+              "response": "black red,black=black,black",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 3,
+              "response": "yellow,white=white,red=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 38,
+              "response": "blue green,blue green=blue green",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 38,
+              "response": "black red green,red green=black",
+              "kept": false
+            },
+            {
+              "group": 1,
+              "target": 38,
+              "response": "red black,yellow=yellow,blue",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 15,
+              "response": "blue yellow,blue yellow=blue yellow",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 34,
+              "response": "blue red,green black yellow black=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 10,
+              "response": "blue blue,blue black=blue black",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 38,
+              "response": "blue white,yellow white=yellow white",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 35,
+              "response": "yellow white,yellow white white=yellow",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 3,
+              "response": "yellow,green=green,blue=",
+              "kept": true
+            }
+          ]
+        },
+        "token_matched_control": {
+          "enabled": false
+        },
+        "shared_context_control": {
+          "enabled": false
+        },
+        "symbol_control": {
+          "kind": "symbol_control",
+          "mode": "related",
+          "related": true,
+          "labels": {
+            "1": [
+              5,
+              26,
+              3,
+              38,
+              38,
+              15,
+              34,
+              10,
+              38,
+              35,
+              3,
+              2,
+              5,
+              21,
+              4,
+              2,
+              9,
+              36,
+              19,
+              34,
+              22,
+              6,
+              26,
+              31,
+              24,
+              10,
+              31,
+              30,
+              5,
+              30,
+              35,
+              40,
+              8,
+              28,
+              15,
+              22,
+              33,
+              29,
+              18,
+              10
+            ],
+            "2": [
+              86,
+              118,
+              102,
+              84,
+              118,
+              101,
+              109,
+              105,
+              91,
+              104,
+              99,
+              102,
+              93,
+              87,
+              117,
+              95,
+              119,
+              100,
+              84,
+              98,
+              87,
+              103,
+              115,
+              91,
+              103,
+              113,
+              116,
+              117,
+              90,
+              114,
+              92,
+              84,
+              105,
+              86,
+              101,
+              91,
+              116,
+              80,
+              91,
+              99
+            ],
+            "3": [
+              1005,
+              1016,
+              981,
+              1013,
+              982,
+              992,
+              995,
+              1003,
+              985,
+              984,
+              1005,
+              1008,
+              991,
+              988,
+              1004,
+              1014,
+              997,
+              1010,
+              1004,
+              989,
+              1004,
+              999,
+              1004,
+              988,
+              1004,
+              982,
+              986,
+              983,
+              992,
+              987,
+              1004,
+              1000,
+              997,
+              1019,
+              1012,
+              1000,
+              983,
+              1005,
+              995,
+              997
+            ],
+            "4": [
+              10004,
+              10011,
+              9999,
+              9998,
+              10015,
+              9982,
+              9995,
+              9980,
+              10019,
+              10001,
+              10005,
+              9997,
+              9983,
+              10018,
+              10013,
+              10011,
+              9983,
+              10001,
+              9998,
+              10007,
+              10015,
+              9980,
+              9984,
+              9989,
+              10018,
+              10018,
+              9993,
+              9981,
+              10003,
+              9998,
+              9990,
+              9980,
+              9981,
+              10015,
+              10005,
+              9985,
+              10018,
+              9994,
+              10014,
+              9987
+            ]
+          },
+          "target_token_lengths": {
+            "1": [
+              1,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "2": [
+              2,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2,
+              3,
+              2,
+              2,
+              3,
+              2,
+              3,
+              3,
+              2,
+              2,
+              2,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2,
+              2,
+              3,
+              2,
+              3,
+              2,
+              3,
+              2,
+              2,
+              2
+            ],
+            "3": [
+              4,
+              4,
+              3,
+              4,
+              3,
+              3,
+              3,
+              4,
+              3,
+              3,
+              4,
+              4,
+              3,
+              3,
+              4,
+              4,
+              3,
+              4,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              3,
+              3,
+              3,
+              3,
+              4,
+              4,
+              3,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              3
+            ],
+            "4": [
+              5,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              5,
+              5,
+              5,
+              4,
+              4,
+              5,
+              5,
+              5,
+              4,
+              5,
+              4,
+              5,
+              5,
+              4,
+              4,
+              4,
+              5,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4,
+              5,
+              5,
+              4,
+              5,
+              4,
+              5,
+              4
+            ]
+          },
+          "targets": {
+            "1": [
+              "yellow",
+              "black red",
+              "yellow",
+              "blue green",
+              "red black",
+              "blue yellow",
+              "blue red",
+              "blue blue",
+              "blue white",
+              "yellow white",
+              "yellow",
+              "white",
+              "green",
+              "green blue",
+              "blue",
+              "white",
+              "green",
+              "yellow white",
+              "yellow blue",
+              "black black",
+              "red blue",
+              "red",
+              "black black",
+              "red black",
+              "blue black",
+              "yellow red",
+              "yellow red",
+              "black yellow",
+              "green",
+              "yellow black",
+              "green red",
+              "blue green",
+              "green",
+              "blue white",
+              "green red",
+              "blue black",
+              "black green",
+              "red green",
+              "white red",
+              "red green"
+            ],
+            "2": [
+              "red white",
+              "black red white",
+              "white black black",
+              "red blue",
+              "green blue white",
+              "green yellow green",
+              "white blue white",
+              "white yellow red",
+              "white blue",
+              "red white blue",
+              "red white",
+              "white green green",
+              "black black",
+              "blue red",
+              "red blue red",
+              "black green",
+              "yellow blue green",
+              "black white black",
+              "yellow white",
+              "blue yellow",
+              "blue white",
+              "green red black",
+              "red white black",
+              "white red",
+              "yellow white blue",
+              "green yellow red",
+              "black green red",
+              "yellow green green",
+              "white yellow",
+              "green yellow white",
+              "red black",
+              "white black",
+              "red black yellow",
+              "blue black",
+              "white black white",
+              "red white",
+              "white green yellow",
+              "white black",
+              "yellow blue",
+              "yellow white"
+            ],
+            "3": [
+              "white blue red green",
+              "yellow white white yellow",
+              "blue black yellow",
+              "black blue black yellow",
+              "yellow black white",
+              "yellow red white",
+              "black green yellow",
+              "white red yellow green",
+              "white blue white",
+              "blue green white",
+              "green blue blue green",
+              "red white green green",
+              "black yellow blue",
+              "white black green",
+              "white black blue white",
+              "yellow blue red white",
+              "red black green",
+              "blue green red green",
+              "red green red black",
+              "black red white",
+              "black blue green yellow",
+              "white red black",
+              "green red blue blue",
+              "white white red",
+              "white black black black",
+              "black white yellow",
+              "white white white",
+              "blue white yellow",
+              "green white red",
+              "green blue white",
+              "white black black yellow",
+              "green yellow yellow white",
+              "red yellow red",
+              "yellow white black red",
+              "yellow red red white",
+              "yellow yellow white yellow",
+              "yellow green yellow",
+              "white black black white",
+              "white blue black",
+              "white yellow red"
+            ],
+            "4": [
+              "white blue black red yellow",
+              "white yellow blue black black",
+              "white blue white black",
+              "red red red black",
+              "blue green black green blue",
+              "blue green black green",
+              "green white green green",
+              "black green yellow white",
+              "blue white yellow green blue",
+              "white green white white red",
+              "black green yellow red blue",
+              "red black red green",
+              "green black blue white",
+              "red red black green yellow",
+              "blue white yellow red yellow",
+              "white white white white black",
+              "red black green green",
+              "red green blue blue black",
+              "green black red yellow",
+              "black blue red red green",
+              "blue red black black yellow",
+              "blue blue green red",
+              "yellow yellow white black",
+              "green white blue yellow",
+              "blue black white black blue",
+              "blue white blue blue green",
+              "red yellow red blue",
+              "black yellow white blue",
+              "red yellow blue red green",
+              "red blue red blue",
+              "green white yellow black",
+              "blue white black blue",
+              "red red green black",
+              "blue red red green black",
+              "yellow yellow white yellow blue",
+              "yellow red red black",
+              "white white green green blue",
+              "white red white blue",
+              "yellow black green blue black",
+              "black blue yellow black"
+            ]
+          },
+          "contexts": {
+            "1": [
+              [
+                "yellow red red",
+                "red green",
+                "black black green"
+              ],
+              [
+                "white yellow blue",
+                "yellow",
+                "yellow black blue"
+              ],
+              [
+                "yellow black green",
+                "yellow white white white",
+                "white red green"
+              ],
+              [
+                "yellow",
+                "green green white white",
+                "black black black yellow"
+              ],
+              [
+                "blue red white",
+                "black black white yellow",
+                "white"
+              ],
+              [
+                "black red",
+                "black red",
+                "blue white white blue"
+              ],
+              [
+                "blue red green white",
+                "green black yellow black",
+                "black red"
+              ],
+              [
+                "yellow blue",
+                "red black",
+                "red red"
+              ],
+              [
+                "green black blue yellow",
+                "red yellow blue",
+                "yellow yellow white"
+              ],
+              [
+                "white",
+                "black yellow yellow white white",
+                "yellow"
+              ],
+              [
+                "white yellow",
+                "blue white yellow blue white",
+                "red green yellow"
+              ],
+              [
+                "black green yellow",
+                "blue white red yellow",
+                "white blue red red"
+              ],
+              [
+                "red yellow",
+                "yellow blue blue white white",
+                "black black blue yellow white"
+              ],
+              [
+                "white black green",
+                "green",
+                "white blue red red"
+              ],
+              [
+                "red green blue white blue",
+                "green yellow blue blue",
+                "black green black"
+              ],
+              [
+                "black green",
+                "red blue black white green",
+                "black red"
+              ],
+              [
+                "black green",
+                "blue",
+                "green"
+              ],
+              [
+                "green blue",
+                "green yellow red green yellow",
+                "black green black"
+              ],
+              [
+                "green green green",
+                "red blue blue white",
+                "red red black"
+              ],
+              [
+                "black black white blue",
+                "red white",
+                "red black black white"
+              ],
+              [
+                "green blue yellow",
+                "yellow green white yellow",
+                "black red"
+              ],
+              [
+                "yellow white black",
+                "white black yellow blue black",
+                "blue white red"
+              ],
+              [
+                "black green black",
+                "blue black",
+                "green black"
+              ],
+              [
+                "black white",
+                "black blue",
+                "yellow green white red"
+              ],
+              [
+                "black",
+                "green green red",
+                "red blue red blue"
+              ],
+              [
+                "black white",
+                "black",
+                "red"
+              ],
+              [
+                "white green",
+                "yellow",
+                "black green white"
+              ],
+              [
+                "black",
+                "red white",
+                "green white"
+              ],
+              [
+                "green green blue",
+                "blue blue",
+                "green blue"
+              ],
+              [
+                "black yellow red",
+                "black black",
+                "black green yellow blue"
+              ],
+              [
+                "white black black black yellow",
+                "black green",
+                "red green black black"
+              ],
+              [
+                "yellow red",
+                "black black blue red",
+                "yellow blue green"
+              ],
+              [
+                "blue yellow",
+                "blue yellow",
+                "red green blue blue blue"
+              ],
+              [
+                "black green blue red blue",
+                "black blue",
+                "blue blue"
+              ],
+              [
+                "green white white",
+                "white",
+                "white red blue green white"
+              ],
+              [
+                "black",
+                "yellow yellow red",
+                "blue red"
+              ],
+              [
+                "white yellow blue black",
+                "green yellow green red white",
+                "green yellow"
+              ],
+              [
+                "blue white green white",
+                "red green blue green",
+                "green"
+              ],
+              [
+                "white blue",
+                "red white white red red",
+                "yellow white black green yellow"
+              ],
+              [
+                "yellow",
+                "yellow",
+                "white yellow green white"
+              ]
+            ],
+            "2": [
+              [
+                "black black",
+                "red yellow green white",
+                "green blue black yellow"
+              ],
+              [
+                "black red green white white",
+                "yellow black red blue black",
+                "white red"
+              ],
+              [
+                "yellow red white red yellow",
+                "green yellow blue",
+                "blue green yellow yellow"
+              ],
+              [
+                "green",
+                "red",
+                "white green"
+              ],
+              [
+                "green white",
+                "red green",
+                "blue white white white red"
+              ],
+              [
+                "green yellow black black",
+                "white white blue",
+                "white black white blue"
+              ],
+              [
+                "green black black blue white",
+                "black red",
+                "yellow red black"
+              ],
+              [
+                "green red green red",
+                "green yellow",
+                "yellow white blue"
+              ],
+              [
+                "red white red",
+                "red red red green",
+                "red yellow blue"
+              ],
+              [
+                "yellow red",
+                "yellow red green red",
+                "red"
+              ],
+              [
+                "green black",
+                "blue white black blue",
+                "blue red white yellow"
+              ],
+              [
+                "green yellow green black",
+                "black blue green white white",
+                "red"
+              ],
+              [
+                "white blue black",
+                "red yellow green blue",
+                "green blue green"
+              ],
+              [
+                "blue black yellow white white",
+                "green",
+                "yellow green yellow blue"
+              ],
+              [
+                "red blue",
+                "white white black",
+                "blue"
+              ],
+              [
+                "red",
+                "black yellow green",
+                "white red white"
+              ],
+              [
+                "black white blue red yellow",
+                "yellow red blue yellow",
+                "black blue yellow white"
+              ],
+              [
+                "yellow red white",
+                "black black blue",
+                "red black"
+              ],
+              [
+                "blue black black red",
+                "green white",
+                "red red blue"
+              ],
+              [
+                "black blue",
+                "black blue blue white",
+                "black blue green green"
+              ],
+              [
+                "blue black green yellow white",
+                "green red",
+                "blue blue"
+              ],
+              [
+                "white black white blue",
+                "red black green green red",
+                "red black yellow"
+              ],
+              [
+                "white white",
+                "white yellow red red",
+                "black red black black"
+              ],
+              [
+                "blue",
+                "green yellow red",
+                "blue yellow blue white red"
+              ],
+              [
+                "blue black blue red",
+                "white red",
+                "blue"
+              ],
+              [
+                "white red black green",
+                "blue blue",
+                "black white"
+              ],
+              [
+                "yellow green green",
+                "yellow",
+                "red blue white green green"
+              ],
+              [
+                "white",
+                "white black",
+                "red white red"
+              ],
+              [
+                "yellow blue green blue",
+                "green black",
+                "white"
+              ],
+              [
+                "red blue black yellow",
+                "green",
+                "yellow black"
+              ],
+              [
+                "red white",
+                "white",
+                "blue red blue"
+              ],
+              [
+                "red",
+                "red",
+                "black blue white white"
+              ],
+              [
+                "black blue white blue",
+                "green",
+                "red"
+              ],
+              [
+                "blue black white",
+                "red black",
+                "blue black blue"
+              ],
+              [
+                "yellow green black white black",
+                "blue red black",
+                "red black yellow"
+              ],
+              [
+                "red yellow red white black",
+                "red white yellow",
+                "white yellow yellow"
+              ],
+              [
+                "blue yellow",
+                "white red",
+                "yellow yellow"
+              ],
+              [
+                "green yellow green white red",
+                "red blue red green",
+                "green"
+              ],
+              [
+                "black yellow blue white white",
+                "red",
+                "blue white"
+              ],
+              [
+                "green green",
+                "green black white yellow",
+                "black black black green"
+              ]
+            ],
+            "3": [
+              [
+                "yellow",
+                "yellow",
+                "black blue yellow"
+              ],
+              [
+                "green red",
+                "yellow blue green blue black",
+                "white green red green blue"
+              ],
+              [
+                "blue green green",
+                "green red blue white",
+                "black red yellow black black"
+              ],
+              [
+                "blue green",
+                "blue red blue white",
+                "white black red green black"
+              ],
+              [
+                "green yellow blue yellow blue",
+                "red green green",
+                "red red black blue white"
+              ],
+              [
+                "red white black yellow",
+                "green",
+                "red blue red green"
+              ],
+              [
+                "red black red",
+                "black",
+                "yellow red blue red blue"
+              ],
+              [
+                "red white",
+                "black white blue red",
+                "black yellow yellow red"
+              ],
+              [
+                "black blue blue yellow blue",
+                "white blue yellow",
+                "blue"
+              ],
+              [
+                "blue yellow yellow white red",
+                "blue red",
+                "black green black"
+              ],
+              [
+                "yellow",
+                "yellow white red red blue",
+                "white white green"
+              ],
+              [
+                "yellow white",
+                "blue black green",
+                "black yellow green yellow white"
+              ],
+              [
+                "black",
+                "green green yellow",
+                "green red yellow green black"
+              ],
+              [
+                "white red red",
+                "blue",
+                "blue green white yellow green"
+              ],
+              [
+                "black",
+                "white black yellow green",
+                "black red white black red"
+              ],
+              [
+                "white black blue",
+                "blue red green blue",
+                "white blue"
+              ],
+              [
+                "red",
+                "green green green",
+                "white white green"
+              ],
+              [
+                "green black blue",
+                "green",
+                "red yellow"
+              ],
+              [
+                "green red black black",
+                "yellow red white yellow red",
+                "blue green green black green"
+              ],
+              [
+                "white white blue blue",
+                "yellow yellow blue red",
+                "black"
+              ],
+              [
+                "yellow white black green",
+                "blue black",
+                "red white blue"
+              ],
+              [
+                "white",
+                "white green black green",
+                "white red yellow black"
+              ],
+              [
+                "black white green green yellow",
+                "black blue black",
+                "white yellow red"
+              ],
+              [
+                "green white red yellow green",
+                "red blue white red black",
+                "white yellow yellow"
+              ],
+              [
+                "red white black yellow black",
+                "green green yellow red yellow",
+                "blue"
+              ],
+              [
+                "green red",
+                "green blue yellow",
+                "red black green yellow"
+              ],
+              [
+                "yellow white white green blue",
+                "yellow green yellow",
+                "black"
+              ],
+              [
+                "blue white yellow white",
+                "black red white",
+                "red black"
+              ],
+              [
+                "red white white green",
+                "white green red",
+                "red black"
+              ],
+              [
+                "red red yellow green",
+                "white",
+                "blue black blue yellow"
+              ],
+              [
+                "yellow",
+                "green yellow yellow",
+                "red red"
+              ],
+              [
+                "green yellow blue white",
+                "black green",
+                "white"
+              ],
+              [
+                "yellow",
+                "blue red blue yellow",
+                "red blue"
+              ],
+              [
+                "red yellow blue white",
+                "green green blue yellow green",
+                "red blue red white blue"
+              ],
+              [
+                "yellow",
+                "red blue",
+                "blue red red yellow red"
+              ],
+              [
+                "black white black",
+                "yellow blue yellow",
+                "green white"
+              ],
+              [
+                "white",
+                "yellow yellow",
+                "red"
+              ],
+              [
+                "black yellow white green white",
+                "blue white yellow green green",
+                "yellow red black"
+              ],
+              [
+                "yellow white yellow blue yellow",
+                "blue yellow green",
+                "blue yellow green red blue"
+              ],
+              [
+                "green yellow yellow red black",
+                "red",
+                "black white yellow"
+              ]
+            ],
+            "4": [
+              [
+                "green white green blue white",
+                "red green red",
+                "white blue blue blue red"
+              ],
+              [
+                "white blue red white white",
+                "blue",
+                "black white red"
+              ],
+              [
+                "yellow blue yellow white blue",
+                "green",
+                "green black blue black green"
+              ],
+              [
+                "black",
+                "yellow red",
+                "red green green"
+              ],
+              [
+                "red black blue red",
+                "yellow white blue green",
+                "red red"
+              ],
+              [
+                "red green",
+                "black yellow yellow",
+                "blue blue"
+              ],
+              [
+                "yellow black green white",
+                "blue blue black yellow blue",
+                "blue blue red blue red"
+              ],
+              [
+                "yellow black black green",
+                "green blue",
+                "white black yellow"
+              ],
+              [
+                "blue blue white blue black",
+                "yellow white yellow blue blue",
+                "yellow"
+              ],
+              [
+                "blue white",
+                "black",
+                "blue white blue black"
+              ],
+              [
+                "yellow red red black blue",
+                "red yellow yellow blue",
+                "red"
+              ],
+              [
+                "white red black blue",
+                "black red",
+                "blue"
+              ],
+              [
+                "blue yellow",
+                "green blue black",
+                "blue"
+              ],
+              [
+                "blue black white blue red",
+                "red yellow yellow blue green",
+                "white"
+              ],
+              [
+                "red",
+                "white",
+                "blue yellow green blue yellow"
+              ],
+              [
+                "white black yellow",
+                "blue green black",
+                "black red white white blue"
+              ],
+              [
+                "black",
+                "white red",
+                "red red blue"
+              ],
+              [
+                "white blue",
+                "blue black",
+                "black black yellow black"
+              ],
+              [
+                "green black blue",
+                "black",
+                "white yellow"
+              ],
+              [
+                "yellow",
+                "white",
+                "black white blue white white"
+              ],
+              [
+                "red black black",
+                "green white black white",
+                "white black green"
+              ],
+              [
+                "white red white white",
+                "red black blue green red",
+                "red yellow"
+              ],
+              [
+                "green yellow green yellow",
+                "white yellow green black",
+                "yellow"
+              ],
+              [
+                "yellow blue white green green",
+                "red yellow green green green",
+                "red blue red"
+              ],
+              [
+                "red",
+                "red white blue white yellow",
+                "yellow red red green yellow"
+              ],
+              [
+                "blue green white green",
+                "yellow blue black black",
+                "blue white red red red"
+              ],
+              [
+                "white blue yellow red black",
+                "white red",
+                "red green blue"
+              ],
+              [
+                "yellow green blue",
+                "blue red",
+                "yellow red"
+              ],
+              [
+                "white blue",
+                "white green white black",
+                "white black green green"
+              ],
+              [
+                "yellow yellow",
+                "black white",
+                "white black yellow"
+              ],
+              [
+                "white",
+                "black",
+                "green yellow red green yellow"
+              ],
+              [
+                "white red blue black black",
+                "black yellow black red",
+                "white white red black"
+              ],
+              [
+                "white black black yellow",
+                "green green white",
+                "blue red red"
+              ],
+              [
+                "white yellow",
+                "red green",
+                "black black red green green"
+              ],
+              [
+                "green yellow red yellow white",
+                "red blue",
+                "red white"
+              ],
+              [
+                "green red green",
+                "blue yellow white",
+                "white white black yellow"
+              ],
+              [
+                "white red",
+                "blue green",
+                "black black black green white"
+              ],
+              [
+                "blue white",
+                "green white black red",
+                "black black"
+              ],
+              [
+                "yellow green black yellow white",
+                "red blue black",
+                "yellow black black black blue"
+              ],
+              [
+                "green white black red black",
+                "red black yellow",
+                "yellow blue"
+              ]
+            ]
+          },
+          "max_context_token_length": 5,
+          "accepted_targets": {
+            "1": [
+              5,
+              26,
+              3,
+              38,
+              38,
+              15,
+              34,
+              10,
+              38,
+              35,
+              3,
+              2,
+              5,
+              21,
+              4,
+              2,
+              9,
+              36,
+              19,
+              34,
+              22,
+              6,
+              26,
+              31,
+              24,
+              10,
+              31,
+              30,
+              5,
+              30,
+              35,
+              40,
+              8,
+              28,
+              15,
+              22,
+              33,
+              29,
+              18,
+              10
+            ],
+            "2": [
+              86,
+              118,
+              102,
+              84,
+              118,
+              101,
+              109,
+              105,
+              91,
+              104,
+              99,
+              102,
+              93,
+              87,
+              117,
+              95,
+              119,
+              100,
+              84,
+              98,
+              87,
+              103,
+              115,
+              91,
+              103,
+              113,
+              116,
+              117,
+              90,
+              114,
+              92,
+              84,
+              105,
+              86,
+              101,
+              91,
+              116,
+              80,
+              91,
+              99
+            ],
+            "3": [
+              1005,
+              1016,
+              981,
+              1013,
+              982,
+              992,
+              995,
+              1003,
+              985,
+              984,
+              1005,
+              1008,
+              991,
+              988,
+              1004,
+              1014,
+              997,
+              1010,
+              1004,
+              989,
+              1004,
+              999,
+              1004,
+              988,
+              1004,
+              982,
+              986,
+              983,
+              992,
+              987,
+              1004,
+              1000,
+              997,
+              1019,
+              1012,
+              1000,
+              983,
+              1005,
+              995,
+              997
+            ],
+            "4": [
+              10004,
+              10011,
+              9999,
+              9998,
+              10015,
+              9982,
+              9995,
+              9980,
+              10019,
+              10001,
+              10005,
+              9997,
+              9983,
+              10018,
+              10013,
+              10011,
+              9983,
+              10001,
+              9998,
+              10007,
+              10015,
+              9980,
+              9984,
+              9989,
+              10018,
+              10018,
+              9993,
+              9981,
+              10003,
+              9998,
+              9990,
+              9980,
+              9981,
+              10015,
+              10005,
+              9985,
+              10018,
+              9994,
+              10014,
+              9987
+            ]
+          }
+        },
+        "samples": [
+          {
+            "group": 1,
+            "target": 5,
+            "prompt": "yellow red red=yellow red red,red green=red green,black black green=black black green,yellow=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 26,
+            "prompt": "white yellow blue=white yellow blue,yellow=yellow,yellow black blue=yellow black blue,black red=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 3,
+            "prompt": "yellow black green=yellow black green,yellow white white white=yellow white white white,white red green=white red green,yellow=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 38,
+            "prompt": "yellow=yellow,green green white white=green green white white,black black black yellow=black black black yellow,blue green=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 38,
+            "prompt": "black yellow green=black yellow green,white=white,black green green yellow white=black green green yellow white,red green=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 38,
+            "prompt": "blue red white=blue red white,black black white yellow=black black white yellow,white=white,red black=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 15,
+            "prompt": "black red=black red,black red=black red,blue white white blue=blue white white blue,blue yellow=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 34,
+            "prompt": "blue red green white=blue red green white,green black yellow black=green black yellow black,black red=black red,blue red=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 10,
+            "prompt": "yellow blue=yellow blue,red black=red black,red red=red red,blue blue=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 38,
+            "prompt": "green black blue yellow=green black blue yellow,red yellow blue=red yellow blue,yellow yellow white=yellow yellow white,blue white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 35,
+            "prompt": "white=white,black yellow yellow white white=black yellow yellow white white,yellow=yellow,yellow white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 3,
+            "prompt": "white yellow=white yellow,blue white yellow blue white=blue white yellow blue white,red green yellow=red green yellow,yellow=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          }
+        ]
+      },
+      "rho": 0.5793347171330316,
+      "beta": 0.8135031517756097,
+      "explained_variance": 0.2306454105827257,
+      "r2_beta": 0.7059949677033626,
+      "r2_beta_log": 0.7637619769398653,
+      "beta_scale": 2.739878673220458,
+      "group_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "group_means_pc1": [
+        -2.944700990886319,
+        -0.8587348324528176,
+        1.2114848744296958,
+        2.59195094890944
+      ],
+      "group_gaps_pc1": [
+        2.0859661584335014,
+        2.070219706882513,
+        1.3804660744797443
+      ],
+      "spacing_positions": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "run": 2,
+      "seed": 47,
+      "target_hash": "cf7b353c24ea2740a5a34cf7b226ff15bae9ea6a205bc26472d0aa964cf1f9b9",
+      "targets": [
+        23.0,
+        5.0,
+        28.0,
+        36.0,
+        30.0,
+        37.0,
+        22.0,
+        17.0,
+        33.0,
+        25.0,
+        26.0,
+        40.0,
+        3.0,
+        27.0,
+        2.0,
+        7.0,
+        1.0,
+        17.0,
+        31.0,
+        35.0,
+        1.0,
+        21.0,
+        37.0,
+        28.0,
+        15.0,
+        16.0,
+        34.0,
+        33.0,
+        23.0,
+        29.0,
+        16.0,
+        3.0,
+        36.0,
+        24.0,
+        23.0,
+        39.0,
+        22.0,
+        36.0,
+        37.0,
+        13.0,
+        95.0,
+        82.0,
+        88.0,
+        101.0,
+        86.0,
+        103.0,
+        117.0,
+        104.0,
+        112.0,
+        114.0,
+        96.0,
+        86.0,
+        94.0,
+        101.0,
+        93.0,
+        110.0,
+        87.0,
+        106.0,
+        118.0,
+        102.0,
+        98.0,
+        95.0,
+        115.0,
+        96.0,
+        102.0,
+        114.0,
+        116.0,
+        82.0,
+        110.0,
+        99.0,
+        116.0,
+        105.0,
+        96.0,
+        113.0,
+        94.0,
+        118.0,
+        87.0,
+        93.0,
+        104.0,
+        111.0,
+        996.0,
+        1018.0,
+        1015.0,
+        989.0,
+        1008.0,
+        980.0,
+        990.0,
+        1015.0,
+        985.0,
+        984.0,
+        997.0,
+        1012.0,
+        1019.0,
+        1014.0,
+        1010.0,
+        1007.0,
+        1003.0,
+        982.0,
+        1018.0,
+        996.0,
+        1018.0,
+        1013.0,
+        1010.0,
+        1000.0,
+        981.0,
+        1016.0,
+        995.0,
+        993.0,
+        1002.0,
+        1007.0,
+        991.0,
+        991.0,
+        1010.0,
+        992.0,
+        988.0,
+        986.0,
+        988.0,
+        1016.0,
+        1002.0,
+        1013.0,
+        10005.0,
+        9986.0,
+        9997.0,
+        10008.0,
+        9980.0,
+        9987.0,
+        10006.0,
+        9984.0,
+        10003.0,
+        9981.0,
+        9996.0,
+        9982.0,
+        9988.0,
+        9991.0,
+        10012.0,
+        10011.0,
+        9992.0,
+        10011.0,
+        10013.0,
+        10009.0,
+        10016.0,
+        10016.0,
+        9980.0,
+        9984.0,
+        9991.0,
+        9989.0,
+        10014.0,
+        10001.0,
+        9982.0,
+        10019.0,
+        9995.0,
+        9983.0,
+        10004.0,
+        9987.0,
+        9981.0,
+        9985.0,
+        9999.0,
+        9983.0,
+        10015.0,
+        9999.0
+      ],
+      "targets_by_group": {
+        "1": [
+          23.0,
+          5.0,
+          28.0,
+          36.0,
+          30.0,
+          37.0,
+          22.0,
+          17.0,
+          33.0,
+          25.0,
+          26.0,
+          40.0,
+          3.0,
+          27.0,
+          2.0,
+          7.0,
+          1.0,
+          17.0,
+          31.0,
+          35.0,
+          1.0,
+          21.0,
+          37.0,
+          28.0,
+          15.0,
+          16.0,
+          34.0,
+          33.0,
+          23.0,
+          29.0,
+          16.0,
+          3.0,
+          36.0,
+          24.0,
+          23.0,
+          39.0,
+          22.0,
+          36.0,
+          37.0,
+          13.0
+        ],
+        "2": [
+          95.0,
+          82.0,
+          88.0,
+          101.0,
+          86.0,
+          103.0,
+          117.0,
+          104.0,
+          112.0,
+          114.0,
+          96.0,
+          86.0,
+          94.0,
+          101.0,
+          93.0,
+          110.0,
+          87.0,
+          106.0,
+          118.0,
+          102.0,
+          98.0,
+          95.0,
+          115.0,
+          96.0,
+          102.0,
+          114.0,
+          116.0,
+          82.0,
+          110.0,
+          99.0,
+          116.0,
+          105.0,
+          96.0,
+          113.0,
+          94.0,
+          118.0,
+          87.0,
+          93.0,
+          104.0,
+          111.0
+        ],
+        "3": [
+          996.0,
+          1018.0,
+          1015.0,
+          989.0,
+          1008.0,
+          980.0,
+          990.0,
+          1015.0,
+          985.0,
+          984.0,
+          997.0,
+          1012.0,
+          1019.0,
+          1014.0,
+          1010.0,
+          1007.0,
+          1003.0,
+          982.0,
+          1018.0,
+          996.0,
+          1018.0,
+          1013.0,
+          1010.0,
+          1000.0,
+          981.0,
+          1016.0,
+          995.0,
+          993.0,
+          1002.0,
+          1007.0,
+          991.0,
+          991.0,
+          1010.0,
+          992.0,
+          988.0,
+          986.0,
+          988.0,
+          1016.0,
+          1002.0,
+          1013.0
+        ],
+        "4": [
+          10005.0,
+          9986.0,
+          9997.0,
+          10008.0,
+          9980.0,
+          9987.0,
+          10006.0,
+          9984.0,
+          10003.0,
+          9981.0,
+          9996.0,
+          9982.0,
+          9988.0,
+          9991.0,
+          10012.0,
+          10011.0,
+          9992.0,
+          10011.0,
+          10013.0,
+          10009.0,
+          10016.0,
+          10016.0,
+          9980.0,
+          9984.0,
+          9991.0,
+          9989.0,
+          10014.0,
+          10001.0,
+          9982.0,
+          10019.0,
+          9995.0,
+          9983.0,
+          10004.0,
+          9987.0,
+          9981.0,
+          9985.0,
+          9999.0,
+          9983.0,
+          10015.0,
+          9999.0
+        ]
+      },
+      "tokenization_diagnostics": {
+        "tokenizer_class": "GPT2TokenizerFast",
+        "tokenizer_is_fast": true,
+        "configured_use_fast": true,
+        "prepend_bos": false,
+        "bos_token_id": 0,
+        "eos_token_id": 0,
+        "standalone_equals_token_ids": [
+          47
+        ],
+        "prompt_count": 170,
+        "prompts_starting_bos": 0,
+        "prompts_with_duplicate_bos": 0,
+        "prompts_ending_equals_token": 170,
+        "target_token_length_histogram": {},
+        "standalone_numeral_token_length_histogram": {},
+        "correctness_filter": {
+          "enabled": true,
+          "groups": {
+            "1": {
+              "candidate": 42,
+              "kept": 40
+            },
+            "2": {
+              "candidate": 44,
+              "kept": 40
+            },
+            "3": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "4": {
+              "candidate": 44,
+              "kept": 40
+            }
+          },
+          "samples": [
+            {
+              "group": 1,
+              "target": 23,
+              "response": "blue white,green green red black=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 5,
+              "response": "yellow,yellow=yellow,yellow=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 28,
+              "response": "yellow black,green black=green black",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 36,
+              "response": "yellow white,white blue=white blue",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 30,
+              "response": "red green,green=green,blue",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 37,
+              "response": "yellow white,yellow black=yellow black",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 22,
+              "response": "green,white green yellow black=white",
+              "kept": false
+            },
+            {
+              "group": 1,
+              "target": 22,
+              "response": "green blue,blue white=blue white",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 17,
+              "response": "blue white,blue white blue=blue",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 33,
+              "response": "green red,green blue=green blue",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 25,
+              "response": "white red,white green=white green",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 26,
+              "response": "green black,white white yellow black green",
+              "kept": true
+            }
+          ]
+        },
+        "token_matched_control": {
+          "enabled": false
+        },
+        "shared_context_control": {
+          "enabled": false
+        },
+        "symbol_control": {
+          "kind": "symbol_control",
+          "mode": "related",
+          "related": true,
+          "labels": {
+            "1": [
+              23,
+              5,
+              28,
+              36,
+              30,
+              37,
+              22,
+              17,
+              33,
+              25,
+              26,
+              40,
+              3,
+              27,
+              2,
+              7,
+              1,
+              17,
+              31,
+              35,
+              1,
+              21,
+              37,
+              28,
+              15,
+              16,
+              34,
+              33,
+              23,
+              29,
+              16,
+              3,
+              36,
+              24,
+              23,
+              39,
+              22,
+              36,
+              37,
+              13
+            ],
+            "2": [
+              95,
+              82,
+              88,
+              101,
+              86,
+              103,
+              117,
+              104,
+              112,
+              114,
+              96,
+              86,
+              94,
+              101,
+              93,
+              110,
+              87,
+              106,
+              118,
+              102,
+              98,
+              95,
+              115,
+              96,
+              102,
+              114,
+              116,
+              82,
+              110,
+              99,
+              116,
+              105,
+              96,
+              113,
+              94,
+              118,
+              87,
+              93,
+              104,
+              111
+            ],
+            "3": [
+              996,
+              1018,
+              1015,
+              989,
+              1008,
+              980,
+              990,
+              1015,
+              985,
+              984,
+              997,
+              1012,
+              1019,
+              1014,
+              1010,
+              1007,
+              1003,
+              982,
+              1018,
+              996,
+              1018,
+              1013,
+              1010,
+              1000,
+              981,
+              1016,
+              995,
+              993,
+              1002,
+              1007,
+              991,
+              991,
+              1010,
+              992,
+              988,
+              986,
+              988,
+              1016,
+              1002,
+              1013
+            ],
+            "4": [
+              10005,
+              9986,
+              9997,
+              10008,
+              9980,
+              9987,
+              10006,
+              9984,
+              10003,
+              9981,
+              9996,
+              9982,
+              9988,
+              9991,
+              10012,
+              10011,
+              9992,
+              10011,
+              10013,
+              10009,
+              10016,
+              10016,
+              9980,
+              9984,
+              9991,
+              9989,
+              10014,
+              10001,
+              9982,
+              10019,
+              9995,
+              9983,
+              10004,
+              9987,
+              9981,
+              9985,
+              9999,
+              9983,
+              10015,
+              9999
+            ]
+          },
+          "target_token_lengths": {
+            "1": [
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "2": [
+              2,
+              2,
+              2,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              2,
+              3,
+              2,
+              3,
+              2,
+              3,
+              3,
+              3,
+              2,
+              2,
+              3,
+              2,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2,
+              3,
+              3,
+              2,
+              3,
+              2,
+              3,
+              2,
+              2,
+              3,
+              3
+            ],
+            "3": [
+              3,
+              4,
+              4,
+              3,
+              4,
+              3,
+              3,
+              4,
+              3,
+              3,
+              3,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              4,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              3,
+              4,
+              4,
+              3,
+              3,
+              4,
+              3,
+              3,
+              3,
+              3,
+              4,
+              4,
+              4
+            ],
+            "4": [
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              5,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4,
+              4,
+              5,
+              5,
+              4,
+              5,
+              5,
+              5,
+              5,
+              5,
+              4,
+              4,
+              4,
+              4,
+              5,
+              5,
+              4,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4,
+              4,
+              5,
+              4
+            ]
+          },
+          "targets": {
+            "1": [
+              "blue white",
+              "yellow",
+              "yellow black",
+              "yellow white",
+              "red green",
+              "yellow white",
+              "green blue",
+              "blue white",
+              "green red",
+              "white red",
+              "green black",
+              "black green",
+              "yellow",
+              "black red",
+              "black",
+              "black",
+              "green",
+              "red blue",
+              "black blue",
+              "red red",
+              "green",
+              "green blue",
+              "yellow black",
+              "white white",
+              "blue black",
+              "red blue",
+              "green red",
+              "black white",
+              "black yellow",
+              "yellow black",
+              "yellow green",
+              "black",
+              "white black",
+              "red white",
+              "yellow blue",
+              "red black",
+              "green red",
+              "white white",
+              "black green",
+              "green white"
+            ],
+            "2": [
+              "white yellow",
+              "blue blue",
+              "blue white",
+              "black black yellow",
+              "black blue",
+              "red black green",
+              "red white yellow",
+              "yellow white blue",
+              "blue white green",
+              "green white yellow",
+              "yellow blue",
+              "red yellow",
+              "white white",
+              "white yellow yellow",
+              "yellow green",
+              "yellow black green",
+              "red yellow",
+              "blue red green",
+              "blue blue yellow",
+              "red red red",
+              "blue blue",
+              "black yellow",
+              "black yellow red",
+              "black white",
+              "white red yellow",
+              "white green green",
+              "black green yellow",
+              "green white",
+              "blue white red",
+              "black green",
+              "yellow red green",
+              "white green red",
+              "yellow red",
+              "blue yellow yellow",
+              "black black",
+              "blue yellow white",
+              "red black",
+              "green blue",
+              "yellow red white",
+              "yellow yellow yellow"
+            ],
+            "3": [
+              "black red red",
+              "yellow blue white red",
+              "yellow black red red",
+              "green green white",
+              "blue yellow black green",
+              "red blue red",
+              "black red blue",
+              "white white black yellow",
+              "white green yellow",
+              "black black green",
+              "yellow green green",
+              "black black red white",
+              "red white white green",
+              "yellow red green black",
+              "red white black white",
+              "black green white yellow",
+              "black red white blue",
+              "red green white",
+              "black black red black",
+              "white blue yellow",
+              "white red green blue",
+              "blue white red white",
+              "yellow black black blue",
+              "black green green green",
+              "black white red",
+              "yellow black green blue",
+              "red red blue",
+              "green yellow green",
+              "white white white yellow",
+              "green white white red",
+              "green red red",
+              "blue green black",
+              "blue red yellow red",
+              "yellow yellow green",
+              "white blue white",
+              "black yellow blue",
+              "black yellow white",
+              "red blue red blue",
+              "black yellow yellow red",
+              "yellow red white green"
+            ],
+            "4": [
+              "red blue black yellow green",
+              "green white blue black",
+              "red white green black",
+              "blue red white white green",
+              "red green blue red",
+              "yellow black black white",
+              "red blue red green black",
+              "yellow red black black",
+              "black green yellow white blue",
+              "black red red blue",
+              "black red white red",
+              "yellow red white white",
+              "yellow white yellow white",
+              "yellow yellow red black",
+              "yellow yellow yellow red blue",
+              "red white blue green black",
+              "green black yellow green",
+              "red blue yellow red blue",
+              "white green green green blue",
+              "white green black red black",
+              "blue green red white yellow",
+              "yellow green yellow white yellow",
+              "yellow red blue red",
+              "white black green black",
+              "red white blue yellow",
+              "blue white black blue",
+              "white white yellow blue black",
+              "yellow white white green white",
+              "white yellow blue white",
+              "black black blue black yellow",
+              "black blue red white",
+              "white blue yellow black",
+              "green yellow red blue white",
+              "black red blue blue",
+              "yellow yellow white yellow",
+              "black blue yellow white",
+              "blue green green yellow",
+              "blue blue yellow black",
+              "blue red white blue green",
+              "white blue red yellow"
+            ]
+          },
+          "contexts": {
+            "1": [
+              [
+                "green red blue",
+                "yellow yellow blue",
+                "green green red black"
+              ],
+              [
+                "red white blue blue green",
+                "red yellow",
+                "yellow yellow"
+              ],
+              [
+                "blue green red black",
+                "blue red red yellow",
+                "black green blue red blue"
+              ],
+              [
+                "blue yellow red green",
+                "yellow green",
+                "green white yellow"
+              ],
+              [
+                "yellow blue yellow",
+                "blue black",
+                "black"
+              ],
+              [
+                "white black blue yellow white",
+                "yellow yellow white",
+                "yellow black white"
+              ],
+              [
+                "yellow",
+                "red blue white white",
+                "blue white blue red red"
+              ],
+              [
+                "black white blue blue",
+                "black white",
+                "red yellow blue blue"
+              ],
+              [
+                "blue blue",
+                "red black green",
+                "red blue yellow"
+              ],
+              [
+                "white green red white black",
+                "green blue green green",
+                "red red yellow yellow white"
+              ],
+              [
+                "white white",
+                "blue blue",
+                "white white yellow black green"
+              ],
+              [
+                "yellow white black",
+                "black blue black",
+                "black white"
+              ],
+              [
+                "black white red black",
+                "white white",
+                "black"
+              ],
+              [
+                "red green red red white",
+                "white",
+                "blue white yellow yellow yellow"
+              ],
+              [
+                "red blue red",
+                "red blue black",
+                "yellow black black white"
+              ],
+              [
+                "black white",
+                "blue black white green red",
+                "black red"
+              ],
+              [
+                "blue black",
+                "green green",
+                "green blue"
+              ],
+              [
+                "blue red",
+                "yellow yellow black",
+                "blue"
+              ],
+              [
+                "yellow",
+                "blue black blue",
+                "blue green blue black white"
+              ],
+              [
+                "yellow",
+                "yellow",
+                "yellow green green yellow"
+              ],
+              [
+                "yellow green",
+                "yellow white blue blue",
+                "white green red"
+              ],
+              [
+                "blue red yellow red",
+                "green yellow white",
+                "blue red"
+              ],
+              [
+                "blue",
+                "green red green blue yellow",
+                "black white"
+              ],
+              [
+                "green yellow yellow",
+                "blue blue yellow",
+                "yellow black"
+              ],
+              [
+                "blue blue",
+                "blue",
+                "red black blue"
+              ],
+              [
+                "red blue",
+                "white green",
+                "red red black"
+              ],
+              [
+                "blue blue",
+                "blue blue white green",
+                "red white white white"
+              ],
+              [
+                "yellow black",
+                "white blue",
+                "yellow yellow black black"
+              ],
+              [
+                "yellow",
+                "blue green blue",
+                "green black white blue"
+              ],
+              [
+                "yellow blue black green blue",
+                "green",
+                "white green green black blue"
+              ],
+              [
+                "red yellow blue blue yellow",
+                "black black yellow yellow black",
+                "blue green"
+              ],
+              [
+                "green green green green",
+                "black",
+                "yellow red yellow"
+              ],
+              [
+                "white blue red white blue",
+                "blue blue green yellow blue",
+                "white black white blue white"
+              ],
+              [
+                "white red white",
+                "black black yellow blue",
+                "yellow"
+              ],
+              [
+                "white white blue blue white",
+                "red black red",
+                "blue blue yellow green red"
+              ],
+              [
+                "green yellow red",
+                "red yellow yellow white",
+                "red white green yellow"
+              ],
+              [
+                "red black white",
+                "green black",
+                "red green black black"
+              ],
+              [
+                "yellow blue",
+                "green green",
+                "blue blue"
+              ],
+              [
+                "red yellow blue",
+                "red yellow green green",
+                "white red yellow green"
+              ],
+              [
+                "yellow",
+                "yellow",
+                "blue"
+              ]
+            ],
+            "2": [
+              [
+                "black white",
+                "white red blue green red",
+                "green"
+              ],
+              [
+                "blue",
+                "white green red white",
+                "green white black"
+              ],
+              [
+                "yellow black black blue",
+                "blue yellow",
+                "blue yellow"
+              ],
+              [
+                "blue",
+                "yellow white",
+                "blue black green"
+              ],
+              [
+                "red green white",
+                "green red red green yellow",
+                "black yellow black"
+              ],
+              [
+                "yellow green white green",
+                "yellow",
+                "yellow red green black"
+              ],
+              [
+                "red blue",
+                "red black white black",
+                "red"
+              ],
+              [
+                "black red red",
+                "red green",
+                "black red white blue"
+              ],
+              [
+                "green yellow red white blue",
+                "white blue blue",
+                "blue"
+              ],
+              [
+                "yellow",
+                "green white white",
+                "green"
+              ],
+              [
+                "blue white yellow black red",
+                "red black green black green",
+                "black"
+              ],
+              [
+                "white",
+                "green red green blue black",
+                "red green white yellow blue"
+              ],
+              [
+                "black blue blue",
+                "green red white red",
+                "red blue"
+              ],
+              [
+                "green white yellow black",
+                "blue white yellow white green",
+                "green white white"
+              ],
+              [
+                "red green yellow",
+                "yellow red blue",
+                "green black blue blue"
+              ],
+              [
+                "red",
+                "yellow green blue",
+                "white black"
+              ],
+              [
+                "black blue red blue green",
+                "blue",
+                "black yellow"
+              ],
+              [
+                "yellow green",
+                "red white black",
+                "yellow black blue white yellow"
+              ],
+              [
+                "blue yellow black yellow green",
+                "blue black",
+                "green black black"
+              ],
+              [
+                "red green",
+                "green",
+                "green green red yellow white"
+              ],
+              [
+                "blue",
+                "black white black",
+                "black white yellow red"
+              ],
+              [
+                "blue red yellow green",
+                "yellow green",
+                "blue blue green"
+              ],
+              [
+                "green black black white green",
+                "red red green white",
+                "white white black white black"
+              ],
+              [
+                "blue red",
+                "red green black blue",
+                "red green blue white"
+              ],
+              [
+                "white black",
+                "blue white white",
+                "green black"
+              ],
+              [
+                "white red",
+                "red white green black",
+                "green red green blue"
+              ],
+              [
+                "blue black",
+                "yellow green white",
+                "yellow"
+              ],
+              [
+                "yellow blue white yellow green",
+                "blue yellow",
+                "black"
+              ],
+              [
+                "green",
+                "yellow red red",
+                "green blue white"
+              ],
+              [
+                "blue blue white",
+                "green red",
+                "red"
+              ],
+              [
+                "yellow white blue green green",
+                "yellow white red yellow",
+                "black green green blue yellow"
+              ],
+              [
+                "yellow green black red white",
+                "blue green black red white",
+                "yellow green blue blue"
+              ],
+              [
+                "black yellow white",
+                "green",
+                "yellow"
+              ],
+              [
+                "yellow blue green",
+                "green yellow yellow blue red",
+                "white"
+              ],
+              [
+                "blue yellow black black yellow",
+                "black green black",
+                "white black green"
+              ],
+              [
+                "black red black yellow white",
+                "white yellow white",
+                "yellow black green"
+              ],
+              [
+                "black yellow black green yellow",
+                "black blue green black black",
+                "red white white green"
+              ],
+              [
+                "red blue red white",
+                "black black white",
+                "blue white yellow red blue"
+              ],
+              [
+                "green white white",
+                "blue green yellow black black",
+                "red red"
+              ],
+              [
+                "green",
+                "red white black red",
+                "red blue"
+              ]
+            ],
+            "3": [
+              [
+                "blue yellow",
+                "white black",
+                "green black blue black"
+              ],
+              [
+                "red green blue green green",
+                "blue blue yellow blue",
+                "blue black blue yellow"
+              ],
+              [
+                "blue red",
+                "yellow white blue yellow yellow",
+                "blue red white yellow blue"
+              ],
+              [
+                "green yellow black black",
+                "black",
+                "black yellow green green black"
+              ],
+              [
+                "red white blue yellow",
+                "red black black yellow green",
+                "red red"
+              ],
+              [
+                "yellow yellow white blue",
+                "yellow white white",
+                "green"
+              ],
+              [
+                "white green black",
+                "green white blue blue white",
+                "white white"
+              ],
+              [
+                "green yellow",
+                "black black",
+                "white red red white red"
+              ],
+              [
+                "green black",
+                "red blue white blue",
+                "green white blue black"
+              ],
+              [
+                "yellow black red white",
+                "red white black",
+                "blue yellow red blue"
+              ],
+              [
+                "green red red black white",
+                "yellow green",
+                "yellow green"
+              ],
+              [
+                "red black yellow red",
+                "blue white white green yellow",
+                "yellow yellow white blue white"
+              ],
+              [
+                "green white",
+                "red",
+                "green white blue"
+              ],
+              [
+                "red",
+                "blue white white yellow blue",
+                "red green black white black"
+              ],
+              [
+                "red black yellow red yellow",
+                "white",
+                "white red white blue white"
+              ],
+              [
+                "red black yellow yellow",
+                "blue white black blue white",
+                "black blue"
+              ],
+              [
+                "white",
+                "yellow red green green red",
+                "blue black yellow blue"
+              ],
+              [
+                "black black black",
+                "green black yellow",
+                "white green green"
+              ],
+              [
+                "black yellow blue",
+                "red black white green",
+                "blue"
+              ],
+              [
+                "black",
+                "blue white red blue",
+                "blue blue black yellow red"
+              ],
+              [
+                "yellow black",
+                "blue green blue green green",
+                "green blue black blue"
+              ],
+              [
+                "yellow blue red blue red",
+                "green white blue green blue",
+                "yellow"
+              ],
+              [
+                "white yellow black green",
+                "yellow",
+                "yellow yellow"
+              ],
+              [
+                "white black red white green",
+                "green black green white blue",
+                "blue green"
+              ],
+              [
+                "yellow yellow green",
+                "white green black",
+                "black yellow white white"
+              ],
+              [
+                "green red white black green",
+                "green green",
+                "blue"
+              ],
+              [
+                "yellow red white yellow green",
+                "green red green",
+                "blue yellow green black"
+              ],
+              [
+                "blue",
+                "green red yellow",
+                "blue white red blue"
+              ],
+              [
+                "black green yellow white green",
+                "yellow green",
+                "white green"
+              ],
+              [
+                "green yellow",
+                "green green black blue",
+                "black"
+              ],
+              [
+                "blue black green white",
+                "red white green green white",
+                "blue green black"
+              ],
+              [
+                "blue white white",
+                "green black blue",
+                "red white blue red green"
+              ],
+              [
+                "white",
+                "blue black",
+                "yellow white yellow black"
+              ],
+              [
+                "white black",
+                "yellow blue blue white",
+                "green red"
+              ],
+              [
+                "white white green green black",
+                "blue white green",
+                "blue yellow yellow black"
+              ],
+              [
+                "red black",
+                "blue",
+                "green blue black"
+              ],
+              [
+                "blue black white yellow",
+                "white red blue yellow",
+                "red black red red"
+              ],
+              [
+                "green yellow green green white",
+                "green green black",
+                "green yellow blue black yellow"
+              ],
+              [
+                "red black black yellow",
+                "black",
+                "red green blue green black"
+              ],
+              [
+                "red black white",
+                "yellow red blue white",
+                "yellow black yellow red black"
+              ]
+            ],
+            "4": [
+              [
+                "white white red blue",
+                "yellow blue green green white",
+                "white blue black blue"
+              ],
+              [
+                "green red red blue",
+                "green yellow",
+                "yellow black white black green"
+              ],
+              [
+                "black red",
+                "green red",
+                "blue red"
+              ],
+              [
+                "white yellow red white red",
+                "yellow black white",
+                "white blue"
+              ],
+              [
+                "red",
+                "white red blue",
+                "blue green yellow"
+              ],
+              [
+                "blue green blue black",
+                "green blue",
+                "blue white green black"
+              ],
+              [
+                "black black",
+                "yellow",
+                "white"
+              ],
+              [
+                "white black black",
+                "black green blue",
+                "green red green black"
+              ],
+              [
+                "black white black yellow yellow",
+                "green yellow blue green blue",
+                "blue red black blue green"
+              ],
+              [
+                "black red green red black",
+                "blue green red",
+                "red black yellow yellow green"
+              ],
+              [
+                "blue yellow",
+                "white blue green yellow blue",
+                "blue white red white"
+              ],
+              [
+                "red yellow white",
+                "red",
+                "red green yellow red green"
+              ],
+              [
+                "red blue green",
+                "yellow",
+                "black blue yellow"
+              ],
+              [
+                "green",
+                "red",
+                "white yellow red blue white"
+              ],
+              [
+                "white green yellow blue",
+                "black blue red",
+                "red white"
+              ],
+              [
+                "green green blue black white",
+                "blue yellow",
+                "yellow black white green"
+              ],
+              [
+                "black green",
+                "yellow white yellow",
+                "red"
+              ],
+              [
+                "green red green yellow blue",
+                "yellow black",
+                "red white"
+              ],
+              [
+                "green yellow blue green black",
+                "yellow green blue",
+                "yellow yellow white yellow yellow"
+              ],
+              [
+                "black",
+                "white red yellow",
+                "black green black"
+              ],
+              [
+                "red",
+                "white white blue black blue",
+                "black"
+              ],
+              [
+                "blue yellow blue",
+                "white green",
+                "white black blue white"
+              ],
+              [
+                "blue",
+                "yellow white green yellow white",
+                "red blue white yellow"
+              ],
+              [
+                "white",
+                "green",
+                "green black green white"
+              ],
+              [
+                "black black red white blue",
+                "black white green green",
+                "blue black blue white"
+              ],
+              [
+                "red yellow black",
+                "black",
+                "green green white yellow green"
+              ],
+              [
+                "yellow yellow yellow",
+                "white blue red black",
+                "green yellow red yellow yellow"
+              ],
+              [
+                "blue",
+                "red yellow green white",
+                "blue"
+              ],
+              [
+                "yellow blue red red",
+                "white black red",
+                "white yellow green white blue"
+              ],
+              [
+                "green",
+                "blue",
+                "blue yellow white"
+              ],
+              [
+                "yellow blue yellow white",
+                "yellow green blue white green",
+                "blue yellow"
+              ],
+              [
+                "green blue blue",
+                "yellow red",
+                "yellow blue red blue"
+              ],
+              [
+                "green",
+                "green blue",
+                "white black black red blue"
+              ],
+              [
+                "red red black black red",
+                "white blue green red",
+                "yellow black blue black black"
+              ],
+              [
+                "white red blue green",
+                "yellow yellow red red",
+                "white white red green white"
+              ],
+              [
+                "blue white red blue blue",
+                "blue white",
+                "black black red"
+              ],
+              [
+                "white",
+                "white",
+                "blue red"
+              ],
+              [
+                "white green black green green",
+                "yellow black blue red green",
+                "white yellow red"
+              ],
+              [
+                "green",
+                "white red white yellow",
+                "green yellow black yellow"
+              ],
+              [
+                "black yellow blue red green",
+                "blue green",
+                "yellow black yellow"
+              ]
+            ]
+          },
+          "max_context_token_length": 5,
+          "accepted_targets": {
+            "1": [
+              23,
+              5,
+              28,
+              36,
+              30,
+              37,
+              22,
+              17,
+              33,
+              25,
+              26,
+              40,
+              3,
+              27,
+              2,
+              7,
+              1,
+              17,
+              31,
+              35,
+              1,
+              21,
+              37,
+              28,
+              15,
+              16,
+              34,
+              33,
+              23,
+              29,
+              16,
+              3,
+              36,
+              24,
+              23,
+              39,
+              22,
+              36,
+              37,
+              13
+            ],
+            "2": [
+              95,
+              82,
+              88,
+              101,
+              86,
+              103,
+              117,
+              104,
+              112,
+              114,
+              96,
+              86,
+              94,
+              101,
+              93,
+              110,
+              87,
+              106,
+              118,
+              102,
+              98,
+              95,
+              115,
+              96,
+              102,
+              114,
+              116,
+              82,
+              110,
+              99,
+              116,
+              105,
+              96,
+              113,
+              94,
+              118,
+              87,
+              93,
+              104,
+              111
+            ],
+            "3": [
+              996,
+              1018,
+              1015,
+              989,
+              1008,
+              980,
+              990,
+              1015,
+              985,
+              984,
+              997,
+              1012,
+              1019,
+              1014,
+              1010,
+              1007,
+              1003,
+              982,
+              1018,
+              996,
+              1018,
+              1013,
+              1010,
+              1000,
+              981,
+              1016,
+              995,
+              993,
+              1002,
+              1007,
+              991,
+              991,
+              1010,
+              992,
+              988,
+              986,
+              988,
+              1016,
+              1002,
+              1013
+            ],
+            "4": [
+              10005,
+              9986,
+              9997,
+              10008,
+              9980,
+              9987,
+              10006,
+              9984,
+              10003,
+              9981,
+              9996,
+              9982,
+              9988,
+              9991,
+              10012,
+              10011,
+              9992,
+              10011,
+              10013,
+              10009,
+              10016,
+              10016,
+              9980,
+              9984,
+              9991,
+              9989,
+              10014,
+              10001,
+              9982,
+              10019,
+              9995,
+              9983,
+              10004,
+              9987,
+              9981,
+              9985,
+              9999,
+              9983,
+              10015,
+              9999
+            ]
+          }
+        },
+        "samples": [
+          {
+            "group": 1,
+            "target": 23,
+            "prompt": "green red blue=green red blue,yellow yellow blue=yellow yellow blue,green green red black=green green red black,blue white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 5,
+            "prompt": "red white blue blue green=red white blue blue green,red yellow=red yellow,yellow yellow=yellow yellow,yellow=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 28,
+            "prompt": "blue green red black=blue green red black,blue red red yellow=blue red red yellow,black green blue red blue=black green blue red blue,yellow black=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 36,
+            "prompt": "blue yellow red green=blue yellow red green,yellow green=yellow green,green white yellow=green white yellow,yellow white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 30,
+            "prompt": "yellow blue yellow=yellow blue yellow,blue black=blue black,black=black,red green=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 37,
+            "prompt": "white black blue yellow white=white black blue yellow white,yellow yellow white=yellow yellow white,yellow black white=yellow black white,yellow white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 22,
+            "prompt": "blue yellow green=blue yellow green,green=green,white green yellow black=white green yellow black,green green=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 22,
+            "prompt": "yellow=yellow,red blue white white=red blue white white,blue white blue red red=blue white blue red red,green blue=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 17,
+            "prompt": "black white blue blue=black white blue blue,black white=black white,red yellow blue blue=red yellow blue blue,blue white=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 33,
+            "prompt": "blue blue=blue blue,red black green=red black green,red blue yellow=red blue yellow,green red=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 25,
+            "prompt": "white green red white black=white green red white black,green blue green green=green blue green green,red red yellow yellow white=red red yellow yellow white,white red=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 26,
+            "prompt": "white white=white white,blue blue=blue blue,white white yellow black green=white white yellow black green,green black=",
+            "starts_with_bos": false,
+            "ends_with_equals_token": true,
+            "last_token_id": 47,
+            "last_token_text": "=",
+            "target_token_ids": []
+          }
+        ]
+      },
+      "rho": 0.41445542073389324,
+      "beta": 0.19082210388571022,
+      "explained_variance": 0.24485111658810316,
+      "r2_beta": -0.8752606247293413,
+      "r2_beta_log": 0.5147415010855543,
+      "beta_scale": 12.126636779307958,
+      "group_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "group_means_pc1": [
+        -2.1082023307238478,
+        -1.193858219175762,
+        1.6343832344435065,
+        1.6676773154561004
+      ],
+      "group_gaps_pc1": [
+        0.9143441115480857,
+        2.8282414536192686,
+        0.0332940810125939
+      ],
+      "spacing_positions": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    }
+  ],
+  "summary": {
+    "explained_variance_mean": 0.24075632293357105,
+    "explained_variance_std": 0.007192393384861621,
+    "rho_mean": 0.4643604549836419,
+    "rho_std": 0.08153444633961078,
+    "beta_mean": 0.5885597237303276,
+    "beta_std": 0.2820476276446999,
+    "r2_beta_mean": 0.14604785601976222,
+    "r2_beta_std": 0.7232947978058103,
+    "r2_beta_log_mean": 0.5887478590965683,
+    "r2_beta_log_std": 0.12424364506465774
+  },
+  "frozen_layer_source": {
+    "selection_seeds": [
+      42,
+      43,
+      44
+    ],
+    "evaluation_seeds": [
+      45,
+      46,
+      47
+    ],
+    "experiment": "letters_related",
+    "layer": 5
+  }
+}

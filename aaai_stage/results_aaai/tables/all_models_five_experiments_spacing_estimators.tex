@@ -1,0 +1,232 @@
+\begin{longtable}{@{}llcrr@{}}
+\caption{Scaling factors for all model and control-experiment combinations at their frozen joint-selected layers. $\beta_{\mathrm{expo}}$ is obtained by direct nonlinear least squares in raw gap space, whereas $\beta_{\log}$ is obtained by OLS in log-gap space. Values are mean $\pm$ standard deviation over evaluation seeds 45--47.}
+\label{tab:all-models-five-experiments-spacing-estimators}\\
+\toprule
+Model & Experiment & $L^*$ & $\beta_{\mathrm{expo}}$ & $\beta_{\log}$ \\
+\midrule
+\endfirsthead
+\toprule
+Model & Experiment & $L^*$ & $\beta_{\mathrm{expo}}$ & $\beta_{\log}$ \\
+\midrule
+\endhead
+Falcon-RW-1B & Numerals, independent contexts & 8 & $0.73\pm0.06$ & $0.62\pm0.05$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 8 & $0.74\pm0.07$ & $0.60\pm0.08$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 10 & $1.49\pm0.23$ & $5.99\pm6.69$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 10 & $1.35\pm0.04$ & $3.33\pm1.37$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 3 & $1.33\pm0.12$ & $2.34\pm0.32$ \\
+\midrule
+Falcon-RW-7B & Numerals, independent contexts & 16 & $0.90\pm0.10$ & $0.86\pm0.12$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 16 & $0.88\pm0.04$ & $0.80\pm0.06$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 13 & $1.66\pm0.36$ & $4.54\pm2.75$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 15 & $1.76\pm0.39$ & $8.40\pm10.88$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 4 & $1.67\pm0.33$ & $2.67\pm1.53$ \\
+\midrule
+INCITE-3B & Numerals, independent contexts & 16 & $0.94\pm0.05$ & $0.92\pm0.06$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 16 & $0.94\pm0.04$ & $0.90\pm0.05$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 15 & $2.67\pm1.51$ & $3.79\pm2.52$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 5 & $1.53\pm0.32$ & $1.68\pm0.13$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 1 & $1.38\pm0.20$ & $1.70\pm0.50$ \\
+\midrule
+INCITE-7B & Numerals, independent contexts & 11 & $0.93\pm0.07$ & $0.89\pm0.09$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 11 & $0.92\pm0.07$ & $0.88\pm0.10$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 17 & $2.27\pm1.21$ & $4.59\pm2.14$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 17 & $1.54\pm0.42$ & $1.89\pm0.47$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 1 & $1.27\pm0.06$ & $1.50\pm0.24$ \\
+\midrule
+OLMo-7B-2T & Numerals, independent contexts & 20 & $1.37\pm0.07$ & $2.00\pm0.43$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 20 & $1.28\pm0.07$ & $1.66\pm0.17$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 4 & $2.09\pm0.83$ & $6.69\pm5.00$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 4 & $1.64\pm0.32$ & $2.43\pm0.34$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 1 & $2.11\pm0.63$ & $3.91\pm2.19$ \\
+\midrule
+OLMo-7B-Twin-2T & Numerals, independent contexts & 13 & $1.34\pm0.10$ & $1.85\pm0.52$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 13 & $1.30\pm0.04$ & $1.72\pm0.12$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 5 & $2.04\pm0.49$ & $2.60\pm0.29$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 5 & $1.67\pm0.47$ & $2.05\pm0.35$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 5 & $1.76\pm0.29$ & $7.15\pm7.61$ \\
+\midrule
+StarCoderBase-1B & Numerals, independent contexts & 12 & $2.04\pm0.42$ & $8.19\pm9.49$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 11 & $1.86\pm0.27$ & $3.35\pm0.82$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 9 & $0.98\pm0.32$ & $0.99\pm0.28$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 7 & $0.72\pm0.14$ & $0.70\pm0.05$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 1 & $0.86\pm0.16$ & $0.85\pm0.16$ \\
+\midrule
+StarCoderBase-3B & Numerals, independent contexts & 14 & $2.05\pm0.32$ & $5.36\pm3.23$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 14 & $1.92\pm0.27$ & $4.99\pm1.53$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 16 & $0.82\pm0.11$ & $0.80\pm0.11$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 13 & $0.77\pm0.19$ & $0.75\pm0.17$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 3 & $0.91\pm0.08$ & $0.61\pm0.44$ \\
+\midrule
+StarCoderBase-7B & Numerals, independent contexts & 14 & $1.55\pm0.12$ & $2.82\pm1.26$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 14 & $1.45\pm0.11$ & $2.19\pm0.28$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 14 & $0.84\pm0.09$ & $0.82\pm0.08$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 6 & $0.77\pm0.15$ & $0.79\pm0.09$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 3 & $0.92\pm0.41$ & $0.98\pm0.29$ \\
+\midrule
+StarCoderBase-15.5B & Numerals, independent contexts & 12 & $1.64\pm0.12$ & $2.35\pm0.63$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 12 & $1.53\pm0.15$ & $1.99\pm0.19$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 13 & $0.78\pm0.13$ & $0.75\pm0.10$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 13 & $0.79\pm0.06$ & $0.74\pm0.03$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 5 & $0.78\pm0.08$ & $0.59\pm0.35$ \\
+\midrule
+OpenLLaMA-3B & Numerals, independent contexts & 9 & $0.74\pm0.09$ & $0.58\pm0.10$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 2 & $0.75\pm0.08$ & $0.71\pm0.07$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 13 & $0.97\pm0.09$ & $0.94\pm0.13$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 13 & $1.04\pm0.16$ & $1.06\pm0.19$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 8 & $0.69\pm0.20$ & $0.66\pm0.21$ \\
+\midrule
+OpenLLaMA-7B & Numerals, independent contexts & 7 & $0.63\pm0.06$ & $0.51\pm0.04$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 7 & $0.65\pm0.08$ & $0.51\pm0.07$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 17 & $0.87\pm0.06$ & $0.86\pm0.09$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 14 & $0.96\pm0.08$ & $0.96\pm0.08$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 9 & $0.55\pm0.15$ & $0.41\pm0.23$ \\
+\midrule
+OpenLLaMA-13B & Numerals, independent contexts & 5 & $0.77\pm0.06$ & $0.70\pm0.04$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 5 & $0.77\pm0.06$ & $0.69\pm0.06$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 19 & $0.95\pm0.05$ & $0.95\pm0.05$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 17 & $1.01\pm0.13$ & $1.01\pm0.14$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 17 & $0.99\pm0.10$ & $0.99\pm0.14$ \\
+\midrule
+LLM360/Amber & Numerals, independent contexts & 4 & $0.86\pm0.05$ & $0.83\pm0.03$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 4 & $0.86\pm0.08$ & $0.82\pm0.09$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 17 & $1.11\pm0.03$ & $1.16\pm0.04$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 17 & $0.96\pm0.17$ & $0.92\pm0.19$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 4 & $1.02\pm0.38$ & $1.16\pm0.48$ \\
+\midrule
+LLM360/Crystal & Numerals, independent contexts & 7 & $0.98\pm0.07$ & $0.98\pm0.14$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 7 & $0.97\pm0.04$ & $0.93\pm0.09$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 7 & $0.97\pm0.04$ & $0.97\pm0.04$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 7 & $0.84\pm0.09$ & $0.80\pm0.13$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 12 & $0.63\pm0.14$ & $0.59\pm0.23$ \\
+\midrule
+LLM360/K2 & Numerals, independent contexts & 13 & $0.83\pm0.08$ & $0.81\pm0.07$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 13 & $0.85\pm0.09$ & $0.82\pm0.10$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 13 & $0.94\pm0.18$ & $0.93\pm0.15$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 80 & $0.63\pm0.25$ & $0.60\pm0.29$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 22 & $0.85\pm0.10$ & $0.81\pm0.13$ \\
+\midrule
+OLMo-3-32B & Numerals, independent contexts & 26 & $1.48\pm0.07$ & $1.79\pm0.14$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 6 & $0.50\pm0.10$ & $0.24\pm0.04$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 9 & $1.86\pm0.40$ & $5.28\pm3.80$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 9 & $1.86\pm0.52$ & $3.35\pm1.21$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 1 & $1.78\pm0.37$ & $3.29\pm0.90$ \\
+\midrule
+BTLM-3B-8K & Numerals, independent contexts & 14 & $0.99\pm0.02$ & $0.99\pm0.03$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 12 & $1.01\pm0.03$ & $1.01\pm0.06$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 16 & $1.50\pm0.04$ & $2.77\pm0.88$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 16 & $1.30\pm0.21$ & $1.77\pm0.57$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 3 & $1.34\pm0.26$ & $2.04\pm0.84$ \\
+\midrule
+LLM-JP-3-1.8B & Numerals, independent contexts & 6 & $0.73\pm0.08$ & $0.69\pm0.07$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 6 & $0.74\pm0.07$ & $0.69\pm0.07$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 3 & $0.14\pm0.08$ & $0.21\pm0.04$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 3 & $0.10\pm0.04$ & $0.19\pm0.13$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 6 & $0.17\pm0.03$ & $0.12\pm0.04$ \\
+\midrule
+LLM-JP-3-3.7B & Numerals, independent contexts & 5 & $0.52\pm0.05$ & $0.30\pm0.05$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 5 & $0.53\pm0.07$ & $0.35\pm0.03$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 12 & $0.21\pm0.15$ & $0.39\pm0.06$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 8 & $0.06\pm0.03$ & $0.22\pm0.18$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 4 & $0.14\pm0.05$ & $0.17\pm0.11$ \\
+\midrule
+LLM-JP-3-7.2B & Numerals, independent contexts & 13 & $0.87\pm0.05$ & $0.81\pm0.06$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 13 & $0.89\pm0.02$ & $0.84\pm0.02$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 14 & $0.12\pm0.04$ & $0.30\pm0.07$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 14 & $0.10\pm0.03$ & $0.12\pm0.07$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 4 & $0.21\pm0.04$ & $0.09\pm0.04$ \\
+\midrule
+LLM-JP-3-13B & Numerals, independent contexts & 19 & $1.13\pm0.06$ & $1.29\pm0.17$ \\*
+\cmidrule(lr){2-5}
+ & Numerals, paired contexts & 19 & $1.05\pm0.07$ & $1.09\pm0.11$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, independent contexts & 19 & $0.09\pm0.06$ & $0.21\pm0.05$ \\*
+\cmidrule(lr){2-5}
+ & Random letters, paired contexts & 19 & $0.14\pm0.07$ & $0.16\pm0.08$ \\*
+\cmidrule(lr){2-5}
+ & Related words & 5 & $0.20\pm0.06$ & $0.19\pm0.03$ \\
+\bottomrule
+\end{longtable}

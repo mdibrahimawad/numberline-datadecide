@@ -1,0 +1,58 @@
+[jobs] 1: exit 0 (161s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 2: exit 0 (144s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-e
+[jobs] 1: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 2: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-e
+[jobs] 3: exit 0 (95s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-c4 --prot
+[jobs] 4: exit 0 (119s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-dolma-v1_
+[jobs] 14:21:48 1: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 14:21:49 2: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-e
+[jobs] 14:21:50 3: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-c4 --prot
+[jobs] 14:21:51 4: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-dolma-v1_
+[jobs] 14:23:12 5: exit 0 (54s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-refinedwe
+[jobs] 14:24:04 6: exit 0 (52s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-slimpajam
+[jobs] 14:26:42 7: exit 0 (51s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-the-pile 
+[jobs] 14:28:41 8: exit 0 (69s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-redpajama
+[jobs] 14:29:20 9: exit 0 (39s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 14:29:25 1: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 14:29:26 2: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-e
+[jobs] 14:29:27 3: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-c4 --prot
+[jobs] 14:29:28 4: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-dolma-v1_
+[jobs] 14:29:29 5: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-refinedwe
+[jobs] 14:29:30 6: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-slimpajam
+[jobs] 14:29:31 7: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-the-pile 
+[jobs] 14:29:32 8: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-redpajama
+[jobs] 14:29:33 9: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 14:30:13 10: exit 0 (40s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-e
+[jobs] 14:30:52 11: exit 0 (39s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-c4 --prot
+[jobs] 14:31:30 12: exit 0 (38s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-dolma-v1_
+[jobs] 14:32:08 13: exit 0 (38s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-refinedwe
+[jobs] 14:32:45 14: exit 0 (38s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-slimpajam
+[jobs] 14:33:23 15: exit 0 (38s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-the-pile 
+[jobs] 14:34:01 16: exit 0 (38s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-redpajama
+[jobs] 14:34:39 17: exit 1 (37s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model bigcode/starcoderbase-1b --protocol pa
+[jobs] 14:39:48 18: exit 1 (279s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model bigcode/starcoderbase-3b --protocol pa
+[jobs] 14:46:34 19: exit 1 (376s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model bigcode/starcoderbase-7b --protocol pa
+[jobs] 14:52:50 1: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 14:52:51 2: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-e
+[jobs] 14:52:51 3: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-c4 --prot
+[jobs] 14:52:52 4: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-dolma-v1_
+[jobs] 14:52:53 5: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-refinedwe
+[jobs] 14:52:53 6: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-slimpajam
+[jobs] 14:52:54 7: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-the-pile 
+[jobs] 14:52:54 8: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-redpajama
+[jobs] 14:52:55 9: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-v
+[jobs] 14:52:56 10: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-fineweb-e
+[jobs] 14:52:56 11: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-c4 --prot
+[jobs] 14:52:57 12: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-dolma-v1_
+[jobs] 14:52:57 13: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-refinedwe
+[jobs] 14:52:58 14: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-slimpajam
+[jobs] 14:52:59 15: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-the-pile 
+[jobs] 14:52:59 16: exit 0 (1s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model HuggingFaceFW/ablation-model-redpajama
+[jobs] 14:53:42 17: exit 0 (43s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model bigcode/starcoderbase-1b --protocol pa
+[jobs] 14:54:43 18: exit 0 (61s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model bigcode/starcoderbase-3b --protocol pa
+[jobs] 14:56:04 19: exit 0 (81s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model bigcode/starcoderbase-7b --protocol pa
+[jobs] 15:06:38 20: exit 0 (604s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model bigcode/starcoderbase --protocol paper
+[jobs] 15:10:01 21: exit 0 (202s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model allenai/Olmo-3-1125-32B --protocol pap
+[jobs] 15:12:25 22: exit 0 (144s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.probe run --model tiiuae/falcon-rw-1b --protocol paper -
+[jobs] 15:17:27 23: exit 0 (272s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model openlm-research/open_llama_7b --protoc
+[jobs] 15:18:54 24: exit 0 (87s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model LLM360/Amber --protocol paper --out /w

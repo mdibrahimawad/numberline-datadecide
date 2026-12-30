@@ -1,0 +1,12 @@
+{
+  "n_families": 4,
+  "n_models": 9,
+  "family_spearman_alpha_pca_beta": -1.0,
+  "family_spearman_alpha_pls_beta": -0.8,
+  "family_pearson_alpha_log10_pca_beta": -0.9842292715664587,
+  "family_pearson_alpha_log10_pls_beta": -0.9437527572424412,
+  "model_spearman_alpha_pca_beta": -0.9703951085339758,
+  "model_spearman_alpha_pls_beta": -0.7814686272264761,
+  "model_pearson_alpha_log10_pca_beta": -0.9609592857198823,
+  "model_pearson_alpha_log10_pls_beta": -0.8068162445997056
+}

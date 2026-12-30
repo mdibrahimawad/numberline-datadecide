@@ -1,0 +1,12 @@
+
+=== [28/50] 2026-10-28 15:54:31 cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model openlm-research/open_llama_13b --out /workspace/out --slow-tokenizer --backend hf --batch 16
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama.LlamaTokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565 - if you loaded a llama tokenizer from a GGUF file you can ignore this message
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 67.05it/s]
+{"0": 0.7333984375, "1": 0.69609375, "2": 0.690234375, "3": 0.7186848958333333, "4": 0.680078125} (3349s)
+=== exit 0 after 3359s
+
+=== [27/50] 2026-10-28 16:50:30 cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model openlm-research/open_llama_7b --out /workspace/out --slow-tokenizer --backend hf
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama.LlamaTokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565 - if you loaded a llama tokenizer from a GGUF file you can ignore this message
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 68.10it/s]

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrccc@{}}
+\toprule
+Model & Params (B) & Layer & $|\rho_s|$ & $\beta$ & Explained variance \\
+\midrule
+Qwen/Qwen2.5-32B & 32.5 & 7 & $0.823\pm0.006$ & $0.349\pm0.039$ & $0.417\pm0.010$ \\
+Qwen/Qwen2.5-72B & 72.7 & 80 & $0.220\pm0.043$ & $1.804\pm1.518$ & $0.604\pm0.013$ \\
+01-ai/Yi-1.5-34B & 34.0 & 7 & $0.986\pm0.001$ & $0.770\pm0.005$ & $0.663\pm0.011$ \\
+deepseek-ai/deepseek-llm-67b-base & 67.0 & 8 & $0.925\pm0.005$ & $1.796\pm0.136$ & $0.501\pm0.011$ \\
+tiiuae/falcon-40b & 42.0 & 17 & $0.856\pm0.018$ & $5.305\pm2.745$ & $0.456\pm0.009$ \\
+mistralai/Mixtral-8x7B-v0.1 & 46.7 & 14 & $0.887\pm0.011$ & $2.317\pm0.054$ & $0.425\pm0.010$ \\
+\bottomrule
+\end{tabular}}
+\caption{PCA number-line geometry for additional public base models with at least 32B total parameters. Values are mean $\pm$ standard deviation over seeds 42--44; the selected layer maximizes mean PCA explained variance. Mixtral reports total sparse-MoE parameters.}
+\label{tab:large-base-model-pca}
+\end{table*}

@@ -1,0 +1,6 @@
+[jobs] 1: exit 0 (3345s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s
+[jobs] 2: exit 0 (1185s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s
+[jobs] 3: exit 0 (946s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s
+[jobs] 4: exit 0 (773s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s
+[jobs] 5: exit 0 (517s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s
+[jobs] 6: exit 0 (551s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s

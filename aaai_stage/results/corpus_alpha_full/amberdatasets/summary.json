@@ -1,0 +1,11 @@
+{
+  "corpus": "AmberDatasets",
+  "method": "full_pass",
+  "tasks": 14040,
+  "documents": 614511360,
+  "decoded_tokens": 1259133776640,
+  "input_bytes": 7497894313326,
+  "integer_matches": 23676339133,
+  "alpha": -1.3839800439488488,
+  "r2": 0.8009344237782381
+}

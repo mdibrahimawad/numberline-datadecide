@@ -1,0 +1,7 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.94it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.72it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-10p-1B@step2500-seed-default in 6s on cuda
+[beta-fine] seed 45: 709 prompts kept (48016 tried) in 674s
+[beta-fine] seed 46: 721 prompts kept (48799 tried) in 675s
+[beta-fine] seed 47: 707 prompts kept (50422 tried) in 692s
+[beta-fine] falcon-and-cc-qc-10p: layer 5  beta_fine 0.276 (fit error 71%)  beta_coarse 0.508  beta_cont 0.405 (R2 0.91)  in 34.1 min
+[beta-fine] /workspace/out/datadecide/step2500-seed-default/summary.csv

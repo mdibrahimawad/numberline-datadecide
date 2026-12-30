@@ -1,0 +1,53 @@
+2026-10-28 14:29:24 prefetch HuggingFaceFW/ablation-model-fineweb-edu 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1603.94it/s]
+2026-10-28 14:29:25 prefetch HuggingFaceFW/ablation-model-c4 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2045.88it/s]
+2026-10-28 14:29:26 prefetch HuggingFaceFW/ablation-model-dolma-v1_6 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1868.91it/s]
+2026-10-28 14:29:27 prefetch HuggingFaceFW/ablation-model-refinedweb 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1816.01it/s]
+2026-10-28 14:29:28 prefetch HuggingFaceFW/ablation-model-slimpajama 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1830.57it/s]
+2026-10-28 14:29:29 prefetch HuggingFaceFW/ablation-model-the-pile 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1993.85it/s]
+2026-10-28 14:29:30 prefetch HuggingFaceFW/ablation-model-redpajama2 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2182.12it/s]
+2026-10-28 14:29:31 prefetch HuggingFaceFW/ablation-model-fineweb-v1 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1740.38it/s]
+2026-10-28 14:29:32 prefetch HuggingFaceFW/ablation-model-fineweb-edu 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1840.01it/s]
+2026-10-28 14:29:33 prefetch HuggingFaceFW/ablation-model-c4 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1463.85it/s]
+2026-10-28 14:30:13 prefetch HuggingFaceFW/ablation-model-dolma-v1_6 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2084.51it/s]
+2026-10-28 14:30:52 prefetch HuggingFaceFW/ablation-model-refinedweb 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1866.31it/s]
+2026-10-28 14:31:30 prefetch HuggingFaceFW/ablation-model-slimpajama 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1837.09it/s]
+2026-10-28 14:32:08 prefetch HuggingFaceFW/ablation-model-the-pile 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1810.91it/s]
+2026-10-28 14:32:45 prefetch HuggingFaceFW/ablation-model-redpajama2 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1454.15it/s]
+2026-10-28 14:33:23 prefetch bigcode/starcoderbase-1b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:05,  1.40it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:00<00:00,  8.07it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:20<00:02,  2.86s/it]Fetching 8 files: 100%|██████████| 8/8 [00:24<00:00,  3.06s/it]Fetching 8 files: 100%|██████████| 8/8 [00:24<00:00,  3.06s/it]
+2026-10-28 14:34:01 prefetch bigcode/starcoderbase-3b 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  80%|████████  | 8/10 [00:01<00:00,  5.44it/s]Fetching 10 files:  80%|████████  | 8/10 [00:20<00:05,  2.50s/it]2026-10-28 14:35:09 prefetch of bigcode/starcoderbase-3b killed after 30s grace
+2026-10-28 14:35:09 prefetch bigcode/starcoderbase-7b 
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files:  67%|██████▋   | 8/12 [00:01<00:00,  5.29it/s]Fetching 12 files:  75%|███████▌  | 9/12 [00:20<00:06,  2.22s/it]Fetching 12 files:  83%|████████▎ | 10/12 [00:36<00:07,  3.64s/it]Fetching 12 files:  92%|█████████▏| 11/12 [00:42<00:03,  3.82s/it]2026-10-28 14:40:19 prefetch of bigcode/starcoderbase-7b killed after 30s grace
+2026-10-28 14:40:19 prefetch bigcode/starcoderbase 
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files:  53%|█████▎    | 8/15 [00:04<00:03,  1.80it/s]Fetching 15 files:  73%|███████▎  | 11/15 [00:20<00:07,  1.82s/it]Fetching 15 files:  80%|████████  | 12/15 [00:22<00:05,  1.90s/it]Fetching 15 files:  93%|█████████▎| 14/15 [00:24<00:01,  1.72s/it]Fetching 15 files:  93%|█████████▎| 14/15 [00:40<00:02,  2.86s/it]2026-10-28 14:47:05 prefetch of bigcode/starcoderbase killed after 30s grace
+2026-10-28 14:47:05 prefetch allenai/Olmo-3-1125-32B 
+Fetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]Fetching 22 files:  14%|█▎        | 3/22 [00:10<01:03,  3.33s/it]Fetching 22 files:  18%|█▊        | 4/22 [00:12<00:57,  3.19s/it]Fetching 22 files:  23%|██▎       | 5/22 [00:13<00:46,  2.75s/it]Fetching 22 files:  27%|██▋       | 6/22 [00:15<00:42,  2.64s/it]Fetching 22 files:  32%|███▏      | 7/22 [00:17<00:36,  2.45s/it]Fetching 22 files:  36%|███▋      | 8/22 [00:18<00:32,  2.36s/it]Fetching 22 files:  41%|████      | 9/22 [00:20<00:30,  2.32s/it]Fetching 22 files:  45%|████▌     | 10/22 [00:22<00:26,  2.24s/it]Fetching 22 files:  50%|█████     | 11/22 [00:23<00:23,  2.09s/it]Fetching 22 files:  55%|█████▍    | 12/22 [00:23<00:19,  1.93s/it]Fetching 22 files:  59%|█████▉    | 13/22 [00:23<00:16,  1.82s/it]Fetching 22 files:  64%|██████▎   | 14/22 [00:23<00:13,  1.71s/it]Fetching 22 files:  68%|██████▊   | 15/22 [00:24<00:11,  1.61s/it]Fetching 22 files:  73%|███████▎  | 16/22 [00:24<00:09,  1.52s/it]Fetching 22 files:  82%|████████▏ | 18/22 [00:24<00:05,  1.36s/it]Fetching 22 files:  86%|████████▋ | 19/22 [00:40<00:06,  2.11s/it]2026-10-28 14:53:09 prefetch bigcode/starcoderbase-3b 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2397.43it/s]
+2026-10-28 14:53:52 prefetch bigcode/starcoderbase-7b 
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2045.75it/s]
+2026-10-28 14:54:53 prefetch bigcode/starcoderbase 
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files:  93%|█████████▎| 14/15 [00:10<00:00,  1.40it/s]2026-10-28 14:56:34 prefetch of bigcode/starcoderbase killed after 30s grace
+2026-10-28 14:56:44 prefetch allenai/Olmo-3-1125-32B 
+Fetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]Fetching 22 files:  86%|████████▋ | 19/22 [00:10<00:01,  1.90it/s]Fetching 22 files:  91%|█████████ | 20/22 [00:14<00:01,  1.38it/s]Fetching 22 files:  95%|█████████▌| 21/22 [00:15<00:00,  1.38it/s]Fetching 22 files: 100%|██████████| 22/22 [00:17<00:00,  1.29it/s]Fetching 22 files: 100%|██████████| 22/22 [00:17<00:00,  1.29it/s]
+2026-10-28 15:06:48 prefetch tiiuae/falcon-rw-1b 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  80%|████████  | 8/10 [00:01<00:00,  5.08it/s]Fetching 10 files: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it]
+2026-10-28 15:10:11 prefetch openlm-research/open_llama_7b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:06,  1.14it/s]Fetching 8 files:  62%|██████▎   | 5/8 [00:01<00:00,  4.97it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:20<00:06,  3.33s/it]Fetching 8 files:  88%|████████▊ | 7/8 [00:56<00:08,  8.08s/it]2026-10-28 15:12:55 prefetch of openlm-research/open_llama_7b killed after 30s grace
+2026-10-28 15:13:05 prefetch LLM360/Amber 
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:02<00:01,  3.98it/s]Fetching 14 files: 100%|██████████| 14/14 [00:16<00:00,  1.21s/it]

@@ -1,0 +1,27 @@
+[jobs] 1: exit 0 (1256s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s
+[jobs] 2: exit 0 (1300s) cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions s
+[jobs] 3: exit 0 (364s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-1B --revi
+[jobs] 4: exit 0 (360s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-code-1
+[jobs] 5: exit 0 (372s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-math-c
+[jobs] 6: exit 0 (360s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-reddit
+[jobs] 7: exit 0 (339s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-flan-1
+[jobs] 8: exit 0 (372s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_6plus-1B --
+[jobs] 9: exit 0 (345s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-c4-1B --revision s
+[jobs] 10: exit 0 (375s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-fineweb-pro-1B --r
+[jobs] 11: exit 0 (349s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-fineweb-edu-1B --r
+[jobs] 12: exit 0 (339s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-1B --revisi
+[jobs] 13: exit 0 (366s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-1B -
+[jobs] 14: exit 0 (338s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-1
+[jobs] 15: exit 0 (392s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-2
+[jobs] 16: exit 0 (348s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-o
+[jobs] 17: exit 0 (361s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-t
+[jobs] 18: exit 0 (338s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-1B -
+[jobs] 19: exit 0 (342s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-7
+[jobs] 20: exit 0 (342s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-7
+[jobs] 21: exit 0 (338s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-f
+[jobs] 22: exit 0 (6s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-f
+[jobs] 23: exit 0 (7s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-1
+[jobs] 24: exit 0 (6s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-2
+[jobs] 25: exit 0 (7s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-25p-
+[jobs] 26: exit 0 (7s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-50p-
+[jobs] 27: exit 0 (7s) cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-75p-

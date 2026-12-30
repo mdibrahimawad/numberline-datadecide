@@ -1,0 +1,33 @@
+% Requires:
+% \usepackage{tikz}
+% \usepackage{pgfplots}
+% \pgfplotsset{compat=1.18}
+
+\begin{tikzpicture}
+\begin{axis}[
+    width=7cm,
+    height=5.4cm,
+    title={Alpha--Beta Relation},
+    xlabel={$\alpha$ in $C(N)\propto N^{\alpha}$},
+    ylabel={PCA scaling factor $\beta$},
+    xmin=-1.46, xmax=-1.14,
+    ymode=log,
+    ymin=0.4, ymax=12,
+    grid=both,
+    tick align=inside,
+    tick pos=left,
+]
+\addplot+[
+    blue,
+    thick,
+    mark=*,
+    mark size=2.8pt,
+]
+coordinates {
+    (-1.4206, 0.68)
+    (-1.4004, 0.89)
+    (-1.2959, 1.61)
+    (-1.1820, 6.85)
+};
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+2026-10-28 15:58:10 prefetch allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B step69369-seed-default
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:03,  2.12it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00,  8.04it/s]Fetching 8 files: 100%|██████████| 8/8 [00:19<00:00,  2.38s/it]
+2026-10-28 16:03:38 prefetch allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B step69369-seed-default
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:03,  1.98it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00,  8.42it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:20<00:02,  2.86s/it]Fetching 8 files: 100%|██████████| 8/8 [00:22<00:00,  2.83s/it]Fetching 8 files: 100%|██████████| 8/8 [00:22<00:00,  2.83s/it]
+2026-10-28 16:08:43 prefetch allenai/DataDecide-dclm-baseline-qc-20p-1B step69369-seed-default
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:03,  2.29it/s]Fetching 8 files:  62%|██████▎   | 5/8 [00:00<00:00,  9.28it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:20<00:06,  3.33s/it]Fetching 8 files:  88%|████████▊ | 7/8 [00:23<00:03,  3.34s/it]Fetching 8 files: 100%|██████████| 8/8 [00:25<00:00,  3.20s/it]Fetching 8 files: 100%|██████████| 8/8 [00:25<00:00,  3.20s/it]
+2026-10-28 16:13:49 prefetch allenai/DataDecide-dclm-baseline-qc-10p-1B step69369-seed-default
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:03,  2.28it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00, 10.79it/s]Fetching 8 files: 100%|██████████| 8/8 [00:14<00:00,  1.79s/it]
+2026-10-28 16:18:54 prefetch allenai/DataDecide-dclm-baseline-qc-fw-10p-1B step69369-seed-default
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:02,  2.58it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:03<00:00,  2.06it/s]Fetching 8 files: 100%|██████████| 8/8 [00:10<00:00,  1.30s/it]
+2026-10-28 16:24:00 prefetch allenai/DataDecide-dclm-baseline-qc-fw-3p-1B step69369-seed-default
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:02,  2.50it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:04<00:00,  1.68it/s]Fetching 8 files: 100%|██████████| 8/8 [00:09<00:00,  1.13s/it]

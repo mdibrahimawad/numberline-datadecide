@@ -1,0 +1,8 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:35<00:35, 35.10s/it]Downloading shards: 100%|██████████| 2/2 [00:58<00:00, 28.51s/it]Downloading shards: 100%|██████████| 2/2 [00:58<00:00, 29.50s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.02it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.76it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.59it/s]
+[beta-fine] loaded allenai/DataDecide-fineweb-edu-1B@step35000-seed-default in 68s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1066 tried) in 22s
+[beta-fine] seed 46: 1000 prompts kept (1076 tried) in 15s
+[beta-fine] seed 47: 1000 prompts kept (1071 tried) in 15s
+[beta-fine] fineweb-edu: layer 9  beta_fine 0.918 (fit error 59%)  beta_coarse 0.848  beta_cont 0.875 (R2 0.92)  in 2.0 min
+[beta-fine] /workspace/out/datadecide/step35000-seed-default/summary.csv

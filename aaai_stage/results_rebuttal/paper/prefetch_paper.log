@@ -1,0 +1,79 @@
+2026-10-28 14:29:17 prefetch tiiuae/falcon-rw-7b 
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 2080.32it/s]
+2026-10-28 14:29:23 prefetch togethercomputer/RedPajama-INCITE-Base-3B-v1 
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2319.64it/s]
+2026-10-28 14:29:28 prefetch togethercomputer/RedPajama-INCITE-7B-Base 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2673.66it/s]
+2026-10-28 14:29:28 prefetch openlm-research/open_llama_3b 
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2339.27it/s]
+2026-10-28 14:29:29 prefetch openlm-research/open_llama_7b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2413.81it/s]
+2026-10-28 14:29:30 prefetch openlm-research/open_llama_13b 
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 3057.82it/s]
+2026-10-28 14:29:31 prefetch allenai/OLMo-7B step452000-tokens2000B
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2446.61it/s]
+2026-10-28 14:29:32 prefetch allenai/OLMo-7B-Twin-2T 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2583.65it/s]
+2026-10-28 14:29:37 prefetch bigcode/starcoderbase-1b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2753.30it/s]
+2026-10-28 14:29:42 prefetch bigcode/starcoderbase-3b 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2694.88it/s]
+2026-10-28 14:29:43 prefetch bigcode/starcoderbase-7b 
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 3081.40it/s]
+2026-10-28 14:29:43 prefetch bigcode/starcoderbase 
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files:  53%|█████▎    | 8/15 [00:00<00:00, 12.67it/s]Fetching 15 files:  73%|███████▎  | 11/15 [00:20<00:07,  1.82s/it]2026-10-28 14:30:17 prefetch of bigcode/starcoderbase killed after 30s grace
+2026-10-28 14:30:17 prefetch LLM360/Amber 
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:01<00:01,  4.95it/s]Fetching 14 files:  79%|███████▊  | 11/14 [00:20<00:05,  1.82s/it]Fetching 14 files:  86%|████████▌ | 12/14 [01:47<00:17,  8.95s/it]Fetching 14 files:  93%|█████████▎| 13/14 [03:44<00:17, 17.26s/it]2026-10-28 14:36:09 prefetch of LLM360/Amber killed after 30s grace
+2026-10-28 14:36:09 prefetch LLM360/Crystal 
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files:  62%|██████▏   | 8/13 [00:01<00:00,  6.27it/s]Fetching 13 files:  77%|███████▋  | 10/13 [00:20<00:06,  2.00s/it]Fetching 13 files:  85%|████████▍ | 11/13 [00:49<00:08,  4.47s/it]2026-10-28 14:38:05 prefetch of LLM360/Crystal killed after 30s grace
+2026-10-28 14:38:05 prefetch allenai/Olmo-3-1125-32B 
+Fetching 22 files:   0%|          | 0/22 [00:00<?, ?it/s]Fetching 22 files:  14%|█▎        | 3/22 [00:10<01:03,  3.33s/it]Fetching 22 files:  18%|█▊        | 4/22 [01:18<05:55, 19.74s/it]Fetching 22 files:  23%|██▎       | 5/22 [01:30<05:07, 18.09s/it]Fetching 22 files:  27%|██▋       | 6/22 [01:37<04:21, 16.33s/it]Fetching 22 files:  32%|███▏      | 7/22 [01:41<03:37, 14.53s/it]Fetching 22 files:  36%|███▋      | 8/22 [01:43<03:01, 12.96s/it]Fetching 22 files:  41%|████      | 9/22 [01:48<02:37, 12.10s/it]Fetching 22 files:  50%|█████     | 11/22 [01:49<01:49, 10.00s/it]Fetching 22 files:  59%|█████▉    | 13/22 [01:55<01:20,  8.91s/it]Fetching 22 files:  68%|██████▊   | 15/22 [01:57<00:54,  7.83s/it]Fetching 22 files:  77%|███████▋  | 17/22 [02:07<00:37,  7.53s/it]Fetching 22 files:  82%|████████▏ | 18/22 [02:16<00:30,  7.58s/it]Fetching 22 files:  86%|████████▋ | 19/22 [02:25<00:22,  7.64s/it]Fetching 22 files:  91%|█████████ | 20/22 [02:33<00:15,  7.66s/it]Fetching 22 files:  95%|█████████▌| 21/22 [02:34<00:07,  7.37s/it]Fetching 22 files: 100%|██████████| 22/22 [02:35<00:00,  7.08s/it]Fetching 22 files: 100%|██████████| 22/22 [02:35<00:00,  7.08s/it]
+2026-10-28 14:41:33 prefetch KnutJaegersberg/btlm-3b-8k-base 
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files:  67%|██████▋   | 8/12 [00:01<00:00,  7.01it/s]Fetching 12 files:  92%|█████████▏| 11/12 [00:20<00:01,  1.82s/it]2026-10-28 14:45:06 prefetch of KnutJaegersberg/btlm-3b-8k-base killed after 30s grace
+2026-10-28 14:45:06 prefetch llm-jp/llm-jp-3-1.8b 
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:03,  1.52it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:00<00:00,  5.79it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:20<00:04,  4.00s/it]Fetching 6 files: 100%|██████████| 6/6 [00:39<00:00,  6.65s/it]Fetching 6 files: 100%|██████████| 6/6 [00:39<00:00,  6.65s/it]
+2026-10-28 14:46:10 prefetch llm-jp/llm-jp-3-3.7b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files:  12%|█▎        | 1/8 [00:00<00:04,  1.62it/s]Fetching 8 files:  75%|███████▌  | 6/8 [00:00<00:00,  7.68it/s]Fetching 8 files:  88%|████████▊ | 7/8 [00:20<00:02,  2.87s/it]2026-10-28 14:47:21 prefetch of llm-jp/llm-jp-3-3.7b killed after 30s grace
+2026-10-28 14:47:21 prefetch llm-jp/llm-jp-3-7.2b 
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  67%|██████▋   | 6/9 [00:20<00:10,  3.33s/it]Fetching 9 files:  78%|███████▊  | 7/9 [00:46<00:13,  6.62s/it]Fetching 9 files:  89%|████████▉ | 8/9 [01:15<00:09,  9.50s/it]2026-10-28 14:49:12 prefetch of llm-jp/llm-jp-3-7.2b killed after 30s grace
+2026-10-28 14:49:12 prefetch llm-jp/llm-jp-3-13b 
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files:  50%|█████     | 6/12 [00:20<00:20,  3.33s/it]Fetching 12 files:  58%|█████▊    | 7/12 [00:55<00:39,  7.87s/it]Fetching 12 files:  67%|██████▋   | 8/12 [01:13<00:36,  9.24s/it]Fetching 12 files:  75%|███████▌  | 9/12 [01:14<00:24,  8.27s/it]Fetching 12 files:  83%|████████▎ | 10/12 [01:16<00:15,  7.62s/it]2026-10-28 14:51:44 prefetch of llm-jp/llm-jp-3-13b killed after 30s grace
+2026-10-28 14:51:44 prefetch tiiuae/falcon-rw-1b 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2826.92it/s]
+2026-10-28 14:53:43 prefetch tiiuae/falcon-rw-7b 
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 2619.21it/s]
+2026-10-28 14:57:00 prefetch togethercomputer/RedPajama-INCITE-Base-3B-v1 
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2270.26it/s]
+2026-10-28 15:09:41 prefetch togethercomputer/RedPajama-INCITE-7B-Base 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2325.97it/s]
+2026-10-28 15:10:41 prefetch openlm-research/open_llama_3b 
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2710.96it/s]
+2026-10-28 15:11:32 prefetch openlm-research/open_llama_7b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2663.05it/s]
+2026-10-28 15:12:38 prefetch openlm-research/open_llama_13b 
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2295.04it/s]
+2026-10-28 15:13:34 prefetch allenai/OLMo-7B step452000-tokens2000B
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2404.99it/s]
+2026-10-28 15:14:41 prefetch allenai/OLMo-7B-Twin-2T 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2786.54it/s]
+2026-10-28 15:24:31 prefetch bigcode/starcoderbase-1b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1897.23it/s]
+2026-10-28 15:34:28 prefetch bigcode/starcoderbase-3b 
+2026-10-28 15:35:31 prefetch togethercomputer/RedPajama-INCITE-7B-Base 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2598.50it/s]
+2026-10-28 15:40:10 prefetch openlm-research/open_llama_3b 
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 2440.20it/s]
+2026-10-28 15:49:02 prefetch openlm-research/open_llama_7b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2795.74it/s]
+2026-10-28 15:58:59 prefetch openlm-research/open_llama_13b 
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2817.07it/s]
+2026-10-28 16:11:28 prefetch allenai/OLMo-7B step452000-tokens2000B
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 2500.25it/s]
+2026-10-28 16:28:17 prefetch bigcode/starcoderbase-3b 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 2601.76it/s]
+2026-10-28 16:30:37 prefetch bigcode/starcoderbase-7b 
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2345.26it/s]
+2026-10-28 16:35:35 prefetch llm-jp/llm-jp-3-3.7b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2486.25it/s]
+2026-10-28 16:39:23 prefetch llm-jp/llm-jp-3-7.2b 
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 1970.49it/s]

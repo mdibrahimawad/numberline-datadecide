@@ -1,0 +1,2 @@
+model_a,model_b,procrustes_disparity,procrustes_rmsd,pairwise_distance_r,pairwise_distance_p,segment_length_r,segment_length_p,turn_angle_r,turn_angle_p
+Pythia-2.8B,RedPajama-3B,0.03880776844671073,0.0546371023887549,0.9808998266788401,8.481147397610107e-56,0.8115803701883809,0.0013501857028381655,0.3279241340578198,0.3248756261125778

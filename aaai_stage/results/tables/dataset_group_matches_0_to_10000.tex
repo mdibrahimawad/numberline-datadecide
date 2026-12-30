@@ -1,0 +1,17 @@
+\begin{table}[h!]
+    \centering
+    \resizebox{\linewidth}{!}{
+    \begin{tabular}{@{} l|cccc|cccc|cc @{}}
+        \toprule
+         \multirow{2}{*}[-0.8ex]{Dataset} & \multicolumn{4}{c|}{Raw Bin Mass (B)} & \multicolumn{4}{c|}{Mean Count per Integer (M)} & \multicolumn{2}{c}{Matches (B)}  \\
+         \cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(l){10-11}
+         & $[0,10)$ & $[10,10^2)$ & $[10^2,10^3)$ & $[10^3,10^4]$ & $[0,10)$ & $[10,10^2)$ & $[10^2,10^3)$ & $[10^3,10^4]$ & Documents & Integers \\ \midrule
+         Stack v1.2 & 51.530 & 23.656 & 13.420 & 10.050 & 5152.98 & 262.85 & 14.91 & 1.12 & 0.237 & 119.932 \\
+         Dolma v1.5 sample & 18.879 & 11.297 & 4.701 & 5.725 & 1887.88 & 125.52 & 5.22 & 0.64 & 3.344 & 44.614 \\
+         Pile Uncopyrighted & 4.959 & 2.328 & 1.159 & 0.995 & 495.90 & 25.86 & 1.29 & 0.11 & 0.177 & 9.773 \\
+         Falcon RefinedWeb & 4.633 & 4.017 & 1.426 & 2.222 & 463.28 & 44.63 & 1.58 & 0.25 & 0.968 & 12.516 \\
+         RedPajama-Data-1T & 9.849 & 8.402 & 3.059 & 6.741 & 984.94 & 93.36 & 3.40 & 0.75 & 0.931 & 28.478 \\
+         \bottomrule
+    \end{tabular}}
+    \label{tab:dataset-magnitude-bins-0-10000}
+\end{table}

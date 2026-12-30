@@ -1,0 +1,7 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:13<00:13, 14.00s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  6.00s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  7.20s/it]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-qc-10p-1B@step69369-seed-large-aux-2 in 40s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1021 tried) in 104s
+[beta-fine] seed 46: 1000 prompts kept (1017 tried) in 109s
+[beta-fine] seed 47: 1000 prompts kept (1020 tried) in 78s
+[beta-fine] dclm-baseline-qc-10p: layer 10  beta_fine 0.682 (fit error 77%)  beta_coarse 0.639  beta_cont 0.572 (R2 0.89)  in 5.5 min
+[beta-fine] /workspace/out/datadecide/step69369-seed-large-aux-2/summary.csv

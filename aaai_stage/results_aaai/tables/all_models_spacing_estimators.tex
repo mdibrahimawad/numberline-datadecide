@@ -1,0 +1,61 @@
+\begin{table*}[t]
+\caption{Number-line geometry at the frozen joint-selected layer $L^*$. Cells report mean $\pm$ standard deviation and 95\% $t$ confidence interval (second line) over evaluation seeds 45--47. The two goodness-of-fit values are evaluated in their estimators' native raw-gap and log-gap spaces; corpus headers give $\alpha$ from $\mathrm{count}(N)\propto N^\alpha$.}
+\label{tab:all-models-spacing-estimators}
+\centering
+\setlength{\tabcolsep}{4.5pt}
+\setlength{\aboverulesep}{1pt}
+\setlength{\belowrulesep}{1pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Model & $L^*$ & $|\rho_s|$ & $\sigma^2$
+& \multicolumn{2}{c}{Nonlinear fit}
+& \multicolumn{2}{c}{Log-linear fit} \\
+\cmidrule(lr){5-6}\cmidrule(l){7-8}
+& & & & $\beta$ (nonlinear) & $R^2$ (raw)
+& $\beta$ (log-linear) & $R^2$ (log) \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{Falcon RefinedWeb}\quad ($\alpha=-1.42$)} \\
+Falcon-RW-1B & 8 & \shortstack{$0.94\pm0.01$\\$[0.92,0.96]$} & \shortstack{$0.30\pm0.00$\\$[0.30,0.31]$} & \shortstack{$0.73\pm0.06$\\$[0.58,0.89]$} & \shortstack{$0.49\pm0.26$\\$[-0.16,1.13]$} & \shortstack{$0.62\pm0.05$\\$[0.50,0.74]$} & \shortstack{$0.63\pm0.17$\\$[0.21,1.06]$} \\
+Falcon-RW-7B & 16 & \shortstack{$0.93\pm0.01$\\$[0.90,0.97]$} & \shortstack{$0.33\pm0.01$\\$[0.31,0.34]$} & \shortstack{$0.90\pm0.10$\\$[0.67,1.14]$} & \shortstack{$0.14\pm0.23$\\$[-0.43,0.72]$} & \shortstack{$0.86\pm0.12$\\$[0.56,1.16]$} & \shortstack{$0.20\pm0.31$\\$[-0.56,0.97]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{RedPajama-Data-1T}\quad ($\alpha=-1.40$)} \\
+INCITE-3B & 16 & \shortstack{$0.94\pm0.01$\\$[0.91,0.96]$} & \shortstack{$0.40\pm0.02$\\$[0.36,0.45]$} & \shortstack{$0.94\pm0.05$\\$[0.82,1.07]$} & \shortstack{$0.10\pm0.14$\\$[-0.26,0.45]$} & \shortstack{$0.92\pm0.06$\\$[0.76,1.07]$} & \shortstack{$0.14\pm0.19$\\$[-0.32,0.60]$} \\
+INCITE-7B & 11 & \shortstack{$0.95\pm0.00$\\$[0.94,0.96]$} & \shortstack{$0.38\pm0.01$\\$[0.35,0.40]$} & \shortstack{$0.93\pm0.07$\\$[0.75,1.10]$} & \shortstack{$0.10\pm0.16$\\$[-0.29,0.49]$} & \shortstack{$0.89\pm0.09$\\$[0.67,1.12]$} & \shortstack{$0.15\pm0.23$\\$[-0.41,0.72]$} \\
+OpenLLaMA-3B & 9 & \shortstack{$0.93\pm0.01$\\$[0.92,0.95]$} & \shortstack{$0.52\pm0.01$\\$[0.49,0.54]$} & \shortstack{$0.74\pm0.09$\\$[0.51,0.97]$} & \shortstack{$0.35\pm0.26$\\$[-0.30,1.01]$} & \shortstack{$0.58\pm0.10$\\$[0.34,0.83]$} & \shortstack{$0.54\pm0.20$\\$[0.05,1.03]$} \\
+OpenLLaMA-7B & 7 & \shortstack{$0.97\pm0.00$\\$[0.96,0.98]$} & \shortstack{$0.53\pm0.01$\\$[0.51,0.55]$} & \shortstack{$0.63\pm0.06$\\$[0.47,0.79]$} & \shortstack{$0.73\pm0.16$\\$[0.34,1.12]$} & \shortstack{$0.51\pm0.04$\\$[0.40,0.61]$} & \shortstack{$0.81\pm0.09$\\$[0.57,1.04]$} \\
+OpenLLaMA-13B & 5 & \shortstack{$0.98\pm0.00$\\$[0.98,0.99]$} & \shortstack{$0.46\pm0.00$\\$[0.45,0.47]$} & \shortstack{$0.77\pm0.06$\\$[0.63,0.91]$} & \shortstack{$0.53\pm0.29$\\$[-0.20,1.26]$} & \shortstack{$0.70\pm0.04$\\$[0.60,0.79]$} & \shortstack{$0.64\pm0.21$\\$[0.12,1.17]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{Dolma v1.5 (OLMo-7B)}\quad ($\alpha=-1.30$)} \\
+OLMo-7B-2T & 20 & \shortstack{$0.92\pm0.01$\\$[0.89,0.94]$} & \shortstack{$0.49\pm0.01$\\$[0.47,0.51]$} & \shortstack{$1.37\pm0.07$\\$[1.20,1.53]$} & \shortstack{$0.34\pm0.21$\\$[-0.17,0.86]$} & \shortstack{$2.00\pm0.43$\\$[0.93,3.06]$} & \shortstack{$0.58\pm0.12$\\$[0.27,0.89]$} \\
+OLMo-7B-Twin-2T & 13 & \shortstack{$0.91\pm0.02$\\$[0.87,0.96]$} & \shortstack{$0.51\pm0.01$\\$[0.48,0.55]$} & \shortstack{$1.34\pm0.10$\\$[1.10,1.57]$} & \shortstack{$0.32\pm0.11$\\$[0.05,0.58]$} & \shortstack{$1.85\pm0.52$\\$[0.56,3.13]$} & \shortstack{$0.54\pm0.10$\\$[0.30,0.78]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{Stack v1.2}\quad ($\alpha=-1.18$)} \\
+StarCoderBase-1B & 12 & \shortstack{$0.87\pm0.01$\\$[0.84,0.89]$} & \shortstack{$0.36\pm0.01$\\$[0.33,0.40]$} & \shortstack{$2.04\pm0.42$\\$[1.00,3.09]$} & \shortstack{$0.79\pm0.20$\\$[0.30,1.28]$} & \shortstack{$8.19\pm9.49$\\$[0.00,31.76]$} & \shortstack{$0.84\pm0.13$\\$[0.52,1.15]$} \\
+StarCoderBase-3B & 14 & \shortstack{$0.84\pm0.01$\\$[0.82,0.86]$} & \shortstack{$0.37\pm0.01$\\$[0.34,0.40]$} & \shortstack{$2.05\pm0.32$\\$[1.26,2.84]$} & \shortstack{$0.80\pm0.16$\\$[0.40,1.19]$} & \shortstack{$5.36\pm3.23$\\$[0.00,13.37]$} & \shortstack{$0.84\pm0.09$\\$[0.62,1.06]$} \\
+StarCoderBase-7B & 14 & \shortstack{$0.90\pm0.01$\\$[0.88,0.92]$} & \shortstack{$0.36\pm0.02$\\$[0.32,0.39]$} & \shortstack{$1.55\pm0.12$\\$[1.24,1.85]$} & \shortstack{$0.51\pm0.22$\\$[-0.04,1.07]$} & \shortstack{$2.82\pm1.26$\\$[0.00,5.95]$} & \shortstack{$0.70\pm0.11$\\$[0.42,0.99]$} \\
+StarCoderBase-15.5B & 12 & \shortstack{$0.90\pm0.01$\\$[0.87,0.93]$} & \shortstack{$0.33\pm0.01$\\$[0.29,0.37]$} & \shortstack{$1.64\pm0.12$\\$[1.33,1.94]$} & \shortstack{$0.70\pm0.23$\\$[0.12,1.28]$} & \shortstack{$2.35\pm0.63$\\$[0.80,3.91]$} & \shortstack{$0.80\pm0.14$\\$[0.46,1.15]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{AmberDatasets}\quad ($\alpha=-1.38$)} \\
+LLM360/Amber & 4 & \shortstack{$0.98\pm0.01$\\$[0.96,0.99]$} & \shortstack{$0.68\pm0.01$\\$[0.65,0.71]$} & \shortstack{$0.86\pm0.05$\\$[0.74,0.98]$} & \shortstack{$0.46\pm0.45$\\$[-0.65,1.57]$} & \shortstack{$0.83\pm0.03$\\$[0.75,0.91]$} & \shortstack{$0.53\pm0.39$\\$[-0.44,1.50]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{CrystalCoderDatasets}\quad ($\alpha=-1.43$)} \\
+LLM360/Crystal & 7 & \shortstack{$0.95\pm0.01$\\$[0.93,0.97]$} & \shortstack{$0.57\pm0.02$\\$[0.52,0.62]$} & \shortstack{$0.98\pm0.07$\\$[0.82,1.15]$} & \shortstack{$0.01\pm0.02$\\$[-0.03,0.06]$} & \shortstack{$0.98\pm0.14$\\$[0.62,1.33]$} & \shortstack{$0.05\pm0.06$\\$[-0.10,0.19]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{K2Datasets}\quad ($\alpha=-1.49$)} \\
+LLM360/K2 & 13 & \shortstack{$0.96\pm0.00$\\$[0.95,0.97]$} & \shortstack{$0.58\pm0.02$\\$[0.53,0.64]$} & \shortstack{$0.83\pm0.08$\\$[0.63,1.02]$} & \shortstack{$0.51\pm0.38$\\$[-0.44,1.46]$} & \shortstack{$0.81\pm0.07$\\$[0.64,0.97]$} & \shortstack{$0.58\pm0.32$\\$[-0.20,1.37]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{OLMo-3 complete training mixture}\quad ($\alpha=-1.48$)} \\
+OLMo-3-32B & 26 & \shortstack{$0.91\pm0.01$\\$[0.90,0.93]$} & \shortstack{$0.25\pm0.01$\\$[0.22,0.28]$} & \shortstack{$1.48\pm0.07$\\$[1.31,1.65]$} & \shortstack{$0.67\pm0.23$\\$[0.11,1.23]$} & \shortstack{$1.79\pm0.14$\\$[1.44,2.14]$} & \shortstack{$0.77\pm0.14$\\$[0.43,1.12]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{SlimPajama-627B}\quad ($\alpha=-1.56$)} \\
+BTLM-3B-8K & 14 & \shortstack{$0.93\pm0.00$\\$[0.92,0.95]$} & \shortstack{$0.45\pm0.01$\\$[0.43,0.47]$} & \shortstack{$0.99\pm0.02$\\$[0.94,1.05]$} & \shortstack{$0.00\pm0.01$\\$[-0.01,0.02]$} & \shortstack{$0.99\pm0.03$\\$[0.91,1.07]$} & \shortstack{$0.01\pm0.01$\\$[-0.02,0.04]$} \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{LLM-JP Corpus v3}\quad ($\alpha=-1.46$)} \\
+LLM-JP-3-1.8B & 6 & \shortstack{$0.98\pm0.00$\\$[0.97,0.98]$} & \shortstack{$0.50\pm0.01$\\$[0.48,0.51]$} & \shortstack{$0.73\pm0.08$\\$[0.53,0.94]$} & \shortstack{$0.73\pm0.25$\\$[0.11,1.35]$} & \shortstack{$0.69\pm0.07$\\$[0.53,0.85]$} & \shortstack{$0.79\pm0.19$\\$[0.32,1.26]$} \\
+LLM-JP-3-3.7B & 5 & \shortstack{$0.93\pm0.01$\\$[0.91,0.96]$} & \shortstack{$0.51\pm0.01$\\$[0.49,0.53]$} & \shortstack{$0.52\pm0.05$\\$[0.39,0.65]$} & \shortstack{$0.80\pm0.11$\\$[0.52,1.08]$} & \shortstack{$0.30\pm0.05$\\$[0.19,0.41]$} & \shortstack{$0.84\pm0.06$\\$[0.69,0.99]$} \\
+LLM-JP-3-7.2B & 13 & \shortstack{$0.92\pm0.00$\\$[0.92,0.93]$} & \shortstack{$0.46\pm0.01$\\$[0.43,0.48]$} & \shortstack{$0.87\pm0.05$\\$[0.74,1.00]$} & \shortstack{$0.20\pm0.24$\\$[-0.41,0.81]$} & \shortstack{$0.81\pm0.06$\\$[0.66,0.96]$} & \shortstack{$0.30\pm0.26$\\$[-0.35,0.94]$} \\
+LLM-JP-3-13B & 19 & \shortstack{$0.90\pm0.01$\\$[0.88,0.92]$} & \shortstack{$0.43\pm0.01$\\$[0.40,0.45]$} & \shortstack{$1.13\pm0.06$\\$[0.98,1.29]$} & \shortstack{$0.08\pm0.04$\\$[-0.03,0.18]$} & \shortstack{$1.29\pm0.17$\\$[0.86,1.71]$} & \shortstack{$0.20\pm0.11$\\$[-0.07,0.46]$} \\
+\bottomrule
+\end{tabular}
+\end{table*}

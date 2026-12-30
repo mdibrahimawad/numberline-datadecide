@@ -1,0 +1,18 @@
+[jobs] 15:15:43 50: exit 1 (51s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-redpajam
+[jobs] 15:16:26 49: exit 1 (43s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-the-pile
+[jobs] 15:17:38 50: exit 1 (42s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-redpajam
+[jobs] 15:18:19 49: exit 1 (41s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-the-pile
+[jobs] 15:19:00 48: exit 1 (41s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-slimpaja
+[jobs] 15:19:40 47: exit 1 (41s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-refinedw
+[jobs] 15:20:23 46: exit 1 (43s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-dolma-v1
+[jobs] 15:21:05 45: exit 1 (42s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-c4 --out
+[jobs] 15:22:26 44: exit 1 (51s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-fineweb-
+[jobs] 15:23:49 43: exit 1 (52s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-fineweb-
+[jobs] 15:29:27 50: exit 0 (209s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-redpajam
+[jobs] 15:32:56 49: exit 0 (209s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-the-pile
+[jobs] 15:36:26 48: exit 0 (210s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-slimpaja
+[jobs] 15:39:55 47: exit 0 (209s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-refinedw
+[jobs] 15:43:24 46: exit 0 (210s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-dolma-v1
+[jobs] 15:46:54 45: exit 0 (209s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-c4 --out
+[jobs] 15:50:23 44: exit 0 (209s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-fineweb-
+[jobs] 15:53:53 43: exit 0 (210s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model HuggingFaceFW/ablation-model-fineweb-

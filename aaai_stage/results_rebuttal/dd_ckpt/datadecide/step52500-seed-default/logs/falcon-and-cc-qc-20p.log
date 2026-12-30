@@ -1,0 +1,8 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:20<00:20, 20.35s/it]Downloading shards: 100%|██████████| 2/2 [00:33<00:00, 16.18s/it]Downloading shards: 100%|██████████| 2/2 [00:33<00:00, 16.80s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.32it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.15it/s]
+[beta-fine] loaded allenai/DataDecide-falcon-and-cc-qc-20p-1B@step52500-seed-default in 45s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1089 tried) in 20s
+[beta-fine] seed 46: 1000 prompts kept (1089 tried) in 8s
+[beta-fine] seed 47: 1000 prompts kept (1082 tried) in 7s
+[beta-fine] falcon-and-cc-qc-20p: layer 8  beta_fine 0.719 (fit error 80%)  beta_coarse 0.635  beta_cont 0.598 (R2 0.89)  in 1.3 min
+[beta-fine] /workspace/out/datadecide/step52500-seed-default/summary.csv

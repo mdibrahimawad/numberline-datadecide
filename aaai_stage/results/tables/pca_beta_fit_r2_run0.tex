@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Model & Layer & $|\rho|$ & PCA $\sigma^2$ & Current $\beta$ & Direct $\hat\beta_0$ & $R^2_{\beta,0}$ \\ 
+\midrule
+Pythia-2.8B & 9 & 0.956 & 0.406 & 0.919 & 0.908 & 0.095 \\
+Falcon-RW-1B & 8 & 0.931 & 0.306 & 0.610 & 0.781 & 0.195 \\
+Falcon-RW-7B & 16 & 0.929 & 0.330 & 0.748 & 0.807 & 0.419 \\
+RedPajama-3B & 16 & 0.929 & 0.395 & 0.917 & 0.917 & 0.075 \\
+RedPajama-7B & 12 & 0.923 & 0.371 & 0.864 & 0.876 & 0.181 \\
+OLMo-7B-2T & 20 & 0.919 & 0.486 & 1.674 & 1.298 & 0.328 \\
+OLMo-7B-Twin-2T & 13 & 0.923 & 0.499 & 1.543 & 1.265 & 0.257 \\
+StarCoderBase-1B & 10 & 0.825 & 0.374 & 5.600 & 2.070 & 0.790 \\
+StarCoderBase-3B & 16 & 0.811 & 0.369 & 10.620 & 2.459 & 0.906 \\
+StarCoderBase-7B & 20 & 0.854 & 0.367 & 4.333 & 2.157 & 0.887 \\
+OpenLLaMA-3B & 2 & 0.961 & 0.536 & 0.747 & 0.825 & 0.395 \\
+OpenLLaMA-7B & 14 & 0.852 & 0.556 & 3.128 & 1.518 & 0.365 \\
+OpenLLaMA-13B & 5 & 0.983 & 0.470 & 0.744 & 0.833 & 0.232 \\
+\bottomrule
+\end{tabular}}
+\caption{Goodness of fit for the geometric spacing model. Current $\beta$ is the reported three-run mean from the existing log-linear gap estimator. Direct $\hat\beta_0$ and $R^2_{\beta,0}$ are computed from the saved first-run PCA group means at the selected layer by directly minimizing $\sum_i(d_i-a\beta^i)^2$, with $d_i=|\bar f(i+1)-\bar f(i)|$.}
+\label{tab:pca-beta-direct-fit-r2}
+\end{table*}

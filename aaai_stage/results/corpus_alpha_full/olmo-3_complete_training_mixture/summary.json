@@ -1,0 +1,11 @@
+{
+  "corpus": "OLMo-3 complete training mixture",
+  "method": "full_pass",
+  "tasks": 222711,
+  "documents": 4355771435,
+  "decoded_tokens": 0,
+  "input_bytes": 0,
+  "integer_matches": 150571157795,
+  "alpha": -1.4821778627127153,
+  "r2": 0.8257484537791268
+}

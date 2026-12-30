@@ -1,0 +1,11 @@
+{
+  "corpus": "K2Datasets",
+  "method": "full_pass",
+  "tasks": 24900,
+  "documents": 700004614,
+  "decoded_tokens": 1485654738944,
+  "input_bytes": 13235260184429,
+  "integer_matches": 38054806835,
+  "alpha": -1.4868815410374219,
+  "r2": 0.8231962534022056
+}

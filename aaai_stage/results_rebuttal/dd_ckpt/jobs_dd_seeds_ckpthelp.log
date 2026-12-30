@@ -1,0 +1,34 @@
+
+=== [27/27] 2026-10-28 15:58:00 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-75p-dolma1.7-25p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:18<00:18, 18.86s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00,  8.63s/it]Downloading shards: 100%|██████████| 2/2 [00:20<00:00, 10.16s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.04s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.60it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.45it/s]
+{"0": 0.5322265625, "1": 0.5024088541666667, "2": 0.5050130208333333, "3": 0.5016927083333333, "4": 0.50234375} (320s)
+=== exit 0 after 327s
+
+=== [26/27] 2026-10-28 16:03:28 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.02it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.65it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.51it/s]
+{"0": 0.5796875, "1": 0.5302734375, "2": 0.52734375, "3": 0.5114583333333333, "4": 0.5116536458333333} (299s)
+=== exit 0 after 305s
+
+=== [25/27] 2026-10-28 16:08:33 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.08it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.70it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.56it/s]
+{"0": 0.5171875, "1": 0.5134114583333333, "2": 0.5095703125, "3": 0.5063802083333333, "4": 0.5064453125} (299s)
+=== exit 0 after 306s
+
+=== [24/27] 2026-10-28 16:13:39 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-20p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.43it/s]
+{"0": 0.5341796875, "1": 0.5382161458333333, "2": 0.530859375, "3": 0.5356770833333333, "4": 0.5350911458333333} (299s)
+=== exit 0 after 306s
+
+=== [23/27] 2026-10-28 16:18:44 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-10p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.50it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.36it/s]
+{"0": 0.5630859375, "1": 0.5421875, "2": 0.5557942708333333, "3": 0.5502604166666667, "4": 0.5591796875} (299s)
+=== exit 0 after 306s
+
+=== [22/27] 2026-10-28 16:23:50 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-fw-10p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.41s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.14it/s]
+{"0": 0.5201171875, "1": 0.5241536458333333, "2": 0.5196614583333333, "3": 0.5145182291666667, "4": 0.5157552083333333} (300s)
+=== exit 0 after 306s
+
+=== [21/27] 2026-10-28 16:28:56 cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-fw-3p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.03it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.65it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.51it/s]

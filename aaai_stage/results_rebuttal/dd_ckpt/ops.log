@@ -1,0 +1,2 @@
+2026-10-28T15:58:00Z dd_ckpt shard DONE; running dd_seeds comparison jobs 27-21 as helper
+2026-10-28T16:34:00Z helper stopped: all 25 dd_seeds comparisons exist on rb-dd_seeds

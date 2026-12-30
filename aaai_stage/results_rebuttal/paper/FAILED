@@ -1,0 +1,1 @@
+cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model llm-jp/llm-jp-3-3.7b --out /workspace/out  --backend hf

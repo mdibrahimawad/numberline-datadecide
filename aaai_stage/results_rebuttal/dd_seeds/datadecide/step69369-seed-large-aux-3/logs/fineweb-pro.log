@@ -1,0 +1,8 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [02:12<02:12, 132.50s/it]Downloading shards: 100%|██████████| 2/2 [02:21<00:00, 59.74s/it] Downloading shards: 100%|██████████| 2/2 [02:21<00:00, 70.65s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:52<00:52, 52.80s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:55<00:00, 23.39s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:55<00:00, 27.80s/it]
+[beta-fine] loaded allenai/DataDecide-fineweb-pro-1B@step69369-seed-large-aux-3 in 213s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1106 tried) in 108s
+[beta-fine] seed 46: 1000 prompts kept (1123 tried) in 108s
+[beta-fine] seed 47: 1000 prompts kept (1099 tried) in 111s
+[beta-fine] fineweb-pro: layer 7  beta_fine 0.729 (fit error 85%)  beta_coarse 0.723  beta_cont 0.636 (R2 0.90)  in 9.0 min
+[beta-fine] /workspace/out/datadecide/step69369-seed-large-aux-3/summary.csv

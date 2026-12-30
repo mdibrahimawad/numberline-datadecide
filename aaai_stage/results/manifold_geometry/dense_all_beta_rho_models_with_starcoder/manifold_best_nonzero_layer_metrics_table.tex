@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Layer & $\rho_{\mathrm{PCA}}$ & $\beta_{\mathrm{PCA}}$ & $\beta_{\mathrm{HD}}$ & Straight. & $\rho_{\mathrm{Iso}}$ \\
+\midrule
+Pythia-2.8B & 9 & 0.97 & 0.96 & 0.97 & 0.37 & 0.98 \
+Falcon-RW-1B & 8 & 0.95 & 0.85 & 0.95 & 0.29 & 0.96 \
+Falcon-RW-7B & 15 & 0.95 & 0.98 & 0.98 & 0.33 & 0.97 \
+RedPajama-3B & 16 & 0.93 & 0.90 & 0.97 & 0.36 & 0.94 \
+RedPajama-7B & 11 & 0.94 & 0.97 & 0.96 & 0.37 & 0.94 \
+OLMo-7B-2T & 20 & 0.93 & 0.99 & 0.99 & 0.43 & 0.95 \
+OLMo-7B-Twin-2T & 13 & 0.94 & 1.15 & 0.98 & 0.41 & 0.96 \
+StarCoderBase-1B & 10 & 0.87 & 1.14 & 0.97 & 0.30 & 0.97 \
+StarCoderBase-3B & 14 & 0.91 & 1.12 & 0.97 & 0.31 & 0.95 \
+StarCoderBase-7B & 14 & 0.96 & 1.14 & 0.97 & 0.30 & 0.97 \
+\bottomrule
+\end{tabular}}
+\caption{Dense-bin manifold diagnostics at the best post-embedding layer. Layer 0, the embedding-output hidden state, is excluded from layer selection; the selected layer maximizes dense PC1 explained variance among transformer-block outputs.}
+\label{tab:dense-manifold-best-nonzero-layers}
+\end{table}

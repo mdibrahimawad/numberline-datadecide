@@ -1,0 +1,2 @@
+model,model_name,best_layer,pca_ev_mean,pca_rho_mean,pca_beta_mean,hd_beta_mean,hd_straightness_mean,hd_curvature_mean,turn_angle_mean_deg_mean,turn_angle_max_deg_mean,intrinsic_dim_pr_mean,pca_var_first3_mean,isomap_rho_mean,isomap_beta_mean
+GPT2-L,gpt2-large,0,0.5483942230542501,0.7307864379133431,25.159527445255804,2.4465106951452125,0.8913605879769806,0.10863941202301945,58.29786676336867,97.89698406676665,2.4551501027909057,0.9793117387311527,0.538666053822234,4.093143509489718

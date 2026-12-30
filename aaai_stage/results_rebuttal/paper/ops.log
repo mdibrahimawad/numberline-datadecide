@@ -1,0 +1,6 @@
+2026-10-28T14:22:03Z runner restarted: eager vLLM + prefetch
+2026-10-28T14:29:17Z runner restarted between jobs: prefetch without hf_transfer, 30 s grace kill
+2026-10-28T14:38:48Z gpu logger restarted (nohup; tmux one had died)
+2026-10-28T15:34:31Z runner restarted between jobs: prefetch without hf_transfer, 30 s grace kill
+2026-10-28T16:26:59Z runner restarted without 28 (running on rb-k2 GPU0) and 37 (OLMo-3-32B: vLLM TP=2 on rb-k2)
+2026-10-28T16:40:37Z killed duplicate job 40 (llm-jp-3.7b running on rb-k2 GPU1)

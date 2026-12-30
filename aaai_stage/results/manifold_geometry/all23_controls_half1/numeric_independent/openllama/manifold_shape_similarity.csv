@@ -1,0 +1,2 @@
+model_a,model_b,procrustes_disparity,procrustes_rmsd,pairwise_distance_r,pairwise_distance_p,segment_length_r,segment_length_p,turn_angle_r,turn_angle_p
+open_llama_3b,open_llama_7b,0.009201223863229467,0.04796150504109902,0.9829960623909053,0.00043124263397203256,0.8943910059947288,0.2952187413964429,nan,nan

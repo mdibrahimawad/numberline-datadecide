@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & Best layer & $|\rho_s|$ & $\beta$ & Explained variance \\
+\midrule
+LLM360/Amber & 4 & $0.977\pm0.001$ & $0.866\pm0.007$ & $0.689\pm0.004$ \\
+LLM360/Crystal & 7 & $0.957\pm0.008$ & $0.945\pm0.041$ & $0.568\pm0.014$ \\
+LLM360/K2 & 3 & $0.096\pm0.075$ & $0.781\pm0.309$ & $0.818\pm0.013$ \\
+allenai/Olmo-3-1125-32B & 1 & $0.258\pm0.094$ & $0.962\pm0.058$ & $0.371\pm0.006$ \\
+cerebras/btlm-3b-8k-base & 12 & $0.939\pm0.006$ & $1.026\pm0.058$ & $0.457\pm0.004$ \\
+llm-jp/llm-jp-3-1.8b & 6 & $0.975\pm0.004$ & $0.698\pm0.030$ & $0.509\pm0.002$ \\
+llm-jp/llm-jp-3-3.7b & 5 & $0.937\pm0.006$ & $0.370\pm0.032$ & $0.510\pm0.006$ \\
+llm-jp/llm-jp-3-7.2b & 13 & $0.911\pm0.005$ & $0.820\pm0.087$ & $0.455\pm0.004$ \\
+llm-jp/llm-jp-3-13b & 19 & $0.891\pm0.013$ & $1.074\pm0.048$ & $0.427\pm0.011$ \\
+llm-jp/llm-jp-3-172b & 96 & $0.548\pm0.047$ & $5.235\pm3.802$ & $0.697\pm0.018$ \\
+bigcode/starcoderbase & 14 & $0.884\pm0.007$ & $2.926\pm0.497$ & $0.352\pm0.008$ \\
+\bottomrule
+\end{tabular}}
+\caption{PCA number-line geometry over three independently seeded prompt/PCA runs (seeds 42--44). The reported layer maximizes mean PCA explained variance; layers are zero-indexed hidden-state outputs.}
+\label{tab:expanded-model-pca}
+\end{table*}

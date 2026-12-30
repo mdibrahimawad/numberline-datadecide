@@ -1,0 +1,248 @@
+
+=== [1/27] cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions step69369-seed-large-aux-2 --parallel 8 --prefetch 4 --out-root /workspace/out/datadecide
+[beta] fine (10 groups): 25 model runs to do (25 models x 1 revisions, finished ones skipped), 8 at a time
+[prefetch] dolma1_7 @ step69369-seed-large-aux-2 downloaded
+[beta] dolma1_7 @ step69369-seed-large-aux-2: ok in 2.4 min (elapsed 2.4 min, 8/25 started)
+[prefetch] dolma1_7-no-code @ step69369-seed-large-aux-2 downloaded
+[prefetch] dolma1_7-no-math-code @ step69369-seed-large-aux-2 downloaded
+[prefetch] dolma1_7-no-reddit @ step69369-seed-large-aux-2 downloaded
+[prefetch] dolma1_7-no-flan @ step69369-seed-large-aux-2 downloaded
+[prefetch] dolma1_6plus @ step69369-seed-large-aux-2 downloaded
+[prefetch] c4 @ step69369-seed-large-aux-2 downloaded
+[prefetch] fineweb-pro @ step69369-seed-large-aux-2 downloaded
+[prefetch] fineweb-edu @ step69369-seed-large-aux-2 downloaded
+[prefetch] falcon @ step69369-seed-large-aux-2 downloaded
+[prefetch] falcon-and-cc @ step69369-seed-large-aux-2 downloaded
+[prefetch] falcon-and-cc-qc-10p @ step69369-seed-large-aux-2 downloaded
+[prefetch] falcon-and-cc-qc-20p @ step69369-seed-large-aux-2 downloaded
+[beta] dolma1_7-no-flan @ step69369-seed-large-aux-2: ok in 7.3 min (elapsed 7.3 min, 9/25 started)
+[beta] dolma1_7-no-math-code @ step69369-seed-large-aux-2: ok in 7.6 min (elapsed 7.6 min, 10/25 started)
+[prefetch] falcon-and-cc-qc-orig-10p @ step69369-seed-large-aux-2 downloaded
+[beta] dolma1_7-no-reddit @ step69369-seed-large-aux-2: ok in 8.0 min (elapsed 8.0 min, 11/25 started)
+[beta] dolma1_7-no-code @ step69369-seed-large-aux-2: ok in 8.1 min (elapsed 8.1 min, 12/25 started)
+[beta] dolma1_6plus @ step69369-seed-large-aux-2: ok in 8.3 min (elapsed 8.3 min, 13/25 started)
+[prefetch] falcon-and-cc-qc-tulu-10p @ step69369-seed-large-aux-2 downloaded
+[beta] c4 @ step69369-seed-large-aux-2: ok in 8.6 min (elapsed 8.6 min, 14/25 started)
+[beta] fineweb-pro @ step69369-seed-large-aux-2: ok in 8.9 min (elapsed 8.9 min, 15/25 started)
+[beta] fineweb-edu @ step69369-seed-large-aux-2: ok in 6.6 min (elapsed 9.0 min, 16/25 started)
+[prefetch] dclm-baseline @ step69369-seed-large-aux-2 downloaded
+[prefetch] dclm-baseline-qc-7p-fw2 @ step69369-seed-large-aux-2 downloaded
+[prefetch] dclm-baseline-qc-7p-fw3 @ step69369-seed-large-aux-2 downloaded
+[prefetch] dclm-baseline-qc-fw-3p @ step69369-seed-large-aux-2 downloaded
+[prefetch] dclm-baseline-qc-fw-10p @ step69369-seed-large-aux-2 downloaded
+[prefetch] dclm-baseline-qc-10p @ step69369-seed-large-aux-2 downloaded
+[beta] falcon @ step69369-seed-large-aux-2: ok in 6.8 min (elapsed 14.2 min, 17/25 started)
+[beta] falcon-and-cc @ step69369-seed-large-aux-2: ok in 6.7 min (elapsed 14.2 min, 18/25 started)
+[beta] falcon-and-cc-qc-orig-10p @ step69369-seed-large-aux-2: ok in 6.3 min (elapsed 14.6 min, 19/25 started)
+[beta] falcon-and-cc-qc-10p @ step69369-seed-large-aux-2: ok in 6.8 min (elapsed 14.8 min, 20/25 started)
+[prefetch] dclm-baseline-qc-20p @ step69369-seed-large-aux-2 downloaded
+[beta] falcon-and-cc-qc-20p @ step69369-seed-large-aux-2: ok in 6.7 min (elapsed 14.8 min, 21/25 started)
+[beta] falcon-and-cc-qc-tulu-10p @ step69369-seed-large-aux-2: ok in 6.2 min (elapsed 14.9 min, 22/25 started)
+[beta] dclm-baseline @ step69369-seed-large-aux-2: ok in 6.0 min (elapsed 14.9 min, 22/25 started)
+[beta] dclm-baseline-qc-7p-fw2 @ step69369-seed-large-aux-2: ok in 5.8 min (elapsed 14.9 min, 22/25 started)
+[prefetch] dclm-baseline-25p-dolma1.7-75p @ step69369-seed-large-aux-2 downloaded
+[prefetch] dclm-baseline-50p-dolma1.7-50p @ step69369-seed-large-aux-2 downloaded
+[prefetch] dclm-baseline-75p-dolma1.7-25p @ step69369-seed-large-aux-2 downloaded
+[beta] dclm-baseline-qc-7p-fw3 @ step69369-seed-large-aux-2: ok in 5.4 min (elapsed 19.6 min, 25/25 started)
+[beta] dclm-baseline-qc-20p @ step69369-seed-large-aux-2: ok in 4.7 min (elapsed 19.6 min, 25/25 started)
+[beta] dclm-baseline-25p-dolma1.7-75p @ step69369-seed-large-aux-2: ok in 5.7 min (elapsed 20.6 min, 25/25 started)
+[beta] dclm-baseline-qc-10p @ step69369-seed-large-aux-2: ok in 5.9 min (elapsed 20.7 min, 25/25 started)
+[beta] dclm-baseline-50p-dolma1.7-50p @ step69369-seed-large-aux-2: ok in 5.9 min (elapsed 20.8 min, 25/25 started)
+[beta] dclm-baseline-qc-fw-10p @ step69369-seed-large-aux-2: ok in 6.2 min (elapsed 20.8 min, 25/25 started)
+[beta] dclm-baseline-qc-fw-3p @ step69369-seed-large-aux-2: ok in 6.6 min (elapsed 20.8 min, 25/25 started)
+[beta] dclm-baseline-75p-dolma1.7-25p @ step69369-seed-large-aux-2: ok in 6.0 min (elapsed 20.9 min, 25/25 started)
+[beta] /workspace/out/datadecide/step69369-seed-large-aux-2/summary.csv
+=== exit 0 after 1256s
+
+=== [2/27] cd /workspace/dd && HF_HOME=/workspace/hf_cache /workspace/venv-olmo/bin/python -m runpod_jobs.beta --fine --revisions step69369-seed-large-aux-3 --parallel 8 --prefetch 4 --out-root /workspace/out/datadecide
+[beta] fine (10 groups): 25 model runs to do (25 models x 1 revisions, finished ones skipped), 8 at a time
+[prefetch] dolma1_7 @ step69369-seed-large-aux-3 downloaded
+[prefetch] dolma1_7-no-code @ step69369-seed-large-aux-3 downloaded
+[prefetch] dolma1_7-no-math-code @ step69369-seed-large-aux-3 downloaded
+[prefetch] dolma1_7-no-reddit @ step69369-seed-large-aux-3 downloaded
+[prefetch] dolma1_7-no-flan @ step69369-seed-large-aux-3 downloaded
+[prefetch] dolma1_6plus @ step69369-seed-large-aux-3 downloaded
+[prefetch] c4 @ step69369-seed-large-aux-3 downloaded
+[prefetch] fineweb-pro @ step69369-seed-large-aux-3 downloaded
+[beta] dolma1_7 @ step69369-seed-large-aux-3: ok in 3.6 min (elapsed 3.6 min, 8/25 started)
+[prefetch] fineweb-edu @ step69369-seed-large-aux-3 downloaded
+[prefetch] falcon @ step69369-seed-large-aux-3 downloaded
+[prefetch] falcon-and-cc @ step69369-seed-large-aux-3 downloaded
+[prefetch] falcon-and-cc-qc-10p @ step69369-seed-large-aux-3 downloaded
+[beta] c4 @ step69369-seed-large-aux-3: ok in 7.1 min (elapsed 7.1 min, 9/25 started)
+[prefetch] falcon-and-cc-qc-20p @ step69369-seed-large-aux-3 downloaded
+[beta] dolma1_7-no-math-code @ step69369-seed-large-aux-3: ok in 8.2 min (elapsed 8.2 min, 10/25 started)
+[prefetch] falcon-and-cc-qc-orig-10p @ step69369-seed-large-aux-3 downloaded
+[beta] dolma1_7-no-flan @ step69369-seed-large-aux-3: ok in 9.0 min (elapsed 9.0 min, 11/25 started)
+[beta] dolma1_6plus @ step69369-seed-large-aux-3: ok in 9.0 min (elapsed 9.0 min, 12/25 started)
+[beta] dolma1_7-no-code @ step69369-seed-large-aux-3: ok in 9.2 min (elapsed 9.2 min, 13/25 started)
+[beta] dolma1_7-no-reddit @ step69369-seed-large-aux-3: ok in 9.3 min (elapsed 9.3 min, 14/25 started)
+[beta] fineweb-pro @ step69369-seed-large-aux-3: ok in 9.3 min (elapsed 9.3 min, 14/25 started)
+[beta] fineweb-edu @ step69369-seed-large-aux-3: ok in 5.9 min (elapsed 9.5 min, 16/25 started)
+[prefetch] falcon-and-cc-qc-tulu-10p @ step69369-seed-large-aux-3 downloaded
+[prefetch] dclm-baseline @ step69369-seed-large-aux-3 downloaded
+[prefetch] dclm-baseline-qc-7p-fw2 @ step69369-seed-large-aux-3 downloaded
+[beta] falcon @ step69369-seed-large-aux-3: ok in 4.5 min (elapsed 11.6 min, 17/25 started)
+[prefetch] dclm-baseline-qc-7p-fw3 @ step69369-seed-large-aux-3 downloaded
+[beta] falcon-and-cc @ step69369-seed-large-aux-3: ok in 5.5 min (elapsed 13.7 min, 18/25 started)
+[prefetch] dclm-baseline-qc-fw-3p @ step69369-seed-large-aux-3 downloaded
+[beta] falcon-and-cc-qc-10p @ step69369-seed-large-aux-3: ok in 5.3 min (elapsed 14.2 min, 19/25 started)
+[prefetch] dclm-baseline-qc-fw-10p @ step69369-seed-large-aux-3 downloaded
+[beta] falcon-and-cc-qc-20p @ step69369-seed-large-aux-3: ok in 5.8 min (elapsed 14.8 min, 20/25 started)
+[beta] falcon-and-cc-qc-orig-10p @ step69369-seed-large-aux-3: ok in 5.6 min (elapsed 14.8 min, 20/25 started)
+[prefetch] dclm-baseline-qc-10p @ step69369-seed-large-aux-3 downloaded
+[beta] falcon-and-cc-qc-tulu-10p @ step69369-seed-large-aux-3: ok in 6.9 min (elapsed 16.2 min, 22/25 started)
+[prefetch] dclm-baseline-qc-20p @ step69369-seed-large-aux-3 downloaded
+[beta] dclm-baseline @ step69369-seed-large-aux-3: ok in 7.3 min (elapsed 16.6 min, 23/25 started)
+[beta] dclm-baseline-qc-7p-fw2 @ step69369-seed-large-aux-3: ok in 7.2 min (elapsed 16.8 min, 24/25 started)
+[prefetch] dclm-baseline-25p-dolma1.7-75p @ step69369-seed-large-aux-3 downloaded
+[prefetch] dclm-baseline-50p-dolma1.7-50p @ step69369-seed-large-aux-3 downloaded
+[prefetch] dclm-baseline-75p-dolma1.7-25p @ step69369-seed-large-aux-3 downloaded
+[beta] dclm-baseline-qc-7p-fw3 @ step69369-seed-large-aux-3: ok in 7.5 min (elapsed 19.1 min, 25/25 started)
+[beta] dclm-baseline-qc-fw-3p @ step69369-seed-large-aux-3: ok in 6.3 min (elapsed 20.0 min, 25/25 started)
+[beta] dclm-baseline-qc-fw-10p @ step69369-seed-large-aux-3: ok in 6.6 min (elapsed 20.8 min, 25/25 started)
+[beta] dclm-baseline-qc-10p @ step69369-seed-large-aux-3: ok in 6.3 min (elapsed 21.1 min, 25/25 started)
+[beta] dclm-baseline-qc-20p @ step69369-seed-large-aux-3: ok in 6.5 min (elapsed 21.3 min, 25/25 started)
+[beta] dclm-baseline-25p-dolma1.7-75p @ step69369-seed-large-aux-3: ok in 5.1 min (elapsed 21.4 min, 25/25 started)
+[beta] dclm-baseline-50p-dolma1.7-50p @ step69369-seed-large-aux-3: ok in 4.9 min (elapsed 21.5 min, 25/25 started)
+[beta] dclm-baseline-75p-dolma1.7-25p @ step69369-seed-large-aux-3: ok in 4.9 min (elapsed 21.6 min, 25/25 started)
+[beta] /workspace/out/datadecide/step69369-seed-large-aux-3/summary.csv
+=== exit 0 after 1300s
+
+=== [3/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:24<00:24, 24.84s/it]Downloading shards: 100%|██████████| 2/2 [00:35<00:00, 16.71s/it]Downloading shards: 100%|██████████| 2/2 [00:35<00:00, 17.93s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.88s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.70s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.18s/it]
+{"0": 0.5431640625, "1": 0.5302083333333333, "2": 0.5345052083333334, "3": 0.516015625, "4": 0.515625} (356s)
+=== exit 0 after 364s
+
+=== [4/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-code-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:27<00:27, 28.00s/it]Downloading shards: 100%|██████████| 2/2 [00:32<00:00, 14.11s/it]Downloading shards: 100%|██████████| 2/2 [00:32<00:00, 16.20s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.69s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.08s/it]
+{"0": 0.5447265625, "1": 0.5444010416666667, "2": 0.5443359375, "3": 0.5235677083333333, "4": 0.5169270833333334} (353s)
+=== exit 0 after 360s
+
+=== [5/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-math-code-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:36<00:36, 36.82s/it]Downloading shards: 100%|██████████| 2/2 [00:44<00:00, 19.74s/it]Downloading shards: 100%|██████████| 2/2 [00:44<00:00, 22.30s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.68s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.07s/it]
+{"0": 0.525390625, "1": 0.5205078125, "2": 0.5123046875, "3": 0.5119140625, "4": 0.5095703125} (365s)
+=== exit 0 after 372s
+
+=== [6/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-reddit-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:30<00:30, 30.73s/it]Downloading shards: 100%|██████████| 2/2 [00:34<00:00, 14.61s/it]Downloading shards: 100%|██████████| 2/2 [00:34<00:00, 17.03s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.58s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.02s/it]
+{"0": 0.5126953125, "1": 0.5119140625, "2": 0.5185546875, "3": 0.523046875, "4": 0.5231770833333333} (352s)
+=== exit 0 after 360s
+
+=== [7/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_7-no-flan-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:10<00:10, 10.49s/it]Downloading shards: 100%|██████████| 2/2 [00:12<00:00,  5.59s/it]Downloading shards: 100%|██████████| 2/2 [00:12<00:00,  6.32s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.25s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.87s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.38s/it]
+{"0": 0.5513671875, "1": 0.5102864583333333, "2": 0.5111328125, "3": 0.5135416666666667, "4": 0.5141276041666667} (332s)
+=== exit 0 after 339s
+
+=== [8/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dolma1_6plus-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:42<00:42, 42.84s/it]Downloading shards: 100%|██████████| 2/2 [00:45<00:00, 19.11s/it]Downloading shards: 100%|██████████| 2/2 [00:45<00:00, 22.67s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.80s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.18s/it]
+{"0": 0.551953125, "1": 0.5323567708333333, "2": 0.5283854166666667, "3": 0.5186848958333333, "4": 0.5139973958333334} (365s)
+=== exit 0 after 372s
+
+=== [9/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-c4-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:16<00:16, 16.34s/it]Downloading shards: 100%|██████████| 2/2 [00:18<00:00,  8.10s/it]Downloading shards: 100%|██████████| 2/2 [00:18<00:00,  9.33s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.78s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.27s/it]
+{"0": 0.5166015625, "1": 0.543359375, "2": 0.5349609375, "3": 0.5241536458333333, "4": 0.5402994791666667} (337s)
+=== exit 0 after 345s
+
+=== [10/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-fineweb-pro-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:41<00:41, 41.01s/it]Downloading shards: 100%|██████████| 2/2 [00:48<00:00, 21.20s/it]Downloading shards: 100%|██████████| 2/2 [00:48<00:00, 24.17s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.82s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.17s/it]
+{"0": 0.5326171875, "1": 0.5358723958333333, "2": 0.5375, "3": 0.5465494791666666, "4": 0.5458333333333333} (367s)
+=== exit 0 after 375s
+
+=== [11/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-fineweb-edu-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:21<00:21, 21.72s/it]Downloading shards: 100%|██████████| 2/2 [00:23<00:00,  9.79s/it]Downloading shards: 100%|██████████| 2/2 [00:23<00:00, 11.58s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.81s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.70s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.17s/it]
+{"0": 0.5171875, "1": 0.5036458333333333, "2": 0.5048177083333333, "3": 0.5045572916666666, "4": 0.5085286458333333} (342s)
+=== exit 0 after 349s
+
+=== [12/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:10<00:10, 10.85s/it]Downloading shards: 100%|██████████| 2/2 [00:12<00:00,  5.67s/it]Downloading shards: 100%|██████████| 2/2 [00:12<00:00,  6.44s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.33s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.51s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:05<00:00,  2.93s/it]
+{"0": 0.533984375, "1": 0.5166015625, "2": 0.5035807291666666, "3": 0.5040364583333333, "4": 0.5033203125} (331s)
+=== exit 0 after 339s
+
+=== [13/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:27<00:27, 27.88s/it]Downloading shards: 100%|██████████| 2/2 [00:40<00:00, 18.83s/it]Downloading shards: 100%|██████████| 2/2 [00:40<00:00, 20.19s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.82s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.17s/it]
+{"0": 0.597265625, "1": 0.5283203125, "2": 0.5557291666666667, "3": 0.5175130208333333, "4": 0.5078776041666667} (358s)
+=== exit 0 after 366s
+
+=== [14/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-10p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:09<00:09,  9.75s/it]Downloading shards: 100%|██████████| 2/2 [00:12<00:00,  5.39s/it]Downloading shards: 100%|██████████| 2/2 [00:12<00:00,  6.04s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.98s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.74s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.23s/it]
+{"0": 0.5306640625, "1": 0.5347005208333333, "2": 0.5264322916666667, "3": 0.5192057291666666, "4": 0.5240885416666666} (331s)
+=== exit 0 after 338s
+
+=== [15/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-20p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:40<00:40, 40.83s/it]Downloading shards: 100%|██████████| 2/2 [01:06<00:00, 31.83s/it]Downloading shards: 100%|██████████| 2/2 [01:06<00:00, 33.18s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.89s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.71s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.18s/it]
+{"0": 0.571484375, "1": 0.5096354166666667, "2": 0.5024088541666667, "3": 0.5005208333333333, "4": 0.5005859375} (384s)
+=== exit 0 after 392s
+
+=== [16/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-orig-10p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:20<00:20, 20.26s/it]Downloading shards: 100%|██████████| 2/2 [00:21<00:00,  9.31s/it]Downloading shards: 100%|██████████| 2/2 [00:21<00:00, 10.96s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.80s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.29s/it]
+{"0": 0.5158203125, "1": 0.5257161458333334, "2": 0.5188151041666667, "3": 0.5078776041666667, "4": 0.5045572916666666} (340s)
+=== exit 0 after 348s
+
+=== [17/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-falcon-and-cc-qc-tulu-10p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:23<00:23, 23.10s/it]Downloading shards: 100%|██████████| 2/2 [00:35<00:00, 16.74s/it]Downloading shards: 100%|██████████| 2/2 [00:35<00:00, 17.70s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.01s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.80s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.28s/it]
+{"0": 0.509375, "1": 0.5152994791666666, "2": 0.5317057291666667, "3": 0.5212890625, "4": 0.5302083333333333} (353s)
+=== exit 0 after 361s
+
+=== [18/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:10<00:10, 10.45s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  6.10s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  6.75s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.75s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.68s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.14s/it]
+{"0": 0.5517578125, "1": 0.54375, "2": 0.5360026041666667, "3": 0.5188151041666667, "4": 0.5197916666666667} (331s)
+=== exit 0 after 338s
+
+=== [19/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-7p-fw2-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:12<00:12, 12.56s/it]Downloading shards: 100%|██████████| 2/2 [00:14<00:00,  6.60s/it]Downloading shards: 100%|██████████| 2/2 [00:14<00:00,  7.49s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.99s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.24s/it]
+{"0": 0.53125, "1": 0.5373046875, "2": 0.53515625, "3": 0.5208984375, "4": 0.528515625} (334s)
+=== exit 0 after 342s
+
+=== [20/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-7p-fw3-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:13<00:13, 13.72s/it]Downloading shards: 100%|██████████| 2/2 [00:16<00:00,  7.04s/it]Downloading shards: 100%|██████████| 2/2 [00:16<00:00,  8.04s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.66s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.64s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.09s/it]
+{"0": 0.5107421875, "1": 0.5307291666666667, "2": 0.5455078125, "3": 0.5286458333333334, "4": 0.5400390625} (334s)
+=== exit 0 after 342s
+
+=== [21/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-fw-3p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:11<00:11, 11.51s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  5.97s/it]Downloading shards: 100%|██████████| 2/2 [00:13<00:00,  6.80s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:05<00:05,  5.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.60s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.05s/it]
+{"0": 0.5396484375, "1": 0.5367838541666666, "2": 0.5279296875, "3": 0.52734375, "4": 0.5186197916666667} (331s)
+=== exit 0 after 338s
+
+=== [22/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-fw-10p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+[comparison] /workspace/out/comparison/allenai_DataDecide-dclm-baseline-qc-fw-10p-1B@step69369-seed-default.json exists, skipping
+=== exit 0 after 6s
+
+=== [23/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-10p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+[comparison] /workspace/out/comparison/allenai_DataDecide-dclm-baseline-qc-10p-1B@step69369-seed-default.json exists, skipping
+=== exit 0 after 7s
+
+=== [24/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-qc-20p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+[comparison] /workspace/out/comparison/allenai_DataDecide-dclm-baseline-qc-20p-1B@step69369-seed-default.json exists, skipping
+=== exit 0 after 6s
+
+=== [25/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-25p-dolma1.7-75p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+[comparison] /workspace/out/comparison/allenai_DataDecide-dclm-baseline-25p-dolma1.7-75p-1B@step69369-seed-default.json exists, skipping
+=== exit 0 after 7s
+
+=== [26/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-50p-dolma1.7-50p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+[comparison] /workspace/out/comparison/allenai_DataDecide-dclm-baseline-50p-dolma1.7-50p-1B@step69369-seed-default.json exists, skipping
+=== exit 0 after 7s
+
+=== [27/27] cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/DataDecide-dclm-baseline-75p-dolma1.7-25p-1B --revision step69369-seed-default --dtype bfloat16 --backend hf --out /workspace/out
+[comparison] /workspace/out/comparison/allenai_DataDecide-dclm-baseline-75p-dolma1.7-25p-1B@step69369-seed-default.json exists, skipping
+=== exit 0 after 7s

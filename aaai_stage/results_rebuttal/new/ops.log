@@ -1,0 +1,9 @@
+2026-10-28T14:21:48Z runner restarted: eager vLLM + prefetch
+2026-10-28T14:27:35Z killed stuck hf_transfer prefetch, removed 2 partial files
+2026-10-28T14:29:24Z runner restarted between jobs: prefetch without hf_transfer, 30 s grace kill
+2026-10-28T14:36:29Z gpu logger restarted (nohup; tmux one had died)
+2026-10-28T14:52:49Z jobs 17-19 failed: num_tokmatch undefined for digit-split tokenizer (starcoderbase); probe.py now skips unbuildable conditions; runner restarted
+2026-10-28T15:18:57Z new shard DONE; running paper OLMo-env comparison jobs 38,36,30,29 as helper
+2026-10-28T15:47:51Z killed duplicate OLMo-7B-Twin comparison (result already from rb-paper)
+2026-10-28T15:48:16Z newhelp done; running paper comparison jobs 35-31 (HF backend) as helper
+2026-10-28T15:58:02Z newhelp3 cancelled (dd_seeds jobs moved to the cheaper rb-dd_ckpt A100)

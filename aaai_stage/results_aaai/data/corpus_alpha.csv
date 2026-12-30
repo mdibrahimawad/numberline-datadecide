@@ -1,0 +1,11 @@
+dataset,alpha,alpha_r2,method,counts_path
+Stack v1.2,-1.1820385374796223,0.912123807274822,full pass,results/stack_v1_2/0_to_10000/counts_0_to_10000.csv
+Dolma v1.5 (OLMo-7B),-1.2959451434742335,0.806557072435951,full pass of released OLMo-7B training corpus,results/dolma_v1_5_sample/0_to_10000/counts_0_to_10000.csv
+Falcon RefinedWeb,-1.42058231515104,0.7851077362428831,full pass,results/refinedweb_full_modal/0_to_10000/counts_0_to_10000.csv
+RedPajama-Data-1T,-1.4004024846306333,0.6784195274009961,full pass,results/redpajama_full_modal/0_to_10000/counts_0_to_10000.csv
+AmberDatasets,-1.3839800439488488,0.8009344237782381,full pass,results/corpus_alpha_full/amberdatasets/counts_0_to_10000.csv
+CrystalCoderDatasets,-1.434980808727918,0.8094478583774236,full pass,results/corpus_alpha_full/crystalcoderdatasets/counts_0_to_10000.csv
+OLMo-3 complete training mixture,-1.4821778627127153,0.8257484537791268,full pass,results/corpus_alpha_full/olmo-3_complete_training_mixture/counts_0_to_10000.csv
+LLM-JP Corpus v3,-1.4597938779865642,0.7890751647361707,full pass,results/corpus_alpha_extended/llm-jp_corpus_v3/counts_0_to_10000.csv
+SlimPajama-627B,-1.556735067665862,0.7944690791040131,full pass,results_aaai/data/corpora/slimpajama-627b_full/counts_0_to_10000.csv
+K2Datasets,-1.4868815410374219,0.8231962534022056,full pass,results/corpus_alpha_full/k2datasets/counts_0_to_10000.csv

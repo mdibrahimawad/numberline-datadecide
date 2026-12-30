@@ -1,0 +1,1 @@
+cd /workspace/nl && /workspace/venv-olmo/bin/python -m rebuttal.comparison --model allenai/OLMo-7B-Twin-2T --out /workspace/out --trust-remote-code

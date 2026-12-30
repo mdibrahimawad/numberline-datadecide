@@ -1,0 +1,2 @@
+[jobs] 14:30:46 1: exit 0 (171s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.probe run --model LLM360/K2 --protocol fine --out /works
+[jobs] 15:14:50 2: exit 0 (2644s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model LLM360/K2 --out /workspace/out --tp 2

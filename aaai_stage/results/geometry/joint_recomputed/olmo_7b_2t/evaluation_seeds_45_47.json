@@ -1,0 +1,75 @@
+{
+  "method": "frozen-layer evaluation on unseen prompt seeds",
+  "target_layer": 20,
+  "spacing_fit": "direct raw-gap least squares",
+  "config": {
+    "model_name": "allenai/OLMo-7B",
+    "model_revision": "step452000-tokens2000B",
+    "trust_remote_code": true,
+    "data": "numerics",
+    "groups": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "k": 30,
+    "num_examples": 3,
+    "context": "random",
+    "transform_dim": 1,
+    "runs": 3,
+    "upper_bound": null,
+    "seed": 45,
+    "device": "cuda",
+    "dtype": "float16",
+    "device_map": null,
+    "save_projections": false,
+    "target_min": null,
+    "target_max": null,
+    "tokenizer_use_fast": true,
+    "prepend_bos": false,
+    "spacing_fit": "direct"
+  },
+  "runs": [
+    {
+      "run": 0,
+      "seed": 45,
+      "target_hash": "b85548185e845647767e51c2c0688bd79107b3365b23054a0573ec4926245ee2",
+      "rho": 0.8947802552496406,
+      "beta": 1.2714654996041643,
+      "explained_variance": 0.49879199266433716,
+      "r2_beta": 0.13568295978519962,
+      "beta_scale": 1.0774653077654988
+    },
+    {
+      "run": 1,
+      "seed": 46,
+      "target_hash": "511f14509372be0633f18318c4b2fbb8be44ad952b4178e5c54af305d03e7c40",
+      "rho": 0.9195422746225477,
+      "beta": 1.4292747086933872,
+      "explained_variance": 0.47880783677101135,
+      "r2_beta": 0.5110534918889629,
+      "beta_scale": 0.9432927803251518
+    },
+    {
+      "run": 2,
+      "seed": 47,
+      "target_hash": "b269799c201b97882da831e207ae84ccb91c477d5cc341620504e8b538b80fc9",
+      "rho": 0.8980278598938838,
+      "beta": 1.4877459983903307,
+      "explained_variance": 0.48804205656051636,
+      "r2_beta": 0.3922814546383854,
+      "beta_scale": 0.8969198880175336
+    }
+  ],
+  "summary": {
+    "explained_variance_mean": 0.48854729533195496,
+    "explained_variance_std": 0.008166315830055016,
+    "rho_mean": 0.9041167965886906,
+    "rho_std": 0.010987743578220271,
+    "beta_mean": 1.3961620688959606,
+    "beta_std": 0.09134786523527819,
+    "r2_beta_mean": 0.3463393021041827,
+    "r2_beta_std": 0.15664986461867234
+  }
+}

@@ -1,0 +1,8 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:51<00:51, 51.65s/it]Downloading shards: 100%|██████████| 2/2 [01:20<00:00, 38.01s/it]Downloading shards: 100%|██████████| 2/2 [01:20<00:00, 40.06s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.27it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.04it/s]
+[beta-fine] loaded allenai/DataDecide-dclm-baseline-1B@step52500-seed-default in 95s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1123 tried) in 21s
+[beta-fine] seed 46: 1000 prompts kept (1119 tried) in 21s
+[beta-fine] seed 47: 1000 prompts kept (1119 tried) in 12s
+[beta-fine] dclm-baseline: layer 8  beta_fine 0.667 (fit error 67%)  beta_coarse 0.592  beta_cont 0.589 (R2 0.88)  in 2.5 min
+[beta-fine] /workspace/out/datadecide/step52500-seed-default/summary.csv

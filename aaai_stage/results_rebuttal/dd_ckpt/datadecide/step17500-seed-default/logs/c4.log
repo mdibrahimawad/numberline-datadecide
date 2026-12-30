@@ -1,0 +1,8 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:29<00:29, 29.23s/it]Downloading shards: 100%|██████████| 2/2 [00:40<00:00, 18.87s/it]Downloading shards: 100%|██████████| 2/2 [00:40<00:00, 20.42s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.31s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.55it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.34it/s]
+[beta-fine] loaded allenai/DataDecide-c4-1B@step17500-seed-default in 49s on cuda
+[beta-fine] seed 45: 996 prompts kept (5443 tried) in 189s
+[beta-fine] seed 46: 999 prompts kept (5194 tried) in 196s
+[beta-fine] seed 47: 998 prompts kept (5500 tried) in 176s
+[beta-fine] c4: layer 7  beta_fine 0.815 (fit error 81%)  beta_coarse 0.848  beta_cont 0.661 (R2 0.89)  in 10.2 min
+[beta-fine] /workspace/out/datadecide/step17500-seed-default/summary.csv

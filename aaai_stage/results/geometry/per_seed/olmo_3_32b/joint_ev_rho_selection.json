@@ -1,0 +1,52 @@
+{
+  "method": "full-sample geometric-mean EV-rho selection",
+  "selection": "per seed: argmax sqrt(EV * abs(rho)); aggregate: argmax sqrt(mean_EV * mean_abs_rho)",
+  "spacing_fit": "direct raw-gap least squares",
+  "r2_computed": false,
+  "runs": [
+    {
+      "seed": 42,
+      "target_hash": "bafee8f2c5ab4e9cd3625652dbd502092d1cea0b1c0d5a561e313a33f8210661",
+      "selected_layer": 26,
+      "joint_score": 0.4721618106952441,
+      "ev": 0.24725405871868134,
+      "rho": 0.9016506205573057,
+      "beta": 1.477565279990728,
+      "beta_scale": 3.9557956355019996
+    },
+    {
+      "seed": 43,
+      "target_hash": "5ac324434cb4a51e6968da779afc09a4ceb66a2de5f4aa31b70e7c7dcb952921",
+      "selected_layer": 26,
+      "joint_score": 0.48299535654382136,
+      "ev": 0.2537282109260559,
+      "rho": 0.9194267897584291,
+      "beta": 1.3522555158300167,
+      "beta_scale": 4.415040313728212
+    },
+    {
+      "seed": 44,
+      "target_hash": "1c4e57f20650694c646728860e203c0c28f28711b971369513f5782e03737372",
+      "selected_layer": 27,
+      "joint_score": 0.4702053056601559,
+      "ev": 0.24074794352054596,
+      "rho": 0.9183589535089511,
+      "beta": 1.4204639361300255,
+      "beta_scale": 4.476975193133206
+    }
+  ],
+  "selected_layer_counts": {
+    "26": 2,
+    "27": 1
+  },
+  "aggregate_selected_layer": 26,
+  "aggregate_joint_score": 0.4748418380738347,
+  "aggregate_selected_metrics": {
+    "ev_mean": 0.24878524740537009,
+    "ev_std": 0.0035785301768077138,
+    "rho_mean": 0.9063028195476147,
+    "rho_std": 0.009410144475553271,
+    "beta_mean": 1.4358783888478595,
+    "beta_std": 0.059130388015903215
+  }
+}

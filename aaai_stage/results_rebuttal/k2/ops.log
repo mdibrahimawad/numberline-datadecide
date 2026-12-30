@@ -1,0 +1,17 @@
+2026-10-28T14:22:42Z transformers<5 pinned; K2 re-download with hf_transfer; eager vLLM code pushed
+2026-10-28T14:24:44Z K2 download stalled on last shard; restarted
+2026-10-28T15:14:51Z k2 shard DONE; freeing K2 cache; starting paper comparison helpers on GPU0/GPU1
+2026-10-28T15:16:56Z vLLM comparison crash (prompt_logprobs + prefix caching); fix pushed; helpers restarted
+2026-10-28T15:25:58Z comparison jobs switched to HF backend (vLLM prompt_logprobs crash persists without prefix caching); helpers restarted: gpu0 50-43, gpu1 42-39,37
+2026-10-28T15:54:31Z GPU0 list done; started help0b: paper 28,27,26
+2026-10-28T16:41:33Z GPU1 list done (stopped before 37); waiting for GPU0 (help0b)
+2026-10-28T16:51:32Z help0b stopped after 28 (27, 26 already done on rb-paper)
+2026-10-28T16:51:33Z starting OLMo-3-32B comparison with vLLM TP=2
+2026-10-28T16:53:03Z freed disk: removed caches of finished models (kept OLMo-3-32B)
+2026-10-28T17:18:04Z OLMo-3-32B download (Xet) stalled at 12 shards; re-downloading over HTTP
+2026-10-28T17:20:03Z OLMo-3 download finished; vLLM TP=2 comparison
+2026-10-28T17:20:11Z HTTP download stalled at 1.0 GB of last shard; retrying in 2-min resumable attempts
+2026-10-28T17:20:11Z OLMo-3 download ok=1 after 1 attempts
+2026-10-28T17:20:58Z vLLM TP=2 failed (rc 1); HF over both GPUs
+2026-10-28T17:21:52Z vLLM TP=2 also crashes (tensor size); full HF run ~2 h -> scoring OLMo-3-32B on 0- and 1-shot only (HF, both GPUs)
+2026-10-28T17:28:29Z OLMo-3-32B comparison (shots 0,1) exit 0

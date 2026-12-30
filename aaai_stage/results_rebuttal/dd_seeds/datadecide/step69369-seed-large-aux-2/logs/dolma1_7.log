@@ -1,0 +1,8 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:27<00:27, 27.25s/it]Downloading shards: 100%|██████████| 2/2 [01:40<00:00, 54.06s/it]Downloading shards: 100%|██████████| 2/2 [01:40<00:00, 50.04s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.68s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  2.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:06<00:00,  3.48s/it]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-1B@step69369-seed-large-aux-2 in 112s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1000 tried) in 9s
+[beta-fine] seed 46: 1000 prompts kept (1000 tried) in 9s
+[beta-fine] seed 47: 1000 prompts kept (1000 tried) in 9s
+[beta-fine] dolma1_7: layer 9  beta_fine 0.990 (fit error 64%)  beta_coarse 1.036  beta_cont 0.995 (R2 0.87)  in 2.3 min
+[beta-fine] /workspace/out/datadecide/step69369-seed-large-aux-2/summary.csv

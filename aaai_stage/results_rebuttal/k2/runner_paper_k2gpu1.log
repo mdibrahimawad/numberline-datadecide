@@ -1,0 +1,4 @@
+[jobs] 16:24:34 42: exit 0 (3516s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model llm-jp/llm-jp-3-13b --out /workspace/
+[jobs] 16:35:08 41: exit 0 (635s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model llm-jp/llm-jp-3-7.2b --out /workspace
+[jobs] 16:41:24 40: exit 0 (376s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model llm-jp/llm-jp-3-3.7b --out /workspace
+[jobs] 16:41:25 39: exit 0 (0s) cd /workspace/nl && /workspace/venv-vllm/bin/python -m rebuttal.comparison --model llm-jp/llm-jp-3-1.8b --out /workspace

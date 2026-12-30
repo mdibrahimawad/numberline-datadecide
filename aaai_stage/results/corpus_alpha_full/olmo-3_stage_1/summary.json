@@ -1,0 +1,11 @@
+{
+  "corpus": "OLMo-3 Stage 1",
+  "method": "full_pass",
+  "tasks": 63911,
+  "documents": 3786876244,
+  "decoded_tokens": 0,
+  "input_bytes": 0,
+  "integer_matches": 138857104586,
+  "alpha": -1.4830916355403891,
+  "r2": 0.8272048900613186
+}

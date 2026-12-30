@@ -1,0 +1,6370 @@
+{
+  "method": "frozen-layer evaluation on unseen prompt seeds",
+  "target_layer": 13,
+  "spacing_fit": "log",
+  "spacing_log": "per-seed PC1 group means, absolute gaps, and positions",
+  "config": {
+    "model_name": "openlm-research/open_llama_3b",
+    "model_revision": null,
+    "trust_remote_code": false,
+    "data": "symbols",
+    "groups": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "k": 40,
+    "num_examples": 3,
+    "context": "random",
+    "transform_dim": 1,
+    "runs": 3,
+    "upper_bound": null,
+    "seed": 45,
+    "device": "cuda",
+    "dtype": "float16",
+    "device_map": "auto",
+    "save_projections": false,
+    "target_min": null,
+    "target_max": null,
+    "tokenizer_use_fast": false,
+    "prepend_bos": true,
+    "spacing_fit": "log",
+    "filter_correct": true,
+    "token_matched_control": false,
+    "shared_context_control": false,
+    "symbol_control": "paired",
+    "half_decade_groups": false
+  },
+  "runs": [
+    {
+      "run": 0,
+      "seed": 45,
+      "target_hash": "171d0ef64f29dbb8f29efe7f2b0063970953e9f5e0d600d59f5f43141e51c2ae",
+      "targets": [
+        18.0,
+        27.0,
+        32.0,
+        17.0,
+        6.0,
+        20.0,
+        22.0,
+        2.0,
+        5.0,
+        31.0,
+        1.0,
+        8.0,
+        19.0,
+        8.0,
+        20.0,
+        3.0,
+        40.0,
+        5.0,
+        9.0,
+        18.0,
+        10.0,
+        14.0,
+        28.0,
+        5.0,
+        40.0,
+        27.0,
+        10.0,
+        4.0,
+        3.0,
+        12.0,
+        21.0,
+        17.0,
+        23.0,
+        21.0,
+        7.0,
+        27.0,
+        6.0,
+        2.0,
+        22.0,
+        21.0,
+        104.0,
+        113.0,
+        114.0,
+        119.0,
+        96.0,
+        117.0,
+        83.0,
+        111.0,
+        103.0,
+        93.0,
+        102.0,
+        89.0,
+        81.0,
+        95.0,
+        111.0,
+        119.0,
+        107.0,
+        98.0,
+        93.0,
+        106.0,
+        104.0,
+        104.0,
+        89.0,
+        117.0,
+        109.0,
+        115.0,
+        85.0,
+        115.0,
+        104.0,
+        83.0,
+        112.0,
+        119.0,
+        81.0,
+        119.0,
+        114.0,
+        113.0,
+        98.0,
+        100.0,
+        99.0,
+        90.0,
+        991.0,
+        980.0,
+        1019.0,
+        997.0,
+        983.0,
+        1005.0,
+        986.0,
+        980.0,
+        1019.0,
+        1016.0,
+        1003.0,
+        1019.0,
+        997.0,
+        1009.0,
+        1008.0,
+        992.0,
+        1001.0,
+        997.0,
+        995.0,
+        1013.0,
+        994.0,
+        1011.0,
+        981.0,
+        989.0,
+        981.0,
+        1018.0,
+        996.0,
+        1010.0,
+        986.0,
+        991.0,
+        1019.0,
+        993.0,
+        984.0,
+        985.0,
+        984.0,
+        988.0,
+        1005.0,
+        1018.0,
+        990.0,
+        985.0,
+        10008.0,
+        10004.0,
+        9997.0,
+        10004.0,
+        10005.0,
+        10004.0,
+        9990.0,
+        10013.0,
+        9981.0,
+        9984.0,
+        10000.0,
+        10017.0,
+        10006.0,
+        9994.0,
+        10000.0,
+        10003.0,
+        10008.0,
+        10016.0,
+        9993.0,
+        10005.0,
+        10013.0,
+        10014.0,
+        9980.0,
+        10006.0,
+        10017.0,
+        9982.0,
+        10009.0,
+        10017.0,
+        9983.0,
+        9994.0,
+        10016.0,
+        9994.0,
+        9994.0,
+        9983.0,
+        9983.0,
+        9985.0,
+        10019.0,
+        10003.0,
+        10016.0,
+        9998.0
+      ],
+      "targets_by_group": {
+        "1": [
+          18.0,
+          27.0,
+          32.0,
+          17.0,
+          6.0,
+          20.0,
+          22.0,
+          2.0,
+          5.0,
+          31.0,
+          1.0,
+          8.0,
+          19.0,
+          8.0,
+          20.0,
+          3.0,
+          40.0,
+          5.0,
+          9.0,
+          18.0,
+          10.0,
+          14.0,
+          28.0,
+          5.0,
+          40.0,
+          27.0,
+          10.0,
+          4.0,
+          3.0,
+          12.0,
+          21.0,
+          17.0,
+          23.0,
+          21.0,
+          7.0,
+          27.0,
+          6.0,
+          2.0,
+          22.0,
+          21.0
+        ],
+        "2": [
+          104.0,
+          113.0,
+          114.0,
+          119.0,
+          96.0,
+          117.0,
+          83.0,
+          111.0,
+          103.0,
+          93.0,
+          102.0,
+          89.0,
+          81.0,
+          95.0,
+          111.0,
+          119.0,
+          107.0,
+          98.0,
+          93.0,
+          106.0,
+          104.0,
+          104.0,
+          89.0,
+          117.0,
+          109.0,
+          115.0,
+          85.0,
+          115.0,
+          104.0,
+          83.0,
+          112.0,
+          119.0,
+          81.0,
+          119.0,
+          114.0,
+          113.0,
+          98.0,
+          100.0,
+          99.0,
+          90.0
+        ],
+        "3": [
+          991.0,
+          980.0,
+          1019.0,
+          997.0,
+          983.0,
+          1005.0,
+          986.0,
+          980.0,
+          1019.0,
+          1016.0,
+          1003.0,
+          1019.0,
+          997.0,
+          1009.0,
+          1008.0,
+          992.0,
+          1001.0,
+          997.0,
+          995.0,
+          1013.0,
+          994.0,
+          1011.0,
+          981.0,
+          989.0,
+          981.0,
+          1018.0,
+          996.0,
+          1010.0,
+          986.0,
+          991.0,
+          1019.0,
+          993.0,
+          984.0,
+          985.0,
+          984.0,
+          988.0,
+          1005.0,
+          1018.0,
+          990.0,
+          985.0
+        ],
+        "4": [
+          10008.0,
+          10004.0,
+          9997.0,
+          10004.0,
+          10005.0,
+          10004.0,
+          9990.0,
+          10013.0,
+          9981.0,
+          9984.0,
+          10000.0,
+          10017.0,
+          10006.0,
+          9994.0,
+          10000.0,
+          10003.0,
+          10008.0,
+          10016.0,
+          9993.0,
+          10005.0,
+          10013.0,
+          10014.0,
+          9980.0,
+          10006.0,
+          10017.0,
+          9982.0,
+          10009.0,
+          10017.0,
+          9983.0,
+          9994.0,
+          10016.0,
+          9994.0,
+          9994.0,
+          9983.0,
+          9983.0,
+          9985.0,
+          10019.0,
+          10003.0,
+          10016.0,
+          9998.0
+        ]
+      },
+      "tokenization_diagnostics": {
+        "tokenizer_class": "LlamaTokenizer",
+        "tokenizer_is_fast": false,
+        "configured_use_fast": false,
+        "prepend_bos": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "standalone_equals_token_ids": [
+          677
+        ],
+        "prompt_count": 160,
+        "prompts_starting_bos": 160,
+        "prompts_with_duplicate_bos": 0,
+        "prompts_ending_equals_token": 160,
+        "target_token_length_histogram": {},
+        "standalone_numeral_token_length_histogram": {},
+        "correctness_filter": {
+          "enabled": true,
+          "groups": {
+            "1": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "2": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "3": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "4": {
+              "candidate": 40,
+              "kept": 40
+            }
+          },
+          "samples": [
+            {
+              "group": 1,
+              "target": 18,
+              "response": "npdca,npd",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 27,
+              "response": "pheyu,kx=kx",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 32,
+              "response": "harwtd,hzk=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 17,
+              "response": "kgckxml,krwv",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 6,
+              "response": "xdt,xdv=x",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 20,
+              "response": "qmct,qmct=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 22,
+              "response": "otldih,otldih=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 2,
+              "response": "zeek,kclkdsaph",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 5,
+              "response": "strfe,tgc=t",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 31,
+              "response": "mkmg,mkw=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 1,
+              "response": "umfl,umfl=umfl",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 8,
+              "response": "leq,lq=lq,",
+              "kept": true
+            }
+          ]
+        },
+        "token_matched_control": {
+          "enabled": false
+        },
+        "shared_context_control": {
+          "enabled": false
+        },
+        "symbol_control": {
+          "kind": "symbol_control",
+          "mode": "paired",
+          "related": false,
+          "labels": {
+            "1": [
+              18,
+              27,
+              32,
+              17,
+              6,
+              20,
+              22,
+              2,
+              5,
+              31,
+              1,
+              8,
+              19,
+              8,
+              20,
+              3,
+              40,
+              5,
+              9,
+              18,
+              10,
+              14,
+              28,
+              5,
+              40,
+              27,
+              10,
+              4,
+              3,
+              12,
+              21,
+              17,
+              23,
+              21,
+              7,
+              27,
+              6,
+              2,
+              22,
+              21
+            ],
+            "2": [
+              104,
+              113,
+              114,
+              119,
+              96,
+              117,
+              83,
+              111,
+              103,
+              93,
+              102,
+              89,
+              81,
+              95,
+              111,
+              119,
+              107,
+              98,
+              93,
+              106,
+              104,
+              104,
+              89,
+              117,
+              109,
+              115,
+              85,
+              115,
+              104,
+              83,
+              112,
+              119,
+              81,
+              119,
+              114,
+              113,
+              98,
+              100,
+              99,
+              90
+            ],
+            "3": [
+              991,
+              980,
+              1019,
+              997,
+              983,
+              1005,
+              986,
+              980,
+              1019,
+              1016,
+              1003,
+              1019,
+              997,
+              1009,
+              1008,
+              992,
+              1001,
+              997,
+              995,
+              1013,
+              994,
+              1011,
+              981,
+              989,
+              981,
+              1018,
+              996,
+              1010,
+              986,
+              991,
+              1019,
+              993,
+              984,
+              985,
+              984,
+              988,
+              1005,
+              1018,
+              990,
+              985
+            ],
+            "4": [
+              10008,
+              10004,
+              9997,
+              10004,
+              10005,
+              10004,
+              9990,
+              10013,
+              9981,
+              9984,
+              10000,
+              10017,
+              10006,
+              9994,
+              10000,
+              10003,
+              10008,
+              10016,
+              9993,
+              10005,
+              10013,
+              10014,
+              9980,
+              10006,
+              10017,
+              9982,
+              10009,
+              10017,
+              9983,
+              9994,
+              10016,
+              9994,
+              9994,
+              9983,
+              9983,
+              9985,
+              10019,
+              10003,
+              10016,
+              9998
+            ]
+          },
+          "target_token_lengths": {
+            "1": [
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              2,
+              2,
+              3,
+              2,
+              2,
+              3,
+              2,
+              3,
+              2,
+              3,
+              2,
+              2,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              2,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2,
+              2,
+              3,
+              3
+            ],
+            "2": [
+              4,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              4,
+              4,
+              3,
+              4,
+              3,
+              3,
+              3,
+              4,
+              4,
+              4,
+              3,
+              3,
+              4,
+              4,
+              4,
+              3,
+              4,
+              4,
+              4,
+              3,
+              4,
+              4,
+              3,
+              4,
+              4,
+              3,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              3
+            ],
+            "3": [
+              4,
+              4,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              5,
+              5,
+              5,
+              5,
+              4,
+              5,
+              5,
+              4,
+              5,
+              4,
+              4,
+              5,
+              4,
+              5,
+              4,
+              4,
+              4,
+              5,
+              4,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4,
+              4,
+              5,
+              5,
+              4,
+              4
+            ],
+            "4": [
+              6,
+              6,
+              5,
+              6,
+              6,
+              6,
+              5,
+              6,
+              5,
+              5,
+              6,
+              6,
+              6,
+              5,
+              6,
+              6,
+              6,
+              6,
+              5,
+              6,
+              6,
+              6,
+              5,
+              6,
+              6,
+              5,
+              6,
+              6,
+              5,
+              5,
+              6,
+              5,
+              5,
+              5,
+              5,
+              5,
+              6,
+              6,
+              6,
+              5
+            ]
+          },
+          "targets": {
+            "1": [
+              "npdca",
+              "pheyu",
+              "harwtd",
+              "kgckxml",
+              "xdt",
+              "qmct",
+              "otldih",
+              "zeek",
+              "strfe",
+              "mkmg",
+              "umfl",
+              "leq",
+              "hesfbsey",
+              "idn",
+              "lctc",
+              "iy",
+              "bsssa",
+              "mk",
+              "omt",
+              "cirzcb",
+              "temvv",
+              "rkmi",
+              "zdlv",
+              "vg",
+              "raqp",
+              "rodnzk",
+              "ydgu",
+              "gik",
+              "wis",
+              "ailj",
+              "ialik",
+              "qohmt",
+              "yqm",
+              "ttdy",
+              "nb",
+              "asmk",
+              "yy",
+              "dus",
+              "rmh",
+              "xyto"
+            ],
+            "2": [
+              "cinpbc",
+              "knbcwhm",
+              "elowskezh",
+              "xfmvz",
+              "gkkw",
+              "koflip",
+              "pizo",
+              "wdzudi",
+              "jlytp",
+              "wiwds",
+              "srplx",
+              "bhpx",
+              "nwl",
+              "crnh",
+              "nzpxlg",
+              "dmgjga",
+              "gpaxf",
+              "esdiro",
+              "rnaiu",
+              "kfaopsu",
+              "lkxkl",
+              "qaulrfb",
+              "dcij",
+              "bvpv",
+              "kpapr",
+              "obqipmp",
+              "snegp",
+              "grwaruu",
+              "xnxb",
+              "vfki",
+              "lgmmv",
+              "pyzqaa",
+              "wnsim",
+              "cyckwbn",
+              "nrvop",
+              "sssnfl",
+              "xffn",
+              "stcwwh",
+              "ciepn",
+              "bppx"
+            ],
+            "3": [
+              "bqtb",
+              "hccvb",
+              "zhmvnk",
+              "inlqz",
+              "dphmh",
+              "aaglkti",
+              "iturtluun",
+              "psxnj",
+              "yxbuwf",
+              "tkznkybi",
+              "heymvkgwn",
+              "rrcnbq",
+              "nfezf",
+              "xsfelnj",
+              "gzehsfur",
+              "gfupx",
+              "irrfjkovk",
+              "imtgx",
+              "qjdfsu",
+              "nllzgyj",
+              "plrbpjs",
+              "tsippqle",
+              "orgcjh",
+              "lakjq",
+              "xgudigi",
+              "umclstswe",
+              "ulbgjw",
+              "vhsigvuj",
+              "mnmls",
+              "ftpfq",
+              "wcaekgab",
+              "bwggb",
+              "beuzlp",
+              "caixqi",
+              "ujokt",
+              "xevdg",
+              "yulbofigg",
+              "hxrxca",
+              "pawolut",
+              "fjndb"
+            ],
+            "4": [
+              "ddutegwys",
+              "sipncfjf",
+              "iixbtsx",
+              "ttnejkq",
+              "acljxuiha",
+              "kiomdamjf",
+              "yarqcdnj",
+              "sdgspgekt",
+              "sfmupwt",
+              "mojylhpx",
+              "nzvfdmz",
+              "xecyuqdb",
+              "twyhpbpixt",
+              "otparkxmz",
+              "ekahswaoq",
+              "odhsuwwegk",
+              "gxsbkusa",
+              "hemknizsdkp",
+              "ueyuevw",
+              "akugnwke",
+              "fmimqwwg",
+              "dcjaprsku",
+              "zzdumep",
+              "gwtjqa",
+              "gmamdnfct",
+              "qcajxw",
+              "jjtcnhhs",
+              "ukmiqdlegru",
+              "iyuzplr",
+              "irdbzq",
+              "cdcxdfspf",
+              "kknqkb",
+              "nrhoxphlo",
+              "zimcyseg",
+              "hyvckkr",
+              "jozlnxme",
+              "uxzfwtf",
+              "ekvdnnilluj",
+              "nfhcmbh",
+              "styyqpsw"
+            ]
+          },
+          "contexts": {
+            "1": [
+              [
+                "ptms",
+                "pmlzh",
+                "dircvrri"
+              ],
+              [
+                "i",
+                "kycvsv",
+                "defeyn"
+              ],
+              [
+                "niakfrt",
+                "fzekd",
+                "lzc"
+              ],
+              [
+                "klrrwvbo",
+                "nut",
+                "ufnuhieb"
+              ],
+              [
+                "fansmuyek",
+                "dcgyl",
+                "ehtqdg"
+              ],
+              [
+                "axuiy",
+                "nikdqux",
+                "itgpvhm"
+              ],
+              [
+                "rf",
+                "rvagyeoph",
+                "b"
+              ],
+              [
+                "vwydsdhq",
+                "iy",
+                "kclkdsaph"
+              ],
+              [
+                "qyj",
+                "ozjicy",
+                "tgicd"
+              ],
+              [
+                "cuhe",
+                "lyqawcf",
+                "hwf"
+              ],
+              [
+                "gwkbcrk",
+                "tv",
+                "tmclil"
+              ],
+              [
+                "xyytazixb",
+                "wtlvj",
+                "oxadqvnku"
+              ],
+              [
+                "madau",
+                "nosyvti",
+                "hqjzwx"
+              ],
+              [
+                "wbtuky",
+                "ue",
+                "xvgey"
+              ],
+              [
+                "lhe",
+                "yjmzq",
+                "k"
+              ],
+              [
+                "vxlpvz",
+                "i",
+                "ozjezrafegm"
+              ],
+              [
+                "vedth",
+                "xyet",
+                "yrvzftd"
+              ],
+              [
+                "k",
+                "euzd",
+                "ypybj"
+              ],
+              [
+                "acxyeyryn",
+                "v",
+                "fguqoxk"
+              ],
+              [
+                "u",
+                "v",
+                "gdx"
+              ],
+              [
+                "ctpcgfa",
+                "ylufedb",
+                "lp"
+              ],
+              [
+                "gszonyud",
+                "npkauxixfxe",
+                "nhascmsaeaf"
+              ],
+              [
+                "ata",
+                "klcaprxz",
+                "tweteovbbr"
+              ],
+              [
+                "vxeytboa",
+                "lbogpmcc",
+                "xamy"
+              ],
+              [
+                "fgstlucc",
+                "hacqnfv",
+                "wqlzrubigpl"
+              ],
+              [
+                "htsosd",
+                "kospmqiny",
+                "suulyfodyld"
+              ],
+              [
+                "xsxjs",
+                "kgcoeuvjup",
+                "ylfaymq"
+              ],
+              [
+                "y",
+                "gvseoizj",
+                "ojinwve"
+              ],
+              [
+                "dpkuyg",
+                "ubh",
+                "cb"
+              ],
+              [
+                "xqt",
+                "t",
+                "flrrajwy"
+              ],
+              [
+                "coi",
+                "kmrpdmozca",
+                "n"
+              ],
+              [
+                "vjbedje",
+                "nxy",
+                "ygdsaaoe"
+              ],
+              [
+                "o",
+                "mvyur",
+                "wyjcsleso"
+              ],
+              [
+                "vbclxbdj",
+                "za",
+                "hmvytcgl"
+              ],
+              [
+                "vwgq",
+                "pupahxqmuo",
+                "lr"
+              ],
+              [
+                "poiviux",
+                "mgol",
+                "mndohxyq"
+              ],
+              [
+                "wf",
+                "xcv",
+                "upakrbsgsq"
+              ],
+              [
+                "km",
+                "kmadrjxdl",
+                "tte"
+              ],
+              [
+                "srfcfc",
+                "vzqerkuoo",
+                "aacwkoym"
+              ],
+              [
+                "dd",
+                "bzfadarkd",
+                "srseu"
+              ]
+            ],
+            "2": [
+              [
+                "ptms",
+                "pmlzh",
+                "dircvrri"
+              ],
+              [
+                "i",
+                "kycvsv",
+                "defeyn"
+              ],
+              [
+                "niakfrt",
+                "fzekd",
+                "lzc"
+              ],
+              [
+                "klrrwvbo",
+                "nut",
+                "ufnuhieb"
+              ],
+              [
+                "fansmuyek",
+                "dcgyl",
+                "ehtqdg"
+              ],
+              [
+                "axuiy",
+                "nikdqux",
+                "itgpvhm"
+              ],
+              [
+                "rf",
+                "rvagyeoph",
+                "b"
+              ],
+              [
+                "vwydsdhq",
+                "iy",
+                "kclkdsaph"
+              ],
+              [
+                "qyj",
+                "ozjicy",
+                "tgicd"
+              ],
+              [
+                "cuhe",
+                "lyqawcf",
+                "hwf"
+              ],
+              [
+                "gwkbcrk",
+                "tv",
+                "tmclil"
+              ],
+              [
+                "xyytazixb",
+                "wtlvj",
+                "oxadqvnku"
+              ],
+              [
+                "madau",
+                "nosyvti",
+                "hqjzwx"
+              ],
+              [
+                "wbtuky",
+                "ue",
+                "xvgey"
+              ],
+              [
+                "lhe",
+                "yjmzq",
+                "k"
+              ],
+              [
+                "vxlpvz",
+                "i",
+                "ozjezrafegm"
+              ],
+              [
+                "vedth",
+                "xyet",
+                "yrvzftd"
+              ],
+              [
+                "k",
+                "euzd",
+                "ypybj"
+              ],
+              [
+                "acxyeyryn",
+                "v",
+                "fguqoxk"
+              ],
+              [
+                "u",
+                "v",
+                "gdx"
+              ],
+              [
+                "ctpcgfa",
+                "ylufedb",
+                "lp"
+              ],
+              [
+                "gszonyud",
+                "npkauxixfxe",
+                "nhascmsaeaf"
+              ],
+              [
+                "ata",
+                "klcaprxz",
+                "tweteovbbr"
+              ],
+              [
+                "vxeytboa",
+                "lbogpmcc",
+                "xamy"
+              ],
+              [
+                "fgstlucc",
+                "hacqnfv",
+                "wqlzrubigpl"
+              ],
+              [
+                "htsosd",
+                "kospmqiny",
+                "suulyfodyld"
+              ],
+              [
+                "xsxjs",
+                "kgcoeuvjup",
+                "ylfaymq"
+              ],
+              [
+                "y",
+                "gvseoizj",
+                "ojinwve"
+              ],
+              [
+                "dpkuyg",
+                "ubh",
+                "cb"
+              ],
+              [
+                "xqt",
+                "t",
+                "flrrajwy"
+              ],
+              [
+                "coi",
+                "kmrpdmozca",
+                "n"
+              ],
+              [
+                "vjbedje",
+                "nxy",
+                "ygdsaaoe"
+              ],
+              [
+                "o",
+                "mvyur",
+                "wyjcsleso"
+              ],
+              [
+                "vbclxbdj",
+                "za",
+                "hmvytcgl"
+              ],
+              [
+                "vwgq",
+                "pupahxqmuo",
+                "lr"
+              ],
+              [
+                "poiviux",
+                "mgol",
+                "mndohxyq"
+              ],
+              [
+                "wf",
+                "xcv",
+                "upakrbsgsq"
+              ],
+              [
+                "km",
+                "kmadrjxdl",
+                "tte"
+              ],
+              [
+                "srfcfc",
+                "vzqerkuoo",
+                "aacwkoym"
+              ],
+              [
+                "dd",
+                "bzfadarkd",
+                "srseu"
+              ]
+            ],
+            "3": [
+              [
+                "ptms",
+                "pmlzh",
+                "dircvrri"
+              ],
+              [
+                "i",
+                "kycvsv",
+                "defeyn"
+              ],
+              [
+                "niakfrt",
+                "fzekd",
+                "lzc"
+              ],
+              [
+                "klrrwvbo",
+                "nut",
+                "ufnuhieb"
+              ],
+              [
+                "fansmuyek",
+                "dcgyl",
+                "ehtqdg"
+              ],
+              [
+                "axuiy",
+                "nikdqux",
+                "itgpvhm"
+              ],
+              [
+                "rf",
+                "rvagyeoph",
+                "b"
+              ],
+              [
+                "vwydsdhq",
+                "iy",
+                "kclkdsaph"
+              ],
+              [
+                "qyj",
+                "ozjicy",
+                "tgicd"
+              ],
+              [
+                "cuhe",
+                "lyqawcf",
+                "hwf"
+              ],
+              [
+                "gwkbcrk",
+                "tv",
+                "tmclil"
+              ],
+              [
+                "xyytazixb",
+                "wtlvj",
+                "oxadqvnku"
+              ],
+              [
+                "madau",
+                "nosyvti",
+                "hqjzwx"
+              ],
+              [
+                "wbtuky",
+                "ue",
+                "xvgey"
+              ],
+              [
+                "lhe",
+                "yjmzq",
+                "k"
+              ],
+              [
+                "vxlpvz",
+                "i",
+                "ozjezrafegm"
+              ],
+              [
+                "vedth",
+                "xyet",
+                "yrvzftd"
+              ],
+              [
+                "k",
+                "euzd",
+                "ypybj"
+              ],
+              [
+                "acxyeyryn",
+                "v",
+                "fguqoxk"
+              ],
+              [
+                "u",
+                "v",
+                "gdx"
+              ],
+              [
+                "ctpcgfa",
+                "ylufedb",
+                "lp"
+              ],
+              [
+                "gszonyud",
+                "npkauxixfxe",
+                "nhascmsaeaf"
+              ],
+              [
+                "ata",
+                "klcaprxz",
+                "tweteovbbr"
+              ],
+              [
+                "vxeytboa",
+                "lbogpmcc",
+                "xamy"
+              ],
+              [
+                "fgstlucc",
+                "hacqnfv",
+                "wqlzrubigpl"
+              ],
+              [
+                "htsosd",
+                "kospmqiny",
+                "suulyfodyld"
+              ],
+              [
+                "xsxjs",
+                "kgcoeuvjup",
+                "ylfaymq"
+              ],
+              [
+                "y",
+                "gvseoizj",
+                "ojinwve"
+              ],
+              [
+                "dpkuyg",
+                "ubh",
+                "cb"
+              ],
+              [
+                "xqt",
+                "t",
+                "flrrajwy"
+              ],
+              [
+                "coi",
+                "kmrpdmozca",
+                "n"
+              ],
+              [
+                "vjbedje",
+                "nxy",
+                "ygdsaaoe"
+              ],
+              [
+                "o",
+                "mvyur",
+                "wyjcsleso"
+              ],
+              [
+                "vbclxbdj",
+                "za",
+                "hmvytcgl"
+              ],
+              [
+                "vwgq",
+                "pupahxqmuo",
+                "lr"
+              ],
+              [
+                "poiviux",
+                "mgol",
+                "mndohxyq"
+              ],
+              [
+                "wf",
+                "xcv",
+                "upakrbsgsq"
+              ],
+              [
+                "km",
+                "kmadrjxdl",
+                "tte"
+              ],
+              [
+                "srfcfc",
+                "vzqerkuoo",
+                "aacwkoym"
+              ],
+              [
+                "dd",
+                "bzfadarkd",
+                "srseu"
+              ]
+            ],
+            "4": [
+              [
+                "ptms",
+                "pmlzh",
+                "dircvrri"
+              ],
+              [
+                "i",
+                "kycvsv",
+                "defeyn"
+              ],
+              [
+                "niakfrt",
+                "fzekd",
+                "lzc"
+              ],
+              [
+                "klrrwvbo",
+                "nut",
+                "ufnuhieb"
+              ],
+              [
+                "fansmuyek",
+                "dcgyl",
+                "ehtqdg"
+              ],
+              [
+                "axuiy",
+                "nikdqux",
+                "itgpvhm"
+              ],
+              [
+                "rf",
+                "rvagyeoph",
+                "b"
+              ],
+              [
+                "vwydsdhq",
+                "iy",
+                "kclkdsaph"
+              ],
+              [
+                "qyj",
+                "ozjicy",
+                "tgicd"
+              ],
+              [
+                "cuhe",
+                "lyqawcf",
+                "hwf"
+              ],
+              [
+                "gwkbcrk",
+                "tv",
+                "tmclil"
+              ],
+              [
+                "xyytazixb",
+                "wtlvj",
+                "oxadqvnku"
+              ],
+              [
+                "madau",
+                "nosyvti",
+                "hqjzwx"
+              ],
+              [
+                "wbtuky",
+                "ue",
+                "xvgey"
+              ],
+              [
+                "lhe",
+                "yjmzq",
+                "k"
+              ],
+              [
+                "vxlpvz",
+                "i",
+                "ozjezrafegm"
+              ],
+              [
+                "vedth",
+                "xyet",
+                "yrvzftd"
+              ],
+              [
+                "k",
+                "euzd",
+                "ypybj"
+              ],
+              [
+                "acxyeyryn",
+                "v",
+                "fguqoxk"
+              ],
+              [
+                "u",
+                "v",
+                "gdx"
+              ],
+              [
+                "ctpcgfa",
+                "ylufedb",
+                "lp"
+              ],
+              [
+                "gszonyud",
+                "npkauxixfxe",
+                "nhascmsaeaf"
+              ],
+              [
+                "ata",
+                "klcaprxz",
+                "tweteovbbr"
+              ],
+              [
+                "vxeytboa",
+                "lbogpmcc",
+                "xamy"
+              ],
+              [
+                "fgstlucc",
+                "hacqnfv",
+                "wqlzrubigpl"
+              ],
+              [
+                "htsosd",
+                "kospmqiny",
+                "suulyfodyld"
+              ],
+              [
+                "xsxjs",
+                "kgcoeuvjup",
+                "ylfaymq"
+              ],
+              [
+                "y",
+                "gvseoizj",
+                "ojinwve"
+              ],
+              [
+                "dpkuyg",
+                "ubh",
+                "cb"
+              ],
+              [
+                "xqt",
+                "t",
+                "flrrajwy"
+              ],
+              [
+                "coi",
+                "kmrpdmozca",
+                "n"
+              ],
+              [
+                "vjbedje",
+                "nxy",
+                "ygdsaaoe"
+              ],
+              [
+                "o",
+                "mvyur",
+                "wyjcsleso"
+              ],
+              [
+                "vbclxbdj",
+                "za",
+                "hmvytcgl"
+              ],
+              [
+                "vwgq",
+                "pupahxqmuo",
+                "lr"
+              ],
+              [
+                "poiviux",
+                "mgol",
+                "mndohxyq"
+              ],
+              [
+                "wf",
+                "xcv",
+                "upakrbsgsq"
+              ],
+              [
+                "km",
+                "kmadrjxdl",
+                "tte"
+              ],
+              [
+                "srfcfc",
+                "vzqerkuoo",
+                "aacwkoym"
+              ],
+              [
+                "dd",
+                "bzfadarkd",
+                "srseu"
+              ]
+            ]
+          },
+          "max_context_token_length": 6,
+          "accepted_targets": {
+            "1": [
+              18,
+              27,
+              32,
+              17,
+              6,
+              20,
+              22,
+              2,
+              5,
+              31,
+              1,
+              8,
+              19,
+              8,
+              20,
+              3,
+              40,
+              5,
+              9,
+              18,
+              10,
+              14,
+              28,
+              5,
+              40,
+              27,
+              10,
+              4,
+              3,
+              12,
+              21,
+              17,
+              23,
+              21,
+              7,
+              27,
+              6,
+              2,
+              22,
+              21
+            ],
+            "2": [
+              104,
+              113,
+              114,
+              119,
+              96,
+              117,
+              83,
+              111,
+              103,
+              93,
+              102,
+              89,
+              81,
+              95,
+              111,
+              119,
+              107,
+              98,
+              93,
+              106,
+              104,
+              104,
+              89,
+              117,
+              109,
+              115,
+              85,
+              115,
+              104,
+              83,
+              112,
+              119,
+              81,
+              119,
+              114,
+              113,
+              98,
+              100,
+              99,
+              90
+            ],
+            "3": [
+              991,
+              980,
+              1019,
+              997,
+              983,
+              1005,
+              986,
+              980,
+              1019,
+              1016,
+              1003,
+              1019,
+              997,
+              1009,
+              1008,
+              992,
+              1001,
+              997,
+              995,
+              1013,
+              994,
+              1011,
+              981,
+              989,
+              981,
+              1018,
+              996,
+              1010,
+              986,
+              991,
+              1019,
+              993,
+              984,
+              985,
+              984,
+              988,
+              1005,
+              1018,
+              990,
+              985
+            ],
+            "4": [
+              10008,
+              10004,
+              9997,
+              10004,
+              10005,
+              10004,
+              9990,
+              10013,
+              9981,
+              9984,
+              10000,
+              10017,
+              10006,
+              9994,
+              10000,
+              10003,
+              10008,
+              10016,
+              9993,
+              10005,
+              10013,
+              10014,
+              9980,
+              10006,
+              10017,
+              9982,
+              10009,
+              10017,
+              9983,
+              9994,
+              10016,
+              9994,
+              9994,
+              9983,
+              9983,
+              9985,
+              10019,
+              10003,
+              10016,
+              9998
+            ]
+          }
+        },
+        "samples": [
+          {
+            "group": 1,
+            "target": 18,
+            "prompt": "ptms=ptms,pmlzh=pmlzh,dircvrri=dircvrri,npdca=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 27,
+            "prompt": "i=i,kycvsv=kycvsv,defeyn=defeyn,pheyu=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 32,
+            "prompt": "niakfrt=niakfrt,fzekd=fzekd,lzc=lzc,harwtd=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 17,
+            "prompt": "klrrwvbo=klrrwvbo,nut=nut,ufnuhieb=ufnuhieb,kgckxml=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 6,
+            "prompt": "fansmuyek=fansmuyek,dcgyl=dcgyl,ehtqdg=ehtqdg,xdt=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 20,
+            "prompt": "axuiy=axuiy,nikdqux=nikdqux,itgpvhm=itgpvhm,qmct=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 22,
+            "prompt": "rf=rf,rvagyeoph=rvagyeoph,b=b,otldih=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 2,
+            "prompt": "vwydsdhq=vwydsdhq,iy=iy,kclkdsaph=kclkdsaph,zeek=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 5,
+            "prompt": "qyj=qyj,ozjicy=ozjicy,tgicd=tgicd,strfe=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 31,
+            "prompt": "cuhe=cuhe,lyqawcf=lyqawcf,hwf=hwf,mkmg=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 1,
+            "prompt": "gwkbcrk=gwkbcrk,tv=tv,tmclil=tmclil,umfl=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 8,
+            "prompt": "xyytazixb=xyytazixb,wtlvj=wtlvj,oxadqvnku=oxadqvnku,leq=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          }
+        ]
+      },
+      "rho": 0.8004840432751964,
+      "beta": 1.1084535908770463,
+      "explained_variance": 0.1442447880930918,
+      "r2_beta": 0.8892891673888751,
+      "r2_beta_log": 0.8809643563980163,
+      "beta_scale": 2.2610756365474787,
+      "group_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "group_means_pc1": [
+        -4.037768817886036,
+        -1.4761009125751579,
+        1.18321342834844,
+        4.330656302112755
+      ],
+      "group_gaps_pc1": [
+        2.561667905310878,
+        2.659314340923598,
+        3.147442873764315
+      ],
+      "spacing_positions": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "run": 1,
+      "seed": 46,
+      "target_hash": "6e799ab87fd52b7f1467c3e4070afecaac1337912685887ed3702eb0f3290f15",
+      "targets": [
+        5.0,
+        26.0,
+        3.0,
+        38.0,
+        38.0,
+        15.0,
+        34.0,
+        10.0,
+        38.0,
+        35.0,
+        3.0,
+        2.0,
+        5.0,
+        21.0,
+        4.0,
+        2.0,
+        9.0,
+        36.0,
+        19.0,
+        34.0,
+        22.0,
+        6.0,
+        26.0,
+        31.0,
+        24.0,
+        10.0,
+        31.0,
+        30.0,
+        5.0,
+        30.0,
+        35.0,
+        40.0,
+        8.0,
+        28.0,
+        15.0,
+        22.0,
+        33.0,
+        29.0,
+        18.0,
+        10.0,
+        86.0,
+        118.0,
+        102.0,
+        84.0,
+        118.0,
+        101.0,
+        109.0,
+        105.0,
+        91.0,
+        104.0,
+        99.0,
+        102.0,
+        93.0,
+        87.0,
+        117.0,
+        95.0,
+        119.0,
+        100.0,
+        84.0,
+        98.0,
+        87.0,
+        103.0,
+        115.0,
+        91.0,
+        103.0,
+        113.0,
+        116.0,
+        117.0,
+        90.0,
+        114.0,
+        92.0,
+        84.0,
+        105.0,
+        86.0,
+        101.0,
+        91.0,
+        116.0,
+        80.0,
+        91.0,
+        99.0,
+        1005.0,
+        1016.0,
+        981.0,
+        1013.0,
+        982.0,
+        992.0,
+        995.0,
+        1003.0,
+        985.0,
+        984.0,
+        1005.0,
+        1008.0,
+        991.0,
+        988.0,
+        1004.0,
+        1014.0,
+        997.0,
+        1010.0,
+        1004.0,
+        989.0,
+        1004.0,
+        999.0,
+        1004.0,
+        988.0,
+        1004.0,
+        982.0,
+        986.0,
+        983.0,
+        992.0,
+        987.0,
+        1004.0,
+        1000.0,
+        997.0,
+        1019.0,
+        1012.0,
+        1000.0,
+        983.0,
+        1005.0,
+        995.0,
+        997.0,
+        10004.0,
+        10011.0,
+        9999.0,
+        9998.0,
+        10015.0,
+        9982.0,
+        9995.0,
+        9980.0,
+        10019.0,
+        10001.0,
+        10005.0,
+        9997.0,
+        9983.0,
+        10018.0,
+        10013.0,
+        10011.0,
+        9983.0,
+        10001.0,
+        9998.0,
+        10007.0,
+        10015.0,
+        9980.0,
+        9984.0,
+        9989.0,
+        10018.0,
+        10018.0,
+        9993.0,
+        9981.0,
+        10003.0,
+        9998.0,
+        9990.0,
+        9980.0,
+        9981.0,
+        10015.0,
+        10005.0,
+        9985.0,
+        10018.0,
+        9994.0,
+        10014.0,
+        9987.0
+      ],
+      "targets_by_group": {
+        "1": [
+          5.0,
+          26.0,
+          3.0,
+          38.0,
+          38.0,
+          15.0,
+          34.0,
+          10.0,
+          38.0,
+          35.0,
+          3.0,
+          2.0,
+          5.0,
+          21.0,
+          4.0,
+          2.0,
+          9.0,
+          36.0,
+          19.0,
+          34.0,
+          22.0,
+          6.0,
+          26.0,
+          31.0,
+          24.0,
+          10.0,
+          31.0,
+          30.0,
+          5.0,
+          30.0,
+          35.0,
+          40.0,
+          8.0,
+          28.0,
+          15.0,
+          22.0,
+          33.0,
+          29.0,
+          18.0,
+          10.0
+        ],
+        "2": [
+          86.0,
+          118.0,
+          102.0,
+          84.0,
+          118.0,
+          101.0,
+          109.0,
+          105.0,
+          91.0,
+          104.0,
+          99.0,
+          102.0,
+          93.0,
+          87.0,
+          117.0,
+          95.0,
+          119.0,
+          100.0,
+          84.0,
+          98.0,
+          87.0,
+          103.0,
+          115.0,
+          91.0,
+          103.0,
+          113.0,
+          116.0,
+          117.0,
+          90.0,
+          114.0,
+          92.0,
+          84.0,
+          105.0,
+          86.0,
+          101.0,
+          91.0,
+          116.0,
+          80.0,
+          91.0,
+          99.0
+        ],
+        "3": [
+          1005.0,
+          1016.0,
+          981.0,
+          1013.0,
+          982.0,
+          992.0,
+          995.0,
+          1003.0,
+          985.0,
+          984.0,
+          1005.0,
+          1008.0,
+          991.0,
+          988.0,
+          1004.0,
+          1014.0,
+          997.0,
+          1010.0,
+          1004.0,
+          989.0,
+          1004.0,
+          999.0,
+          1004.0,
+          988.0,
+          1004.0,
+          982.0,
+          986.0,
+          983.0,
+          992.0,
+          987.0,
+          1004.0,
+          1000.0,
+          997.0,
+          1019.0,
+          1012.0,
+          1000.0,
+          983.0,
+          1005.0,
+          995.0,
+          997.0
+        ],
+        "4": [
+          10004.0,
+          10011.0,
+          9999.0,
+          9998.0,
+          10015.0,
+          9982.0,
+          9995.0,
+          9980.0,
+          10019.0,
+          10001.0,
+          10005.0,
+          9997.0,
+          9983.0,
+          10018.0,
+          10013.0,
+          10011.0,
+          9983.0,
+          10001.0,
+          9998.0,
+          10007.0,
+          10015.0,
+          9980.0,
+          9984.0,
+          9989.0,
+          10018.0,
+          10018.0,
+          9993.0,
+          9981.0,
+          10003.0,
+          9998.0,
+          9990.0,
+          9980.0,
+          9981.0,
+          10015.0,
+          10005.0,
+          9985.0,
+          10018.0,
+          9994.0,
+          10014.0,
+          9987.0
+        ]
+      },
+      "tokenization_diagnostics": {
+        "tokenizer_class": "LlamaTokenizer",
+        "tokenizer_is_fast": false,
+        "configured_use_fast": false,
+        "prepend_bos": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "standalone_equals_token_ids": [
+          677
+        ],
+        "prompt_count": 160,
+        "prompts_starting_bos": 160,
+        "prompts_with_duplicate_bos": 0,
+        "prompts_ending_equals_token": 160,
+        "target_token_length_histogram": {},
+        "standalone_numeral_token_length_histogram": {},
+        "correctness_filter": {
+          "enabled": true,
+          "groups": {
+            "1": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "2": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "3": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "4": {
+              "candidate": 40,
+              "kept": 40
+            }
+          },
+          "samples": [
+            {
+              "group": 1,
+              "target": 5,
+              "response": "vm,v=v,v=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 26,
+              "response": "fbpu,fgpu=f",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 3,
+              "response": "byt,qy=qy",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 38,
+              "response": "kxa,xwli=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 38,
+              "response": "itocgi,fsioshrls",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 15,
+              "response": "rkza,s=s,s",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 34,
+              "response": "ufvy,v=v,v",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 10,
+              "response": "vjp,vjp=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 38,
+              "response": "exzd,exzd=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 35,
+              "response": "hgrnex,xuuu",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 3,
+              "response": "fuu,qw=qw",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 2,
+              "response": "osd,bzfdxh",
+              "kept": true
+            }
+          ]
+        },
+        "token_matched_control": {
+          "enabled": false
+        },
+        "shared_context_control": {
+          "enabled": false
+        },
+        "symbol_control": {
+          "kind": "symbol_control",
+          "mode": "paired",
+          "related": false,
+          "labels": {
+            "1": [
+              5,
+              26,
+              3,
+              38,
+              38,
+              15,
+              34,
+              10,
+              38,
+              35,
+              3,
+              2,
+              5,
+              21,
+              4,
+              2,
+              9,
+              36,
+              19,
+              34,
+              22,
+              6,
+              26,
+              31,
+              24,
+              10,
+              31,
+              30,
+              5,
+              30,
+              35,
+              40,
+              8,
+              28,
+              15,
+              22,
+              33,
+              29,
+              18,
+              10
+            ],
+            "2": [
+              86,
+              118,
+              102,
+              84,
+              118,
+              101,
+              109,
+              105,
+              91,
+              104,
+              99,
+              102,
+              93,
+              87,
+              117,
+              95,
+              119,
+              100,
+              84,
+              98,
+              87,
+              103,
+              115,
+              91,
+              103,
+              113,
+              116,
+              117,
+              90,
+              114,
+              92,
+              84,
+              105,
+              86,
+              101,
+              91,
+              116,
+              80,
+              91,
+              99
+            ],
+            "3": [
+              1005,
+              1016,
+              981,
+              1013,
+              982,
+              992,
+              995,
+              1003,
+              985,
+              984,
+              1005,
+              1008,
+              991,
+              988,
+              1004,
+              1014,
+              997,
+              1010,
+              1004,
+              989,
+              1004,
+              999,
+              1004,
+              988,
+              1004,
+              982,
+              986,
+              983,
+              992,
+              987,
+              1004,
+              1000,
+              997,
+              1019,
+              1012,
+              1000,
+              983,
+              1005,
+              995,
+              997
+            ],
+            "4": [
+              10004,
+              10011,
+              9999,
+              9998,
+              10015,
+              9982,
+              9995,
+              9980,
+              10019,
+              10001,
+              10005,
+              9997,
+              9983,
+              10018,
+              10013,
+              10011,
+              9983,
+              10001,
+              9998,
+              10007,
+              10015,
+              9980,
+              9984,
+              9989,
+              10018,
+              10018,
+              9993,
+              9981,
+              10003,
+              9998,
+              9990,
+              9980,
+              9981,
+              10015,
+              10005,
+              9985,
+              10018,
+              9994,
+              10014,
+              9987
+            ]
+          },
+          "target_token_lengths": {
+            "1": [
+              2,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              2,
+              2,
+              3,
+              2,
+              2,
+              2,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "2": [
+              3,
+              4,
+              4,
+              3,
+              4,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              3,
+              4,
+              3,
+              4,
+              4,
+              3,
+              3,
+              3,
+              4,
+              4,
+              3,
+              4,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              3,
+              3
+            ],
+            "3": [
+              5,
+              5,
+              4,
+              5,
+              4,
+              4,
+              4,
+              5,
+              4,
+              4,
+              5,
+              5,
+              4,
+              4,
+              5,
+              5,
+              4,
+              5,
+              5,
+              4,
+              5,
+              4,
+              5,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4,
+              4,
+              5,
+              5,
+              4,
+              5,
+              5,
+              5,
+              4,
+              5,
+              4,
+              4
+            ],
+            "4": [
+              6,
+              6,
+              5,
+              5,
+              6,
+              5,
+              5,
+              5,
+              6,
+              6,
+              6,
+              5,
+              5,
+              6,
+              6,
+              6,
+              5,
+              6,
+              5,
+              6,
+              6,
+              5,
+              5,
+              5,
+              6,
+              6,
+              5,
+              5,
+              6,
+              5,
+              5,
+              5,
+              5,
+              6,
+              6,
+              5,
+              6,
+              5,
+              6,
+              5
+            ]
+          },
+          "targets": {
+            "1": [
+              "vm",
+              "fbpu",
+              "byt",
+              "kxa",
+              "itocgi",
+              "rkza",
+              "ufvy",
+              "vjp",
+              "exzd",
+              "hgrnex",
+              "fuu",
+              "osd",
+              "semtn",
+              "babffh",
+              "bp",
+              "quen",
+              "fk",
+              "notxcl",
+              "hmaj",
+              "cbj",
+              "lkvi",
+              "pcg",
+              "fzj",
+              "xaea",
+              "yghsk",
+              "ztafa",
+              "gyqq",
+              "jyltun",
+              "poq",
+              "orazarf",
+              "umcls",
+              "wlf",
+              "ys",
+              "eyopr",
+              "tawp",
+              "qlaha",
+              "iaua",
+              "rabwg",
+              "mitbx",
+              "pngof"
+            ],
+            "2": [
+              "ybx",
+              "jcmqx",
+              "kjtrh",
+              "cvg",
+              "tpnvody",
+              "bkypcura",
+              "gwdlq",
+              "twxpcab",
+              "czk",
+              "ftawqieg",
+              "fmui",
+              "aflvh",
+              "eteltf",
+              "rfht",
+              "mpxahs",
+              "ghf",
+              "inznguba",
+              "tvoryfuti",
+              "wdce",
+              "jfkt",
+              "rumymy",
+              "hkkgb",
+              "inisnf",
+              "cbdiv",
+              "dlbgp",
+              "aensfsj",
+              "ibbfvind",
+              "kktcorb",
+              "exuhk",
+              "vrrzd",
+              "iijm",
+              "zmuorb",
+              "ybfmmibl",
+              "sogdr",
+              "rueirn",
+              "hbyarf",
+              "expkpxt",
+              "enfq",
+              "jtul",
+              "vgyy"
+            ],
+            "3": [
+              "rvmprxj",
+              "ghztcg",
+              "cgnnpu",
+              "eurpkgf",
+              "vtmzr",
+              "kyrmej",
+              "tbkz",
+              "wprrhslo",
+              "qbizd",
+              "qgnmde",
+              "rwpevq",
+              "uupffdnl",
+              "jrmrbz",
+              "wqouc",
+              "mkttacyys",
+              "vnpgvsiba",
+              "nnzgye",
+              "dkuopaotfc",
+              "qabvaih",
+              "trucnbfacy",
+              "godabbvsglze",
+              "cadqghba",
+              "hqbxtk",
+              "loxcq",
+              "ihgkaz",
+              "ovtwxhs",
+              "fshkmj",
+              "enuwq",
+              "wafmk",
+              "mknyis",
+              "pqcrwys",
+              "gcmwzfm",
+              "ficbhua",
+              "ubvwgbub",
+              "yedovfyx",
+              "sswboey",
+              "mqfyya",
+              "zfgkbs",
+              "gfctzz",
+              "tfwl"
+            ],
+            "4": [
+              "rkahyncwk",
+              "havceihjyon",
+              "yqqsdg",
+              "xvtxcay",
+              "dfcweqxu",
+              "ypluodw",
+              "qedmzos",
+              "gvmjysg",
+              "hhhzmrj",
+              "lltgmsdtkn",
+              "iykxytzb",
+              "sornvbfq",
+              "mrfkqos",
+              "hgpxnyfft",
+              "cqefekhaa",
+              "hjudcxdh",
+              "avbbqfeu",
+              "sprecnoriimbu",
+              "qgppgd",
+              "hrmwxavutu",
+              "lmwzzez",
+              "wjuswus",
+              "lkaohgnrou",
+              "imoplzbrz",
+              "sthqkmqad",
+              "cjzlmci",
+              "pkknydcc",
+              "jpppckav",
+              "bncpwwocd",
+              "rnbyiux",
+              "xlkqr",
+              "yscnejiw",
+              "yhegwnq",
+              "oyoyvckr",
+              "yaewefkbx",
+              "vwrzhzb",
+              "vwbjkuw",
+              "nlpzhva",
+              "vhwpstefsc",
+              "ggkokvitm"
+            ]
+          },
+          "contexts": {
+            "1": [
+              [
+                "tpnhpjw",
+                "cy",
+                "ivchzuttuzm"
+              ],
+              [
+                "tma",
+                "xi",
+                "zz"
+              ],
+              [
+                "bz",
+                "jxorgzu",
+                "qyn"
+              ],
+              [
+                "xwli",
+                "guvaa",
+                "yheaeds"
+              ],
+              [
+                "vrirrti",
+                "fsioshrls",
+                "eeiiqyyo"
+              ],
+              [
+                "u",
+                "jo",
+                "paykmgac"
+              ],
+              [
+                "u",
+                "yt",
+                "c"
+              ],
+              [
+                "ibvczvriww",
+                "fnoszf",
+                "be"
+              ],
+              [
+                "uxga",
+                "mlmin",
+                "rp"
+              ],
+              [
+                "tqspuna",
+                "xuuu",
+                "xdn"
+              ],
+              [
+                "tjyxyz",
+                "qudkwradfd",
+                "iwds"
+              ],
+              [
+                "jfrbzyyc",
+                "ocwigmuf",
+                "bzfdxh"
+              ],
+              [
+                "inwd",
+                "fxvyuclt",
+                "yukkhcdd"
+              ],
+              [
+                "bictou",
+                "sh",
+                "r"
+              ],
+              [
+                "hlxmauxs",
+                "nl",
+                "ujzjo"
+              ],
+              [
+                "vdxauyrmbax",
+                "pqeqom",
+                "tv"
+              ],
+              [
+                "qhngfhk",
+                "ybu",
+                "iiuvttam"
+              ],
+              [
+                "hpyebm",
+                "ptbypu",
+                "lp"
+              ],
+              [
+                "zuzbjpz",
+                "nzmcvx",
+                "adfkza"
+              ],
+              [
+                "jbfu",
+                "u",
+                "himyhcq"
+              ],
+              [
+                "deie",
+                "uipvonvkeda",
+                "fcd"
+              ],
+              [
+                "nbnbartich",
+                "posyllrpeq",
+                "lwo"
+              ],
+              [
+                "p",
+                "jrwyicm",
+                "uemuzb"
+              ],
+              [
+                "sic",
+                "vdf",
+                "fychhmuhnr"
+              ],
+              [
+                "yf",
+                "pjz",
+                "pgszrw"
+              ],
+              [
+                "elmpiekwh",
+                "ypiyppmbja",
+                "zburpbgd"
+              ],
+              [
+                "ywkg",
+                "gwghipde",
+                "aph"
+              ],
+              [
+                "hm",
+                "biadvugznjss",
+                "mcllljckws"
+              ],
+              [
+                "scukjodq",
+                "l",
+                "ayklqp"
+              ],
+              [
+                "excfutsgerob",
+                "zbimlbicutu",
+                "fat"
+              ],
+              [
+                "njftyxg",
+                "nmmx",
+                "ap"
+              ],
+              [
+                "w",
+                "claihar",
+                "ozmzvmj"
+              ],
+              [
+                "ucxbiifp",
+                "xqrebqmy",
+                "dof"
+              ],
+              [
+                "teimus",
+                "rphugv",
+                "tqbsb"
+              ],
+              [
+                "rr",
+                "m",
+                "kfxeno"
+              ],
+              [
+                "yhqkt",
+                "vvsm",
+                "psp"
+              ],
+              [
+                "yxel",
+                "rbogssxg",
+                "tcownoe"
+              ],
+              [
+                "aqki",
+                "dy",
+                "nvcyn"
+              ],
+              [
+                "zywmgut",
+                "egd",
+                "asuof"
+              ],
+              [
+                "q",
+                "zfgajk",
+                "xbvfig"
+              ]
+            ],
+            "2": [
+              [
+                "tpnhpjw",
+                "cy",
+                "ivchzuttuzm"
+              ],
+              [
+                "tma",
+                "xi",
+                "zz"
+              ],
+              [
+                "bz",
+                "jxorgzu",
+                "qyn"
+              ],
+              [
+                "xwli",
+                "guvaa",
+                "yheaeds"
+              ],
+              [
+                "vrirrti",
+                "fsioshrls",
+                "eeiiqyyo"
+              ],
+              [
+                "u",
+                "jo",
+                "paykmgac"
+              ],
+              [
+                "u",
+                "yt",
+                "c"
+              ],
+              [
+                "ibvczvriww",
+                "fnoszf",
+                "be"
+              ],
+              [
+                "uxga",
+                "mlmin",
+                "rp"
+              ],
+              [
+                "tqspuna",
+                "xuuu",
+                "xdn"
+              ],
+              [
+                "tjyxyz",
+                "qudkwradfd",
+                "iwds"
+              ],
+              [
+                "jfrbzyyc",
+                "ocwigmuf",
+                "bzfdxh"
+              ],
+              [
+                "inwd",
+                "fxvyuclt",
+                "yukkhcdd"
+              ],
+              [
+                "bictou",
+                "sh",
+                "r"
+              ],
+              [
+                "hlxmauxs",
+                "nl",
+                "ujzjo"
+              ],
+              [
+                "vdxauyrmbax",
+                "pqeqom",
+                "tv"
+              ],
+              [
+                "qhngfhk",
+                "ybu",
+                "iiuvttam"
+              ],
+              [
+                "hpyebm",
+                "ptbypu",
+                "lp"
+              ],
+              [
+                "zuzbjpz",
+                "nzmcvx",
+                "adfkza"
+              ],
+              [
+                "jbfu",
+                "u",
+                "himyhcq"
+              ],
+              [
+                "deie",
+                "uipvonvkeda",
+                "fcd"
+              ],
+              [
+                "nbnbartich",
+                "posyllrpeq",
+                "lwo"
+              ],
+              [
+                "p",
+                "jrwyicm",
+                "uemuzb"
+              ],
+              [
+                "sic",
+                "vdf",
+                "fychhmuhnr"
+              ],
+              [
+                "yf",
+                "pjz",
+                "pgszrw"
+              ],
+              [
+                "elmpiekwh",
+                "ypiyppmbja",
+                "zburpbgd"
+              ],
+              [
+                "ywkg",
+                "gwghipde",
+                "aph"
+              ],
+              [
+                "hm",
+                "biadvugznjss",
+                "mcllljckws"
+              ],
+              [
+                "scukjodq",
+                "l",
+                "ayklqp"
+              ],
+              [
+                "excfutsgerob",
+                "zbimlbicutu",
+                "fat"
+              ],
+              [
+                "njftyxg",
+                "nmmx",
+                "ap"
+              ],
+              [
+                "w",
+                "claihar",
+                "ozmzvmj"
+              ],
+              [
+                "ucxbiifp",
+                "xqrebqmy",
+                "dof"
+              ],
+              [
+                "teimus",
+                "rphugv",
+                "tqbsb"
+              ],
+              [
+                "rr",
+                "m",
+                "kfxeno"
+              ],
+              [
+                "yhqkt",
+                "vvsm",
+                "psp"
+              ],
+              [
+                "yxel",
+                "rbogssxg",
+                "tcownoe"
+              ],
+              [
+                "aqki",
+                "dy",
+                "nvcyn"
+              ],
+              [
+                "zywmgut",
+                "egd",
+                "asuof"
+              ],
+              [
+                "q",
+                "zfgajk",
+                "xbvfig"
+              ]
+            ],
+            "3": [
+              [
+                "tpnhpjw",
+                "cy",
+                "ivchzuttuzm"
+              ],
+              [
+                "tma",
+                "xi",
+                "zz"
+              ],
+              [
+                "bz",
+                "jxorgzu",
+                "qyn"
+              ],
+              [
+                "xwli",
+                "guvaa",
+                "yheaeds"
+              ],
+              [
+                "vrirrti",
+                "fsioshrls",
+                "eeiiqyyo"
+              ],
+              [
+                "u",
+                "jo",
+                "paykmgac"
+              ],
+              [
+                "u",
+                "yt",
+                "c"
+              ],
+              [
+                "ibvczvriww",
+                "fnoszf",
+                "be"
+              ],
+              [
+                "uxga",
+                "mlmin",
+                "rp"
+              ],
+              [
+                "tqspuna",
+                "xuuu",
+                "xdn"
+              ],
+              [
+                "tjyxyz",
+                "qudkwradfd",
+                "iwds"
+              ],
+              [
+                "jfrbzyyc",
+                "ocwigmuf",
+                "bzfdxh"
+              ],
+              [
+                "inwd",
+                "fxvyuclt",
+                "yukkhcdd"
+              ],
+              [
+                "bictou",
+                "sh",
+                "r"
+              ],
+              [
+                "hlxmauxs",
+                "nl",
+                "ujzjo"
+              ],
+              [
+                "vdxauyrmbax",
+                "pqeqom",
+                "tv"
+              ],
+              [
+                "qhngfhk",
+                "ybu",
+                "iiuvttam"
+              ],
+              [
+                "hpyebm",
+                "ptbypu",
+                "lp"
+              ],
+              [
+                "zuzbjpz",
+                "nzmcvx",
+                "adfkza"
+              ],
+              [
+                "jbfu",
+                "u",
+                "himyhcq"
+              ],
+              [
+                "deie",
+                "uipvonvkeda",
+                "fcd"
+              ],
+              [
+                "nbnbartich",
+                "posyllrpeq",
+                "lwo"
+              ],
+              [
+                "p",
+                "jrwyicm",
+                "uemuzb"
+              ],
+              [
+                "sic",
+                "vdf",
+                "fychhmuhnr"
+              ],
+              [
+                "yf",
+                "pjz",
+                "pgszrw"
+              ],
+              [
+                "elmpiekwh",
+                "ypiyppmbja",
+                "zburpbgd"
+              ],
+              [
+                "ywkg",
+                "gwghipde",
+                "aph"
+              ],
+              [
+                "hm",
+                "biadvugznjss",
+                "mcllljckws"
+              ],
+              [
+                "scukjodq",
+                "l",
+                "ayklqp"
+              ],
+              [
+                "excfutsgerob",
+                "zbimlbicutu",
+                "fat"
+              ],
+              [
+                "njftyxg",
+                "nmmx",
+                "ap"
+              ],
+              [
+                "w",
+                "claihar",
+                "ozmzvmj"
+              ],
+              [
+                "ucxbiifp",
+                "xqrebqmy",
+                "dof"
+              ],
+              [
+                "teimus",
+                "rphugv",
+                "tqbsb"
+              ],
+              [
+                "rr",
+                "m",
+                "kfxeno"
+              ],
+              [
+                "yhqkt",
+                "vvsm",
+                "psp"
+              ],
+              [
+                "yxel",
+                "rbogssxg",
+                "tcownoe"
+              ],
+              [
+                "aqki",
+                "dy",
+                "nvcyn"
+              ],
+              [
+                "zywmgut",
+                "egd",
+                "asuof"
+              ],
+              [
+                "q",
+                "zfgajk",
+                "xbvfig"
+              ]
+            ],
+            "4": [
+              [
+                "tpnhpjw",
+                "cy",
+                "ivchzuttuzm"
+              ],
+              [
+                "tma",
+                "xi",
+                "zz"
+              ],
+              [
+                "bz",
+                "jxorgzu",
+                "qyn"
+              ],
+              [
+                "xwli",
+                "guvaa",
+                "yheaeds"
+              ],
+              [
+                "vrirrti",
+                "fsioshrls",
+                "eeiiqyyo"
+              ],
+              [
+                "u",
+                "jo",
+                "paykmgac"
+              ],
+              [
+                "u",
+                "yt",
+                "c"
+              ],
+              [
+                "ibvczvriww",
+                "fnoszf",
+                "be"
+              ],
+              [
+                "uxga",
+                "mlmin",
+                "rp"
+              ],
+              [
+                "tqspuna",
+                "xuuu",
+                "xdn"
+              ],
+              [
+                "tjyxyz",
+                "qudkwradfd",
+                "iwds"
+              ],
+              [
+                "jfrbzyyc",
+                "ocwigmuf",
+                "bzfdxh"
+              ],
+              [
+                "inwd",
+                "fxvyuclt",
+                "yukkhcdd"
+              ],
+              [
+                "bictou",
+                "sh",
+                "r"
+              ],
+              [
+                "hlxmauxs",
+                "nl",
+                "ujzjo"
+              ],
+              [
+                "vdxauyrmbax",
+                "pqeqom",
+                "tv"
+              ],
+              [
+                "qhngfhk",
+                "ybu",
+                "iiuvttam"
+              ],
+              [
+                "hpyebm",
+                "ptbypu",
+                "lp"
+              ],
+              [
+                "zuzbjpz",
+                "nzmcvx",
+                "adfkza"
+              ],
+              [
+                "jbfu",
+                "u",
+                "himyhcq"
+              ],
+              [
+                "deie",
+                "uipvonvkeda",
+                "fcd"
+              ],
+              [
+                "nbnbartich",
+                "posyllrpeq",
+                "lwo"
+              ],
+              [
+                "p",
+                "jrwyicm",
+                "uemuzb"
+              ],
+              [
+                "sic",
+                "vdf",
+                "fychhmuhnr"
+              ],
+              [
+                "yf",
+                "pjz",
+                "pgszrw"
+              ],
+              [
+                "elmpiekwh",
+                "ypiyppmbja",
+                "zburpbgd"
+              ],
+              [
+                "ywkg",
+                "gwghipde",
+                "aph"
+              ],
+              [
+                "hm",
+                "biadvugznjss",
+                "mcllljckws"
+              ],
+              [
+                "scukjodq",
+                "l",
+                "ayklqp"
+              ],
+              [
+                "excfutsgerob",
+                "zbimlbicutu",
+                "fat"
+              ],
+              [
+                "njftyxg",
+                "nmmx",
+                "ap"
+              ],
+              [
+                "w",
+                "claihar",
+                "ozmzvmj"
+              ],
+              [
+                "ucxbiifp",
+                "xqrebqmy",
+                "dof"
+              ],
+              [
+                "teimus",
+                "rphugv",
+                "tqbsb"
+              ],
+              [
+                "rr",
+                "m",
+                "kfxeno"
+              ],
+              [
+                "yhqkt",
+                "vvsm",
+                "psp"
+              ],
+              [
+                "yxel",
+                "rbogssxg",
+                "tcownoe"
+              ],
+              [
+                "aqki",
+                "dy",
+                "nvcyn"
+              ],
+              [
+                "zywmgut",
+                "egd",
+                "asuof"
+              ],
+              [
+                "q",
+                "zfgajk",
+                "xbvfig"
+              ]
+            ]
+          },
+          "max_context_token_length": 6,
+          "accepted_targets": {
+            "1": [
+              5,
+              26,
+              3,
+              38,
+              38,
+              15,
+              34,
+              10,
+              38,
+              35,
+              3,
+              2,
+              5,
+              21,
+              4,
+              2,
+              9,
+              36,
+              19,
+              34,
+              22,
+              6,
+              26,
+              31,
+              24,
+              10,
+              31,
+              30,
+              5,
+              30,
+              35,
+              40,
+              8,
+              28,
+              15,
+              22,
+              33,
+              29,
+              18,
+              10
+            ],
+            "2": [
+              86,
+              118,
+              102,
+              84,
+              118,
+              101,
+              109,
+              105,
+              91,
+              104,
+              99,
+              102,
+              93,
+              87,
+              117,
+              95,
+              119,
+              100,
+              84,
+              98,
+              87,
+              103,
+              115,
+              91,
+              103,
+              113,
+              116,
+              117,
+              90,
+              114,
+              92,
+              84,
+              105,
+              86,
+              101,
+              91,
+              116,
+              80,
+              91,
+              99
+            ],
+            "3": [
+              1005,
+              1016,
+              981,
+              1013,
+              982,
+              992,
+              995,
+              1003,
+              985,
+              984,
+              1005,
+              1008,
+              991,
+              988,
+              1004,
+              1014,
+              997,
+              1010,
+              1004,
+              989,
+              1004,
+              999,
+              1004,
+              988,
+              1004,
+              982,
+              986,
+              983,
+              992,
+              987,
+              1004,
+              1000,
+              997,
+              1019,
+              1012,
+              1000,
+              983,
+              1005,
+              995,
+              997
+            ],
+            "4": [
+              10004,
+              10011,
+              9999,
+              9998,
+              10015,
+              9982,
+              9995,
+              9980,
+              10019,
+              10001,
+              10005,
+              9997,
+              9983,
+              10018,
+              10013,
+              10011,
+              9983,
+              10001,
+              9998,
+              10007,
+              10015,
+              9980,
+              9984,
+              9989,
+              10018,
+              10018,
+              9993,
+              9981,
+              10003,
+              9998,
+              9990,
+              9980,
+              9981,
+              10015,
+              10005,
+              9985,
+              10018,
+              9994,
+              10014,
+              9987
+            ]
+          }
+        },
+        "samples": [
+          {
+            "group": 1,
+            "target": 5,
+            "prompt": "tpnhpjw=tpnhpjw,cy=cy,ivchzuttuzm=ivchzuttuzm,vm=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 26,
+            "prompt": "tma=tma,xi=xi,zz=zz,fbpu=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 3,
+            "prompt": "bz=bz,jxorgzu=jxorgzu,qyn=qyn,byt=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 38,
+            "prompt": "xwli=xwli,guvaa=guvaa,yheaeds=yheaeds,kxa=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 38,
+            "prompt": "vrirrti=vrirrti,fsioshrls=fsioshrls,eeiiqyyo=eeiiqyyo,itocgi=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 15,
+            "prompt": "u=u,jo=jo,paykmgac=paykmgac,rkza=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 34,
+            "prompt": "u=u,yt=yt,c=c,ufvy=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 10,
+            "prompt": "ibvczvriww=ibvczvriww,fnoszf=fnoszf,be=be,vjp=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 38,
+            "prompt": "uxga=uxga,mlmin=mlmin,rp=rp,exzd=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 35,
+            "prompt": "tqspuna=tqspuna,xuuu=xuuu,xdn=xdn,hgrnex=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 3,
+            "prompt": "tjyxyz=tjyxyz,qudkwradfd=qudkwradfd,iwds=iwds,fuu=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 2,
+            "prompt": "jfrbzyyc=jfrbzyyc,ocwigmuf=ocwigmuf,bzfdxh=bzfdxh,osd=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          }
+        ]
+      },
+      "rho": 0.820382097908888,
+      "beta": 0.8507072818988674,
+      "explained_variance": 0.13000696503692635,
+      "r2_beta": 0.997299188685866,
+      "r2_beta_log": 0.997367410800773,
+      "beta_scale": 3.7973432634087834,
+      "group_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "group_means_pc1": [
+        -4.38021734579975,
+        -1.165245808038233,
+        1.6093894972636824,
+        3.936073656574301
+      ],
+      "group_gaps_pc1": [
+        3.2149715377615165,
+        2.7746353053019153,
+        2.3266841593106187
+      ],
+      "spacing_positions": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "run": 2,
+      "seed": 47,
+      "target_hash": "cf7b353c24ea2740a5a34cf7b226ff15bae9ea6a205bc26472d0aa964cf1f9b9",
+      "targets": [
+        23.0,
+        5.0,
+        28.0,
+        36.0,
+        30.0,
+        37.0,
+        22.0,
+        17.0,
+        33.0,
+        25.0,
+        26.0,
+        40.0,
+        3.0,
+        27.0,
+        2.0,
+        7.0,
+        1.0,
+        17.0,
+        31.0,
+        35.0,
+        1.0,
+        21.0,
+        37.0,
+        28.0,
+        15.0,
+        16.0,
+        34.0,
+        33.0,
+        23.0,
+        29.0,
+        16.0,
+        3.0,
+        36.0,
+        24.0,
+        23.0,
+        39.0,
+        22.0,
+        36.0,
+        37.0,
+        13.0,
+        95.0,
+        82.0,
+        88.0,
+        101.0,
+        86.0,
+        103.0,
+        117.0,
+        104.0,
+        112.0,
+        114.0,
+        96.0,
+        86.0,
+        94.0,
+        101.0,
+        93.0,
+        110.0,
+        87.0,
+        106.0,
+        118.0,
+        102.0,
+        98.0,
+        95.0,
+        115.0,
+        96.0,
+        102.0,
+        114.0,
+        116.0,
+        82.0,
+        110.0,
+        99.0,
+        116.0,
+        105.0,
+        96.0,
+        113.0,
+        94.0,
+        118.0,
+        87.0,
+        93.0,
+        104.0,
+        111.0,
+        996.0,
+        1018.0,
+        1015.0,
+        989.0,
+        1008.0,
+        980.0,
+        990.0,
+        1015.0,
+        985.0,
+        984.0,
+        997.0,
+        1012.0,
+        1019.0,
+        1014.0,
+        1010.0,
+        1007.0,
+        1003.0,
+        982.0,
+        1018.0,
+        996.0,
+        1018.0,
+        1013.0,
+        1010.0,
+        1000.0,
+        981.0,
+        1016.0,
+        995.0,
+        993.0,
+        1002.0,
+        1007.0,
+        991.0,
+        991.0,
+        1010.0,
+        992.0,
+        988.0,
+        986.0,
+        988.0,
+        1016.0,
+        1002.0,
+        1013.0,
+        10005.0,
+        9986.0,
+        9997.0,
+        10008.0,
+        9980.0,
+        9987.0,
+        10006.0,
+        9984.0,
+        10003.0,
+        9981.0,
+        9996.0,
+        9982.0,
+        9988.0,
+        9991.0,
+        10012.0,
+        10011.0,
+        9992.0,
+        10011.0,
+        10013.0,
+        10009.0,
+        10016.0,
+        10016.0,
+        9980.0,
+        9984.0,
+        9991.0,
+        9989.0,
+        10014.0,
+        10001.0,
+        9982.0,
+        10019.0,
+        9995.0,
+        9983.0,
+        10004.0,
+        9987.0,
+        9981.0,
+        9985.0,
+        9999.0,
+        9983.0,
+        10015.0,
+        9999.0
+      ],
+      "targets_by_group": {
+        "1": [
+          23.0,
+          5.0,
+          28.0,
+          36.0,
+          30.0,
+          37.0,
+          22.0,
+          17.0,
+          33.0,
+          25.0,
+          26.0,
+          40.0,
+          3.0,
+          27.0,
+          2.0,
+          7.0,
+          1.0,
+          17.0,
+          31.0,
+          35.0,
+          1.0,
+          21.0,
+          37.0,
+          28.0,
+          15.0,
+          16.0,
+          34.0,
+          33.0,
+          23.0,
+          29.0,
+          16.0,
+          3.0,
+          36.0,
+          24.0,
+          23.0,
+          39.0,
+          22.0,
+          36.0,
+          37.0,
+          13.0
+        ],
+        "2": [
+          95.0,
+          82.0,
+          88.0,
+          101.0,
+          86.0,
+          103.0,
+          117.0,
+          104.0,
+          112.0,
+          114.0,
+          96.0,
+          86.0,
+          94.0,
+          101.0,
+          93.0,
+          110.0,
+          87.0,
+          106.0,
+          118.0,
+          102.0,
+          98.0,
+          95.0,
+          115.0,
+          96.0,
+          102.0,
+          114.0,
+          116.0,
+          82.0,
+          110.0,
+          99.0,
+          116.0,
+          105.0,
+          96.0,
+          113.0,
+          94.0,
+          118.0,
+          87.0,
+          93.0,
+          104.0,
+          111.0
+        ],
+        "3": [
+          996.0,
+          1018.0,
+          1015.0,
+          989.0,
+          1008.0,
+          980.0,
+          990.0,
+          1015.0,
+          985.0,
+          984.0,
+          997.0,
+          1012.0,
+          1019.0,
+          1014.0,
+          1010.0,
+          1007.0,
+          1003.0,
+          982.0,
+          1018.0,
+          996.0,
+          1018.0,
+          1013.0,
+          1010.0,
+          1000.0,
+          981.0,
+          1016.0,
+          995.0,
+          993.0,
+          1002.0,
+          1007.0,
+          991.0,
+          991.0,
+          1010.0,
+          992.0,
+          988.0,
+          986.0,
+          988.0,
+          1016.0,
+          1002.0,
+          1013.0
+        ],
+        "4": [
+          10005.0,
+          9986.0,
+          9997.0,
+          10008.0,
+          9980.0,
+          9987.0,
+          10006.0,
+          9984.0,
+          10003.0,
+          9981.0,
+          9996.0,
+          9982.0,
+          9988.0,
+          9991.0,
+          10012.0,
+          10011.0,
+          9992.0,
+          10011.0,
+          10013.0,
+          10009.0,
+          10016.0,
+          10016.0,
+          9980.0,
+          9984.0,
+          9991.0,
+          9989.0,
+          10014.0,
+          10001.0,
+          9982.0,
+          10019.0,
+          9995.0,
+          9983.0,
+          10004.0,
+          9987.0,
+          9981.0,
+          9985.0,
+          9999.0,
+          9983.0,
+          10015.0,
+          9999.0
+        ]
+      },
+      "tokenization_diagnostics": {
+        "tokenizer_class": "LlamaTokenizer",
+        "tokenizer_is_fast": false,
+        "configured_use_fast": false,
+        "prepend_bos": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "standalone_equals_token_ids": [
+          677
+        ],
+        "prompt_count": 162,
+        "prompts_starting_bos": 162,
+        "prompts_with_duplicate_bos": 0,
+        "prompts_ending_equals_token": 162,
+        "target_token_length_histogram": {},
+        "standalone_numeral_token_length_histogram": {},
+        "correctness_filter": {
+          "enabled": true,
+          "groups": {
+            "1": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "2": {
+              "candidate": 41,
+              "kept": 40
+            },
+            "3": {
+              "candidate": 40,
+              "kept": 40
+            },
+            "4": {
+              "candidate": 41,
+              "kept": 40
+            }
+          },
+          "samples": [
+            {
+              "group": 1,
+              "target": 23,
+              "response": "vodoaj,kjhj",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 5,
+              "response": "atr,n=n,n",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 28,
+              "response": "auznm,jbteu",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 36,
+              "response": "afodgeq,vrp=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 30,
+              "response": "zhirob,zhiro=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 37,
+              "response": "nukr,nukr=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 22,
+              "response": "fmh,fh=fh",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 17,
+              "response": "dcaug,dv=dv",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 33,
+              "response": "uhqv,vqv=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 25,
+              "response": "vaokz,v=v,",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 26,
+              "response": "aemun,aemun=",
+              "kept": true
+            },
+            {
+              "group": 1,
+              "target": 40,
+              "response": "mhttft,mhttft=",
+              "kept": true
+            }
+          ]
+        },
+        "token_matched_control": {
+          "enabled": false
+        },
+        "shared_context_control": {
+          "enabled": false
+        },
+        "symbol_control": {
+          "kind": "symbol_control",
+          "mode": "paired",
+          "related": false,
+          "labels": {
+            "1": [
+              23,
+              5,
+              28,
+              36,
+              30,
+              37,
+              22,
+              17,
+              33,
+              25,
+              26,
+              40,
+              3,
+              27,
+              2,
+              7,
+              1,
+              17,
+              31,
+              35,
+              1,
+              21,
+              37,
+              28,
+              15,
+              16,
+              34,
+              33,
+              23,
+              29,
+              16,
+              3,
+              36,
+              24,
+              23,
+              39,
+              22,
+              36,
+              37,
+              13
+            ],
+            "2": [
+              95,
+              82,
+              88,
+              101,
+              86,
+              103,
+              117,
+              104,
+              112,
+              114,
+              96,
+              86,
+              94,
+              101,
+              93,
+              110,
+              87,
+              106,
+              118,
+              102,
+              98,
+              95,
+              115,
+              96,
+              102,
+              114,
+              116,
+              82,
+              110,
+              99,
+              116,
+              105,
+              96,
+              113,
+              94,
+              118,
+              87,
+              93,
+              104,
+              111
+            ],
+            "3": [
+              996,
+              1018,
+              1015,
+              989,
+              1008,
+              980,
+              990,
+              1015,
+              985,
+              984,
+              997,
+              1012,
+              1019,
+              1014,
+              1010,
+              1007,
+              1003,
+              982,
+              1018,
+              996,
+              1018,
+              1013,
+              1010,
+              1000,
+              981,
+              1016,
+              995,
+              993,
+              1002,
+              1007,
+              991,
+              991,
+              1010,
+              992,
+              988,
+              986,
+              988,
+              1016,
+              1002,
+              1013
+            ],
+            "4": [
+              10005,
+              9986,
+              9997,
+              10008,
+              9980,
+              9987,
+              10006,
+              9984,
+              10003,
+              9981,
+              9996,
+              9982,
+              9988,
+              9991,
+              10012,
+              10011,
+              9992,
+              10011,
+              10013,
+              10009,
+              10016,
+              10016,
+              9980,
+              9984,
+              9991,
+              9989,
+              10014,
+              10001,
+              9982,
+              10019,
+              9995,
+              9983,
+              10004,
+              9987,
+              9981,
+              9985,
+              9999,
+              9983,
+              10015,
+              9999
+            ]
+          },
+          "target_token_lengths": {
+            "1": [
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              2,
+              2,
+              2,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "2": [
+              3,
+              3,
+              3,
+              4,
+              3,
+              4,
+              4,
+              4,
+              4,
+              4,
+              3,
+              3,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              4,
+              4,
+              3,
+              3,
+              4,
+              3,
+              4,
+              4,
+              4,
+              3,
+              4,
+              3,
+              4,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              3,
+              4,
+              4
+            ],
+            "3": [
+              4,
+              5,
+              5,
+              4,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              4,
+              5,
+              4,
+              5,
+              5,
+              5,
+              5,
+              4,
+              5,
+              4,
+              4,
+              5,
+              5,
+              4,
+              4,
+              5,
+              4,
+              4,
+              4,
+              4,
+              5,
+              5,
+              5
+            ],
+            "4": [
+              6,
+              5,
+              5,
+              6,
+              5,
+              5,
+              6,
+              5,
+              6,
+              5,
+              5,
+              5,
+              5,
+              5,
+              6,
+              6,
+              5,
+              6,
+              6,
+              6,
+              6,
+              6,
+              5,
+              5,
+              5,
+              5,
+              6,
+              6,
+              5,
+              6,
+              5,
+              5,
+              6,
+              5,
+              5,
+              5,
+              5,
+              5,
+              6,
+              5
+            ]
+          },
+          "targets": {
+            "1": [
+              "vodoaj",
+              "atr",
+              "auznm",
+              "afodgeq",
+              "zhirob",
+              "nukr",
+              "fmh",
+              "dcaug",
+              "uhqv",
+              "vaokz",
+              "aemun",
+              "mhttft",
+              "digk",
+              "mmrse",
+              "yv",
+              "prw",
+              "rqu",
+              "tywyg",
+              "sxda",
+              "phfz",
+              "eo",
+              "abpxp",
+              "czphi",
+              "kexb",
+              "fgnz",
+              "ktoih",
+              "nevna",
+              "vbh",
+              "ejr",
+              "kkr",
+              "wsods",
+              "zb",
+              "hzppy",
+              "vcv",
+              "yqw",
+              "neyir",
+              "mdnk",
+              "yhesine",
+              "tudsl",
+              "ezw"
+            ],
+            "2": [
+              "fnae",
+              "qaseyg",
+              "ktj",
+              "leusuu",
+              "bcmtf",
+              "kcmbf",
+              "nntslp",
+              "nvnfs",
+              "dgquj",
+              "mtctq",
+              "ywsdp",
+              "jgk",
+              "puflbi",
+              "edwfrb",
+              "jldd",
+              "nayqy",
+              "enqp",
+              "kqyxt",
+              "jzsb",
+              "moqyq",
+              "xvdiv",
+              "qyz",
+              "dquldror",
+              "cobjp",
+              "gcstgu",
+              "dezomytml",
+              "ixylj",
+              "rxsw",
+              "atsvakof",
+              "rkoxy",
+              "hhxey",
+              "ijhq",
+              "wpk",
+              "dfqzim",
+              "aktgn",
+              "ihuyom",
+              "fudh",
+              "wkd",
+              "elkodx",
+              "exthwm"
+            ],
+            "3": [
+              "eofwb",
+              "pyeoxaqkt",
+              "yihorrnn",
+              "pjbkn",
+              "iqcnfxl",
+              "yjxk",
+              "ehvv",
+              "crirslcyof",
+              "goffruh",
+              "mqtvmb",
+              "vuwq",
+              "dekjclsp",
+              "mbnuizfl",
+              "wfqcoead",
+              "kxplajp",
+              "yablvxjs",
+              "imvuoui",
+              "eozxoh",
+              "mmphselbash",
+              "xmrsi",
+              "hkogbsv",
+              "mkizpyur",
+              "swdeeewa",
+              "yfnyakcl",
+              "nfepn",
+              "ycxrpo",
+              "chncgoh",
+              "nlyukcr",
+              "mhxnlvo",
+              "cwqzv",
+              "joddqp",
+              "nwzug",
+              "eqtntkoa",
+              "odizihd",
+              "unnfw",
+              "gwdjenql",
+              "ioydboyq",
+              "hcijgw",
+              "lhjhye",
+              "dtnehuz"
+            ],
+            "4": [
+              "cjiolwaktt",
+              "yidwkb",
+              "ffpgsf",
+              "jeshiquenzfdyn",
+              "agemspghe",
+              "fdjrhg",
+              "axxvnlpevm",
+              "lpltegbri",
+              "beddegjgbuj",
+              "axthuexdr",
+              "cypvcla",
+              "quertqrfp",
+              "ihaqezy",
+              "hqdmtk",
+              "ksakvaekn",
+              "lanmsedeqvw",
+              "ykhfjrf",
+              "lmlbhaoakl",
+              "uvzkqiw",
+              "hwbytsbyl",
+              "lldeotkoak",
+              "vwxeuhhofvm",
+              "abspxcovl",
+              "epyjehv",
+              "ekyliiha",
+              "dunknylad",
+              "hdpfvklu",
+              "kgkdhowvdwx",
+              "itszhgjuus",
+              "fkjaslqg",
+              "okyasobbt",
+              "psbkhmopl",
+              "fzfmhfq",
+              "dqvoxph",
+              "baazdrbws",
+              "fgalzaaak",
+              "shcbwmyo",
+              "eziwneyety",
+              "yzvllrhf",
+              "rhjqlpnq"
+            ]
+          },
+          "contexts": {
+            "1": [
+              [
+                "otq",
+                "hbaekniz",
+                "ksbixbc"
+              ],
+              [
+                "lyicpwxicf",
+                "efif",
+                "ltknbfea"
+              ],
+              [
+                "jbteu",
+                "djwxuvnxx",
+                "iboqsf"
+              ],
+              [
+                "n",
+                "rjivmh",
+                "vrp"
+              ],
+              [
+                "qlletb",
+                "gpumu",
+                "upzzoih"
+              ],
+              [
+                "ibomwqwrt",
+                "isskvetv",
+                "b"
+              ],
+              [
+                "av",
+                "fu",
+                "ogfpmwu"
+              ],
+              [
+                "stymtemb",
+                "ndqvex",
+                "mi"
+              ],
+              [
+                "bvg",
+                "hwtmkvuz",
+                "xppcmiw"
+              ],
+              [
+                "khbemyyg",
+                "o",
+                "tgznf"
+              ],
+              [
+                "hitnthb",
+                "n",
+                "pzhacgela"
+              ],
+              [
+                "k",
+                "dly",
+                "howyst"
+              ],
+              [
+                "xvfx",
+                "xx",
+                "ubptynrvn"
+              ],
+              [
+                "nr",
+                "jtmecoxq",
+                "bvkscwp"
+              ],
+              [
+                "rzmzafb",
+                "a",
+                "m"
+              ],
+              [
+                "cilmxhdo",
+                "mcdsrgnwi",
+                "pphs"
+              ],
+              [
+                "gwjdlut",
+                "nws",
+                "cwardlllz"
+              ],
+              [
+                "wtzyplvop",
+                "agqu",
+                "qlxdpv"
+              ],
+              [
+                "bitmmjrynt",
+                "kbgsdyjw",
+                "byosb"
+              ],
+              [
+                "yu",
+                "t",
+                "vol"
+              ],
+              [
+                "hvin",
+                "taqat",
+                "ccilizi"
+              ],
+              [
+                "sbn",
+                "buliqok",
+                "erbobxpq"
+              ],
+              [
+                "oirtqz",
+                "j",
+                "vapmy"
+              ],
+              [
+                "ck",
+                "xqn",
+                "f"
+              ],
+              [
+                "eudtaku",
+                "rxuxvmagwe",
+                "ip"
+              ],
+              [
+                "rtgpsc",
+                "btozuyw",
+                "ulgfoaqep"
+              ],
+              [
+                "lip",
+                "v",
+                "umgls"
+              ],
+              [
+                "nev",
+                "acg",
+                "bja"
+              ],
+              [
+                "xxfoogsazsqk",
+                "vftstfrho",
+                "v"
+              ],
+              [
+                "wlaudwxvy",
+                "o",
+                "mdqsnchult"
+              ],
+              [
+                "hgacyyerhp",
+                "mvjas",
+                "k"
+              ],
+              [
+                "hitdq",
+                "gyk",
+                "fr"
+              ],
+              [
+                "qpyfbkiizg",
+                "aw",
+                "xhcxamp"
+              ],
+              [
+                "szibymokaxse",
+                "r",
+                "lltez"
+              ],
+              [
+                "nxi",
+                "dvaspjuj",
+                "yfumeuwq"
+              ],
+              [
+                "gdj",
+                "h",
+                "b"
+              ],
+              [
+                "bfqf",
+                "jimxvynn",
+                "ukvsybacyue"
+              ],
+              [
+                "ubljmja",
+                "sfudepth",
+                "kbhlu"
+              ],
+              [
+                "aohb",
+                "erb",
+                "dfibb"
+              ],
+              [
+                "joskvbg",
+                "glen",
+                "kdkfe"
+              ]
+            ],
+            "2": [
+              [
+                "otq",
+                "hbaekniz",
+                "ksbixbc"
+              ],
+              [
+                "lyicpwxicf",
+                "efif",
+                "ltknbfea"
+              ],
+              [
+                "jbteu",
+                "djwxuvnxx",
+                "iboqsf"
+              ],
+              [
+                "n",
+                "rjivmh",
+                "vrp"
+              ],
+              [
+                "qlletb",
+                "gpumu",
+                "upzzoih"
+              ],
+              [
+                "ibomwqwrt",
+                "isskvetv",
+                "b"
+              ],
+              [
+                "av",
+                "fu",
+                "ogfpmwu"
+              ],
+              [
+                "stymtemb",
+                "ndqvex",
+                "mi"
+              ],
+              [
+                "bvg",
+                "hwtmkvuz",
+                "xppcmiw"
+              ],
+              [
+                "khbemyyg",
+                "o",
+                "tgznf"
+              ],
+              [
+                "hitnthb",
+                "n",
+                "pzhacgela"
+              ],
+              [
+                "k",
+                "dly",
+                "howyst"
+              ],
+              [
+                "xvfx",
+                "xx",
+                "ubptynrvn"
+              ],
+              [
+                "nr",
+                "jtmecoxq",
+                "bvkscwp"
+              ],
+              [
+                "rzmzafb",
+                "a",
+                "m"
+              ],
+              [
+                "cilmxhdo",
+                "mcdsrgnwi",
+                "pphs"
+              ],
+              [
+                "gwjdlut",
+                "nws",
+                "cwardlllz"
+              ],
+              [
+                "wtzyplvop",
+                "agqu",
+                "qlxdpv"
+              ],
+              [
+                "bitmmjrynt",
+                "kbgsdyjw",
+                "byosb"
+              ],
+              [
+                "yu",
+                "t",
+                "vol"
+              ],
+              [
+                "hvin",
+                "taqat",
+                "ccilizi"
+              ],
+              [
+                "sbn",
+                "buliqok",
+                "erbobxpq"
+              ],
+              [
+                "oirtqz",
+                "j",
+                "vapmy"
+              ],
+              [
+                "ck",
+                "xqn",
+                "f"
+              ],
+              [
+                "eudtaku",
+                "rxuxvmagwe",
+                "ip"
+              ],
+              [
+                "rtgpsc",
+                "btozuyw",
+                "ulgfoaqep"
+              ],
+              [
+                "lip",
+                "v",
+                "umgls"
+              ],
+              [
+                "nev",
+                "acg",
+                "bja"
+              ],
+              [
+                "xxfoogsazsqk",
+                "vftstfrho",
+                "v"
+              ],
+              [
+                "wlaudwxvy",
+                "o",
+                "mdqsnchult"
+              ],
+              [
+                "hgacyyerhp",
+                "mvjas",
+                "k"
+              ],
+              [
+                "hitdq",
+                "gyk",
+                "fr"
+              ],
+              [
+                "qpyfbkiizg",
+                "aw",
+                "xhcxamp"
+              ],
+              [
+                "szibymokaxse",
+                "r",
+                "lltez"
+              ],
+              [
+                "nxi",
+                "dvaspjuj",
+                "yfumeuwq"
+              ],
+              [
+                "gdj",
+                "h",
+                "b"
+              ],
+              [
+                "bfqf",
+                "jimxvynn",
+                "ukvsybacyue"
+              ],
+              [
+                "ubljmja",
+                "sfudepth",
+                "kbhlu"
+              ],
+              [
+                "aohb",
+                "erb",
+                "dfibb"
+              ],
+              [
+                "joskvbg",
+                "glen",
+                "kdkfe"
+              ]
+            ],
+            "3": [
+              [
+                "otq",
+                "hbaekniz",
+                "ksbixbc"
+              ],
+              [
+                "lyicpwxicf",
+                "efif",
+                "ltknbfea"
+              ],
+              [
+                "jbteu",
+                "djwxuvnxx",
+                "iboqsf"
+              ],
+              [
+                "n",
+                "rjivmh",
+                "vrp"
+              ],
+              [
+                "qlletb",
+                "gpumu",
+                "upzzoih"
+              ],
+              [
+                "ibomwqwrt",
+                "isskvetv",
+                "b"
+              ],
+              [
+                "av",
+                "fu",
+                "ogfpmwu"
+              ],
+              [
+                "stymtemb",
+                "ndqvex",
+                "mi"
+              ],
+              [
+                "bvg",
+                "hwtmkvuz",
+                "xppcmiw"
+              ],
+              [
+                "khbemyyg",
+                "o",
+                "tgznf"
+              ],
+              [
+                "hitnthb",
+                "n",
+                "pzhacgela"
+              ],
+              [
+                "k",
+                "dly",
+                "howyst"
+              ],
+              [
+                "xvfx",
+                "xx",
+                "ubptynrvn"
+              ],
+              [
+                "nr",
+                "jtmecoxq",
+                "bvkscwp"
+              ],
+              [
+                "rzmzafb",
+                "a",
+                "m"
+              ],
+              [
+                "cilmxhdo",
+                "mcdsrgnwi",
+                "pphs"
+              ],
+              [
+                "gwjdlut",
+                "nws",
+                "cwardlllz"
+              ],
+              [
+                "wtzyplvop",
+                "agqu",
+                "qlxdpv"
+              ],
+              [
+                "bitmmjrynt",
+                "kbgsdyjw",
+                "byosb"
+              ],
+              [
+                "yu",
+                "t",
+                "vol"
+              ],
+              [
+                "hvin",
+                "taqat",
+                "ccilizi"
+              ],
+              [
+                "sbn",
+                "buliqok",
+                "erbobxpq"
+              ],
+              [
+                "oirtqz",
+                "j",
+                "vapmy"
+              ],
+              [
+                "ck",
+                "xqn",
+                "f"
+              ],
+              [
+                "eudtaku",
+                "rxuxvmagwe",
+                "ip"
+              ],
+              [
+                "rtgpsc",
+                "btozuyw",
+                "ulgfoaqep"
+              ],
+              [
+                "lip",
+                "v",
+                "umgls"
+              ],
+              [
+                "nev",
+                "acg",
+                "bja"
+              ],
+              [
+                "xxfoogsazsqk",
+                "vftstfrho",
+                "v"
+              ],
+              [
+                "wlaudwxvy",
+                "o",
+                "mdqsnchult"
+              ],
+              [
+                "hgacyyerhp",
+                "mvjas",
+                "k"
+              ],
+              [
+                "hitdq",
+                "gyk",
+                "fr"
+              ],
+              [
+                "qpyfbkiizg",
+                "aw",
+                "xhcxamp"
+              ],
+              [
+                "szibymokaxse",
+                "r",
+                "lltez"
+              ],
+              [
+                "nxi",
+                "dvaspjuj",
+                "yfumeuwq"
+              ],
+              [
+                "gdj",
+                "h",
+                "b"
+              ],
+              [
+                "bfqf",
+                "jimxvynn",
+                "ukvsybacyue"
+              ],
+              [
+                "ubljmja",
+                "sfudepth",
+                "kbhlu"
+              ],
+              [
+                "aohb",
+                "erb",
+                "dfibb"
+              ],
+              [
+                "joskvbg",
+                "glen",
+                "kdkfe"
+              ]
+            ],
+            "4": [
+              [
+                "otq",
+                "hbaekniz",
+                "ksbixbc"
+              ],
+              [
+                "lyicpwxicf",
+                "efif",
+                "ltknbfea"
+              ],
+              [
+                "jbteu",
+                "djwxuvnxx",
+                "iboqsf"
+              ],
+              [
+                "n",
+                "rjivmh",
+                "vrp"
+              ],
+              [
+                "qlletb",
+                "gpumu",
+                "upzzoih"
+              ],
+              [
+                "ibomwqwrt",
+                "isskvetv",
+                "b"
+              ],
+              [
+                "av",
+                "fu",
+                "ogfpmwu"
+              ],
+              [
+                "stymtemb",
+                "ndqvex",
+                "mi"
+              ],
+              [
+                "bvg",
+                "hwtmkvuz",
+                "xppcmiw"
+              ],
+              [
+                "khbemyyg",
+                "o",
+                "tgznf"
+              ],
+              [
+                "hitnthb",
+                "n",
+                "pzhacgela"
+              ],
+              [
+                "k",
+                "dly",
+                "howyst"
+              ],
+              [
+                "xvfx",
+                "xx",
+                "ubptynrvn"
+              ],
+              [
+                "nr",
+                "jtmecoxq",
+                "bvkscwp"
+              ],
+              [
+                "rzmzafb",
+                "a",
+                "m"
+              ],
+              [
+                "cilmxhdo",
+                "mcdsrgnwi",
+                "pphs"
+              ],
+              [
+                "gwjdlut",
+                "nws",
+                "cwardlllz"
+              ],
+              [
+                "wtzyplvop",
+                "agqu",
+                "qlxdpv"
+              ],
+              [
+                "bitmmjrynt",
+                "kbgsdyjw",
+                "byosb"
+              ],
+              [
+                "yu",
+                "t",
+                "vol"
+              ],
+              [
+                "hvin",
+                "taqat",
+                "ccilizi"
+              ],
+              [
+                "sbn",
+                "buliqok",
+                "erbobxpq"
+              ],
+              [
+                "oirtqz",
+                "j",
+                "vapmy"
+              ],
+              [
+                "ck",
+                "xqn",
+                "f"
+              ],
+              [
+                "eudtaku",
+                "rxuxvmagwe",
+                "ip"
+              ],
+              [
+                "rtgpsc",
+                "btozuyw",
+                "ulgfoaqep"
+              ],
+              [
+                "lip",
+                "v",
+                "umgls"
+              ],
+              [
+                "nev",
+                "acg",
+                "bja"
+              ],
+              [
+                "xxfoogsazsqk",
+                "vftstfrho",
+                "v"
+              ],
+              [
+                "wlaudwxvy",
+                "o",
+                "mdqsnchult"
+              ],
+              [
+                "hgacyyerhp",
+                "mvjas",
+                "k"
+              ],
+              [
+                "hitdq",
+                "gyk",
+                "fr"
+              ],
+              [
+                "qpyfbkiizg",
+                "aw",
+                "xhcxamp"
+              ],
+              [
+                "szibymokaxse",
+                "r",
+                "lltez"
+              ],
+              [
+                "nxi",
+                "dvaspjuj",
+                "yfumeuwq"
+              ],
+              [
+                "gdj",
+                "h",
+                "b"
+              ],
+              [
+                "bfqf",
+                "jimxvynn",
+                "ukvsybacyue"
+              ],
+              [
+                "ubljmja",
+                "sfudepth",
+                "kbhlu"
+              ],
+              [
+                "aohb",
+                "erb",
+                "dfibb"
+              ],
+              [
+                "joskvbg",
+                "glen",
+                "kdkfe"
+              ]
+            ]
+          },
+          "max_context_token_length": 6,
+          "accepted_targets": {
+            "1": [
+              23,
+              5,
+              28,
+              36,
+              30,
+              37,
+              22,
+              17,
+              33,
+              25,
+              26,
+              40,
+              3,
+              27,
+              2,
+              7,
+              1,
+              17,
+              31,
+              35,
+              1,
+              21,
+              37,
+              28,
+              15,
+              16,
+              34,
+              33,
+              23,
+              29,
+              16,
+              3,
+              36,
+              24,
+              23,
+              39,
+              22,
+              36,
+              37,
+              13
+            ],
+            "2": [
+              95,
+              82,
+              88,
+              101,
+              86,
+              103,
+              117,
+              104,
+              112,
+              114,
+              96,
+              86,
+              94,
+              101,
+              93,
+              110,
+              87,
+              106,
+              118,
+              102,
+              98,
+              95,
+              115,
+              96,
+              102,
+              114,
+              116,
+              82,
+              110,
+              99,
+              116,
+              105,
+              96,
+              113,
+              94,
+              118,
+              87,
+              93,
+              104,
+              111
+            ],
+            "3": [
+              996,
+              1018,
+              1015,
+              989,
+              1008,
+              980,
+              990,
+              1015,
+              985,
+              984,
+              997,
+              1012,
+              1019,
+              1014,
+              1010,
+              1007,
+              1003,
+              982,
+              1018,
+              996,
+              1018,
+              1013,
+              1010,
+              1000,
+              981,
+              1016,
+              995,
+              993,
+              1002,
+              1007,
+              991,
+              991,
+              1010,
+              992,
+              988,
+              986,
+              988,
+              1016,
+              1002,
+              1013
+            ],
+            "4": [
+              10005,
+              9986,
+              9997,
+              10008,
+              9980,
+              9987,
+              10006,
+              9984,
+              10003,
+              9981,
+              9996,
+              9982,
+              9988,
+              9991,
+              10012,
+              10011,
+              9992,
+              10011,
+              10013,
+              10009,
+              10016,
+              10016,
+              9980,
+              9984,
+              9991,
+              9989,
+              10014,
+              10001,
+              9982,
+              10019,
+              9995,
+              9983,
+              10004,
+              9987,
+              9981,
+              9985,
+              9999,
+              9983,
+              10015,
+              9999
+            ]
+          }
+        },
+        "samples": [
+          {
+            "group": 1,
+            "target": 23,
+            "prompt": "otq=otq,hbaekniz=hbaekniz,ksbixbc=ksbixbc,vodoaj=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 5,
+            "prompt": "lyicpwxicf=lyicpwxicf,efif=efif,ltknbfea=ltknbfea,atr=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 28,
+            "prompt": "jbteu=jbteu,djwxuvnxx=djwxuvnxx,iboqsf=iboqsf,auznm=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 36,
+            "prompt": "n=n,rjivmh=rjivmh,vrp=vrp,afodgeq=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 30,
+            "prompt": "qlletb=qlletb,gpumu=gpumu,upzzoih=upzzoih,zhirob=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 37,
+            "prompt": "ibomwqwrt=ibomwqwrt,isskvetv=isskvetv,b=b,nukr=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 22,
+            "prompt": "av=av,fu=fu,ogfpmwu=ogfpmwu,fmh=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 17,
+            "prompt": "stymtemb=stymtemb,ndqvex=ndqvex,mi=mi,dcaug=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 33,
+            "prompt": "bvg=bvg,hwtmkvuz=hwtmkvuz,xppcmiw=xppcmiw,uhqv=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 25,
+            "prompt": "khbemyyg=khbemyyg,o=o,tgznf=tgznf,vaokz=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 26,
+            "prompt": "hitnthb=hitnthb,n=n,pzhacgela=pzhacgela,aemun=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          },
+          {
+            "group": 1,
+            "target": 40,
+            "prompt": "k=k,dly=dly,howyst=howyst,mhttft=",
+            "starts_with_bos": true,
+            "ends_with_equals_token": true,
+            "last_token_id": 31898,
+            "last_token_text": "=",
+            "target_token_ids": []
+          }
+        ]
+      },
+      "rho": 0.7039139543948247,
+      "beta": 1.2274227999526293,
+      "explained_variance": 0.1288577254964412,
+      "r2_beta": 0.1822052930014746,
+      "r2_beta_log": 0.3493375525270197,
+      "beta_scale": 1.4189380231072775,
+      "group_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "group_means_pc1": [
+        -3.145905528234253,
+        -1.663949566719942,
+        1.288594774121711,
+        3.5212603208324844
+      ],
+      "group_gaps_pc1": [
+        1.4819559615143112,
+        2.952544340841653,
+        2.2326655467107734
+      ],
+      "spacing_positions": [
+        1.0,
+        2.0,
+        3.0
+      ]
+    }
+  ],
+  "summary": {
+    "explained_variance_mean": 0.1343698262088198,
+    "explained_variance_std": 0.006998397056575286,
+    "rho_mean": 0.7749266985263029,
+    "rho_std": 0.050866429770287935,
+    "beta_mean": 1.0621945575761809,
+    "beta_std": 0.15723351849415249,
+    "r2_beta_mean": 0.6895978830254051,
+    "r2_beta_std": 0.36148026362309976,
+    "r2_beta_log_mean": 0.742556439908603,
+    "r2_beta_log_std": 0.28207946612468443
+  },
+  "frozen_layer_source": {
+    "selection_seeds": [
+      42,
+      43,
+      44
+    ],
+    "evaluation_seeds": [
+      45,
+      46,
+      47
+    ],
+    "experiment": "letters_random_paired",
+    "layer": 13
+  }
+}

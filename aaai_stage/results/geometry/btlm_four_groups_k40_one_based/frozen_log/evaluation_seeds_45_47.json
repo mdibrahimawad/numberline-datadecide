@@ -1,0 +1,85 @@
+{
+  "method": "frozen-layer evaluation on unseen prompt seeds",
+  "target_layer": 14,
+  "spacing_fit": "log",
+  "config": {
+    "model_name": "KnutJaegersberg/btlm-3b-8k-base",
+    "model_revision": null,
+    "trust_remote_code": true,
+    "data": "numerics",
+    "groups": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "k": 40,
+    "num_examples": 3,
+    "context": "random",
+    "transform_dim": 1,
+    "runs": 3,
+    "upper_bound": null,
+    "seed": 45,
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "device_map": "auto",
+    "save_projections": false,
+    "target_min": null,
+    "target_max": null,
+    "tokenizer_use_fast": true,
+    "prepend_bos": false,
+    "spacing_fit": "log",
+    "filter_correct": true,
+    "token_matched_control": false,
+    "shared_context_control": false,
+    "symbol_control": "random",
+    "half_decade_groups": false
+  },
+  "runs": [
+    {
+      "run": 0,
+      "seed": 45,
+      "target_hash": "171d0ef64f29dbb8f29efe7f2b0063970953e9f5e0d600d59f5f43141e51c2ae",
+      "rho": 0.9395681457942617,
+      "beta": 0.9590067768276654,
+      "explained_variance": 0.4400040805339813,
+      "r2_beta": -2.2525868948353178e-05,
+      "r2_beta_log": 0.023801066727266895,
+      "beta_scale": 95.3803052040219
+    },
+    {
+      "run": 1,
+      "seed": 46,
+      "target_hash": "6e799ab87fd52b7f1467c3e4070afecaac1337912685887ed3702eb0f3290f15",
+      "rho": 0.9327939126519288,
+      "beta": 1.0240979214945911,
+      "explained_variance": 0.45393669605255127,
+      "r2_beta": -0.032630724915960085,
+      "r2_beta_log": 0.0025369497159506427,
+      "beta_scale": 77.26475869159727
+    },
+    {
+      "run": 2,
+      "seed": 47,
+      "target_hash": "cf7b353c24ea2740a5a34cf7b226ff15bae9ea6a205bc26472d0aa964cf1f9b9",
+      "rho": 0.9300829620686236,
+      "beta": 0.9856268424962263,
+      "explained_variance": 0.44767919182777405,
+      "r2_beta": -0.04470990284994292,
+      "r2_beta_log": 0.0006759313574851156,
+      "beta_scale": 80.40956288653527
+    }
+  ],
+  "summary": {
+    "explained_variance_mean": 0.44720665613810223,
+    "explained_variance_std": 0.005697772154130902,
+    "rho_mean": 0.9341483401716046,
+    "rho_std": 0.003988987591425435,
+    "beta_mean": 0.9895771802728276,
+    "beta_std": 0.026719757420612857,
+    "r2_beta_mean": -0.025787717878283784,
+    "r2_beta_std": 0.018874329557163897,
+    "r2_beta_log_mean": 0.009004649266900885,
+    "r2_beta_log_std": 0.01049019620339882
+  }
+}

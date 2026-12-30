@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Layer & $\rho$ & $\beta_{\mathrm{PCA}}$ & $\beta_{\mathrm{HD}}$ & Straight. & Turn $(^\circ)$ \\
+\midrule
+Pythia-2.8B & 9 & 0.97 & 0.96 & 0.97 & 0.37 & 83.9 \
+Falcon-RW-1B & 8 & 0.95 & 0.85 & 0.95 & 0.29 & 89.8 \
+Falcon-RW-7B & 16 & 0.95 & 1.00 & 0.99 & 0.32 & 91.8 \
+RedPajama-3B & 16 & 0.93 & 0.90 & 0.97 & 0.36 & 91.7 \
+RedPajama-7B & 12 & 0.91 & 0.99 & 0.96 & 0.37 & 92.1 \
+OLMo-7B-2T & 20 & 0.93 & 0.99 & 0.99 & 0.43 & 84.9 \
+OLMo-7B-Twin-2T & 13 & 0.94 & 1.15 & 0.98 & 0.41 & 75.7 \
+StarCoderBase-1B & 10 & 0.87 & 1.14 & 0.97 & 0.30 & 81.7 \
+StarCoderBase-3B & 16 & 0.84 & 1.12 & 0.98 & 0.30 & 85.4 \
+StarCoderBase-7B & 20 & 0.91 & 1.16 & 0.98 & 0.27 & 88.3 \
+\bottomrule
+\end{tabular}}
+\caption{Dense-bin manifold diagnostics evaluated at the PCA layers used in the main number-line experiment. $\beta_{\mathrm{PCA}}$ is the dense-bin PCA scaling factor, $\beta_{\mathrm{HD}}$ is the same adjacent-bin scaling fit in the full hidden space, and Straight. is chord length divided by path length across dense magnitude anchors.}
+\label{tab:dense-manifold-paper-layers}
+\end{table}

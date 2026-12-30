@@ -1,0 +1,64 @@
+\begin{figure}[t]
+    \centering
+    \begin{tikzpicture}[
+        font=\small,
+        >=Latex,
+        regexbox/.style={
+            draw,
+            rounded corners=2pt,
+            minimum height=0.72cm,
+            minimum width=1.35cm,
+            align=center,
+            fill=gray!8
+        },
+        callout/.style={
+            draw,
+            rounded corners=2pt,
+            align=center,
+            fill=white,
+            inner sep=4pt,
+            font=\footnotesize
+        },
+        stepbox/.style={
+            draw,
+            rounded corners=3pt,
+            minimum height=0.95cm,
+            minimum width=2.75cm,
+            align=center,
+            fill=gray!6
+        }
+    ]
+        \node[regexbox] (b1) at (0,0) {\texttt{\textbackslash b}};
+        \node[regexbox, fill=teal!10] (digits) at (2.0,0) {\texttt{\textbackslash d+}};
+        \node[regexbox] (b2) at (4.0,0) {\texttt{\textbackslash b}};
+
+        \node[left=0.12cm of b1] {\texttt{r"}};
+        \node[right=0.12cm of b2] {\texttt{"}};
+
+        \node[callout, below=0.55cm of b1] (c1) {left word\\boundary};
+        \node[callout, below=0.55cm of digits] (c2) {one or more\\digits};
+        \node[callout, below=0.55cm of b2] (c3) {right word\\boundary};
+
+        \draw[-] (b1) -- (c1);
+        \draw[-] (digits) -- (c2);
+        \draw[-] (b2) -- (c3);
+
+        \node[stepbox, below=1.55cm of c1, xshift=-0.15cm] (text)
+            {input text\\[-1pt]\texttt{"v3.1 in 2020"}};
+        \node[stepbox, below=1.55cm of c2, fill=teal!10] (matches)
+            {matched tokens\\[-1pt]\texttt{3, 1, 2020}};
+        \node[stepbox, below=1.55cm of c3, xshift=0.15cm, fill=orange!12] (post)
+            {post-process\\[-1pt]$N=\mathrm{int}(\mathrm{token})$};
+
+        \draw[->] (text) -- node[above, font=\footnotesize]{\texttt{findall}} (matches);
+        \draw[->] (matches) -- node[above, font=\footnotesize]{filter} (post);
+
+        \node[below=0.45cm of matches, font=\footnotesize]
+            {\texttt{DIGIT\_TOKEN\_PATTERN = re.compile(r"\textbackslash b\textbackslash d+\textbackslash b")}};
+    \end{tikzpicture}
+    \caption{Integer-token extraction used for corpus frequency counting. The regular expression
+    \texttt{r"\textbackslash b\textbackslash d+\textbackslash b"} matches maximal digit strings
+    bounded by word boundaries. Matched strings are converted to integers and then filtered to the
+    target range, e.g. $0 \leq N \leq 10000$.}
+    \label{fig:regex-integer-extraction}
+\end{figure}

@@ -1,0 +1,237 @@
+\begin{longtable}{@{}p{2.7cm}p{3.0cm}rp{3.35cm}rcccc@{}}
+\caption{All completed model-control experiments. Each metric is reported as mean $\pm$ standard deviation with [95\% $t$ CI] over the three held-out evaluation seeds 45--47 at the frozen layer selected using seeds 42--44. All $\beta$ values use the direct nonlinear gap estimator.}
+\label{tab:all-models-five-experiments}\\
+\toprule
+Model & Dataset & $\alpha$ & Experiment & $L^*$ & $|\rho_s|$ & $\sigma^2$ & $\beta$ & $R_\beta^2$\\
+\midrule
+\endfirsthead
+\multicolumn{9}{c}{\tablename\ \thetable\ -- continued}\\
+\toprule
+Model & Dataset & $\alpha$ & Experiment & $L^*$ & $|\rho_s|$ & $\sigma^2$ & $\beta$ & $R_\beta^2$\\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Falcon-RW-1B & Falcon RefinedWeb & $-1.42$ & Numerals, independent contexts & 8 & \shortstack{$0.94\pm0.01$\\$[0.92,0.96]$} & \shortstack{$0.30\pm0.00$\\$[0.30,0.31]$} & \shortstack{$0.73\pm0.06$\\$[0.58,0.89]$} & \shortstack{$0.49\pm0.26$\\$[-0.16,1.13]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 8 & \shortstack{$0.93\pm0.01$\\$[0.91,0.95]$} & \shortstack{$0.31\pm0.01$\\$[0.28,0.33]$} & \shortstack{$0.74\pm0.07$\\$[0.57,0.92]$} & \shortstack{$0.40\pm0.21$\\$[-0.13,0.92]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 10 & \shortstack{$0.57\pm0.03$\\$[0.50,0.63]$} & \shortstack{$0.15\pm0.00$\\$[0.14,0.16]$} & \shortstack{$1.49\pm0.23$\\$[0.93,2.06]$} & \shortstack{$0.40\pm0.23$\\$[-0.17,0.96]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 10 & \shortstack{$0.59\pm0.03$\\$[0.51,0.67]$} & \shortstack{$0.16\pm0.01$\\$[0.14,0.19]$} & \shortstack{$1.35\pm0.04$\\$[1.25,1.45]$} & \shortstack{$0.18\pm0.07$\\$[0.01,0.34]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 3 & \shortstack{$0.65\pm0.05$\\$[0.53,0.78]$} & \shortstack{$0.40\pm0.01$\\$[0.39,0.41]$} & \shortstack{$1.33\pm0.12$\\$[1.03,1.63]$} & \shortstack{$0.20\pm0.18$\\$[-0.25,0.65]$} \\
+\midrule
+Falcon-RW-7B & Falcon RefinedWeb & $-1.42$ & Numerals, independent contexts & 16 & \shortstack{$0.93\pm0.01$\\$[0.90,0.97]$} & \shortstack{$0.33\pm0.01$\\$[0.31,0.34]$} & \shortstack{$0.90\pm0.10$\\$[0.67,1.14]$} & \shortstack{$0.14\pm0.23$\\$[-0.43,0.72]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 16 & \shortstack{$0.92\pm0.02$\\$[0.88,0.96]$} & \shortstack{$0.32\pm0.01$\\$[0.28,0.35]$} & \shortstack{$0.88\pm0.04$\\$[0.77,0.99]$} & \shortstack{$0.12\pm0.09$\\$[-0.10,0.34]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 13 & \shortstack{$0.67\pm0.05$\\$[0.55,0.78]$} & \shortstack{$0.15\pm0.00$\\$[0.14,0.16]$} & \shortstack{$1.66\pm0.36$\\$[0.77,2.54]$} & \shortstack{$0.49\pm0.30$\\$[-0.26,1.25]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 15 & \shortstack{$0.64\pm0.00$\\$[0.63,0.66]$} & \shortstack{$0.14\pm0.01$\\$[0.12,0.17]$} & \shortstack{$1.76\pm0.39$\\$[0.80,2.72]$} & \shortstack{$0.75\pm0.11$\\$[0.47,1.04]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 4 & \shortstack{$0.67\pm0.04$\\$[0.58,0.77]$} & \shortstack{$0.39\pm0.02$\\$[0.35,0.43]$} & \shortstack{$1.67\pm0.33$\\$[0.85,2.49]$} & \shortstack{$0.74\pm0.27$\\$[0.06,1.42]$} \\
+\midrule
+INCITE-3B & RedPajama-Data-1T & $-1.40$ & Numerals, independent contexts & 16 & \shortstack{$0.94\pm0.01$\\$[0.91,0.96]$} & \shortstack{$0.40\pm0.02$\\$[0.36,0.45]$} & \shortstack{$0.94\pm0.05$\\$[0.82,1.07]$} & \shortstack{$0.10\pm0.14$\\$[-0.26,0.45]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 16 & \shortstack{$0.92\pm0.02$\\$[0.87,0.97]$} & \shortstack{$0.40\pm0.00$\\$[0.39,0.40]$} & \shortstack{$0.94\pm0.04$\\$[0.85,1.03]$} & \shortstack{$0.04\pm0.05$\\$[-0.08,0.16]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 15 & \shortstack{$0.47\pm0.13$\\$[0.14,0.81]$} & \shortstack{$0.14\pm0.01$\\$[0.12,0.16]$} & \shortstack{$2.67\pm1.51$\\$[0.00,6.43]$} & \shortstack{$0.72\pm0.34$\\$[-0.12,1.56]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 5 & \shortstack{$0.62\pm0.04$\\$[0.52,0.72]$} & \shortstack{$0.11\pm0.01$\\$[0.08,0.14]$} & \shortstack{$1.53\pm0.32$\\$[0.73,2.34]$} & \shortstack{$0.64\pm0.45$\\$[-0.49,1.77]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 1 & \shortstack{$0.42\pm0.06$\\$[0.28,0.56]$} & \shortstack{$0.33\pm0.02$\\$[0.28,0.39]$} & \shortstack{$1.38\pm0.20$\\$[0.88,1.88]$} & \shortstack{$0.50\pm0.25$\\$[-0.12,1.12]$} \\
+\midrule
+INCITE-7B & RedPajama-Data-1T & $-1.40$ & Numerals, independent contexts & 11 & \shortstack{$0.95\pm0.00$\\$[0.94,0.96]$} & \shortstack{$0.38\pm0.01$\\$[0.35,0.40]$} & \shortstack{$0.93\pm0.07$\\$[0.75,1.10]$} & \shortstack{$0.10\pm0.16$\\$[-0.29,0.49]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 11 & \shortstack{$0.94\pm0.02$\\$[0.88,0.99]$} & \shortstack{$0.38\pm0.01$\\$[0.36,0.40]$} & \shortstack{$0.92\pm0.07$\\$[0.75,1.09]$} & \shortstack{$0.08\pm0.09$\\$[-0.14,0.31]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 17 & \shortstack{$0.56\pm0.07$\\$[0.39,0.73]$} & \shortstack{$0.12\pm0.00$\\$[0.12,0.13]$} & \shortstack{$2.27\pm1.21$\\$[0.00,5.26]$} & \shortstack{$0.61\pm0.43$\\$[-0.45,1.68]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 17 & \shortstack{$0.63\pm0.02$\\$[0.57,0.69]$} & \shortstack{$0.12\pm0.01$\\$[0.09,0.14]$} & \shortstack{$1.54\pm0.42$\\$[0.51,2.57]$} & \shortstack{$0.52\pm0.43$\\$[-0.54,1.59]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 1 & \shortstack{$0.41\pm0.03$\\$[0.34,0.48]$} & \shortstack{$0.29\pm0.02$\\$[0.24,0.34]$} & \shortstack{$1.27\pm0.06$\\$[1.14,1.41]$} & \shortstack{$0.42\pm0.25$\\$[-0.20,1.04]$} \\
+\midrule
+OLMo-7B-2T & Dolma v1.5 (OLMo-7B) & $-1.30$ & Numerals, independent contexts & 20 & \shortstack{$0.92\pm0.01$\\$[0.89,0.94]$} & \shortstack{$0.49\pm0.01$\\$[0.47,0.51]$} & \shortstack{$1.37\pm0.07$\\$[1.20,1.53]$} & \shortstack{$0.34\pm0.21$\\$[-0.17,0.86]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 20 & \shortstack{$0.91\pm0.02$\\$[0.87,0.96]$} & \shortstack{$0.49\pm0.02$\\$[0.45,0.54]$} & \shortstack{$1.28\pm0.07$\\$[1.11,1.45]$} & \shortstack{$0.21\pm0.09$\\$[-0.01,0.42]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 4 & \shortstack{$0.58\pm0.04$\\$[0.48,0.68]$} & \shortstack{$0.16\pm0.01$\\$[0.13,0.18]$} & \shortstack{$2.09\pm0.83$\\$[0.01,4.16]$} & \shortstack{$0.63\pm0.35$\\$[-0.24,1.51]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 4 & \shortstack{$0.65\pm0.03$\\$[0.57,0.74]$} & \shortstack{$0.16\pm0.02$\\$[0.12,0.20]$} & \shortstack{$1.64\pm0.32$\\$[0.85,2.44]$} & \shortstack{$0.60\pm0.36$\\$[-0.29,1.49]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 1 & \shortstack{$0.59\pm0.01$\\$[0.57,0.61]$} & \shortstack{$0.27\pm0.01$\\$[0.25,0.29]$} & \shortstack{$2.11\pm0.63$\\$[0.56,3.67]$} & \shortstack{$0.83\pm0.13$\\$[0.50,1.15]$} \\
+\midrule
+OLMo-7B-Twin-2T & Dolma v1.5 (OLMo-7B) & $-1.30$ & Numerals, independent contexts & 13 & \shortstack{$0.91\pm0.02$\\$[0.87,0.96]$} & \shortstack{$0.51\pm0.01$\\$[0.48,0.55]$} & \shortstack{$1.34\pm0.10$\\$[1.10,1.57]$} & \shortstack{$0.32\pm0.11$\\$[0.05,0.58]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 13 & \shortstack{$0.91\pm0.00$\\$[0.91,0.92]$} & \shortstack{$0.50\pm0.00$\\$[0.49,0.52]$} & \shortstack{$1.30\pm0.04$\\$[1.20,1.41]$} & \shortstack{$0.24\pm0.04$\\$[0.14,0.35]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 5 & \shortstack{$0.60\pm0.02$\\$[0.54,0.66]$} & \shortstack{$0.17\pm0.00$\\$[0.16,0.18]$} & \shortstack{$2.04\pm0.49$\\$[0.82,3.26]$} & \shortstack{$0.78\pm0.35$\\$[-0.09,1.66]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 5 & \shortstack{$0.60\pm0.03$\\$[0.54,0.67]$} & \shortstack{$0.16\pm0.01$\\$[0.13,0.19]$} & \shortstack{$1.67\pm0.47$\\$[0.50,2.83]$} & \shortstack{$0.64\pm0.44$\\$[-0.44,1.73]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 5 & \shortstack{$0.61\pm0.03$\\$[0.52,0.69]$} & \shortstack{$0.44\pm0.02$\\$[0.40,0.48]$} & \shortstack{$1.76\pm0.29$\\$[1.03,2.49]$} & \shortstack{$0.63\pm0.24$\\$[0.04,1.21]$} \\
+\midrule
+StarCoderBase-1B & Stack v1.2 & $-1.18$ & Numerals, independent contexts & 12 & \shortstack{$0.87\pm0.01$\\$[0.84,0.89]$} & \shortstack{$0.36\pm0.01$\\$[0.33,0.40]$} & \shortstack{$2.04\pm0.42$\\$[1.00,3.09]$} & \shortstack{$0.79\pm0.20$\\$[0.30,1.28]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 11 & \shortstack{$0.86\pm0.02$\\$[0.82,0.90]$} & \shortstack{$0.37\pm0.01$\\$[0.35,0.39]$} & \shortstack{$1.86\pm0.27$\\$[1.20,2.52]$} & \shortstack{$0.74\pm0.17$\\$[0.31,1.17]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 9 & \shortstack{$0.69\pm0.10$\\$[0.46,0.93]$} & \shortstack{$0.14\pm0.00$\\$[0.13,0.15]$} & \shortstack{$0.98\pm0.32$\\$[0.19,1.76]$} & \shortstack{$0.58\pm0.50$\\$[-0.65,1.82]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 7 & \shortstack{$0.84\pm0.04$\\$[0.74,0.93]$} & \shortstack{$0.12\pm0.01$\\$[0.09,0.14]$} & \shortstack{$0.72\pm0.14$\\$[0.37,1.07]$} & \shortstack{$0.60\pm0.32$\\$[-0.19,1.38]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 1 & \shortstack{$0.48\pm0.00$\\$[0.47,0.49]$} & \shortstack{$0.35\pm0.01$\\$[0.32,0.37]$} & \shortstack{$0.86\pm0.16$\\$[0.47,1.25]$} & \shortstack{$0.68\pm0.47$\\$[-0.50,1.86]$} \\
+\midrule
+StarCoderBase-3B & Stack v1.2 & $-1.18$ & Numerals, independent contexts & 14 & \shortstack{$0.84\pm0.01$\\$[0.82,0.86]$} & \shortstack{$0.37\pm0.01$\\$[0.34,0.40]$} & \shortstack{$2.05\pm0.32$\\$[1.26,2.84]$} & \shortstack{$0.80\pm0.16$\\$[0.40,1.19]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 14 & \shortstack{$0.84\pm0.01$\\$[0.82,0.87]$} & \shortstack{$0.37\pm0.01$\\$[0.34,0.39]$} & \shortstack{$1.92\pm0.27$\\$[1.25,2.58]$} & \shortstack{$0.71\pm0.18$\\$[0.26,1.15]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 16 & \shortstack{$0.84\pm0.02$\\$[0.79,0.89]$} & \shortstack{$0.13\pm0.01$\\$[0.10,0.15]$} & \shortstack{$0.82\pm0.11$\\$[0.53,1.10]$} & \shortstack{$0.61\pm0.37$\\$[-0.32,1.53]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 13 & \shortstack{$0.67\pm0.19$\\$[0.20,1.00]$} & \shortstack{$0.11\pm0.00$\\$[0.10,0.12]$} & \shortstack{$0.77\pm0.19$\\$[0.29,1.25]$} & \shortstack{$0.43\pm0.45$\\$[-0.69,1.56]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 3 & \shortstack{$0.40\pm0.08$\\$[0.19,0.61]$} & \shortstack{$0.40\pm0.03$\\$[0.32,0.47]$} & \shortstack{$0.91\pm0.08$\\$[0.70,1.12]$} & \shortstack{$0.06\pm0.11$\\$[-0.20,0.32]$} \\
+\midrule
+StarCoderBase-7B & Stack v1.2 & $-1.18$ & Numerals, independent contexts & 14 & \shortstack{$0.90\pm0.01$\\$[0.88,0.92]$} & \shortstack{$0.36\pm0.02$\\$[0.32,0.39]$} & \shortstack{$1.55\pm0.12$\\$[1.24,1.85]$} & \shortstack{$0.51\pm0.22$\\$[-0.04,1.07]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 14 & \shortstack{$0.90\pm0.01$\\$[0.86,0.93]$} & \shortstack{$0.36\pm0.01$\\$[0.33,0.38]$} & \shortstack{$1.45\pm0.11$\\$[1.19,1.72]$} & \shortstack{$0.40\pm0.14$\\$[0.05,0.76]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 14 & \shortstack{$0.86\pm0.01$\\$[0.82,0.90]$} & \shortstack{$0.14\pm0.01$\\$[0.12,0.16]$} & \shortstack{$0.84\pm0.09$\\$[0.61,1.06]$} & \shortstack{$0.49\pm0.45$\\$[-0.64,1.61]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 6 & \shortstack{$0.82\pm0.06$\\$[0.66,0.97]$} & \shortstack{$0.09\pm0.02$\\$[0.05,0.13]$} & \shortstack{$0.77\pm0.15$\\$[0.39,1.16]$} & \shortstack{$0.63\pm0.41$\\$[-0.40,1.67]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 3 & \shortstack{$0.33\pm0.08$\\$[0.13,0.53]$} & \shortstack{$0.35\pm0.03$\\$[0.27,0.43]$} & \shortstack{$0.92\pm0.41$\\$[0.00,1.94]$} & \shortstack{$0.44\pm0.49$\\$[-0.78,1.66]$} \\
+\midrule
+StarCoderBase-15.5B & Stack v1.2 & $-1.18$ & Numerals, independent contexts & 12 & \shortstack{$0.90\pm0.01$\\$[0.87,0.93]$} & \shortstack{$0.33\pm0.01$\\$[0.29,0.37]$} & \shortstack{$1.64\pm0.12$\\$[1.33,1.94]$} & \shortstack{$0.70\pm0.23$\\$[0.12,1.28]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 12 & \shortstack{$0.90\pm0.01$\\$[0.87,0.94]$} & \shortstack{$0.34\pm0.01$\\$[0.31,0.37]$} & \shortstack{$1.53\pm0.15$\\$[1.14,1.91]$} & \shortstack{$0.60\pm0.23$\\$[0.02,1.18]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 13 & \shortstack{$0.85\pm0.02$\\$[0.80,0.90]$} & \shortstack{$0.14\pm0.01$\\$[0.12,0.17]$} & \shortstack{$0.78\pm0.13$\\$[0.45,1.10]$} & \shortstack{$0.59\pm0.38$\\$[-0.35,1.53]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 13 & \shortstack{$0.81\pm0.05$\\$[0.70,0.93]$} & \shortstack{$0.14\pm0.01$\\$[0.13,0.16]$} & \shortstack{$0.79\pm0.06$\\$[0.63,0.95]$} & \shortstack{$0.36\pm0.25$\\$[-0.26,0.97]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 5 & \shortstack{$0.46\pm0.10$\\$[0.22,0.71]$} & \shortstack{$0.24\pm0.01$\\$[0.22,0.26]$} & \shortstack{$0.78\pm0.08$\\$[0.59,0.97]$} & \shortstack{$0.48\pm0.37$\\$[-0.43,1.39]$} \\
+\midrule
+OpenLLaMA-3B & RedPajama-Data-1T & $-1.40$ & Numerals, independent contexts & 9 & \shortstack{$0.93\pm0.01$\\$[0.92,0.95]$} & \shortstack{$0.52\pm0.01$\\$[0.49,0.54]$} & \shortstack{$0.74\pm0.09$\\$[0.51,0.97]$} & \shortstack{$0.35\pm0.26$\\$[-0.30,1.01]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 2 & \shortstack{$0.96\pm0.01$\\$[0.94,0.99]$} & \shortstack{$0.53\pm0.02$\\$[0.48,0.57]$} & \shortstack{$0.75\pm0.08$\\$[0.55,0.95]$} & \shortstack{$0.71\pm0.29$\\$[-0.02,1.44]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 13 & \shortstack{$0.80\pm0.01$\\$[0.77,0.82]$} & \shortstack{$0.13\pm0.01$\\$[0.11,0.15]$} & \shortstack{$0.97\pm0.09$\\$[0.75,1.19]$} & \shortstack{$0.23\pm0.21$\\$[-0.29,0.75]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 13 & \shortstack{$0.77\pm0.06$\\$[0.62,0.93]$} & \shortstack{$0.13\pm0.01$\\$[0.11,0.16]$} & \shortstack{$1.04\pm0.16$\\$[0.63,1.45]$} & \shortstack{$0.70\pm0.42$\\$[-0.34,1.75]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 8 & \shortstack{$0.64\pm0.03$\\$[0.57,0.72]$} & \shortstack{$0.21\pm0.01$\\$[0.19,0.24]$} & \shortstack{$0.69\pm0.20$\\$[0.19,1.19]$} & \shortstack{$0.67\pm0.46$\\$[-0.47,1.80]$} \\
+\midrule
+OpenLLaMA-7B & RedPajama-Data-1T & $-1.40$ & Numerals, independent contexts & 7 & \shortstack{$0.97\pm0.00$\\$[0.96,0.98]$} & \shortstack{$0.53\pm0.01$\\$[0.51,0.55]$} & \shortstack{$0.63\pm0.06$\\$[0.47,0.79]$} & \shortstack{$0.73\pm0.16$\\$[0.34,1.12]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 7 & \shortstack{$0.97\pm0.00$\\$[0.96,0.97]$} & \shortstack{$0.52\pm0.01$\\$[0.49,0.55]$} & \shortstack{$0.65\pm0.08$\\$[0.46,0.83]$} & \shortstack{$0.66\pm0.20$\\$[0.17,1.16]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 17 & \shortstack{$0.83\pm0.02$\\$[0.78,0.89]$} & \shortstack{$0.13\pm0.01$\\$[0.10,0.15]$} & \shortstack{$0.87\pm0.06$\\$[0.72,1.02]$} & \shortstack{$0.73\pm0.13$\\$[0.40,1.07]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 14 & \shortstack{$0.80\pm0.03$\\$[0.73,0.88]$} & \shortstack{$0.14\pm0.00$\\$[0.13,0.15]$} & \shortstack{$0.96\pm0.08$\\$[0.75,1.17]$} & \shortstack{$0.36\pm0.55$\\$[-1.01,1.73]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 9 & \shortstack{$0.57\pm0.04$\\$[0.46,0.68]$} & \shortstack{$0.22\pm0.02$\\$[0.17,0.27]$} & \shortstack{$0.55\pm0.15$\\$[0.17,0.94]$} & \shortstack{$0.72\pm0.40$\\$[-0.26,1.70]$} \\
+\midrule
+OpenLLaMA-13B & RedPajama-Data-1T & $-1.40$ & Numerals, independent contexts & 5 & \shortstack{$0.98\pm0.00$\\$[0.98,0.99]$} & \shortstack{$0.46\pm0.00$\\$[0.45,0.47]$} & \shortstack{$0.75\pm0.05$\\$[0.61,0.88]$} & \shortstack{$0.58\pm0.18$\\$[0.14,1.02]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 5 & \shortstack{$0.98\pm0.00$\\$[0.98,0.99]$} & \shortstack{$0.48\pm0.00$\\$[0.47,0.49]$} & \shortstack{$0.83\pm0.08$\\$[0.62,1.03]$} & \shortstack{$0.33\pm0.27$\\$[-0.34,1.00]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 19 & \shortstack{$0.76\pm0.07$\\$[0.59,0.94]$} & \shortstack{$0.16\pm0.02$\\$[0.11,0.21]$} & \shortstack{$0.96\pm0.26$\\$[0.32,1.59]$} & \shortstack{$0.33\pm0.44$\\$[-0.76,1.43]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 17 & \shortstack{$0.81\pm0.01$\\$[0.78,0.83]$} & \shortstack{$0.15\pm0.01$\\$[0.12,0.17]$} & \shortstack{$0.90\pm0.06$\\$[0.75,1.04]$} & \shortstack{$0.60\pm0.21$\\$[0.08,1.13]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 17 & \shortstack{$0.65\pm0.24$\\$[0.05,1.00]$} & \shortstack{$0.11\pm0.01$\\$[0.10,0.12]$} & \shortstack{$0.89\pm0.05$\\$[0.75,1.02]$} & \shortstack{$0.55\pm0.49$\\$[-0.67,1.78]$} \\
+\midrule
+LLM360/Amber & AmberDatasets & $-1.38$ & Numerals, independent contexts & 4 & \shortstack{$0.98\pm0.01$\\$[0.96,0.99]$} & \shortstack{$0.68\pm0.01$\\$[0.65,0.71]$} & \shortstack{$0.86\pm0.05$\\$[0.74,0.98]$} & \shortstack{$0.46\pm0.45$\\$[-0.65,1.57]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 4 & \shortstack{$0.98\pm0.01$\\$[0.96,0.99]$} & \shortstack{$0.69\pm0.01$\\$[0.66,0.71]$} & \shortstack{$0.86\pm0.08$\\$[0.67,1.05]$} & \shortstack{$0.33\pm0.29$\\$[-0.39,1.05]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 17 & \shortstack{$0.83\pm0.02$\\$[0.78,0.88]$} & \shortstack{$0.15\pm0.02$\\$[0.11,0.19]$} & \shortstack{$1.11\pm0.03$\\$[1.02,1.20]$} & \shortstack{$0.15\pm0.08$\\$[-0.07,0.36]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 17 & \shortstack{$0.78\pm0.04$\\$[0.67,0.89]$} & \shortstack{$0.16\pm0.01$\\$[0.13,0.19]$} & \shortstack{$0.96\pm0.17$\\$[0.54,1.38]$} & \shortstack{$0.42\pm0.33$\\$[-0.40,1.25]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 4 & \shortstack{$0.72\pm0.05$\\$[0.59,0.85]$} & \shortstack{$0.24\pm0.02$\\$[0.18,0.29]$} & \shortstack{$1.02\pm0.38$\\$[0.09,1.95]$} & \shortstack{$0.54\pm0.29$\\$[-0.18,1.25]$} \\
+\midrule
+LLM360/Crystal & CrystalCoderDatasets & $-1.43$ & Numerals, independent contexts & 7 & \shortstack{$0.95\pm0.01$\\$[0.93,0.97]$} & \shortstack{$0.57\pm0.02$\\$[0.52,0.62]$} & \shortstack{$0.98\pm0.07$\\$[0.82,1.15]$} & \shortstack{$0.01\pm0.02$\\$[-0.03,0.06]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 7 & \shortstack{$0.96\pm0.01$\\$[0.94,0.97]$} & \shortstack{$0.56\pm0.01$\\$[0.53,0.59]$} & \shortstack{$0.97\pm0.04$\\$[0.86,1.07]$} & \shortstack{$0.01\pm0.01$\\$[-0.02,0.04]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 7 & \shortstack{$0.84\pm0.02$\\$[0.80,0.89]$} & \shortstack{$0.16\pm0.02$\\$[0.10,0.22]$} & \shortstack{$0.97\pm0.04$\\$[0.88,1.07]$} & \shortstack{$0.10\pm0.03$\\$[0.02,0.18]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 7 & \shortstack{$0.79\pm0.05$\\$[0.66,0.91]$} & \shortstack{$0.15\pm0.02$\\$[0.11,0.20]$} & \shortstack{$0.84\pm0.09$\\$[0.62,1.06]$} & \shortstack{$0.40\pm0.28$\\$[-0.31,1.10]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 12 & \shortstack{$0.42\pm0.01$\\$[0.40,0.44]$} & \shortstack{$0.34\pm0.04$\\$[0.24,0.43]$} & \shortstack{$0.63\pm0.14$\\$[0.29,0.96]$} & \shortstack{$0.68\pm0.14$\\$[0.33,1.04]$} \\
+\midrule
+LLM360/K2 & K2Datasets & $-1.49$ & Numerals, independent contexts & 13 & \shortstack{$0.96\pm0.00$\\$[0.95,0.97]$} & \shortstack{$0.58\pm0.02$\\$[0.53,0.64]$} & \shortstack{$0.83\pm0.08$\\$[0.63,1.02]$} & \shortstack{$0.51\pm0.38$\\$[-0.44,1.46]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 13 & \shortstack{$0.95\pm0.01$\\$[0.92,0.98]$} & \shortstack{$0.58\pm0.01$\\$[0.56,0.61]$} & \shortstack{$0.85\pm0.09$\\$[0.62,1.08]$} & \shortstack{$0.45\pm0.37$\\$[-0.48,1.38]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 13 & \shortstack{$0.42\pm0.06$\\$[0.26,0.58]$} & \shortstack{$0.26\pm0.00$\\$[0.25,0.28]$} & \shortstack{$0.94\pm0.18$\\$[0.48,1.39]$} & \shortstack{$0.31\pm0.54$\\$[-1.02,1.65]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 80 & \shortstack{$0.24\pm0.08$\\$[0.04,0.43]$} & \shortstack{$0.67\pm0.02$\\$[0.61,0.73]$} & \shortstack{$0.63\pm0.25$\\$[0.00,1.25]$} & \shortstack{$0.55\pm0.11$\\$[0.27,0.84]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 22 & \shortstack{$0.82\pm0.04$\\$[0.72,0.92]$} & \shortstack{$0.15\pm0.01$\\$[0.13,0.16]$} & \shortstack{$0.85\pm0.10$\\$[0.59,1.10]$} & \shortstack{$0.56\pm0.21$\\$[0.05,1.07]$} \\
+\midrule
+OLMo-3-32B & OLMo-3 complete training mixture & $-1.48$ & Numerals, independent contexts & 26 & \shortstack{$0.88\pm0.03$\\$[0.82,0.95]$} & \shortstack{$0.24\pm0.01$\\$[0.22,0.27]$} & \shortstack{$1.53\pm0.13$\\$[1.20,1.87]$} & \shortstack{$0.52\pm0.10$\\$[0.28,0.76]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 6 & \shortstack{$0.74\pm0.07$\\$[0.55,0.92]$} & \shortstack{$0.27\pm0.01$\\$[0.23,0.30]$} & \shortstack{$0.56\pm0.13$\\$[0.25,0.87]$} & \shortstack{$0.76\pm0.23$\\$[0.19,1.34]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 9 & \shortstack{$0.63\pm0.09$\\$[0.40,0.85]$} & \shortstack{$0.08\pm0.01$\\$[0.07,0.10]$} & \shortstack{$1.61\pm0.44$\\$[0.51,2.71]$} & \shortstack{$0.40\pm0.36$\\$[-0.49,1.29]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 9 & \shortstack{$0.39\pm0.12$\\$[0.10,0.69]$} & \shortstack{$0.09\pm0.01$\\$[0.07,0.12]$} & \shortstack{$1.76\pm0.56$\\$[0.36,3.16]$} & \shortstack{$0.69\pm0.41$\\$[-0.33,1.71]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 1 & \shortstack{$0.69\pm0.04$\\$[0.59,0.79]$} & \shortstack{$0.40\pm0.02$\\$[0.35,0.44]$} & \shortstack{$1.80\pm0.42$\\$[0.76,2.83]$} & \shortstack{$0.67\pm0.29$\\$[-0.05,1.40]$} \\
+\midrule
+BTLM-3B-8K & SlimPajama-627B & $-1.56$ & Numerals, independent contexts & 14 & \shortstack{$0.93\pm0.00$\\$[0.92,0.95]$} & \shortstack{$0.45\pm0.01$\\$[0.43,0.47]$} & \shortstack{$0.99\pm0.02$\\$[0.94,1.05]$} & \shortstack{$0.00\pm0.01$\\$[-0.01,0.02]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 12 & \shortstack{$0.93\pm0.01$\\$[0.90,0.96]$} & \shortstack{$0.44\pm0.01$\\$[0.41,0.47]$} & \shortstack{$1.01\pm0.03$\\$[0.93,1.08]$} & \shortstack{$0.00\pm0.00$\\$[-0.01,0.01]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 16 & \shortstack{$0.62\pm0.02$\\$[0.57,0.66]$} & \shortstack{$0.18\pm0.00$\\$[0.17,0.18]$} & \shortstack{$1.50\pm0.04$\\$[1.39,1.60]$} & \shortstack{$0.42\pm0.09$\\$[0.19,0.65]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 16 & \shortstack{$0.62\pm0.01$\\$[0.60,0.63]$} & \shortstack{$0.17\pm0.02$\\$[0.11,0.22]$} & \shortstack{$1.30\pm0.21$\\$[0.77,1.83]$} & \shortstack{$0.27\pm0.23$\\$[-0.30,0.84]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 3 & \shortstack{$0.64\pm0.03$\\$[0.57,0.70]$} & \shortstack{$0.35\pm0.01$\\$[0.33,0.37]$} & \shortstack{$1.34\pm0.26$\\$[0.69,1.99]$} & \shortstack{$0.25\pm0.28$\\$[-0.46,0.95]$} \\
+\midrule
+LLM-JP-3-1.8B & LLM-JP Corpus v3 & $-1.46$ & Numerals, independent contexts & 6 & \shortstack{$0.98\pm0.00$\\$[0.97,0.98]$} & \shortstack{$0.50\pm0.01$\\$[0.48,0.51]$} & \shortstack{$0.73\pm0.08$\\$[0.53,0.94]$} & \shortstack{$0.73\pm0.25$\\$[0.11,1.35]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 6 & \shortstack{$0.98\pm0.00$\\$[0.97,0.98]$} & \shortstack{$0.49\pm0.01$\\$[0.46,0.53]$} & \shortstack{$0.74\pm0.07$\\$[0.56,0.93]$} & \shortstack{$0.72\pm0.25$\\$[0.10,1.34]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 3 & \shortstack{$0.55\pm0.06$\\$[0.40,0.70]$} & \shortstack{$0.11\pm0.01$\\$[0.09,0.13]$} & \shortstack{$0.14\pm0.08$\\$[0.00,0.33]$} & \shortstack{$1.00\pm0.00$\\$[1.00,1.00]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 3 & \shortstack{$0.53\pm0.06$\\$[0.37,0.69]$} & \shortstack{$0.11\pm0.01$\\$[0.09,0.13]$} & \shortstack{$0.10\pm0.04$\\$[0.01,0.19]$} & \shortstack{$0.99\pm0.01$\\$[0.96,1.02]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 6 & \shortstack{$0.59\pm0.02$\\$[0.54,0.63]$} & \shortstack{$0.35\pm0.02$\\$[0.30,0.40]$} & \shortstack{$0.17\pm0.03$\\$[0.09,0.24]$} & \shortstack{$1.00\pm0.00$\\$[1.00,1.00]$} \\
+\midrule
+LLM-JP-3-3.7B & LLM-JP Corpus v3 & $-1.46$ & Numerals, independent contexts & 5 & \shortstack{$0.93\pm0.01$\\$[0.91,0.96]$} & \shortstack{$0.51\pm0.01$\\$[0.49,0.53]$} & \shortstack{$0.52\pm0.05$\\$[0.39,0.65]$} & \shortstack{$0.80\pm0.11$\\$[0.52,1.08]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 5 & \shortstack{$0.94\pm0.00$\\$[0.93,0.95]$} & \shortstack{$0.50\pm0.02$\\$[0.46,0.53]$} & \shortstack{$0.53\pm0.07$\\$[0.36,0.71]$} & \shortstack{$0.80\pm0.17$\\$[0.39,1.22]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 12 & \shortstack{$0.29\pm0.15$\\$[0.00,0.66]$} & \shortstack{$0.11\pm0.01$\\$[0.09,0.13]$} & \shortstack{$0.21\pm0.15$\\$[0.00,0.59]$} & \shortstack{$0.97\pm0.03$\\$[0.90,1.04]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 8 & \shortstack{$0.50\pm0.04$\\$[0.39,0.60]$} & \shortstack{$0.08\pm0.00$\\$[0.07,0.09]$} & \shortstack{$0.06\pm0.03$\\$[0.00,0.14]$} & \shortstack{$0.99\pm0.02$\\$[0.95,1.03]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 4 & \shortstack{$0.52\pm0.06$\\$[0.38,0.67]$} & \shortstack{$0.29\pm0.01$\\$[0.26,0.32]$} & \shortstack{$0.14\pm0.05$\\$[0.00,0.27]$} & \shortstack{$1.00\pm0.00$\\$[0.99,1.00]$} \\
+\midrule
+LLM-JP-3-7.2B & LLM-JP Corpus v3 & $-1.46$ & Numerals, independent contexts & 13 & \shortstack{$0.92\pm0.00$\\$[0.92,0.93]$} & \shortstack{$0.46\pm0.01$\\$[0.43,0.48]$} & \shortstack{$0.87\pm0.05$\\$[0.74,1.00]$} & \shortstack{$0.20\pm0.24$\\$[-0.41,0.81]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 13 & \shortstack{$0.93\pm0.02$\\$[0.87,0.98]$} & \shortstack{$0.45\pm0.01$\\$[0.42,0.48]$} & \shortstack{$0.89\pm0.02$\\$[0.83,0.95]$} & \shortstack{$0.13\pm0.10$\\$[-0.12,0.39]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 14 & \shortstack{$0.51\pm0.08$\\$[0.31,0.72]$} & \shortstack{$0.13\pm0.01$\\$[0.12,0.15]$} & \shortstack{$0.12\pm0.04$\\$[0.03,0.22]$} & \shortstack{$0.99\pm0.01$\\$[0.95,1.02]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 14 & \shortstack{$0.51\pm0.04$\\$[0.41,0.60]$} & \shortstack{$0.14\pm0.01$\\$[0.12,0.16]$} & \shortstack{$0.10\pm0.03$\\$[0.03,0.17]$} & \shortstack{$1.00\pm0.00$\\$[1.00,1.00]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 4 & \shortstack{$0.62\pm0.01$\\$[0.60,0.64]$} & \shortstack{$0.27\pm0.01$\\$[0.26,0.29]$} & \shortstack{$0.21\pm0.04$\\$[0.11,0.30]$} & \shortstack{$1.00\pm0.00$\\$[0.99,1.00]$} \\
+\midrule
+LLM-JP-3-13B & LLM-JP Corpus v3 & $-1.46$ & Numerals, independent contexts & 19 & \shortstack{$0.90\pm0.01$\\$[0.88,0.92]$} & \shortstack{$0.43\pm0.01$\\$[0.40,0.45]$} & \shortstack{$1.13\pm0.06$\\$[0.98,1.29]$} & \shortstack{$0.08\pm0.04$\\$[-0.03,0.18]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Numerals, paired contexts & 19 & \shortstack{$0.89\pm0.01$\\$[0.87,0.90]$} & \shortstack{$0.42\pm0.01$\\$[0.40,0.44]$} & \shortstack{$1.05\pm0.07$\\$[0.88,1.22]$} & \shortstack{$0.04\pm0.06$\\$[-0.11,0.19]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, independent contexts & 19 & \shortstack{$0.50\pm0.09$\\$[0.29,0.72]$} & \shortstack{$0.10\pm0.00$\\$[0.09,0.11]$} & \shortstack{$0.09\pm0.06$\\$[0.00,0.24]$} & \shortstack{$1.00\pm0.00$\\$[0.99,1.01]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Random letters, paired contexts & 19 & \shortstack{$0.52\pm0.04$\\$[0.41,0.63]$} & \shortstack{$0.11\pm0.01$\\$[0.09,0.12]$} & \shortstack{$0.14\pm0.07$\\$[0.00,0.32]$} & \shortstack{$1.00\pm0.00$\\$[1.00,1.00]$} \\
+\cmidrule(lr){4-9}
+ &  &  & Related words & 5 & \shortstack{$0.62\pm0.02$\\$[0.57,0.66]$} & \shortstack{$0.31\pm0.01$\\$[0.28,0.34]$} & \shortstack{$0.20\pm0.06$\\$[0.06,0.34]$} & \shortstack{$1.00\pm0.00$\\$[1.00,1.00]$} \\
+\end{longtable}

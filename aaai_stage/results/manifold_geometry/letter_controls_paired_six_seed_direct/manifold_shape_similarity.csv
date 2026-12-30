@@ -1,0 +1,2 @@
+model_a,model_b,procrustes_disparity,procrustes_rmsd,pairwise_distance_r,pairwise_distance_p,segment_length_r,segment_length_p,turn_angle_r,turn_angle_p
+Falcon-RW-1B,StarCoderBase-1B,0.14098881323054957,0.187742385485104,0.6958778832185037,0.1246712257557546,-0.36838258094454435,0.7598233178380635,nan,nan

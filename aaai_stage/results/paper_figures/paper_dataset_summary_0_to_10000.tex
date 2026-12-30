@@ -1,0 +1,18 @@
+\begin{table}[t]
+    \centering
+    \resizebox{\linewidth}{!}{%
+    \begin{tabular}{lrrrrrrrr}
+        \toprule
+        Dataset & Count (B) & $D_{KL}$ & $0$--$9$ & 10-mult. & 100-mult. & 1900--2025 & $N_{50}$ & $N_{90}$ \\
+        \midrule
+        Stack v1.2 & 98.66 & 0.27 & 52.23\% & 5.54\% & 0.95\% & 2.88\% & 8 & 1022 \\
+        Dolma v1.5 sample & 40.60 & 0.55 & 46.50\% & 10.49\% & 3.11\% & 9.38\% & 12 & 1997 \\
+        Pile Uncopyrighted & 9.44 & 0.42 & 52.52\% & 7.78\% & 1.75\% & 6.28\% & 8 & 1157 \\
+        Falcon RefinedWeb & 12.30 & 0.83 & 37.67\% & 12.15\% & 3.23\% & 14.35\% & 19 & 2009 \\
+        RedPajama-1T & 28.05 & 0.93 & 35.11\% & 11.37\% & 2.74\% & 19.16\% & 24 & 2014 \\
+        \bottomrule
+    \end{tabular}%
+    }
+    \caption{Integer-frequency statistics for dataset counts restricted to $0\leq N\leq 10000$. Count (B) is the total integer-occurrence mass inside the range.}
+    \label{tab:dataset-frequency-0-10000}
+\end{table}

@@ -1,0 +1,11 @@
+{
+  "corpus": "CrystalCoderDatasets",
+  "method": "full_pass",
+  "tasks": 10237,
+  "documents": 987948707,
+  "decoded_tokens": 2023318951936,
+  "input_bytes": 3225451602472,
+  "integer_matches": 40967617556,
+  "alpha": -1.434980808727918,
+  "r2": 0.8094478583774236
+}

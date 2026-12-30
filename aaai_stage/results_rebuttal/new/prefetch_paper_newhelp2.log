@@ -1,0 +1,8 @@
+2026-10-28 15:48:26 prefetch bigcode/starcoderbase 
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]Fetching 15 files: 100%|██████████| 15/15 [00:00<00:00, 1693.71it/s]
+2026-10-28 15:59:39 prefetch bigcode/starcoderbase-7b 
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 2642.08it/s]
+2026-10-28 16:18:52 prefetch bigcode/starcoderbase-3b 
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 1818.79it/s]
+2026-10-28 16:28:37 prefetch bigcode/starcoderbase-1b 
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 2165.50it/s]

@@ -1,0 +1,28 @@
+\begin{table}[t]
+    \centering
+    \resizebox{\linewidth}{!}{%
+    \begin{tabular}{@{}llcccc@{}}
+        \toprule
+        Model & HF repository & Layer & $|\rho_s|$ & $\beta$ & $\sigma^2$ \\
+        \midrule
+        RedPajama-INCITE-3B
+        & \texttt{togethercomputer/RedPajama-INCITE-Base-3B-v1}
+        & 16 & $0.929\pm0.006$ & $0.917\pm0.056$ & $0.395\pm0.014$ \\
+        RedPajama-INCITE-7B
+        & \texttt{togethercomputer/RedPajama-INCITE-7B-Base}
+        & 12 & $0.923\pm0.010$ & $0.864\pm0.067$ & $0.371\pm0.008$ \\
+        \midrule
+        OpenLLaMA-3B
+        & \texttt{openlm-research/open\_llama\_3b}
+        & 2 & $0.961\pm0.005$ & $0.747\pm0.021$ & $0.536\pm0.007$ \\
+        OpenLLaMA-7B
+        & \texttt{openlm-research/open\_llama\_7b}
+        & 14 & $0.852\pm0.009$ & $3.125\pm0.594$ & $0.556\pm0.007$ \\
+        OpenLLaMA-13B
+        & \texttt{openlm-research/open\_llama\_13b}
+        & 5 & $0.983\pm0.001$ & $0.744\pm0.007$ & $0.470\pm0.004$ \\
+        \bottomrule
+    \end{tabular}}
+    \caption{PCA-based number-line geometry for base models trained on RedPajama. Layer denotes the layer with the largest mean first-component explained-variance ratio. Values are mean $\pm$ standard deviation across three runs.}
+    \label{tab:redpajama-trained-model-pca}
+\end{table}

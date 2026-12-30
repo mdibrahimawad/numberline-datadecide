@@ -1,0 +1,6 @@
+[setup] venv-vllm
+[setup] vllm 0.11.0 torch 2.8.0+cu128 NVIDIA H100 80GB HBM3
+[setup] rebuttal imports ok: /workspace/venv-vllm/bin/python
+NVIDIA H100 80GB HBM3, 81559 MiB, 595.91.07
+NVIDIA H100 80GB HBM3, 81559 MiB, 595.91.07
+[setup] deadline: Wed Oct 28 17:54:42 UTC 2026

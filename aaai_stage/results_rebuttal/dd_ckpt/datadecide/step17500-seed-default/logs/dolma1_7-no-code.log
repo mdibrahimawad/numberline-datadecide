@@ -1,0 +1,8 @@
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:31<00:31, 31.52s/it]Downloading shards: 100%|██████████| 2/2 [00:50<00:00, 24.21s/it]Downloading shards: 100%|██████████| 2/2 [00:50<00:00, 25.31s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.06s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.03it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.13s/it]
+[beta-fine] loaded allenai/DataDecide-dolma1_7-no-code-1B@step17500-seed-default in 60s on cuda
+[beta-fine] seed 45: 1000 prompts kept (1329 tried) in 34s
+[beta-fine] seed 46: 1000 prompts kept (1348 tried) in 44s
+[beta-fine] seed 47: 1000 prompts kept (1378 tried) in 37s
+[beta-fine] dolma1_7-no-code: layer 9  beta_fine 0.763 (fit error 71%)  beta_coarse 0.627  beta_cont 0.668 (R2 0.89)  in 2.9 min
+[beta-fine] /workspace/out/datadecide/step17500-seed-default/summary.csv

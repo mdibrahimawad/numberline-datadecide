@@ -1,0 +1,11 @@
+{
+  "corpus": "OLMo-3 Midtraining",
+  "method": "full_pass",
+  "tasks": 99674,
+  "documents": 213691749,
+  "decoded_tokens": 0,
+  "input_bytes": 0,
+  "integer_matches": 3938376159,
+  "alpha": -1.4724958272649544,
+  "r2": 0.7775963682242079
+}
