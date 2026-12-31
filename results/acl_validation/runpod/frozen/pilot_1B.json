@@ -1,0 +1,23 @@
+{
+  "size": "1B",
+  "gpu": "NVIDIA L4",
+  "torch": "2.6.0+cu124",
+  "batch": 32,
+  "pilot": true,
+  "seconds": {
+    "no_code": {
+      "load_s": 168.33898406894878,
+      "execute_s": 6.754267484066077,
+      "rows": 1024
+    },
+    "code": {
+      "load_s": 111.60531281202566,
+      "execute_s": 6.593148021958768,
+      "rows": 1024
+    }
+  },
+  "sha256": "db770880fa838939d3bbe19fddd255dc818d2f6cfb9b460778f9bff7c6ae89bf",
+  "hourly": 4.0,
+  "budget": 30.0,
+  "scores_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

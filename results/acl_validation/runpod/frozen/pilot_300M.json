@@ -1,0 +1,23 @@
+{
+  "size": "300M",
+  "gpu": "NVIDIA L4",
+  "torch": "2.6.0+cu124",
+  "batch": 32,
+  "pilot": true,
+  "seconds": {
+    "no_code": {
+      "load_s": 56.28743428399321,
+      "execute_s": 2.3442757000448182,
+      "rows": 1024
+    },
+    "code": {
+      "load_s": 19.068869455019012,
+      "execute_s": 1.8271805979311466,
+      "rows": 1024
+    }
+  },
+  "sha256": "db770880fa838939d3bbe19fddd255dc818d2f6cfb9b460778f9bff7c6ae89bf",
+  "hourly": 4.0,
+  "budget": 30.0,
+  "scores_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

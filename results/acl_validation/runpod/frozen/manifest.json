@@ -1,0 +1,46 @@
+{
+  "rows": 30000,
+  "token_counts": {
+    "ordinary/2/1": 3000,
+    "ordinary/3/1": 2676,
+    "ordinary/4/2": 2952,
+    "ordinary/5/2": 2748,
+    "matched/2/1": 3000,
+    "matched/3/1": 2676,
+    "matched/4/2": 2952,
+    "matched/5/2": 2748,
+    "ordinary/3/2": 324,
+    "matched/3/2": 324,
+    "ordinary/5/3": 252,
+    "matched/5/3": 252,
+    "ordinary/4/1": 48,
+    "matched/4/1": 48
+  },
+  "tokenizer_sha256": "30d71356c5ba154006df5bbb4a0583fc434525ceeb2f27a7d8a237ce5db26dc6",
+  "revisions": {
+    "300M": {
+      "no_code": "9e3fe32a5d9d28bd67ee8cc5883f501b12520238",
+      "code": "4b1b42ff7c5224a077c4f5624824dd7c8bbe98d7"
+    },
+    "1B": {
+      "no_code": "8c379d282bcac3de22c785522fe8ff38dece5f1b",
+      "code": "c880c1565f57c13eab7e41d53fe3351be2ef38a9"
+    }
+  },
+  "seeds": [
+    8101,
+    8102,
+    8103,
+    8104,
+    8105
+  ],
+  "inputs_sha256": "db770880fa838939d3bbe19fddd255dc818d2f6cfb9b460778f9bff7c6ae89bf",
+  "primary": "300M matched B(no_code) - B(code)",
+  "followup": "1B",
+  "utc": "2026-12-31T13:54:03.045384+00:00",
+  "source": {
+    "acquire.py": "656b92043a0ff792da2f60d2aa4bfaeda91b406d1e6a820728245be39ea34f76",
+    "parsing.py": "90c035922ab2bd822f719ba490750a646dd9f11af6d93a7a08d319fb225c38a9",
+    "beta_fine.py": "2f247bd2167133ae7aa607c29c845169ef8ab51a454d0d7fd247c39e66aab50f"
+  }
+}
