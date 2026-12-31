@@ -1,0 +1,7 @@
+group,contrast,available,total,above_zero,below_zero,max_if_missing_positive,planned_result
+attached,exploratory_semi_minus_joined,9,9,7,0,7,descriptive
+attached,planned_joined_minus_spaced,9,9,0,9,0,descriptive
+attached,reported_spaced_minus_joined,9,9,9,0,9,descriptive
+separate,exploratory_semi_minus_joined,11,14,8,3,11,descriptive
+separate,planned_joined_minus_spaced,11,14,2,7,5,fail
+separate,reported_spaced_minus_joined,11,14,7,2,10,descriptive
