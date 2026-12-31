@@ -1,5 +1,22 @@
 # Experiments
 
+For the submission use the [ACL claim guide](../README.md) and [validated methods](acl_validation/README.md). The IDs below reflect the original study names. E10 and E11 were reused on different branches, so cite the full study name.
+
+## Additional studies on this branch
+
+| Study | Role |
+|---|---|
+| [E10 exclusion audit](E10_exclusion_audit/README.md) | Exploratory checks on the old three-gap measure |
+| [E10 memorization topology](E10_memorization_topology/README.md) | Separate pipeline, no GPU result reported |
+| [E11 frequency on probed numbers](E11_alpha_probed_numbers/README.md) | Alternate historical α definition |
+| [E15 length mechanism](E15_length_mechanism/README.md) | Tokenization controls and [outputs](../results/e15/) |
+| [E19 formatting and mechanism](E18_code_causes/PREREG_E19.md) | Plan filed under E18, [outputs](../results/e19/) and [continuation records](../results/e18/b/) |
+| [Truth topology](../truth_topology/REPORT.md) | Separate pilot |
+| [Public prefix test](acl_validation/PARSING.md) and [controls](acl_validation/EXTRA_CONTROLS.md) | [Both completed and checked](../results/acl_validation/runpod/) |
+| [Semantic](acl_validation/SEMANTIC.md) and [source intervention](acl_validation/SOURCE.md) | Protocols ready, no verified outcomes yet |
+
+## Original project catalog
+
 Each folder has a `README.md` (one-page summary: question, method, how to run, headline
 result, status). Most also have a `DETAILS.md` (full write-up: design decisions, every
 number, problems met). Code lives in the shared packages (`src/`, `modal_app/`,

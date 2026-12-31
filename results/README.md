@@ -1,5 +1,7 @@
 # results/
 
+**ACL starting point.** Use [validated outputs](acl_validation/) and the [claim guide](../README.md). The storage estimates and catalog below describe the earlier project.
+
 Committed outputs. Each folder belongs to one experiment (`experiments/E##_*`). The
 results are small (≈ 50 MB) and kept in git so every analysis can be re-run with no cloud
 access. Raw training data and model weights are **not** stored here.

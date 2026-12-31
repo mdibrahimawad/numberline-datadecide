@@ -1,0 +1,60 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,hmargin=21mm,vmargin=16mm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,xcolor}
+\usepackage[T1]{fontenc}
+\definecolor{ink}{HTML}{164866}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\input{values}
+\newcommand{\topic}[1]{\par\smallskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\heading}[1]{{\small\sffamily ACL 2027 \quad / \quad EXPERIMENT RECORD}\par{\LARGE\bfseries #1}\par}
+\begin{document}
+\heading{Numerical frequency and number-line compression}
+\topic{Measurement}
+We estimate $\alpha$ by ordinary least squares of log count on log integer for positive counts from 1 to 10,000. We retain the slope's sign. For $\beta$, we use the first principal component of final prompt-token states across ten bands. We fit $a+s\beta^x$ on bands 1, 2, 4, 5, 7 and 8, where $x=\log_{10}(n)-1$, using the linear limit in $x$ at $\beta=1$. A higher $\beta$ indicates less compression. We average layers from rounded $5L/16$ to rounded $11L/16$ inclusive and take the median across prompt seeds 45--47. Primary copy analyses retain correct outputs. $P_3$ locates the average of bands 4 and 5 relative to bands 1 and 8.
+
+\topic{Across 25 DataDecide recipes}
+\includegraphics[width=\linewidth]{recipes.pdf}
+{\small Circles show recipes with neither dedicated source. Diamonds show recipes containing both StarCoder and StackExchange. Each point is one 1B model.}
+\begingroup\centering
+\begin{tabular}{lrrr}\toprule
+Prompt & $r(\alpha,\beta)$ & $r(\text{StarCoder share},\beta)$ & Partial $r(\alpha,\beta\mid\text{share})$\\\midrule
+\input associations_rows.tex
+\bottomrule\end{tabular}
+\par\endgroup
+The frequency association weakens after linear adjustment. The joined analysis on the original \CorpusN{} cross-family corpora gives $r=\CorpusR$. Among \CompletePairs{} matched pairs with complete band support, the full recipe has higher $\beta$ in \HigherBeta{} and lower $P_3$ in \LowerPosition{}. The two sources vary together in presence, limiting attribution.
+
+\topic{Controlled continuation with joined test prompts}
+\includegraphics[width=\linewidth]{training.pdf}
+{\small Joined training minus the indicated training condition. Open points are paired training seeds. Filled points and lines show means and paired 95\% $t$ intervals.}
+\begingroup\centering
+\begin{tabular}{llrrrrrrr}\toprule
+Size & Comparator & Pairs & $\Delta\beta$ & Low & High & $\Delta P_3$ & Low & High \\\midrule
+\input training_rows.tex
+\bottomrule\end{tabular}
+\par\endgroup
+Changing comma spacing in the continuation stream shifted the measured number line. The 1B estimate for $\Delta\beta$ is imprecise. This intervention tests formatting at a fixed token budget. It cannot separate the effects of the two historical data sources.
+\newpage
+\heading{What changes at a three-digit boundary?}
+\topic{Public checkpoints with a fixed probe}
+A ridge probe learns to predict $\log_{10} n$ on prose prompts. We apply it to joined copy prompts and replace the final separator before the target with a semicolon. We compare the comma-minus-semicolon shift for three-digit targets with the mean shift for two- and four-digit targets. Call this difference $D(k)$ when the preceding number has $k$ digits.
+
+For $J(k)=D(k)-D(k+1)$, define $B=J(3)-(J(2)+J(4))/2$. The main comparison subtracts the full recipe's $B$ from the reduced recipe's $B$. The token-count control uses the corresponding difference in $J(3)$, called $T$. Neither measure is the compression parameter $\beta$.
+
+\includegraphics[width=\linewidth]{boundary.pdf}
+{\small Open points are five paired prompt and probe seeds per comparison. Filled points and lines show means and paired 95\% $t$ intervals conditional on fixed checkpoints. These intervals do not measure variation across training runs.}
+\begingroup\centering
+\begin{tabular}{lllrrr}\toprule
+Statistic & Size & Panel & Difference & Low & High \\\midrule
+\input boundary_rows.tex
+\bottomrule\end{tabular}
+\par\endgroup
+
+\topic{How to read the panels}
+\textbf{Matched} holds token positions fixed by varying an earlier demonstration. \textbf{Ordinary} keeps earlier demonstrations unchanged. The matched contrast is positive at both scales, although the ordinary 300M interval includes zero. A large change at the neighboring boundary at 300M also limits claims of specificity.
+
+\textbf{Equal} holds the prefix token count fixed across widths three and four. \textbf{Split} changes the count from one to two. Both retain the earlier context. A positive equal-count contrast weakens a token-count-only explanation. The selected prefixes differ in identity and frequency.
+
+\topic{Interpretation limits}
+The probe tracks broad magnitude differences but transfers poorly within digit lengths. For three-digit targets, its predictive $R^2$ on the matched panel is negative for every checkpoint when averaged over seeds. These paired shifts support context sensitivity. They do not show that models understand the comma as a thousands separator, establish a unique causal role for StarCoder, or demonstrate mediation through $\beta$.
+\end{document}

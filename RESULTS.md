@@ -1,5 +1,7 @@
 # Results
 
+**Historical results.** These estimates use multiple protocols. For ACL writing use the [current experiment record](paper/acl/validated/evidence.pdf) and [claim guide](README.md).
+
 All results, organised by question. β = compression of the number line: β = 1 is logarithmic,
 lower is more compressed, and higher is closer to linear. "Pre-registered" means the prediction and
 the decision rule were written down before the run (the paper says "planned"; see
