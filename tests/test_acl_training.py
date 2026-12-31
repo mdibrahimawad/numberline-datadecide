@@ -52,3 +52,9 @@ class TrainingTests(unittest.TestCase):
             rows = list(csv.DictReader(f))
         self.assertEqual(len({(v["path"], v["prompt_seed"], v["layer"]) for v in rows}), 82*21)
         self.assertLess(max(float(v["log_error"]) for v in rows), 1e-6)
+
+    def test_competing_outer_fits(self):
+        with (OUT/"leave_band.csv").open() as f:
+            rows = [float(r["excess_delta"]) for r in csv.DictReader(f)
+                    if r["omitted"]=="8" and r["label"]=="joined-spaced" and r["size"]=="300M"]
+        np.testing.assert_allclose(rows, [-.0765,-.2160,-.1944,-.1722,.0759], atol=.0001)

@@ -45,7 +45,24 @@ def fit(x, y):
         return residual @ residual, slope
 
     result = minimize_scalar(lambda b: regression(b)[0], bounds=(-6, 6), method='bounded')
+    # A single bounded search assumes a unimodal loss. Check competing basins
+    # and endpoints, retaining the legacy solution within numerical tolerance.
+    grid = np.linspace(-6., 6., 61)
+    z = np.expm1(grid[:, None]*x)
+    z[len(grid)//2] = x
+    z -= z.mean(axis=1, keepdims=True)
+    gain = np.einsum("ij,j->i", z, yc)**2 / np.einsum("ij,ij->i", z, z)
+    peaks = np.flatnonzero((gain[1:-1] > gain[:-2]) & (gain[1:-1] >= gain[2:]))+1
+    for i in peaks:
+        if abs(grid[i]-result.x) > .2:
+            candidate = minimize_scalar(lambda b: regression(b)[0],
+                bounds=(grid[i-1], grid[i+1]), method="bounded")
+            if candidate.fun < result.fun:
+                result = candidate
     b = result.x
+    for edge in (-6., 6.):
+        if abs(edge-b) > 1e-5 and regression(edge)[0] < regression(b)[0]:
+            b = edge
     sse, slope = regression(b)
     return dict(beta=np.exp(b), log_beta=b, slope=slope, r2=1-sse/(yc @ yc),
                 bound_distance=6-abs(b), converged=result.success)
