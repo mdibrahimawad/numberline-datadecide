@@ -1,6 +1,6 @@
 # ACL 2027 · What shapes the number line in language models?
 
-**Work from `acl-2027-final` for all experiments, analysis and drafting.** This branch contains the studies from all six GitHub branch tips checked at consolidation. Start with the [two-page experiment record](paper/acl/validated/evidence.pdf). It contains the current numbers, three figures and their interpretation limits.
+**Work from `acl-2027-final` for all experiments, analysis and drafting.** This branch contains the studies from all six GitHub branch tips checked at consolidation. Start with the [three-page experiment record](paper/acl/validated/evidence.pdf). It contains the current numbers, four figures and their interpretation limits.
 
 | I need to… | Open |
 |---|---|
@@ -21,8 +21,8 @@
 | Does the result survive alternative measurements? | [Copy selection](results/acl_validation/training/acceptance.csv) · [outer bands](results/acl_validation/training/leave_band.csv) · [unfiltered](results/acl_validation/training/unfiltered.csv) | Include sensitivity checks and adverse results. Repeating the identical-prompt analysis on the original trained arms requires missing weights. |
 | Does the model respond to a comma boundary? | [Verified RunPod results](results/acl_validation/runpod/) · [design](experiments/acl_validation/PARSING.md) · [token control](experiments/acl_validation/EXTRA_CONTROLS.md) | Both matched contrasts are positive. Ordinary 300M is uncertain. Poor within-length calibration limits the interpretation. |
 | Can we localize the mechanism or generalize to behavior? | [Patches](results/acl_validation/training/patch.csv) · [E21 decisions](results/acl_validation/evidence/e21b_verdicts.csv) · [behavior](results/acl_validation/evidence/behavior.csv) | Exploratory. Preserve E21-A's inconclusive outcome and E21-B's failed sign criterion. Avoid causal mediation claims. |
-| Does an explicit cue change the reading of a comma? | [Semantic test on RunPod](experiments/acl_validation/SEMANTIC.md) | **Awaiting verified results.** Require comprehension controls before interpreting. |
-| Can StarCoder be separated from StackExchange? | [Four-arm HPC test](experiments/acl_validation/SOURCE.md) · [sampling](experiments/acl_validation/SOURCE_DATA.md) | **Awaiting verified results.** Tests replacement of C4 at equal dose in short continuations. |
+| Does an explicit cue change the reading of a comma? | [Semantic results](results/acl_validation/semantic/) | **Inconclusive.** All four checkpoints failed the comprehension controls. Neither size qualifies for neutral-cue recipe comparisons. |
+| Can StarCoder be separated from StackExchange? | [Four-arm HPC test](experiments/acl_validation/SOURCE.md) · [sampling](experiments/acl_validation/SOURCE_DATA.md) | **Running as reported on 31 December 2026.** No verified outcomes yet. Tests replacement of C4 at equal dose in short continuations. |
 
 ## One measurement convention
 

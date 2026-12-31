@@ -192,8 +192,41 @@ def diagnostic():
     return data
 
 
+def semantic():
+    from src.acl_validation.verify_semantic import verify
+
+    fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.65), sharey=True)
+    checks = ["plain", "delimited", "joined_single", "joined_pair", "stable_single", "stable_pair"]
+    lines = []
+    for i, (key, model) in enumerate(verify().items()):
+        size, arm = key.split("_", 1)
+        name = size + (" reduced" if arm == "no_code" else " full")
+        both = []
+        for ax, panel in zip(axes, ("main", "replication")):
+            r = model["panels"][panel]
+            both.append(100 * r["switch_both_correct"])
+            ax.scatter([100*r["checks"][k] for k in checks], np.arange(6)+(i-1.5)*.17,
+                       marker="o" if i < 2 else "D", color=COLORS[i % 2], s=16, label=name)
+        numbers = [100 * model["mean_answer_mass"], *both]
+        lines.append(" & ".join([name] + [f"{x:.1f}" for x in numbers] +
+                                [f"{x*1000:.3f}" for x in model["adjusted_ci"]]) + r" \\")
+    for ax, title in zip(axes, ("Main", "Replication")):
+        ax.set(title=title, xlim=(46, 62), xticks=[50, 55, 60], xlabel="Accuracy (%)")
+        ax.axvline(50, color="#bbc6cd", zorder=0)
+        ax.axvline(60, color="#172b40", ls="--", lw=1)
+    axes[0].set_yticks(range(6), ["Plain", "Delimited", "Joined single", "Joined pair", "Stable single", "Stable pair"])
+    axes[0].invert_yaxis()
+    fig.legend(*axes[0].get_legend_handles_labels(), ncol=4, loc="lower center", frameon=False)
+    fig.tight_layout(rect=(0, .12, 1, 1))
+    fig.savefig(OUT / "semantic.pdf", metadata={"CreationDate": None, "ModDate": None})
+    fig.savefig(OUT / "semantic.png", dpi=200)
+    plt.close(fig)
+    (OUT / "semantic_rows.tex").write_text("\n".join(lines) + "\n")
+
+
 def main():
     OUT.mkdir(exist_ok=True, parents=True)
+    semantic()
     for name, table in [
         ("associations", associations()),
         ("training", training()),

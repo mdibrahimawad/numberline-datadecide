@@ -1,6 +1,6 @@
 # ACL experiment validation
 
-[Current experiment record](../../paper/acl/validated/evidence.pdf) · [Claim guide](../../README.md) · [RunPod results](../../results/acl_validation/runpod/) · [Semantic protocol](SEMANTIC.md) · [Source protocol](SOURCE.md). Earlier reviewer notes record the state before GPU results arrived.
+[Current experiment record](../../paper/acl/validated/evidence.pdf) · [Claim guide](../../README.md) · [RunPod results](../../results/acl_validation/runpod/) · [Semantic protocol](SEMANTIC.md) · [Verified results and failed controls](../../results/acl_validation/semantic/) · [Source protocol](SOURCE.md). Earlier reviewer notes record the state before GPU results arrived.
 
 This is a retrospective analysis of [3863aba](https://github.com/mdibrahimawad/numberline-datadecide/tree/3863abada567243a9923b644dc7e435c16809461). It leaves the original experiments and manuscript intact. Use the [validation tables](../../results/acl_validation) for corrected numbers. The analysis starts from stored scores, counts and model summaries. It does not independently reproduce pretraining, raw data extraction or model inference.
 

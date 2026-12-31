@@ -1,7 +1,7 @@
 \documentclass[10pt]{article}
 \usepackage[a4paper,hmargin=21mm,vmargin=16mm]{geometry}
 \usepackage{graphicx,booktabs,amsmath,xcolor}
-\usepackage[T1]{fontenc}
+\usepackage[OT1]{fontenc}
 \definecolor{ink}{HTML}{164866}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3pt}
@@ -57,4 +57,29 @@ Statistic & Size & Panel & Difference & Low & High \\\midrule
 
 \topic{Interpretation limits}
 The probe tracks broad magnitude differences but transfers poorly within digit lengths. For three-digit targets, its predictive $R^2$ on the matched panel is negative for every checkpoint when averaged over seeds. These paired shifts support context sensitivity. They do not show that models understand the comma as a thousands separator, establish a unique causal role for StarCoder, or demonstrate mediation through $\beta$.
+\newpage
+\heading{Can a cue change how a model reads a comma?}
+\topic{The task}
+Each checkpoint saw 10,240 prompts in 256 blocks. The same string, such as \texttt{4,684}, appeared after a single-value cue, a two-value cue or a neutral cue. The question asked whether the last value was above or below a threshold. Plain digits and explicitly separated pairs checked whether the model could do the comparison when the meaning was clear.
+
+\topic{Every checkpoint failed the comprehension checks}
+\includegraphics[width=\linewidth]{semantic.pdf}
+
+The solid line marks 50\% accuracy on balanced questions. The dashed line marks the required 60\% on each check in each panel. The first two phrasings form the main panel and the remaining two form the replication. The reduced recipe excludes dedicated StarCoder and StackExchange data.
+
+\topic{Did both answers change correctly?}
+For example, both readings of \texttt{4,684} exceed 500. Only the single quantity exceeds 783. On such switch trials the model had to answer correctly under both cues on more than half of the trials in each panel. No checkpoint reached 9\% in either panel.
+
+\begingroup\centering
+\begin{tabular}{lrrrrrr}\toprule
+& Answer mass & \multicolumn{2}{c}{Both correct (\%)} & \multicolumn{3}{c}{Adjusted gap ($\times 10^{-3}$)}\\
+Checkpoint & (\%) & Main & Replication & Mean & Low & High\\\midrule
+\input semantic_rows.tex
+\bottomrule\end{tabular}
+\par\endgroup
+
+Answer mass is the average combined probability of Yes and No. The adjusted gap compares single versus pair cues in log odds oriented toward greater, subtracting the same difference on trials where both readings agree. The table gives pooled means and 95\% percentile intervals from 4,000 resamples of whole blocks within each phrasing. These intervals measure prompt variation at fixed checkpoints.
+
+\topic{Interpretation}
+The models placed most probability on the two answer labels but performed near chance even on unambiguous comparisons. The semantic test is inconclusive. Neither model size qualifies for a neutral-cue recipe comparison. The earlier boundary results remain evidence of context sensitivity. Whether the models interpret the comma as a thousands separator remains open.
 \end{document}
