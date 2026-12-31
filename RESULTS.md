@@ -439,3 +439,20 @@ Reading: the compression differences between layouts and between code and no-cod
 Matched pairs without the 3-digit bands: code higher in 11/15, median gap +0.11, one-sided p = 0.06. The two 150M fits blow up (β ≈ 58), so medians are reported.
 
 Reading: most of the code effect is the 3-digit parsing effect. A smaller whole-line effect of code remains. The layout arms do not produce it, but number content does (resampled numbers: +0.276 without the 3-digit bands).
+
+## 11. Third review (E21, planned; plan `experiments/E21_review/PREREG_E21.md`, pushed before the runs)
+
+**A. Within-file shuffle (300M, seeds 0–2; controls from E18).** Change vs control on the comma prompt:
+
+| Arm | Δβ, 6 bands | Δβ without 3-digit bands | Δ 3-digit position |
+|---|---|---|---|
+| code as found | +0.119 | +0.002 | −0.099 |
+| numbers resampled from all code (seed 2 new) | +0.355 | +0.226 | −0.206 |
+| numbers shuffled within each file (new) | +0.436 | +0.150 (seeds +0.20, +0.26, −0.02) | −0.237 |
+
+Rule: S = 0.150 vs R = 0.226, ratio 0.66, between ½ and ¾ → **inconclusive**. Reading: drawing numbers from outside the file is not needed. Breaking the order of a file's own numbers moves β as much.
+
+**B. Prompt-seed intervals (fixed-direction β, 5 prompt seeds, 95% t-interval of the spaced − joined gap).** Data: `results/e21/intervals.json`.
+- Space attached to the number (GPT-2-style tokenizers): interval above 0 in **9/9** models.
+- Space kept separate (Llama-3, Qwen2.5, OLMo-2, Gemma-2): interval above 0 in **7/11**. It is below 0 in Llama-3.1-8B (−0.17) and OLMo-2 32B (−0.07). Rule (≥ half above 0) → **present** in both groups.
+- Deviation: Qwen2.5-14B, Qwen2.5-72B and Llama-3.1-70B did not run because the pod disk filled with model weights.

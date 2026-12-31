@@ -204,3 +204,27 @@ Arm (300M unless noted) & seeds & 6 bands & no 3-digit & $\Delta$position \\
 \end{{table}}
 """)
 print("ok no3")
+
+# ---------------------------------------------------------------- prompt-seed intervals for public models (E21-B)
+iv = J("e21/intervals.json")
+short = lambda m: m.split("/")[-1].replace("@step69369-seed-default", "").replace("DataDecide-dolma1_7", "DD").replace("base", "DD-no-code-300M").replace("dd_code", "DD-300M")
+rows = []
+for grp, lab in (("attached", "space attached to the number"), ("separate", "space kept separate")):
+    rows.append(rf"\multicolumn{{2}}{{@{{}}l}}{{\emph{{{lab}}}}} \\")
+    for r in sorted((r for r in iv if r["group"] == grp), key=lambda r: r["model"].lower()):
+        rows.append(f"{short(r['model'])} & ${r['gap']:+.3f}$ [{r['lo']:+.3f}, {r['hi']:+.3f}] \\\\")
+write("tab_review_intervals", rf"""\begin{{table}}[t]
+\centering\small
+\begin{{tabular}}{{@{{}}ll@{{}}}}
+\toprule
+Model & gap (\texttt{{a, b}} $-$ \texttt{{a,b}}) [95\% CI] \\
+\midrule
+{chr(10).join(rows)}
+\bottomrule
+\end{{tabular}}
+\caption{{Fixed-direction $\beta$ gap between spaced and joined prompts over five prompt seeds (positive: joined more
+compressed). Qwen2.5-14B, Qwen2.5-72B and Llama-3.1-70B could not be rerun.}}
+\label{{tab:review-intervals}}
+\end{{table}}
+""")
+print("ok intervals")

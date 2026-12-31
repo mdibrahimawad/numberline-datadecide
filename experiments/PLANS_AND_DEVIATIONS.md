@@ -24,3 +24,4 @@ The plans are the `PREREG*.md` files below. Each addendum states the time it was
 | Dose arms (share p of commas joined) | rule: Spearman ρ > 0 and E(0.75) > E(0.25) | passed with 2 seeds, but the curve is not monotonic; reported as a threshold, not a dose–response law |
 | Public-model comparison (23 models), Pythia checkpoints, activation patching, separator sweep | not planned | reported as exploratory |
 | Fixed-direction readout | added after PC1 fits became unstable above 7B | used for the public models and as a check on the training arms |
+| E21-B public-model intervals | 23 models | 20 ran. Qwen2.5-14B, Qwen2.5-72B and Llama-3.1-70B failed because the pod disk filled with cached weights. The rule was applied to the 20 models that ran |

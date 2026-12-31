@@ -1,0 +1,162 @@
+[
+ {
+  "group": "separate",
+  "model": "Qwen/Qwen2.5-7B",
+  "gap": 0.0754550197273123,
+  "lo": 0.03760458292288349,
+  "hi": 0.11330545653174112,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "EleutherAI/pythia-6.9b",
+  "gap": 0.17169556717497791,
+  "lo": 0.12364930371333138,
+  "hi": 0.21974183063662445,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "allenai/OLMo-2-1124-7B",
+  "gap": 0.07287271947828511,
+  "lo": 0.01068509151794645,
+  "hi": 0.13506034743862377,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "EleutherAI/pythia-12b",
+  "gap": 0.27199103311863276,
+  "lo": 0.2367358686843568,
+  "hi": 0.3072461975529087,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "allenai/OLMo-2-1124-13B",
+  "gap": -0.02897543178910069,
+  "lo": -0.07535267714181909,
+  "hi": 0.01740181356361771,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "meta-llama/Llama-3.2-1B",
+  "gap": 0.119063918224977,
+  "lo": 0.03385273312344868,
+  "hi": 0.20427510332650534,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "meta-llama/Llama-3.2-3B",
+  "gap": 0.11494742844306219,
+  "lo": 0.0719252982694755,
+  "hi": 0.15796955861664888,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "meta-llama/Llama-3.1-8B",
+  "gap": -0.17351789753938493,
+  "lo": -0.22546510934012662,
+  "hi": -0.12157068573864324,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "google/gemma-2-9b",
+  "gap": 0.11928476862665263,
+  "lo": 0.0668446853598547,
+  "hi": 0.17172485189345055,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "Qwen/Qwen2.5-32B",
+  "gap": -0.000551037668459875,
+  "lo": -0.01110324345980558,
+  "hi": 0.01000116812288583,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "allenai/OLMo-2-0325-32B",
+  "gap": -0.07428682859740883,
+  "lo": -0.12871709358126396,
+  "hi": -0.019856563613553695,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "base",
+  "gap": 0.4821644949451038,
+  "lo": 0.39654229747044945,
+  "hi": 0.5677866924197582,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "dd_code",
+  "gap": 0.13736104376785233,
+  "lo": 0.09697622623045232,
+  "hi": 0.17774586130525233,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "allenai/DataDecide-dolma1_7-no-code-1B@step69369-seed-default",
+  "gap": 0.19296138881498362,
+  "lo": 0.1613644888549002,
+  "hi": 0.22455828877506703,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "allenai/DataDecide-dolma1_7-1B@step69369-seed-default",
+  "gap": 0.10569306171069988,
+  "lo": 0.06027662795463523,
+  "hi": 0.15110949546676453,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "EleutherAI/pythia-410m",
+  "gap": 0.23716731705894994,
+  "lo": 0.19389742746043714,
+  "hi": 0.28043720665746275,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "gpt2-medium",
+  "gap": 0.15587575137397755,
+  "lo": 0.08312051135915213,
+  "hi": 0.22863099138880297,
+  "n_seeds": 5
+ },
+ {
+  "group": "attached",
+  "model": "EleutherAI/pythia-1.4b",
+  "gap": 0.2263281729718561,
+  "lo": 0.1988785041655741,
+  "hi": 0.25377784177813806,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "gap": 0.04022028325079561,
+  "lo": 0.019754565726949815,
+  "hi": 0.0606860007746414,
+  "n_seeds": 5
+ },
+ {
+  "group": "separate",
+  "model": "allenai/OLMo-2-0425-1B",
+  "gap": 0.23022788778549233,
+  "lo": 0.21922037740859115,
+  "hi": 0.2412353981623935,
+  "n_seeds": 5
+ }
+]

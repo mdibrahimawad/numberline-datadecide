@@ -1,0 +1,657 @@
+Downloading shards:   0%|          | 0/17 [00:00<?, ?it/s]Downloading shards:   6%|▌         | 1/17 [00:21<05:51, 21.99s/it]Downloading shards:  12%|█▏        | 2/17 [00:27<03:06, 12.44s/it]Downloading shards:  18%|█▊        | 3/17 [00:32<02:05,  8.99s/it]Downloading shards:  24%|██▎       | 4/17 [00:36<01:32,  7.10s/it]Downloading shards:  29%|██▉       | 5/17 [00:41<01:14,  6.23s/it]Downloading shards:  35%|███▌      | 6/17 [00:46<01:04,  5.90s/it]Downloading shards:  41%|████      | 7/17 [00:51<00:54,  5.44s/it]Downloading shards:  47%|████▋     | 8/17 [00:56<00:47,  5.28s/it]Downloading shards:  53%|█████▎    | 9/17 [01:00<00:40,  5.04s/it]Downloading shards:  59%|█████▉    | 10/17 [01:06<00:37,  5.30s/it]Downloading shards:  65%|██████▍   | 11/17 [01:11<00:30,  5.09s/it]Downloading shards:  71%|███████   | 12/17 [01:16<00:25,  5.19s/it]Downloading shards:  76%|███████▋  | 13/17 [01:21<00:19,  4.99s/it]Downloading shards:  82%|████████▏ | 14/17 [01:29<00:17,  6.00s/it]Downloading shards:  88%|████████▊ | 15/17 [01:33<00:11,  5.54s/it]Downloading shards:  94%|█████████▍| 16/17 [01:38<00:05,  5.23s/it]Downloading shards: 100%|██████████| 17/17 [01:42<00:00,  4.99s/it]Downloading shards: 100%|██████████| 17/17 [01:42<00:00,  6.05s/it]
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/17 [00:00<?, ?it/s]Loading checkpoint shards:   6%|▌         | 1/17 [00:01<00:28,  1.75s/it]Loading checkpoint shards:  12%|█▏        | 2/17 [00:03<00:26,  1.78s/it]Loading checkpoint shards:  18%|█▊        | 3/17 [00:05<00:25,  1.79s/it]Loading checkpoint shards:  24%|██▎       | 4/17 [00:07<00:23,  1.81s/it]Loading checkpoint shards:  29%|██▉       | 5/17 [00:08<00:21,  1.80s/it]Loading checkpoint shards:  35%|███▌      | 6/17 [00:10<00:19,  1.80s/it]Loading checkpoint shards:  41%|████      | 7/17 [00:12<00:17,  1.79s/it]Loading checkpoint shards:  47%|████▋     | 8/17 [00:14<00:16,  1.80s/it]Loading checkpoint shards:  53%|█████▎    | 9/17 [00:16<00:14,  1.80s/it]Loading checkpoint shards:  59%|█████▉    | 10/17 [00:17<00:12,  1.78s/it]Loading checkpoint shards:  65%|██████▍   | 11/17 [00:19<00:10,  1.76s/it]Loading checkpoint shards:  71%|███████   | 12/17 [00:21<00:08,  1.74s/it]Loading checkpoint shards:  76%|███████▋  | 13/17 [00:22<00:06,  1.72s/it]Loading checkpoint shards:  82%|████████▏ | 14/17 [00:24<00:05,  1.71s/it]Loading checkpoint shards:  88%|████████▊ | 15/17 [00:26<00:03,  1.71s/it]Loading checkpoint shards:  94%|█████████▍| 16/17 [00:28<00:01,  1.71s/it]Loading checkpoint shards: 100%|██████████| 17/17 [00:29<00:00,  1.62s/it]Loading checkpoint shards: 100%|██████████| 17/17 [00:29<00:00,  1.74s/it]
+[e19] fixeddir Qwen/Qwen2.5-32B eq: {'beta_fixed': 0.774992637620008, 'r2_transfer': 0.9608310620179183, 'beta_pc1': 2.1814727217732113, 'per_seed': [{'beta_fixed': 0.7557827997722727, 'r2_transfer': 0.9599400513877575, 'beta_pc1': 2.1814727217732113}, {'beta_fixed': 0.8037499006006534, 'r2_transfer': 0.9604523148783422, 'beta_pc1': 2.052497035644258}, {'beta_fixed': 0.774992637620008, 'r2_transfer': 0.9608310620179183, 'beta_pc1': 2.213257728089209}, {'beta_fixed': 0.8085340566367214, 'r2_transfer': 0.9646916114776285, 'beta_pc1': 2.1232213977203473}, {'beta_fixed': 0.7679470789319036, 'r2_transfer': 0.9619860668097197, 'beta_pc1': 2.2377300474769157}], 'seeds': [45, 46, 47, 48, 49]}
+[e19] fixeddir Qwen/Qwen2.5-32B eqcsp: {'beta_fixed': 0.7867083862412497, 'r2_transfer': 0.9701573074164106, 'beta_pc1': 2.2350881095068926, 'per_seed': [{'beta_fixed': 0.74352133564466, 'r2_transfer': 0.9694896946666188, 'beta_pc1': 2.2350881095068926}, {'beta_fixed': 0.8029651562422202, 'r2_transfer': 0.9722761651627768, 'beta_pc1': 2.092070696309203}, {'beta_fixed': 0.7867083862412497, 'r2_transfer': 0.9701573074164106, 'beta_pc1': 2.3177670296594886}, {'beta_fixed': 0.8086190973398405, 'r2_transfer': 0.975266846122991, 'beta_pc1': 2.187208868549685}, {'beta_fixed': 0.7664373097512893, 'r2_transfer': 0.969789424764669, 'beta_pc1': 2.2860054488181287}], 'seeds': [45, 46, 47, 48, 49]}
+[e19] fixeddir Qwen/Qwen2.5-32B eqsemi: {'beta_fixed': 0.8324587118294149, 'r2_transfer': 0.9670740746386481, 'beta_pc1': 2.2594675390163315, 'per_seed': [{'beta_fixed': 0.798897325147291, 'r2_transfer': 0.9660193076271736, 'beta_pc1': 2.2594675390163315}, {'beta_fixed': 0.8593904219332701, 'r2_transfer': 0.9677219478014862, 'beta_pc1': 2.1629686823441134}, {'beta_fixed': 0.8324587118294149, 'r2_transfer': 0.9670740746386481, 'beta_pc1': 2.312576454591894}, {'beta_fixed': 0.8505108646023983, 'r2_transfer': 0.9712002146709012, 'beta_pc1': 2.209749465363265}, {'beta_fixed': 0.8174317829116604, 'r2_transfer': 0.9663096143273533, 'beta_pc1': 2.3141066125226333}], 'seeds': [45, 46, 47, 48, 49]}
+Downloading shards:   0%|          | 0/29 [00:00<?, ?it/s]Downloading shards:   3%|▎         | 1/29 [00:09<04:29,  9.64s/it]Downloading shards:   7%|▋         | 2/29 [00:15<03:17,  7.32s/it]Downloading shards:  10%|█         | 3/29 [00:20<02:46,  6.40s/it]Downloading shards:  14%|█▍        | 4/29 [00:25<02:25,  5.83s/it]Downloading shards:  17%|█▋        | 5/29 [00:30<02:11,  5.49s/it]Downloading shards:  21%|██        | 6/29 [00:36<02:06,  5.52s/it]Downloading shards:  24%|██▍       | 7/29 [00:41<02:03,  5.63s/it]Downloading shards:  28%|██▊       | 8/29 [00:48<02:04,  5.92s/it]Downloading shards:  31%|███       | 9/29 [00:53<01:51,  5.55s/it]Downloading shards:  34%|███▍      | 10/29 [00:58<01:42,  5.41s/it]Downloading shards:  38%|███▊      | 11/29 [01:03<01:34,  5.22s/it]Downloading shards:  41%|████▏     | 12/29 [01:08<01:27,  5.13s/it]Downloading shards:  45%|████▍     | 13/29 [01:13<01:25,  5.34s/it]Downloading shards:  48%|████▊     | 14/29 [01:18<01:18,  5.22s/it]Downloading shards:  52%|█████▏    | 15/29 [01:23<01:12,  5.16s/it]Downloading shards:  55%|█████▌    | 16/29 [01:28<01:07,  5.16s/it]Downloading shards:  59%|█████▊    | 17/29 [01:33<01:00,  5.00s/it]Downloading shards:  62%|██████▏   | 18/29 [01:39<00:56,  5.15s/it]Downloading shards:  66%|██████▌   | 19/29 [01:43<00:50,  5.01s/it]Downloading shards:  69%|██████▉   | 20/29 [01:49<00:45,  5.11s/it]Downloading shards:  72%|███████▏  | 21/29 [01:55<00:43,  5.49s/it]Downloading shards:  76%|███████▌  | 22/29 [02:03<00:43,  6.16s/it]Downloading shards:  79%|███████▉  | 23/29 [02:08<00:34,  5.76s/it]Downloading shards:  83%|████████▎ | 24/29 [02:13<00:28,  5.70s/it]Downloading shards:  86%|████████▌ | 25/29 [02:18<00:21,  5.45s/it]Downloading shards:  90%|████████▉ | 26/29 [02:23<00:15,  5.22s/it]Downloading shards:  93%|█████████▎| 27/29 [02:28<00:10,  5.14s/it]Downloading shards:  97%|█████████▋| 28/29 [02:40<00:07,  7.32s/it]Downloading shards: 100%|██████████| 29/29 [02:44<00:00,  6.23s/it]Downloading shards: 100%|██████████| 29/29 [02:44<00:00,  5.66s/it]
+Loading checkpoint shards:   0%|          | 0/29 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/29 [00:00<00:24,  1.16it/s]Loading checkpoint shards:   7%|▋         | 2/29 [00:01<00:22,  1.20it/s]Loading checkpoint shards:  10%|█         | 3/29 [00:02<00:22,  1.17it/s]Loading checkpoint shards:  14%|█▍        | 4/29 [00:03<00:20,  1.23it/s]Loading checkpoint shards:  17%|█▋        | 5/29 [00:04<00:19,  1.26it/s]Loading checkpoint shards:  21%|██        | 6/29 [00:04<00:18,  1.25it/s]Loading checkpoint shards:  24%|██▍       | 7/29 [00:05<00:17,  1.28it/s]Loading checkpoint shards:  28%|██▊       | 8/29 [00:06<00:16,  1.28it/s]Loading checkpoint shards:  31%|███       | 9/29 [00:07<00:15,  1.28it/s]Loading checkpoint shards:  34%|███▍      | 10/29 [00:07<00:14,  1.29it/s]Loading checkpoint shards:  38%|███▊      | 11/29 [00:08<00:13,  1.30it/s]Loading checkpoint shards:  41%|████▏     | 12/29 [00:09<00:13,  1.29it/s]Loading checkpoint shards:  45%|████▍     | 13/29 [00:10<00:12,  1.29it/s]Loading checkpoint shards:  48%|████▊     | 14/29 [00:11<00:11,  1.29it/s]Loading checkpoint shards:  52%|█████▏    | 15/29 [00:11<00:11,  1.25it/s]Loading checkpoint shards:  55%|█████▌    | 16/29 [00:12<00:10,  1.25it/s]Loading checkpoint shards:  59%|█████▊    | 17/29 [00:13<00:09,  1.26it/s]Loading checkpoint shards:  62%|██████▏   | 18/29 [00:14<00:08,  1.24it/s]Loading checkpoint shards:  66%|██████▌   | 19/29 [00:15<00:08,  1.24it/s]Loading checkpoint shards:  69%|██████▉   | 20/29 [00:15<00:07,  1.23it/s]Loading checkpoint shards:  72%|███████▏  | 21/29 [00:16<00:06,  1.22it/s]Loading checkpoint shards:  76%|███████▌  | 22/29 [00:17<00:05,  1.23it/s]Loading checkpoint shards:  79%|███████▉  | 23/29 [00:18<00:04,  1.23it/s]Loading checkpoint shards:  83%|████████▎ | 24/29 [00:19<00:04,  1.19it/s]Loading checkpoint shards:  86%|████████▌ | 25/29 [00:20<00:03,  1.21it/s]Loading checkpoint shards:  90%|████████▉ | 26/29 [00:20<00:02,  1.20it/s]Loading checkpoint shards:  93%|█████████▎| 27/29 [00:21<00:01,  1.18it/s]Loading checkpoint shards:  97%|█████████▋| 28/29 [00:22<00:00,  1.22it/s]Loading checkpoint shards: 100%|██████████| 29/29 [00:23<00:00,  1.40it/s]Loading checkpoint shards: 100%|██████████| 29/29 [00:23<00:00,  1.26it/s]
+[e19] fixeddir allenai/OLMo-2-0325-32B eq: {'beta_fixed': 1.071595329537501, 'r2_transfer': 0.9498108207277334, 'beta_pc1': 3.6292894730774607, 'per_seed': [{'beta_fixed': 1.0252877397069304, 'r2_transfer': 0.9511114864183879, 'beta_pc1': 3.6292894730774607}, {'beta_fixed': 1.104116597215503, 'r2_transfer': 0.9515098326107986, 'beta_pc1': 3.345457807534432}, {'beta_fixed': 1.1534791617793272, 'r2_transfer': 0.9477548100919821, 'beta_pc1': 3.817097294461233}, {'beta_fixed': 0.9923435399059518, 'r2_transfer': 0.9498108207277334, 'beta_pc1': 3.4750363914563263}, {'beta_fixed': 1.071595329537501, 'r2_transfer': 0.9479697559207105, 'beta_pc1': 3.781980612243251}], 'seeds': [45, 46, 47, 48, 49]}
+[e19] fixeddir allenai/OLMo-2-0325-32B eqcsp: {'beta_fixed': 0.9868474459662179, 'r2_transfer': 0.9783772845820863, 'beta_pc1': 5.151782382226485, 'per_seed': [{'beta_fixed': 0.9810574284232778, 'r2_transfer': 0.9808855201064626, 'beta_pc1': 5.151782382226485}, {'beta_fixed': 1.0572842253862798, 'r2_transfer': 0.9803680677837907, 'beta_pc1': 4.85148302981468}, {'beta_fixed': 1.0065979596113022, 'r2_transfer': 0.9783759731962723, 'beta_pc1': 5.19019631934948}, {'beta_fixed': 0.9436011657710915, 'r2_transfer': 0.975926958054444, 'beta_pc1': 5.009216765945503}, {'beta_fixed': 0.9868474459662179, 'r2_transfer': 0.9783772845820863, 'beta_pc1': 5.281597118076095}], 'seeds': [45, 46, 47, 48, 49]}
+[e19] fixeddir allenai/OLMo-2-0325-32B eqsemi: {'beta_fixed': 0.7814778419424085, 'r2_transfer': 0.9209372177132162, 'beta_pc1': 3.2691376053675842, 'per_seed': [{'beta_fixed': 0.7443400727104708, 'r2_transfer': 0.9242612569719394, 'beta_pc1': 3.232452809529624}, {'beta_fixed': 0.7814778419424085, 'r2_transfer': 0.8968184992084641, 'beta_pc1': 2.631009719810259}, {'beta_fixed': 0.8237937790308041, 'r2_transfer': 0.8988446057621157, 'beta_pc1': 4.233671791121902}, {'beta_fixed': 0.7883740809423321, 'r2_transfer': 0.9209372177132162, 'beta_pc1': 3.2691376053675842}, {'beta_fixed': 0.7596215935309832, 'r2_transfer': 0.9230940662708814, 'beta_pc1': 3.731341826737697}], 'seeds': [45, 46, 47, 48, 49]}
+Downloading shards:   0%|          | 0/37 [00:00<?, ?it/s]Downloading shards:   3%|▎         | 1/37 [00:12<07:33, 12.59s/it]Downloading shards:   5%|▌         | 2/37 [00:19<05:15,  9.02s/it]Downloading shards:   8%|▊         | 3/37 [00:24<04:10,  7.37s/it]Downloading shards:  11%|█         | 4/37 [00:30<03:45,  6.82s/it]Downloading shards:  14%|█▎        | 5/37 [00:36<03:24,  6.38s/it]Downloading shards:  16%|█▌        | 6/37 [00:41<03:07,  6.04s/it]Downloading shards:  19%|█▉        | 7/37 [00:48<03:06,  6.20s/it]Downloading shards:  22%|██▏       | 8/37 [00:52<02:47,  5.77s/it]Downloading shards:  24%|██▍       | 9/37 [00:59<02:44,  5.89s/it]Downloading shards:  27%|██▋       | 10/37 [01:04<02:39,  5.89s/it]Downloading shards:  30%|██▉       | 11/37 [01:10<02:27,  5.68s/it]Downloading shards:  32%|███▏      | 12/37 [01:14<02:15,  5.42s/it]Downloading shards:  35%|███▌      | 13/37 [01:19<02:06,  5.26s/it]Downloading shards:  38%|███▊      | 14/37 [01:25<02:06,  5.49s/it]Downloading shards:  41%|████      | 15/37 [01:31<02:00,  5.47s/it]Downloading shards:  43%|████▎     | 16/37 [01:36<01:51,  5.33s/it]Downloading shards:  46%|████▌     | 17/37 [01:44<02:01,  6.08s/it]Downloading shards:  49%|████▊     | 18/37 [01:48<01:46,  5.59s/it]/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 3812.75 MB. The target location /workspace/hf_cache/hub/models--Qwen--Qwen2.5-72B/blobs only has 1594.65 MB free disk space.
+  warnings.warn(
+Downloading shards:  49%|████▊     | 18/37 [01:52<01:58,  6.26s/it]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 83, in load
+    model, tok = _load_model(cfg, dev, None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/geometry.py", line 842, in _load_model
+    model = AutoModelForCausalLM.from_pretrained(cfg.model_name, **load_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 262, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4022, in from_pretrained
+    resolved_archive_file, sharded_metadata = get_checkpoint_shard_files(
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 1037, in get_checkpoint_shard_files
+    cached_filename = cached_file(
+                      ^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 342, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1727, in _download_to_tmp_and_move
+    xet_get(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 633, in xet_get
+    download_files(
+OSError: I/O error: IO Error: No space left on device (os error 28)
+retry 1: python -m src.e19_mech leak --models Qwen/Qwen2.5-72B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Downloading shards:   0%|          | 0/37 [00:00<?, ?it/s]/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 3812.75 MB. The target location /workspace/hf_cache/hub/models--Qwen--Qwen2.5-72B/blobs only has 1.84 MB free disk space.
+  warnings.warn(
+Downloading shards:  49%|████▊     | 18/37 [00:14<00:15,  1.24it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 83, in load
+    model, tok = _load_model(cfg, dev, None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/geometry.py", line 842, in _load_model
+    model = AutoModelForCausalLM.from_pretrained(cfg.model_name, **load_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 262, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4022, in from_pretrained
+    resolved_archive_file, sharded_metadata = get_checkpoint_shard_files(
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 1037, in get_checkpoint_shard_files
+    cached_filename = cached_file(
+                      ^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 342, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1727, in _download_to_tmp_and_move
+    xet_get(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 633, in xet_get
+    download_files(
+OSError: I/O error: IO Error: No space left on device (os error 28)
+retry 2: python -m src.e19_mech leak --models Qwen/Qwen2.5-72B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Downloading shards:   0%|          | 0/37 [00:00<?, ?it/s]/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 3812.75 MB. The target location /workspace/hf_cache/hub/models--Qwen--Qwen2.5-72B/blobs only has 1.71 MB free disk space.
+  warnings.warn(
+Downloading shards:  49%|████▊     | 18/37 [00:07<00:08,  2.29it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 83, in load
+    model, tok = _load_model(cfg, dev, None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/geometry.py", line 842, in _load_model
+    model = AutoModelForCausalLM.from_pretrained(cfg.model_name, **load_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 262, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4022, in from_pretrained
+    resolved_archive_file, sharded_metadata = get_checkpoint_shard_files(
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 1037, in get_checkpoint_shard_files
+    cached_filename = cached_file(
+                      ^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 342, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1727, in _download_to_tmp_and_move
+    xet_get(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 633, in xet_get
+    download_files(
+OSError: I/O error: IO Error: No space left on device (os error 28)
+retry 3: python -m src.e19_mech leak --models Qwen/Qwen2.5-72B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Downloading shards:   0%|          | 0/37 [00:00<?, ?it/s]/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 3812.75 MB. The target location /workspace/hf_cache/hub/models--Qwen--Qwen2.5-72B/blobs only has 0.61 MB free disk space.
+  warnings.warn(
+Downloading shards:  49%|████▊     | 18/37 [00:05<00:06,  3.11it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 83, in load
+    model, tok = _load_model(cfg, dev, None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/geometry.py", line 842, in _load_model
+    model = AutoModelForCausalLM.from_pretrained(cfg.model_name, **load_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 262, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4022, in from_pretrained
+    resolved_archive_file, sharded_metadata = get_checkpoint_shard_files(
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 1037, in get_checkpoint_shard_files
+    cached_filename = cached_file(
+                      ^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 342, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1727, in _download_to_tmp_and_move
+    xet_get(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 633, in xet_get
+    download_files(
+OSError: I/O error: IO Error: No space left on device (os error 28)
+retry 4: python -m src.e19_mech leak --models Qwen/Qwen2.5-72B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Downloading shards:   0%|          | 0/37 [00:00<?, ?it/s]/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 3812.75 MB. The target location /workspace/hf_cache/hub/models--Qwen--Qwen2.5-72B/blobs only has 1.07 MB free disk space.
+  warnings.warn(
+Downloading shards:  49%|████▊     | 18/37 [00:06<00:06,  2.84it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 83, in load
+    model, tok = _load_model(cfg, dev, None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/geometry.py", line 842, in _load_model
+    model = AutoModelForCausalLM.from_pretrained(cfg.model_name, **load_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 262, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4022, in from_pretrained
+    resolved_archive_file, sharded_metadata = get_checkpoint_shard_files(
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 1037, in get_checkpoint_shard_files
+    cached_filename = cached_file(
+                      ^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 342, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1727, in _download_to_tmp_and_move
+    xet_get(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 633, in xet_get
+    download_files(
+OSError: I/O error: IO Error: No space left on device (os error 28)
+retry 5: python -m src.e19_mech leak --models Qwen/Qwen2.5-72B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Downloading shards:   0%|          | 0/37 [00:00<?, ?it/s]/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 3812.75 MB. The target location /workspace/hf_cache/hub/models--Qwen--Qwen2.5-72B/blobs only has 2.32 MB free disk space.
+  warnings.warn(
+Downloading shards:  49%|████▊     | 18/37 [00:06<00:07,  2.71it/s]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 83, in load
+    model, tok = _load_model(cfg, dev, None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/geometry.py", line 842, in _load_model
+    model = AutoModelForCausalLM.from_pretrained(cfg.model_name, **load_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 262, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4022, in from_pretrained
+    resolved_archive_file, sharded_metadata = get_checkpoint_shard_files(
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 1037, in get_checkpoint_shard_files
+    cached_filename = cached_file(
+                      ^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 342, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1727, in _download_to_tmp_and_move
+    xet_get(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 633, in xet_get
+    download_files(
+OSError: I/O error: IO Error: No space left on device (os error 28)
+retry 6: python -m src.e19_mech leak --models Qwen/Qwen2.5-72B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 9.09 MB. The target location /workspace/hf_cache/hub/models--meta-llama--Llama-3.1-70B/blobs only has 4.10 MB free disk space.
+  warnings.warn(
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 83, in load
+    model, tok = _load_model(cfg, dev, None)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/geometry.py", line 834, in _load_model
+    tokenizer = AutoTokenizer.from_pretrained(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 944, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2008, in from_pretrained
+    resolved_vocab_files[file_id] = cached_file(
+                                    ^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/transformers/utils/hub.py", line 342, in cached_file
+    resolved_file = hf_hub_download(
+                    ^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1742, in _download_to_tmp_and_move
+    http_get(
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 503, in http_get
+    temp_file.write(chunk)
+OSError: [Errno 28] No space left on device
+retry 1: python -m src.e19_mech leak --models meta-llama/Llama-3.1-70B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 55, in load
+    import torch
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/__init__.py", line 2108, in <module>
+    from torch import _VF as _VF, functional as functional  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/functional.py", line 7, in <module>
+    import torch.nn.functional as F
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/__init__.py", line 8, in <module>
+    from torch.nn.modules import *  # usort: skip # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/__init__.py", line 1, in <module>
+    from .module import Module  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 29, in <module>
+    from torch.utils._python_dispatch import is_traceable_wrapper_subclass
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/__init__.py", line 1, in <module>
+    from torch.utils.data.dataloader import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 21, in <module>
+    import torch.utils.data.graph_settings
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/graph_settings.py", line 8, in <module>
+    from torch.utils.data.datapipes.iter.sharding import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes import dataframe as dataframe, iter as iter, map as map
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes.dataframe.dataframes import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/dataframes.py", line 4, in <module>
+    from torch.utils.data.datapipes._decorator import functional_datapipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/_decorator.py", line 7, in <module>
+    from torch.utils.data.datapipes.datapipe import IterDataPipe, MapDataPipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/datapipe.py", line 16, in <module>
+    dill = import_dill()
+           ^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/_import_utils.py", line 36, in import_dill
+    import dill
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/__init__.py", line 33, in <module>
+    from .session import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/session.py", line 36, in <module>
+    TEMPDIR = pathlib.PurePath(tempfile.gettempdir())
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+                        ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/workspace/repo']
+retry 2: python -m src.e19_mech leak --models meta-llama/Llama-3.1-70B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 55, in load
+    import torch
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/__init__.py", line 2108, in <module>
+    from torch import _VF as _VF, functional as functional  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/functional.py", line 7, in <module>
+    import torch.nn.functional as F
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/__init__.py", line 8, in <module>
+    from torch.nn.modules import *  # usort: skip # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/__init__.py", line 1, in <module>
+    from .module import Module  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 29, in <module>
+    from torch.utils._python_dispatch import is_traceable_wrapper_subclass
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/__init__.py", line 1, in <module>
+    from torch.utils.data.dataloader import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 21, in <module>
+    import torch.utils.data.graph_settings
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/graph_settings.py", line 8, in <module>
+    from torch.utils.data.datapipes.iter.sharding import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes import dataframe as dataframe, iter as iter, map as map
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes.dataframe.dataframes import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/dataframes.py", line 4, in <module>
+    from torch.utils.data.datapipes._decorator import functional_datapipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/_decorator.py", line 7, in <module>
+    from torch.utils.data.datapipes.datapipe import IterDataPipe, MapDataPipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/datapipe.py", line 16, in <module>
+    dill = import_dill()
+           ^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/_import_utils.py", line 36, in import_dill
+    import dill
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/__init__.py", line 33, in <module>
+    from .session import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/session.py", line 36, in <module>
+    TEMPDIR = pathlib.PurePath(tempfile.gettempdir())
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+                        ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/workspace/repo']
+retry 3: python -m src.e19_mech leak --models meta-llama/Llama-3.1-70B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 55, in load
+    import torch
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/__init__.py", line 2108, in <module>
+    from torch import _VF as _VF, functional as functional  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/functional.py", line 7, in <module>
+    import torch.nn.functional as F
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/__init__.py", line 8, in <module>
+    from torch.nn.modules import *  # usort: skip # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/__init__.py", line 1, in <module>
+    from .module import Module  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 29, in <module>
+    from torch.utils._python_dispatch import is_traceable_wrapper_subclass
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/__init__.py", line 1, in <module>
+    from torch.utils.data.dataloader import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 21, in <module>
+    import torch.utils.data.graph_settings
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/graph_settings.py", line 8, in <module>
+    from torch.utils.data.datapipes.iter.sharding import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes import dataframe as dataframe, iter as iter, map as map
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes.dataframe.dataframes import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/dataframes.py", line 4, in <module>
+    from torch.utils.data.datapipes._decorator import functional_datapipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/_decorator.py", line 7, in <module>
+    from torch.utils.data.datapipes.datapipe import IterDataPipe, MapDataPipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/datapipe.py", line 16, in <module>
+    dill = import_dill()
+           ^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/_import_utils.py", line 36, in import_dill
+    import dill
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/__init__.py", line 33, in <module>
+    from .session import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/session.py", line 36, in <module>
+    TEMPDIR = pathlib.PurePath(tempfile.gettempdir())
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+                        ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/workspace/repo']
+retry 4: python -m src.e19_mech leak --models meta-llama/Llama-3.1-70B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 55, in load
+    import torch
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/__init__.py", line 2108, in <module>
+    from torch import _VF as _VF, functional as functional  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/functional.py", line 7, in <module>
+    import torch.nn.functional as F
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/__init__.py", line 8, in <module>
+    from torch.nn.modules import *  # usort: skip # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/__init__.py", line 1, in <module>
+    from .module import Module  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 29, in <module>
+    from torch.utils._python_dispatch import is_traceable_wrapper_subclass
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/__init__.py", line 1, in <module>
+    from torch.utils.data.dataloader import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 21, in <module>
+    import torch.utils.data.graph_settings
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/graph_settings.py", line 8, in <module>
+    from torch.utils.data.datapipes.iter.sharding import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes import dataframe as dataframe, iter as iter, map as map
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes.dataframe.dataframes import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/dataframes.py", line 4, in <module>
+    from torch.utils.data.datapipes._decorator import functional_datapipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/_decorator.py", line 7, in <module>
+    from torch.utils.data.datapipes.datapipe import IterDataPipe, MapDataPipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/datapipe.py", line 16, in <module>
+    dill = import_dill()
+           ^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/_import_utils.py", line 36, in import_dill
+    import dill
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/__init__.py", line 33, in <module>
+    from .session import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/session.py", line 36, in <module>
+    TEMPDIR = pathlib.PurePath(tempfile.gettempdir())
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+                        ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/workspace/repo']
+retry 5: python -m src.e19_mech leak --models meta-llama/Llama-3.1-70B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/repo/src/e19_mech.py", line 300, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 291, in main
+    cmd_leak(a.models.split(","), fmts, a.device, a.tag, tuple(a.fixed_formats.split(",")))
+  File "/workspace/repo/src/e19_mech.py", line 146, in cmd_leak
+    model, tok, dev = load(m, device)
+                      ^^^^^^^^^^^^^^^
+  File "/workspace/repo/src/e19_mech.py", line 55, in load
+    import torch
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/__init__.py", line 2108, in <module>
+    from torch import _VF as _VF, functional as functional  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/functional.py", line 7, in <module>
+    import torch.nn.functional as F
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/__init__.py", line 8, in <module>
+    from torch.nn.modules import *  # usort: skip # noqa: F403
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/__init__.py", line 1, in <module>
+    from .module import Module  # usort: skip
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/nn/modules/module.py", line 29, in <module>
+    from torch.utils._python_dispatch import is_traceable_wrapper_subclass
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/__init__.py", line 8, in <module>
+    from torch.utils import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/__init__.py", line 1, in <module>
+    from torch.utils.data.dataloader import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 21, in <module>
+    import torch.utils.data.graph_settings
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/graph_settings.py", line 8, in <module>
+    from torch.utils.data.datapipes.iter.sharding import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes import dataframe as dataframe, iter as iter, map as map
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/__init__.py", line 1, in <module>
+    from torch.utils.data.datapipes.dataframe.dataframes import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/dataframe/dataframes.py", line 4, in <module>
+    from torch.utils.data.datapipes._decorator import functional_datapipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/_decorator.py", line 7, in <module>
+    from torch.utils.data.datapipes.datapipe import IterDataPipe, MapDataPipe
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/data/datapipes/datapipe.py", line 16, in <module>
+    dill = import_dill()
+           ^^^^^^^^^^^^^
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/torch/utils/_import_utils.py", line 36, in import_dill
+    import dill
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/__init__.py", line 33, in <module>
+    from .session import (
+  File "/workspace/venv-gpu/lib/python3.12/site-packages/dill/session.py", line 36, in <module>
+    TEMPDIR = pathlib.PurePath(tempfile.gettempdir())
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 454, in gettempdir
+    return _os.fsdecode(_gettempdir())
+                        ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 447, in _gettempdir
+    tempdir = _get_default_tempdir()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/tempfile.py", line 362, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/workspace/repo']
+retry 6: python -m src.e19_mech leak --models meta-llama/Llama-3.1-70B --formats  --fixed-formats eq,eqcsp,eqsemi --tag _huge

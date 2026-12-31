@@ -1,0 +1,1 @@
+[e18b] built code_shuffle s1: 300M tokens, α arm {'alpha_ols': -1.0339510512033439, 'alpha_mle': -1.2361955704301244, 'numbers': 602498.0, 'share_0_1': 0.38407098446799826, 'tokens_counted': 30000000}
