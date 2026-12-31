@@ -1,0 +1,61 @@
+Installing isolated dependencies
+No broken requirements found.
+2.6.0+cu124 NVIDIA GeForce RTX 4090
+----------------------------------------------------------------------
+Ran 10 tests in 17.417s
+OK
+Preflight 300M_no_code
+300M_no_code {'load': 33.36041756696068, 'states': {'seconds': 0.798360557993874, 'rows': 128, 'peak_bytes': 1575288832, 'max_length': 21}, 'recon': {'seconds': 0.5385148811619729, 'rows': 128, 'peak_bytes': 1648471552, 'max_length': 91}, 'transfer': {'seconds': 0.9886707849800587, 'rows': 128, 'peak_bytes': 1552982528, 'max_length': 15}, 'patch': {'seconds': 1.3863717098720372, 'rows': 128, 'peak_bytes': 1574001152, 'max_length': 20}}
+Preflight 1B_no_code
+1B_no_code {'load': 34.75698419706896, 'states': {'seconds': 0.19035205687396228, 'rows': 128, 'peak_bytes': 5291634688, 'max_length': 21}, 'recon': {'seconds': 0.8044873289763927, 'rows': 128, 'peak_bytes': 5285068288, 'max_length': 91}, 'transfer': {'seconds': 1.8139200939331204, 'rows': 128, 'peak_bytes': 5244858880, 'max_length': 15}, 'patch': {'seconds': 2.003242598148063, 'rows': 128, 'peak_bytes': 5290895872, 'max_length': 20}}
+Preflight 300M_code
+300M_code {'load': 13.895344358868897, 'states': {'seconds': 0.13077458506450057, 'rows': 128, 'peak_bytes': 1575288832, 'max_length': 21}, 'recon': {'seconds': 0.3604522959794849, 'rows': 128, 'peak_bytes': 1648471552, 'max_length': 91}, 'transfer': {'seconds': 0.9659525819588453, 'rows': 128, 'peak_bytes': 1552327168, 'max_length': 15}, 'patch': {'seconds': 1.3737095568794757, 'rows': 128, 'peak_bytes': 1573476864, 'max_length': 20}}
+Preflight 1B_code
+1B_code {'load': 33.67315394221805, 'states': {'seconds': 0.20109601691365242, 'rows': 128, 'peak_bytes': 5291634688, 'max_length': 21}, 'recon': {'seconds': 0.8178921639919281, 'rows': 128, 'peak_bytes': 5285068288, 'max_length': 91}, 'transfer': {'seconds': 1.8289915609639138, 'rows': 128, 'peak_bytes': 5244858880, 'max_length': 15}, 'patch': {'seconds': 2.0336999860592186, 'rows': 128, 'peak_bytes': 5290895872, 'max_length': 20}}
+Collecting 300M_no_code states 15240
+Collecting 300M_no_code recon 3072
+Collecting 300M_no_code transfer 216
+Collecting 300M_no_code patch 160
+Checkpoint saved 300M_no_code
+Collecting 1B_no_code states 15240
+Collecting 1B_no_code recon 3072
+Collecting 1B_no_code transfer 216
+Collecting 1B_no_code patch 160
+Checkpoint saved 1B_no_code
+Collecting 300M_code states 15240
+Collecting 300M_code recon 3072
+Collecting 300M_code transfer 216
+Collecting 300M_code patch 160
+Checkpoint saved 300M_code
+Collecting 1B_code states 15240
+Collecting 1B_code recon 3072
+Collecting 1B_code transfer 216
+Collecting 1B_code patch 160
+Checkpoint saved 1B_code
+Fixed public checkpoints. Intervals represent prompt variation only.
+300M_no_code | calibration True | reconstruction gates [False, False]
+1B_no_code | calibration True | reconstruction gates [False, False]
+300M_code | calibration True | reconstruction gates [False, False]
+1B_code | calibration True | reconstruction gates [False, False]
+300M | state transfer eligible False | predicted direction supported False
+  State transfer inconclusive: control checks failed.
+300M | prefix primary False | with controls False
+  reduced3: 0.136648 [95% 0.130428, 0.143024], adjusted lower 0.129607
+  R3: 0.006662 [95% -0.001162, 0.014671], adjusted lower -0.002436
+  R3_minus_R2: -0.040298 [95% -0.050625, -0.029905], adjusted lower -0.051970
+  R3_minus_R4: -0.029646 [95% -0.039004, -0.020281], adjusted lower -0.040320
+  Neutral comparison withheld: controls failed
+1B | state transfer eligible False | predicted direction supported False
+  State transfer inconclusive: control checks failed.
+1B | prefix primary False | with controls False
+  reduced3: 0.251355 [95% 0.243518, 0.258506], adjusted lower 0.242314
+  R3: 0.085198 [95% 0.076582, 0.093670], adjusted lower 0.075513
+  R3_minus_R2: -0.046726 [95% -0.054325, -0.039174], adjusted lower -0.055432
+  R3_minus_R4: 0.070547 [95% 0.061173, 0.080040], adjusted lower 0.059822
+  Neutral comparison withheld: controls failed
+transfer_replicated: False
+prefix_replicated: False
+reconstruction_replicated: False
+patch_bidirectional_all: True
+No claim of semantic understanding, exclusive mediation or training causality follows automatically.
+SUCCESS. Download acl-five-results.tar.gz SHA256 9b09e44fe2ca4a734d36f70d795564e151145e99b4c65faac21a5439904629e5

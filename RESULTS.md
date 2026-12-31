@@ -1,6 +1,6 @@
 # Results
 
-**Historical results.** These estimates use multiple protocols. For ACL writing use the [current experiment record](paper/acl/validated/evidence.pdf) and [claim guide](README.md).
+**Historical results.** These estimates use multiple protocols. For ACL writing use the [current experiment record](paper/acl/validated/evidence.pdf) and [claim guide](README.md). The [follow-up index](experiments/acl_validation/FOLLOWUPS.md) includes all later RunPod results, negative findings and audits.
 
 All results, organised by question. β = compression of the number line: β = 1 is logarithmic,
 lower is more compressed, and higher is closer to linear. "Pre-registered" means the prediction and

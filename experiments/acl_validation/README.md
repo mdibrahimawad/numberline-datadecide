@@ -4,6 +4,8 @@
 
 This is a retrospective analysis of [3863aba](https://github.com/mdibrahimawad/numberline-datadecide/tree/3863abada567243a9923b644dc7e435c16809461). It leaves the original experiments and manuscript intact. Use the [validation tables](../../results/acl_validation) for corrected numbers. The analysis starts from stored scores, counts and model summaries. It does not independently reproduce pretraining, raw data extraction or model inference.
 
+For the newer runs, see the [follow-up results and verification guide](FOLLOWUPS.md), including every failed control and the layer-specific correction.
+
 ## Which claim is supported?
 
 **Changing comma spacing in the code used for continued pretraining changed the measured number line.** With the joined test prompt held fixed, joined training raised β and lowered the relative three-digit position P3 in every joined-versus-spaced training pair at both scales. Higher β means less compression under this readout. The controlled comparison is stronger than the cross-recipe association.

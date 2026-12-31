@@ -82,4 +82,76 @@ Answer mass is the average combined probability of Yes and No. The adjusted gap 
 
 \topic{Interpretation}
 The models placed most probability on the two answer labels but performed near chance even on unambiguous comparisons. The semantic test is inconclusive. Neither model size qualifies for a neutral-cue recipe comparison. The earlier boundary results remain evidence of context sensitivity. Whether the models interpret the comma as a thousands separator remains open.
+\clearpage
+\heading{Training layout and the measured number line}
+\topic{Transfer across copy layouts}
+At 300M, compare joined-comma training against semicolon training within each E20 seed and test format. Positive $\Delta\beta$ means less compression under joined training. The three copy formats share the same training runs. They are three measurements of three pairs. This direct reanalysis is retrospective.
+
+\begingroup\centering
+\begin{tabular}{lrrrr}\toprule
+Test format & Seed 0 & Seed 1 & Seed 2 & Mean $\Delta\beta$\\\midrule
+Joined comma & +.071 & +.100 & +.163 & +.111 \\
+Spaced comma & +.019 & +.060 & +.142 & +.074 \\
+Semicolon & +.029 & +.082 & +.137 & +.083 \\
+Prose & +.019 & +.023 & $-$.008 & +.011 \\
+\bottomrule\end{tabular}\par\endgroup
+
+The sign persisted on each copy layout. Prose reversed in one seed. The copy filter changed the retained targets in some cells, so the formats are held fixed but individual inputs can differ. Changing separators can also change syntax.
+
+\topic{Sensitivity to layers, prompts and data sources}
+In the separate E18 joined-versus-spaced training comparison on joined tests, the mean difference was +.080 at 300M and +.268 at 1B. Dropping a single layer, a single prompt seed or one of each yielded ranges of +.064 to +.087 and +.248 to +.278. These 31 overlapping checks add no independent training seeds. The 1B paired 95\% interval still includes zero.
+
+Adding the frequency exponent to StarCoder share improved held-out prediction of joined $\beta$ in one of six recipe families. The family-average absolute error rose from .143 to .149. This comparison cannot rule out a frequency effect. The historical recipes jointly changed StarCoder and StackExchange. Separate the source question from these comparisons.
+
+\topic{Which specificity prediction failed?}
+The earlier boundary test varied prefix width. The follow-up changed a one-digit prefix from 1 to 9. For each suffix width $w$, subtract the semicolon change in decoded log magnitude from the comma change, then subtract the full recipe contrast from the reduced one to obtain $R(w)$.
+
+\begingroup\centering
+\begin{tabular}{lrrr}\toprule
+Size & $R(3)$ & $R(3)-R(2)$ [95\% interval] & $R(3)-R(4)$ [95\% interval]\\\midrule
+300M & +.007 & $-.040\ [-.051,-.030]$ & $-.030\ [-.039,-.020]$\\
+1B & +.085 & $-.047\ [-.054,-.039]$ & $+.071\ [+.061,+.080]$\\
+\bottomrule\end{tabular}\par\endgroup
+
+The predicted three-digit peak failed at both sizes. These are paired prompt intervals. Negative held-out $R^2$ in some two-digit cells further limits the magnitude interpretation.
+
+\topic{Activation patching and calibration}
+Restoring early digit states after a separator swap reduced the average distance to the original hidden state in both directions on all four checkpoints. The sign survived every one-group deletion. The seven-layer average passed the explicit three-digit calibration check. Layer 11 alone, used for patching, failed six of eight cells at 1B. The intervention supports a route through digit states. It cannot quantify a change in understood value or establish exclusive mediation.
+
+\topic{Generalization}
+Each layout contrast had the expected sign in 19 of 23 checkpoints. Both signs held together in 17, including 13 of 19 outside DataDecide. Among 11 behavior models, spacing helped maximum selection in 11 and minimum selection in seven. Six showed both the expected geometry and mean accuracy signs.
+
+\clearpage
+\heading{What do the models answer after a comma?}
+\topic{Which tasks qualify?}
+Two earlier follow-ups were inconclusive. Joint cue accuracy in reconstruction ranged from 1.6\% to 8.6\%. After state transfer the expected whole-number start won on only 1.9\% to 33.3\% of plain whole controls. A failed control leaves the answer open.
+
+In the final study, the reduced 300M checkpoint selected one of two templates on 24 separate practice blocks. For each of ten tasks and four checkpoints, require at least 168 strict wins among four candidates on each of 240 plain whole and 240 plain suffix trials. Only counting qualified everywhere. Metres to kilometres also qualified at 1B full. The remaining 35 task-by-checkpoint cells stopped after the plain controls.
+
+\topic{Counting: preferences among supplied answers}
+For \texttt{1,482}, the whole-derived next integer is 1483, and the suffix-derived answer is 483. Two foils vary the leading digit or the suffix. The first three numeric columns give whole-derived wins. The last two complete the joined distribution. Each format uses 240 items.
+
+\begingroup\centering
+\begin{tabular}{lrrrrr}\toprule
+Checkpoint & Spaced & Semicolon & Joined & Joined suffix & Joined foils\\\midrule
+\input counting_rows.tex
+\bottomrule\end{tabular}\par\endgroup
+
+Removing the space led to 65, 25, 87 and 37 direct switches from suffix to whole in table order, with zero reverse switches. The suffix still won most often. The four joined candidates together received only 0.5--7.7\% average probability across checkpoints. These are relative preferences.
+
+The exploratory difference in net switches, reduced minus full, was +16.7 percentage points at 300M and +20.8 at 1B. With semicolon as reference the differences were $-0.4$ and +11.7. No task passed the combined majority, paired gain and direct-switch rule at both sizes after Holm correction over 40 claims.
+
+\topic{Free generation on the original prompts}
+The table counts the first answer on 800 joined prompts per checkpoint. A grouped echo such as \texttt{1,482} could start a list. It is kept separate from an ungrouped \texttt{1482}.
+
+\begingroup\centering
+\begin{tabular}{llrrrr}\toprule
+Checkpoint & Controls & Whole & Suffix & Grouped echo & Other\\\midrule
+\input copying_rows.tex
+\bottomrule\end{tabular}\par\endgroup
+
+The three eligible checkpoints copied the suffix in 82.4--99.1\% of cases. It remains dominant even if every grouped echo counts toward the whole. The reduced 300M model failed the controls. Exploratory block-eight matching passed positive controls but failed the joint retrieval criterion in every checkpoint. The joined-versus-semicolon suffix retrieval intervals all included zero.
+
+\topic{Scope}
+Training layout affects the measured number line. Separator choice also shifts answer preferences on some tasks. Neither finding establishes a unique thousands interpretation of the original prompts. The follow-ups reuse four fixed checkpoints and do not identify the effect of a particular training source.
 \end{document}

@@ -1,0 +1,16 @@
+spaced OLS, MLE, share, partial [ 0.61964 -0.09677  0.77078  0.1042 ]
+joined OLS, MLE, share, partial [ 0.6732  -0.18721  0.9127  -0.03025]
+prose OLS, MLE, share, partial [ 0.3513   0.00361  0.60059 -0.18255]
+Retained models and corpora 10 6 0.06748436019259114
+filtered 1 pairs, beta positive, P3 negative 14 12 11
+filtered 100 pairs, beta positive, P3 negative 12 10 10
+unfiltered 1 pairs, beta positive, P3 negative 15 14 14
+joined-spaced 300M beta pairs [0.05408 0.05502 0.1204  0.04168 0.1292 ] mean, interval [0.08008 0.02882 0.13134]
+joined-spaced 300M p3 pairs [-0.0523  -0.07756 -0.08783 -0.05634 -0.10659] mean, interval [-0.07613 -0.10407 -0.04818]
+joined-spaced 300M beta_no3 pairs [-0.06502 -0.20791 -0.05032 -0.18471  0.09516] mean, interval [-0.08256 -0.23346  0.06834]
+joined-spaced 1B beta pairs [0.13339 0.35073 0.3198 ] mean, interval [ 0.26797 -0.0241   0.56004]
+joined-spaced 1B p3 pairs [-0.07288 -0.16153 -0.14761] mean, interval [-0.12734 -0.24577 -0.00891]
+joined-spaced 1B beta_no3 pairs [-0.00756  0.1222  -0.0288 ] mean, interval [ 0.02861 -0.17444  0.23167]
+joined-semi 300M beta pairs [0.04223 0.09682 0.17145 0.03933 0.0737 ] mean, interval [0.08471 0.01768 0.15173]
+joined-semi 300M p3 pairs [-0.03404 -0.0916  -0.12135 -0.04091 -0.05899] mean, interval [-0.06938 -0.11484 -0.02391]
+joined-semi 300M beta_no3 pairs [ 0.02629 -0.0295   0.01875 -0.12194  0.07291] mean, interval [-0.0067  -0.09852  0.08512]

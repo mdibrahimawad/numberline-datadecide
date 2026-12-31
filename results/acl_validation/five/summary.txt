@@ -1,0 +1,26 @@
+Fixed public checkpoints. Intervals represent prompt variation only.
+300M_no_code | calibration True | reconstruction gates [False, False]
+1B_no_code | calibration True | reconstruction gates [False, False]
+300M_code | calibration True | reconstruction gates [False, False]
+1B_code | calibration True | reconstruction gates [False, False]
+300M | state transfer eligible False | predicted direction supported False
+  State transfer inconclusive: control checks failed.
+300M | prefix primary False | with controls False
+  reduced3: 0.136648 [95% 0.130428, 0.143024], adjusted lower 0.129607
+  R3: 0.006662 [95% -0.001162, 0.014671], adjusted lower -0.002436
+  R3_minus_R2: -0.040298 [95% -0.050625, -0.029905], adjusted lower -0.051970
+  R3_minus_R4: -0.029646 [95% -0.039004, -0.020281], adjusted lower -0.040320
+  Neutral comparison withheld: controls failed
+1B | state transfer eligible False | predicted direction supported False
+  State transfer inconclusive: control checks failed.
+1B | prefix primary False | with controls False
+  reduced3: 0.251355 [95% 0.243518, 0.258506], adjusted lower 0.242314
+  R3: 0.085198 [95% 0.076582, 0.093670], adjusted lower 0.075513
+  R3_minus_R2: -0.046726 [95% -0.054325, -0.039174], adjusted lower -0.055432
+  R3_minus_R4: 0.070547 [95% 0.061173, 0.080040], adjusted lower 0.059822
+  Neutral comparison withheld: controls failed
+transfer_replicated: False
+prefix_replicated: False
+reconstruction_replicated: False
+patch_bidirectional_all: True
+No claim of semantic understanding, exclusive mediation or training causality follows automatically.

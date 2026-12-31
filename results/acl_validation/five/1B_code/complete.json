@@ -1,0 +1,12 @@
+{
+  "model": "1B_code",
+  "revision": "c880c1565f57c13eab7e41d53fe3351be2ef38a9",
+  "seconds": 71.11194721003994,
+  "files": {
+    "states.npy": "caa35b01c41a933672c14875c312481b87746e60ca3f2a8b6bbe41cb625c3364",
+    "recon.npy": "fb341d33412105a2321f9359ee10bb9c7fcd822b293cc13f24ec2635bc0b73c1",
+    "transfer.npy": "eb98968fdebba8b1438e4f265cc5de6fbe19b20db5e125aa64fa61c50f9c43c2",
+    "patch.npy": "429b0e7eade56b2c63822819bce9170f07bfd114449d33f62f7f87186017e2a8",
+    "scores.npz": "5a23ba5472d8c988706a4f09a08aa0afeeadaf012af77b95f72db10bcabd6d18"
+  }
+}

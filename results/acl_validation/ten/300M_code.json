@@ -1,0 +1,9 @@
+{
+  "sha256": "de26fcf250f7bccf081f5b906642b2464b394433cf45e29db0fff724d070e4ee",
+  "plan": "0f17ebd9d393210312e898d319cecc959b15f4f9b36f7c30f90904e3bfd58334",
+  "model": "300M_code",
+  "revision": "4b1b42ff7c5224a077c4f5624824dd7c8bbe98d7",
+  "seconds": 50.70961856842041,
+  "peak_bytes": 1736601600,
+  "pilot_seconds": 1.913879156112671
+}

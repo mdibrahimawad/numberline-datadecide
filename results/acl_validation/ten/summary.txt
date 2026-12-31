@@ -1,0 +1,51 @@
+Plain controls passed out of 10
+300M_no_code: 1 count
+1B_no_code: 1 count
+300M_code: 1 count
+1B_code: 2 count, metres
+count/no_code/whole unresolved Holm=1
+count/no_code/suffix unresolved Holm=1
+count/code/whole unresolved Holm=1
+count/code/suffix unresolved Holm=1
+change/no_code/whole inconclusive Holm=1
+change/no_code/suffix inconclusive Holm=1
+change/code/whole inconclusive Holm=1
+change/code/suffix inconclusive Holm=1
+double/no_code/whole inconclusive Holm=1
+double/no_code/suffix inconclusive Holm=1
+double/code/whole inconclusive Holm=1
+double/code/suffix inconclusive Holm=1
+metres/no_code/whole inconclusive Holm=1
+metres/no_code/suffix inconclusive Holm=1
+metres/code/whole inconclusive Holm=1
+metres/code/suffix inconclusive Holm=1
+words/no_code/whole inconclusive Holm=1
+words/no_code/suffix inconclusive Holm=1
+words/code/whole inconclusive Holm=1
+words/code/suffix inconclusive Holm=1
+roman/no_code/whole inconclusive Holm=1
+roman/no_code/suffix inconclusive Holm=1
+roman/code/whole inconclusive Holm=1
+roman/code/suffix inconclusive Holm=1
+clock/no_code/whole inconclusive Holm=1
+clock/no_code/suffix inconclusive Holm=1
+clock/code/whole inconclusive Holm=1
+clock/code/suffix inconclusive Holm=1
+mod7/no_code/whole inconclusive Holm=1
+mod7/no_code/suffix inconclusive Holm=1
+mod7/code/whole inconclusive Holm=1
+mod7/code/suffix inconclusive Holm=1
+sort/no_code/whole inconclusive Holm=1
+sort/no_code/suffix inconclusive Holm=1
+sort/code/whole inconclusive Holm=1
+sort/code/suffix inconclusive Holm=1
+lookup/no_code/whole inconclusive Holm=1
+lookup/no_code/suffix inconclusive Holm=1
+lookup/code/whole inconclusive Holm=1
+lookup/code/suffix inconclusive Holm=1
+300M_no_code copy competent=False whole=0.0000 suffix=0.0075 echo=0.5575
+1B_no_code copy competent=True whole=0.0063 suffix=0.8438 echo=0.1150
+300M_code copy competent=True whole=0.0013 suffix=0.8237 echo=0.0362
+1B_code copy competent=True whole=0.0000 suffix=0.9912 echo=0.0075
+Exploratory B2 correspondence at both sizes {'no_code': False, 'code': False}
+No automatic semantic or training-causality conclusion. Retain all failed controls.

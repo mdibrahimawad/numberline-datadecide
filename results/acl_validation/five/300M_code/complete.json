@@ -1,0 +1,12 @@
+{
+  "model": "300M_code",
+  "revision": "4b1b42ff7c5224a077c4f5624824dd7c8bbe98d7",
+  "seconds": 26.290536063024774,
+  "files": {
+    "states.npy": "15ea9fd01a43ae5fdc8be24003cb74b17906b9cd9ba92fe63c5130dc646f854a",
+    "recon.npy": "940368b2528e6d00d6416c6812fed11b13eaf67988a36ef08b2ce62afdfdc718",
+    "transfer.npy": "fa1caab1053f6aecc272ea091880beeabda4cfbdb6a19ab46cf5528fe321f945",
+    "patch.npy": "485fd245ee6198b7ef7bedf0ae4d3f1e058269801f55311be04f921c22e425f6",
+    "scores.npz": "f1d0daa8892399f832787bf04f89892e2493680d5ea6236a4ed092df1e89318d"
+  }
+}

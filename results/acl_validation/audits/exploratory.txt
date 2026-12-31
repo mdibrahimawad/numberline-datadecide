@@ -1,0 +1,63 @@
+EXPLORATORY ONLY. Proxy slope of three-digit-specific separator response vs log10(prefix).
+frozen 300M ('ordinary', 2) mean and paired seed t interval [ 0.01771 -0.05728  0.09271] slopes [ 0.0417  0.0892 -0.0711  0.0366 -0.0079]
+frozen 300M ('ordinary', 3) mean and paired seed t interval [0.06823 0.01851 0.11795] slopes [0.1018 0.04   0.0273 0.119  0.053 ]
+frozen 300M ('ordinary', 4) mean and paired seed t interval [-0.05137 -0.09431 -0.00844] slopes [-0.0339 -0.0089 -0.0523 -0.0594 -0.1024]
+frozen 300M ('ordinary', 5) mean and paired seed t interval [-0.01605 -0.05336  0.02127] slopes [-0.0343  0.0289 -0.0423  0.0006 -0.0331]
+frozen 300M ('matched', 2) mean and paired seed t interval [ 0.00213 -0.0788   0.08305] slopes [ 0.0411  0.0676 -0.1032  0.0088 -0.0037]
+frozen 300M ('matched', 3) mean and paired seed t interval [0.07318 0.02482 0.12153] slopes [0.1268 0.0548 0.0231 0.0914 0.0699]
+frozen 300M ('matched', 4) mean and paired seed t interval [-0.03531 -0.08402  0.0134 ] slopes [-0.0366  0.0238 -0.0394 -0.0378 -0.0866]
+frozen 300M ('matched', 5) mean and paired seed t interval [-0.00792 -0.04335  0.0275 ] slopes [-0.0425  0.0286 -0.0164  0.0131 -0.0225]
+frozen 1B ('ordinary', 2) mean and paired seed t interval [ 0.02724 -0.01243  0.0669 ] slopes [ 0.0529  0.0668  0.0166 -0.0114  0.0113]
+frozen 1B ('ordinary', 3) mean and paired seed t interval [ 0.02347 -0.02819  0.07514] slopes [ 0.0413  0.0531 -0.0324 -0.0082  0.0636]
+frozen 1B ('ordinary', 4) mean and paired seed t interval [-0.04832 -0.07014 -0.0265 ] slopes [-0.0263 -0.06   -0.0352 -0.051  -0.0691]
+frozen 1B ('ordinary', 5) mean and paired seed t interval [-0.02042 -0.03656 -0.00427] slopes [ 0.0018 -0.0203 -0.0249 -0.0297 -0.0291]
+frozen 1B ('matched', 2) mean and paired seed t interval [ 0.0318  -0.00181  0.06541] slopes [0.0581 0.0591 0.0325 0.0017 0.0076]
+frozen 1B ('matched', 3) mean and paired seed t interval [ 0.01833 -0.04151  0.07817] slopes [ 0.0591  0.0324 -0.0403 -0.0244  0.0649]
+frozen 1B ('matched', 4) mean and paired seed t interval [-0.0476  -0.08165 -0.01355] slopes [-0.0305 -0.0482 -0.015  -0.0573 -0.0871]
+frozen 1B ('matched', 5) mean and paired seed t interval [-0.02152 -0.05384  0.01079] slopes [ 0.0106 -0.0087 -0.03   -0.0201 -0.0594]
+review_controls 300M ('2', 3) mean and paired seed t interval [-0.06246 -0.18218  0.05726] slopes [-0.1522  0.0313 -0.0931 -0.1467  0.0484]
+review_controls 300M ('2', 4) mean and paired seed t interval [-0.08489 -0.12668 -0.04309] slopes [-0.0643 -0.1136 -0.1269 -0.0714 -0.0483]
+review_controls 300M ('1', 3) mean and paired seed t interval [0.08903 0.03067 0.14739] slopes [0.0647 0.1315 0.0344 0.1446 0.0699]
+review_controls 300M ('1', 4) mean and paired seed t interval [-0.04335 -0.0733  -0.01339] slopes [-0.0122 -0.0585 -0.0721 -0.0475 -0.0264]
+review_controls 1B ('2', 3) mean and paired seed t interval [-0.00875 -0.23644  0.21895] slopes [-0.0984  0.2588 -0.1122  0.0979 -0.1899]
+review_controls 1B ('2', 4) mean and paired seed t interval [-0.04271 -0.10459  0.01916] slopes [-0.1048  0.0339 -0.0507 -0.0379 -0.054 ]
+review_controls 1B ('1', 3) mean and paired seed t interval [ 0.01128 -0.0485   0.07106] slopes [ 0.0734  0.0271 -0.0544  0.0248 -0.0146]
+review_controls 1B ('1', 4) mean and paired seed t interval [-0.04716 -0.0914  -0.00291] slopes [-0.0849  0.0019 -0.0644 -0.0225 -0.0658]
+300M paired beta [0.08008 0.02882 0.13134] two-sided sign-flip tail under symmetry 0.0625
+1B paired beta [ 0.26797 -0.0241   0.56004] two-sided sign-flip tail under symmetry 0.25
+max/min average gains [0.06530303 0.01106061] both positive 7 opposite signs 4 of 11
+EleutherAI/pythia-12b [ 0.0383 -0.0433]
+EleutherAI/pythia-6.9b [ 0.0933 -0.0117]
+Qwen/Qwen2.5-14B [0.0817 0.02  ]
+Qwen/Qwen2.5-32B [0.01   0.1217]
+Qwen/Qwen2.5-72B [0.0067 0.0067]
+Qwen/Qwen2.5-7B [0.0217 0.0283]
+allenai/OLMo-2-0325-32B [0.0633 0.0383]
+allenai/OLMo-2-1124-13B [0.0433 0.0333]
+allenai/OLMo-2-1124-7B [ 0.25   -0.0867]
+meta-llama/Llama-3.1-70B [ 0.0017 -0.02  ]
+meta-llama/Llama-3.1-8B [0.1083 0.035 ]
+Outer Q restricted False [-0.18599 -0.54005  0.16806] [-0.1598 -0.4581 -0.0911 -0.4496  0.2287] reversed local slopes (layer panels) 0
+Outer Q restricted True [-0.17207 -0.46274  0.1186 ] [-0.1334 -0.3858 -0.1921 -0.3508  0.2017] reversed local slopes (layer panels) 0
+Exposure arm [0.974 0.941 1.018 0.786 1.512] change in thousands
+tipping slope 0.07653960361092271 leave-one-out [0.08134785 0.08050251 0.06645572 0.08069816 0.07291741]
+Exposure mix [ 3.462 -3.133 -0.494 -2.45   1.668] change in thousands
+OLMo 7B joint change bounds -0.05833333333333335 0.2616666666666667
+Exposure vs beta SignificanceResult(statistic=0.8999999999999998, pvalue=0.03738607346849874)
+margin gains [0.39729698 0.16624258] opposite signs 5
+Within width low minus high: 300M [0.04163 0.0124  0.07086] [ 0.02871 -0.00026  0.05767]
+Within width low minus high: 1B [0.03393 0.02333 0.04453] [0.03287 0.02228 0.04347]
+Decoder base [0.46613, 0.03039, 0.00621]
+Decoder base1b [0.20703, 0.02391, 0.01309]
+Decoder ckpt:code_commajoin_s0 [0.30512, 0.02798, 0.01476]
+Decoder ckpt:code_commajoin_s1 [0.22771, 0.03354, 0.00638]
+Decoder ckpt:code_commajoin_s2 [0.18295, 0.01423, 0.00087]
+Decoder ckpt:code_semijoin_s0 [0.43581, 0.04075, 0.01584]
+Decoder ckpt:code_semijoin_s1 [0.38529, 0.04011, 0.01141]
+Decoder ckpt:code_semijoin_s2 [0.29428, 0.01661, 0.00559]
+Decoder ckpt:control_s0 [0.31613, 0.00714, 0.0032]
+Decoder ckpt:control_s1 [0.39998, 0.015, -0.00103]
+Decoder ckpt:control_s2 [0.40828, 0.00358, 0.00316]
+Decoder dd_code [0.11769, 0.0101, 0.00123]
+Decoder dd_code1b [0.10877, 0.0102, 0.00475]
+Stratified joint bounds [-0.04166667  0.26166667]

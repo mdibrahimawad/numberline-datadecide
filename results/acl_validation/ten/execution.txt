@@ -1,0 +1,84 @@
+Installing isolated dependencies
+No broken requirements found.
+2.6.0+cu124 NVIDIA GeForce RTX 4090
+----------------------------------------------------------------------
+Ran 18 tests in 1.212s
+OK
+Loading 300M_no_code
+Conservative estimate for this checkpoint in seconds 270
+Choosing templates on 24 plain development items only
+Scoring plain controls first 300M_no_code
+Eligible tasks: ['count']
+Generating original continuations and matched controls 300M_no_code
+Saved 300M_no_code
+Loading 1B_no_code
+Conservative estimate for this checkpoint in seconds 391
+Scoring plain controls first 1B_no_code
+Eligible tasks: ['count']
+Generating original continuations and matched controls 1B_no_code
+Saved 1B_no_code
+Loading 300M_code
+Conservative estimate for this checkpoint in seconds 213
+Scoring plain controls first 300M_code
+Eligible tasks: ['count']
+Generating original continuations and matched controls 300M_code
+Saved 300M_code
+Loading 1B_code
+Conservative estimate for this checkpoint in seconds 392
+Scoring plain controls first 1B_code
+Eligible tasks: ['count', 'metres']
+Generating original continuations and matched controls 1B_code
+Saved 1B_code
+Recomputing statistics and verifying archive
+Plain controls passed out of 10
+300M_no_code: 1 count
+1B_no_code: 1 count
+300M_code: 1 count
+1B_code: 2 count, metres
+count/no_code/whole unresolved Holm=1
+count/no_code/suffix unresolved Holm=1
+count/code/whole unresolved Holm=1
+count/code/suffix unresolved Holm=1
+change/no_code/whole inconclusive Holm=1
+change/no_code/suffix inconclusive Holm=1
+change/code/whole inconclusive Holm=1
+change/code/suffix inconclusive Holm=1
+double/no_code/whole inconclusive Holm=1
+double/no_code/suffix inconclusive Holm=1
+double/code/whole inconclusive Holm=1
+double/code/suffix inconclusive Holm=1
+metres/no_code/whole inconclusive Holm=1
+metres/no_code/suffix inconclusive Holm=1
+metres/code/whole inconclusive Holm=1
+metres/code/suffix inconclusive Holm=1
+words/no_code/whole inconclusive Holm=1
+words/no_code/suffix inconclusive Holm=1
+words/code/whole inconclusive Holm=1
+words/code/suffix inconclusive Holm=1
+roman/no_code/whole inconclusive Holm=1
+roman/no_code/suffix inconclusive Holm=1
+roman/code/whole inconclusive Holm=1
+roman/code/suffix inconclusive Holm=1
+clock/no_code/whole inconclusive Holm=1
+clock/no_code/suffix inconclusive Holm=1
+clock/code/whole inconclusive Holm=1
+clock/code/suffix inconclusive Holm=1
+mod7/no_code/whole inconclusive Holm=1
+mod7/no_code/suffix inconclusive Holm=1
+mod7/code/whole inconclusive Holm=1
+mod7/code/suffix inconclusive Holm=1
+sort/no_code/whole inconclusive Holm=1
+sort/no_code/suffix inconclusive Holm=1
+sort/code/whole inconclusive Holm=1
+sort/code/suffix inconclusive Holm=1
+lookup/no_code/whole inconclusive Holm=1
+lookup/no_code/suffix inconclusive Holm=1
+lookup/code/whole inconclusive Holm=1
+lookup/code/suffix inconclusive Holm=1
+300M_no_code copy competent=False whole=0.0000 suffix=0.0075 echo=0.5575
+1B_no_code copy competent=True whole=0.0063 suffix=0.8438 echo=0.1150
+300M_code copy competent=True whole=0.0013 suffix=0.8237 echo=0.0362
+1B_code copy competent=True whole=0.0000 suffix=0.9912 echo=0.0075
+Exploratory B2 correspondence at both sizes {'no_code': False, 'code': False}
+No automatic semantic or training-causality conclusion. Retain all failed controls.
+SUCCESS. Download acl-ten-results.tar.gz 2ca7fa636de36912a94af612ea18ba164553488225593e104fa5e69ef4fb7132

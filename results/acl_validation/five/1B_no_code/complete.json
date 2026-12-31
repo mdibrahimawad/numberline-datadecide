@@ -1,0 +1,12 @@
+{
+  "model": "1B_no_code",
+  "revision": "8c379d282bcac3de22c785522fe8ff38dece5f1b",
+  "seconds": 69.68806014885195,
+  "files": {
+    "states.npy": "4a44ab990d6e1aa83a2babaccdbd5e90528ad4c5fdf92823c584a038a9d71255",
+    "recon.npy": "ecf5a1f993db51a2ad0b366acc563d6f68acd09c04605095f0058c7c19d47e47",
+    "transfer.npy": "34dad9e4fc9b9bfd9f7f50b8859344a501221628c473a01c1d4c5eab075838c5",
+    "patch.npy": "2b60aa47ae576e1b9d856660a205f86dd74a3c4cd95d2678af29ffca3dd99c5d",
+    "scores.npz": "919cc3d60b3fba96c2c1e359676c71c292e261e39a414c43411e1ce95968423a"
+  }
+}

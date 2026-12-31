@@ -1,0 +1,110 @@
+{
+  "300M_no_code": {
+    "load": 33.36041756696068,
+    "states": {
+      "seconds": 0.798360557993874,
+      "rows": 128,
+      "peak_bytes": 1575288832,
+      "max_length": 21
+    },
+    "recon": {
+      "seconds": 0.5385148811619729,
+      "rows": 128,
+      "peak_bytes": 1648471552,
+      "max_length": 91
+    },
+    "transfer": {
+      "seconds": 0.9886707849800587,
+      "rows": 128,
+      "peak_bytes": 1552982528,
+      "max_length": 15
+    },
+    "patch": {
+      "seconds": 1.3863717098720372,
+      "rows": 128,
+      "peak_bytes": 1574001152,
+      "max_length": 20
+    }
+  },
+  "1B_no_code": {
+    "load": 34.75698419706896,
+    "states": {
+      "seconds": 0.19035205687396228,
+      "rows": 128,
+      "peak_bytes": 5291634688,
+      "max_length": 21
+    },
+    "recon": {
+      "seconds": 0.8044873289763927,
+      "rows": 128,
+      "peak_bytes": 5285068288,
+      "max_length": 91
+    },
+    "transfer": {
+      "seconds": 1.8139200939331204,
+      "rows": 128,
+      "peak_bytes": 5244858880,
+      "max_length": 15
+    },
+    "patch": {
+      "seconds": 2.003242598148063,
+      "rows": 128,
+      "peak_bytes": 5290895872,
+      "max_length": 20
+    }
+  },
+  "300M_code": {
+    "load": 13.895344358868897,
+    "states": {
+      "seconds": 0.13077458506450057,
+      "rows": 128,
+      "peak_bytes": 1575288832,
+      "max_length": 21
+    },
+    "recon": {
+      "seconds": 0.3604522959794849,
+      "rows": 128,
+      "peak_bytes": 1648471552,
+      "max_length": 91
+    },
+    "transfer": {
+      "seconds": 0.9659525819588453,
+      "rows": 128,
+      "peak_bytes": 1552327168,
+      "max_length": 15
+    },
+    "patch": {
+      "seconds": 1.3737095568794757,
+      "rows": 128,
+      "peak_bytes": 1573476864,
+      "max_length": 20
+    }
+  },
+  "1B_code": {
+    "load": 33.67315394221805,
+    "states": {
+      "seconds": 0.20109601691365242,
+      "rows": 128,
+      "peak_bytes": 5291634688,
+      "max_length": 21
+    },
+    "recon": {
+      "seconds": 0.8178921639919281,
+      "rows": 128,
+      "peak_bytes": 5285068288,
+      "max_length": 91
+    },
+    "transfer": {
+      "seconds": 1.8289915609639138,
+      "rows": 128,
+      "peak_bytes": 5244858880,
+      "max_length": 15
+    },
+    "patch": {
+      "seconds": 2.0336999860592186,
+      "rows": 128,
+      "peak_bytes": 5290895872,
+      "max_length": 20
+    }
+  }
+}

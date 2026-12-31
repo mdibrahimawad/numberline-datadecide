@@ -1,0 +1,39 @@
+{
+  "include_patch": true,
+  "projected_seconds": {
+    "300M_no_code": {
+      "core": 394.51194090097124,
+      "patch": 2.5994469560100697
+    },
+    "1B_no_code": {
+      "core": 299.684193033856,
+      "patch": 3.756079871527618
+    },
+    "300M_code": {
+      "core": 239.61989021801128,
+      "patch": 2.575705419149017
+    },
+    "1B_code": {
+      "core": 300.497975476399,
+      "patch": 3.813187473861035
+    }
+  },
+  "spent_at_gate": 0.24288344107468923,
+  "forecast_core": 0.35750714990627946,
+  "forecast_patch": 0.003221506096027345,
+  "package": "261223c176c0b58db68ef8c4d26e983ec8ebb33be20b921488ecbe9d3d190384",
+  "revisions": {
+    "300M_no_code": "9e3fe32a5d9d28bd67ee8cc5883f501b12520238",
+    "1B_no_code": "8c379d282bcac3de22c785522fe8ff38dece5f1b",
+    "300M_code": "4b1b42ff7c5224a077c4f5624824dd7c8bbe98d7",
+    "1B_code": "c880c1565f57c13eab7e41d53fe3351be2ef38a9"
+  },
+  "design": "d26b5c75cb1a52fc203eb6b2921d66580a963dbf339c2b3efbe956a2a708a166",
+  "batch": {
+    "states": 32,
+    "recon": 8,
+    "transfer": 4,
+    "patch": 8
+  },
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

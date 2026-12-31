@@ -1,0 +1,9 @@
+{
+  "sha256": "f40d89f253c4342c4b2389fde4a7779762abb6d077563dbd03570d5a8bd7714b",
+  "plan": "0f17ebd9d393210312e898d319cecc959b15f4f9b36f7c30f90904e3bfd58334",
+  "model": "1B_code",
+  "revision": "c880c1565f57c13eab7e41d53fe3351be2ef38a9",
+  "seconds": 146.13872718811035,
+  "peak_bytes": 5613715456,
+  "pilot_seconds": 4.54905366897583
+}
