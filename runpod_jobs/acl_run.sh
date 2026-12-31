@@ -7,6 +7,7 @@ case "$stage" in
   pilot|full) ;;
   *) echo "Usage: bash runpod_jobs/acl_run.sh pilot|full"; exit 2 ;;
 esac
+export HF_HUB_ENABLE_HF_TRANSFER=0
 export HF_HOME="$PWD/.hf" OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2 OMP_NUM_THREADS=2
 export PYTHONUNBUFFERED=1 HF_HUB_DOWNLOAD_TIMEOUT=180
 test -s frozen/manifest.json && test -s frozen/inputs.jsonl.gz || { echo "Missing frozen inputs"; exit 1; }

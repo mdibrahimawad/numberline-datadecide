@@ -5,7 +5,7 @@ For speed use one dedicated on-demand pod with two RTX 4090s (24 GB each), 64 GB
 Upload acl-runpod-fast.tar.gz to /workspace using JupyterLab. In a fresh terminal run
 
 ~~~bash
-cd /workspace && tar xzf acl-runpod-fast.tar.gz && cd acl-runpod && bash runpod_jobs/acl_run.sh pilot
+cd /workspace && tar --no-same-owner -xzf acl-runpod-fast.tar.gz && cd acl-runpod && bash runpod_jobs/acl_run.sh pilot
 ~~~
 
 Keep the terminal open. The script creates an isolated environment, loads four pinned public checkpoints in pairs and discards the pilot representations. Send the timing lines for review. If either pilot fails, save the error and stop before retrying. A .started file prevents an accidental repeat. Never overwrite an existing run directory. The code does not manage the pod lifecycle.
