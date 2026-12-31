@@ -130,7 +130,7 @@ def gate(root, sizes, stage, batch, digest, budget, hourly):
     return pending
 
 
-def execute(worker, stage: str, folder: str, budget: float, hourly: float, batch: int = 32):
+def execute(worker, stage: str, folder: str, budget: float, hourly: float, batch: int = 32, only=None):
     from src.acl_validation import parsing as p
     if stage not in LIMITS or not 1 <= batch <= 128:
         raise ValueError("Select pilot or full with batch 1..128")
@@ -141,7 +141,12 @@ def execute(worker, stage: str, folder: str, budget: float, hourly: float, batch
     if digest != manifest["inputs_sha256"] or hashes() != manifest["source"]:
         raise ValueError("Changed inputs or code. Freeze a fresh directory.")
     pending = gate(root, p.REVISIONS, stage, batch, digest, budget, hourly)
+    # Validate both pilots before selecting work for this device.
+    if only is not None and only not in p.REVISIONS:
+        raise ValueError(f"Unknown size {only}")
     for size in pending:
+        if only is not None and size != only:
+            continue
         out = root/f"{stage}_{size}.json"
         lock = out.with_suffix(".started")
         lock.touch(exist_ok=False)

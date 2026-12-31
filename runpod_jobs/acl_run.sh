@@ -19,8 +19,21 @@ if [[ "$stage" == pilot ]]; then
   timeout 1800 .venv/bin/python -m pip install --no-cache-dir -r runpod_jobs/acl_requirements.txt
 fi
 .venv/bin/python -c 'import torch, hf_olmo, sklearn; assert torch.cuda.is_available(), "No GPU"; print(torch.cuda.get_device_name(0))'
-# Reserve at a conservative upper rate of $2/hour. Use only at or below it.
-.venv/bin/python -m runpod_jobs.acl_parsing "$stage" --hourly 2 --budget 30
+# Each process owns one size. Both still check the entire campaign.
+devices=$(.venv/bin/python -c 'import torch; print(torch.cuda.device_count())')
+run_size() {
+  .venv/bin/python -m runpod_jobs.acl_parsing "$stage" --hourly 4 --budget 30 "$@"
+}
+if (( devices >= 2 )); then
+  run_size --only 300M & small=$!
+  run_size --only 1B & large=$!
+  status=0
+  wait "$small" || status=1
+  wait "$large" || status=1
+  if (( status )); then echo "Worker failed. Check both logs. Pod is still billing."; exit 1; fi
+else
+  run_size
+fi
 if [[ "$stage" == pilot ]]; then
   echo "Pilot complete. Full run has NOT started. Send the timings for review."
 else

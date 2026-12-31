@@ -75,3 +75,35 @@ class ParsingTests(unittest.TestCase):
         metrics = p.calibration(y+3, y)
         self.assertAlmostEqual(metrics["corr_squared"], 1)
         self.assertAlmostEqual(metrics["r_squared"], -3.5)
+
+    def test_parallel_sizes(self):
+        import gzip
+        import json
+        import tempfile
+        from pathlib import Path
+        from concurrent.futures import ThreadPoolExecutor
+        from src.acl_validation.acquire import execute, hashes
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            raw = b"test"
+            (root/"inputs.jsonl.gz").write_bytes(gzip.compress(raw))
+            (root/"manifest.json").write_text(json.dumps(dict(
+                inputs_sha256=p.fingerprint(raw), source=hashes())))
+            seen = []
+            def launch(stage, size):
+                def worker(actual, packed, digest, batch):
+                    self.assertEqual(size, actual)
+                    seen.append((stage, actual))
+                    timing = dict(load_s=1, execute_s=1, rows=1024)
+                    return json.dumps(dict(size=size, pilot=stage=="pilot", batch=batch,
+                        sha256=digest, seconds=dict(code=timing, no_code=timing))), b"test"
+                execute(worker, stage, folder, 30, 4, only=size)
+            launch("pilot","300M")
+            with self.assertRaisesRegex(ValueError, "both pilots"):
+                launch("full","300M")
+            launch("pilot","1B")
+            with ThreadPoolExecutor(2) as pool:
+                list(pool.map(lambda size: launch("full",size), ("300M","1B")))
+            launch("full","300M")
+            self.assertCountEqual(seen, [(stage,size) for stage in ("pilot","full")
+                                        for size in ("300M","1B")])

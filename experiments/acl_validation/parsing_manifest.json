@@ -39,7 +39,7 @@
   "followup": "1B",
   "utc": "2026-12-31T13:54:03.045384+00:00",
   "source": {
-    "acquire.py": "6da9799522e5b404452089c2ecb93b6d5591663ea9a6494617e98cc98f59f9ed",
+    "acquire.py": "656b92043a0ff792da2f60d2aa4bfaeda91b406d1e6a820728245be39ea34f76",
     "parsing.py": "90c035922ab2bd822f719ba490750a646dd9f11af6d93a7a08d319fb225c38a9",
     "beta_fine.py": "2f247bd2167133ae7aa607c29c845169ef8ab51a454d0d7fd247c39e66aab50f"
   }
