@@ -1,0 +1,82 @@
+subset,metric,dropped,n,pearson,spearman
+included,beta,,6,0.06748436019259116,0.2571428571428572
+included,beta,AmberDatasets,5,0.10029395814145994,0.09999999999999999
+included,beta,Dolma v1.5 (OLMo-7B),5,0.39741423979558665,0.49999999999999994
+included,beta,Falcon RefinedWeb,5,0.047039582545008216,0.09999999999999999
+included,beta,K2Datasets,5,-0.04059895671267546,0.49999999999999994
+included,beta,LLM-JP Corpus v3,5,-0.023007553110483414,0.09999999999999999
+included,beta,RedPajama-Data-1T,5,0.20934154857916476,0.09999999999999999
+included,beta_median,,6,0.22652784518040273,0.14285714285714288
+included,beta_median,AmberDatasets,5,0.15434234782837505,-0.19999999999999998
+included,beta_median,Dolma v1.5 (OLMo-7B),5,0.2914458153527671,0.3
+included,beta_median,Falcon RefinedWeb,5,0.21709891985817392,0.0
+included,beta_median,K2Datasets,5,0.518486811879202,0.6
+included,beta_median,LLM-JP Corpus v3,5,0.018511960665056584,0.0
+included,beta_median,RedPajama-Data-1T,5,0.2201073568945291,0.09999999999999999
+included,beta_geometric,,6,0.19637472716205406,0.028571428571428574
+included,beta_geometric,AmberDatasets,5,0.15918384911701783,0.09999999999999999
+included,beta_geometric,Dolma v1.5 (OLMo-7B),5,0.23692045566016837,0.09999999999999999
+included,beta_geometric,Falcon RefinedWeb,5,0.17877785677896174,-0.19999999999999998
+included,beta_geometric,K2Datasets,5,0.47752313537291874,0.49999999999999994
+included,beta_geometric,LLM-JP Corpus v3,5,-0.021724815986777286,-0.19999999999999998
+included,beta_geometric,RedPajama-Data-1T,5,0.20046963423508843,-0.19999999999999998
+training_stage_pass,beta,,8,-0.005899068470319892,0.38095238095238104
+training_stage_pass,beta,AmberDatasets,7,-0.006354925296640605,0.28571428571428575
+training_stage_pass,beta,CrystalCoderDatasets,7,-0.03318200247292997,0.42857142857142866
+training_stage_pass,beta,Dolma v1.5 (OLMo-7B),7,0.0483438750076043,0.5714285714285715
+training_stage_pass,beta,Falcon RefinedWeb,7,-0.03950258746119459,0.3571428571428572
+training_stage_pass,beta,K2Datasets,7,-0.061833107326623206,0.5
+training_stage_pass,beta,LLM-JP Corpus v3,7,-0.07683390820262881,0.28571428571428575
+training_stage_pass,beta,RedPajama-Data-1T,7,0.5461228675841125,0.3571428571428572
+training_stage_pass,beta,Stack v1.2,7,0.09477574877381635,0.1785714285714286
+training_stage_pass,beta_median,,8,0.4664295921606339,0.4285714285714286
+training_stage_pass,beta_median,AmberDatasets,7,0.5135677963025637,0.25
+training_stage_pass,beta_median,CrystalCoderDatasets,7,0.5419916185339624,0.5357142857142858
+training_stage_pass,beta_median,Dolma v1.5 (OLMo-7B),7,0.5135948232823918,0.5357142857142858
+training_stage_pass,beta_median,Falcon RefinedWeb,7,0.4694816325540393,0.5
+training_stage_pass,beta_median,K2Datasets,7,0.5976281644474406,0.642857142857143
+training_stage_pass,beta_median,LLM-JP Corpus v3,7,0.37099887287882505,0.3571428571428572
+training_stage_pass,beta_median,RedPajama-Data-1T,7,0.4625355733257908,0.42857142857142866
+training_stage_pass,beta_median,Stack v1.2,7,0.14128031706982724,0.14285714285714288
+training_stage_pass,beta_geometric,,8,0.4893077796108679,0.2142857142857143
+training_stage_pass,beta_geometric,AmberDatasets,7,0.5014897243728734,0.14285714285714288
+training_stage_pass,beta_geometric,CrystalCoderDatasets,7,0.5320498449947265,0.3214285714285715
+training_stage_pass,beta_geometric,Dolma v1.5 (OLMo-7B),7,0.5141927999366138,0.28571428571428575
+training_stage_pass,beta_geometric,Falcon RefinedWeb,7,0.5088038883175827,0.21428571428571433
+training_stage_pass,beta_geometric,K2Datasets,7,0.6845957957079649,0.5714285714285715
+training_stage_pass,beta_geometric,LLM-JP Corpus v3,7,0.39721756733769215,0.10714285714285716
+training_stage_pass,beta_geometric,RedPajama-Data-1T,7,0.5000825445415538,0.21428571428571433
+training_stage_pass,beta_geometric,Stack v1.2,7,0.15689459419028592,-0.1785714285714286
+all,beta,,10,0.09678005233419797,0.38181818181818183
+all,beta,AmberDatasets,9,0.10448931209752482,0.26666666666666666
+all,beta,CrystalCoderDatasets,9,0.09001918070741434,0.41666666666666663
+all,beta,Dolma v1.5 (OLMo-7B),9,0.1500485324541734,0.5
+all,beta,Falcon RefinedWeb,9,0.0923256932826018,0.45
+all,beta,K2Datasets,9,0.07812327543484639,0.4666666666666666
+all,beta,LLM-JP Corpus v3,9,0.0703313952826421,0.39999999999999997
+all,beta,OLMo-3 complete training mixture,9,0.07770858131250152,0.4666666666666666
+all,beta,RedPajama-Data-1T,9,0.5271050579403106,0.3
+all,beta,SlimPajama-627B,9,0.03093795171818711,0.2833333333333333
+all,beta,Stack v1.2,9,0.19620073257488665,0.19999999999999998
+all,beta_median,,10,0.5536456182816347,0.5030303030303029
+all,beta_median,AmberDatasets,9,0.5755989133287336,0.3666666666666667
+all,beta_median,CrystalCoderDatasets,9,0.6001459466742641,0.5333333333333333
+all,beta_median,Dolma v1.5 (OLMo-7B),9,0.58946893047261,0.5166666666666667
+all,beta_median,Falcon RefinedWeb,9,0.6131140959251881,0.6333333333333333
+all,beta_median,K2Datasets,9,0.6399646131557514,0.6666666666666667
+all,beta_median,LLM-JP Corpus v3,9,0.5458598148578924,0.5333333333333333
+all,beta_median,OLMo-3 complete training mixture,9,0.5334846533018522,0.5
+all,beta_median,RedPajama-Data-1T,9,0.5562762337588585,0.4666666666666666
+all,beta_median,SlimPajama-627B,9,0.5040621872007929,0.45
+all,beta_median,Stack v1.2,9,0.3055056214284562,0.31666666666666665
+all,beta_geometric,,10,0.49306438102691413,0.29696969696969694
+all,beta_geometric,AmberDatasets,9,0.48764185054452774,0.21666666666666667
+all,beta_geometric,CrystalCoderDatasets,9,0.5109954829080069,0.33333333333333337
+all,beta_geometric,Dolma v1.5 (OLMo-7B),9,0.5156941709695642,0.3666666666666667
+all,beta_geometric,Falcon RefinedWeb,9,0.5752915213783674,0.38333333333333336
+all,beta_geometric,K2Datasets,9,0.6007873417124311,0.5333333333333333
+all,beta_geometric,LLM-JP Corpus v3,9,0.4900132257804348,0.3
+all,beta_geometric,OLMo-3 complete training mixture,9,0.538541842480073,0.35
+all,beta_geometric,RedPajama-Data-1T,9,0.4927928585108893,0.25
+all,beta_geometric,SlimPajama-627B,9,0.43038647102556643,0.16666666666666669
+all,beta_geometric,Stack v1.2,9,0.20903692501880863,0.03333333333333333
