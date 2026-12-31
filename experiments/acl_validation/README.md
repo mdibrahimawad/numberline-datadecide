@@ -68,3 +68,5 @@ Training endpoints are recomputed from archived PCs. Trajectories at other times
 A grid search exposed competing minima that a single bounded search missed. The corrected solver compares separated interior peaks and endpoints. Of 5,445 six-band layer fits, one changed materially (StarCoderBase 7B, seed 45, layer 28). A dense independent scan favors log β of −6 over +6. The model median and all headline six-band comparisons are unchanged. The outer-only sensitivity for RedPajama INCITE Base 3B and six leave-band rows changed. Omitting band 8 now gives mean excess difference −.1166 for 300M joined versus spaced. Keep the individual reversal visible.
 
 The two filtered 1B default recipe archives repeat the matched analysis arrays. Their per-band attempt counts can be found under the same recipe names in geometry/counts.csv. Do not count them twice. All nine shared E18/E20 arm and seed combinations have matching sampled data statistics. Treat E20 as a technical rerun with additional prompts.
+
+See [causal audit and new paired prompt comparisons](CAUSAL_AUDIT.md) for the scope of the training claim.
