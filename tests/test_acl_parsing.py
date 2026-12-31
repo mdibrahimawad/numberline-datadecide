@@ -32,6 +32,8 @@ class ParsingTests(unittest.TestCase):
         zero = {panel: {"R": np.zeros((3, 4, 2))} for panel in p.PANELS}
         out = p.contrasts({"no_code": [r]*5, "code": [zero]*5})
         self.assertEqual(out["matched"]["B_difference"]["mean"], 3)
+        self.assertTrue(out["matched"]["middle_dominates"])
+        np.testing.assert_allclose(out["matched"]["T_by_length"], [[0,2,0]]*5)
         with self.assertRaises(ValueError):
             p.interval([0, 1])
 
@@ -48,12 +50,7 @@ class ParsingTests(unittest.TestCase):
         import json
         import tempfile
         from pathlib import Path
-        try:
-            from modal_app.acl_parsing import gate
-        except ModuleNotFoundError as exc:
-            if exc.name == 'modal':
-                self.skipTest("Modal SDK absent")
-            raise
+        from src.acl_validation.acquire import gate
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             sizes = ["300M", "1B"]

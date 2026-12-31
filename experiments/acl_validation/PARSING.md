@@ -14,7 +14,13 @@ For each seed and layer 5–11, train a standardized log10 n ridge probe on 600 
 
 Average predictions over layers, subtract log10 n and average within each band and then equally within target length. For each prefix width k, D(k) is the comma-minus-semicolon difference in three-digit residual minus half the sum of the two- and four-digit residuals. True log values cancel. J(k) = D(k) − D(k+1). B = J(3) − (J(2)+J(4))/2. Primary is matched B(no dedicated code) − B(code) at 300M. Identical follow-up at 1B. Require positive primary difference with lower two-sided 95% t bound above zero, positive B without dedicated code and a three-digit-driven change at k=3. Inspect both flanks and leave-one-out signs. Apply the same criteria at 1B for a two-size statement. Report ordinary B and original T (between-model J(3) difference) as sensitivities. Five independent prompt/probe sets support only conditional intervals. Preserve all contrary results.
 
-## Execution
+The independent preflight found that all 500 two-digit and all 500 three-digit target slots are single tokens, while 454 of 500 four-digit targets split. Roughly 65–68% of validation target occurrences repeat a training numeral. Validation tests new contexts. Before inference we define a three-digit-driven change by decomposing T into signed contributions of target lengths 2, 3 and 4 using weights −.5, 1 and −.5. The mean middle contribution must exceed the sum of the absolute means of the other two. Report all components, including failures. This checks which target lengths produce the central jump. It does not identify semantics.
+
+## Execution on RunPod
+
+Use the [RunPod guide](RUNPOD.md) for the current run. Both launchers call the same worker. The input SHA remains unchanged after the independent audit.
+
+## Alternative Modal execution
 
 Local freeze uses NumPy, Modal SDK 1.7.1 and tokenizers 0.21.4. Add `--tokenizer PATH` for a local tokenizer.json. Compare the resulting uncompressed input hash with parsing_manifest.json before proceeding.
 

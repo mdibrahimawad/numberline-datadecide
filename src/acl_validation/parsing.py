@@ -198,7 +198,13 @@ def contrasts(arms):
         no, yes = (np.array([s[panel]["R"] for s in arms[a]]) for a in ("no_code", "code"))
         # R is already averaged over bands within each target length.
         x, y = (components(z.repeat(2, axis=1)) for z in (no, yes))
-        out[panel] = dict(B_difference=interval(x["B"]-y["B"]), T=interval(x["H"]-y["H"]),
+        change = (no-yes)[..., 0] - (no-yes)[..., 1]
+        parts = (change[:, :, 1]-change[:, :, 2]) * np.array([-.5, 1., -.5])
+        np.testing.assert_allclose(parts.sum(1), x["H"]-y["H"], atol=1e-10)
+        low, mid, high = parts.mean(0)
+        out[panel] = dict(T_by_length=parts.tolist(),
+                          middle_dominates=bool(mid > abs(low)+abs(high)),
+                          B_difference=interval(x["B"]-y["B"]), T=interval(x["H"]-y["H"]),
                           B_no_code=interval(x["B"]), B_code=interval(y["B"]))
     return out
 
