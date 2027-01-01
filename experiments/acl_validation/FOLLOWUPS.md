@@ -12,7 +12,7 @@
 | Five follow-ups | Prefix value, calibration, reconstruction, activation patching and transfer | [Protocol](FIVE.md) and [all estimates](../../results/acl_validation/five/report.json) |
 | Final evaluation | Counting, change, doubling, units, words, Roman numerals, duration, modulo, ordering, lookup, free copying and state matching | [Protocol](TEN.md), [screens](../../results/acl_validation/ten/controls.csv) and [all estimates](../../results/acl_validation/ten/report.json) |
 | A1–A6 | Training, sensitivity, prediction, calibration, generalization and behavior | [Review](../../results/acl_validation/audits/) |
-| H1 | Equal-dose StarCoder versus StackExchange substitution | [Protocol](SOURCE.md). Separate HPC study, no verified output supplied. |
+| H1 | Equal-dose StarCoder versus StackExchange substitution | [Protocol](SOURCE.md). [HPC results](../../results/acl_validation/sources/) verified. The direct comparison remains inconclusive. |
 
 Use reduced for the recipe without dedicated StarCoder and StackExchange and full for the recipe including both. The four models are fixed public checkpoints, shared across tests. These comparisons cannot isolate the effect of either source. The manuscript is an earlier draft.
 

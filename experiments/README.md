@@ -13,7 +13,7 @@ For the submission use the [ACL claim guide](../README.md) and [validated method
 | [E19 formatting and mechanism](E18_code_causes/PREREG_E19.md) | Plan filed under E18, [outputs](../results/e19/) and [continuation records](../results/e18/b/) |
 | [Truth topology](../truth_topology/REPORT.md) | Separate pilot |
 | [Public prefix test](acl_validation/PARSING.md) and [controls](acl_validation/EXTRA_CONTROLS.md) | [Both completed and checked](../results/acl_validation/runpod/) |
-| [Semantic](acl_validation/SEMANTIC.md) and [source intervention](acl_validation/SOURCE.md) | [Semantic controls failed](../results/acl_validation/semantic/). HPC in progress as reported on 31 December 2026. |
+| [Semantic](acl_validation/SEMANTIC.md) and [source intervention](acl_validation/SOURCE.md) | [Semantic controls failed](../results/acl_validation/semantic/). [HPC source comparison](../results/acl_validation/sources/) complete and inconclusive. |
 
 ## Original project catalog
 
