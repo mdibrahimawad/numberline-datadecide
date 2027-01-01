@@ -26,6 +26,9 @@
 | Does the model use the concatenated value? | [Ten tasks and free generation](results/acl_validation/ten/) | Counting preferences shifted with spacing, yet the suffix remained dominant. No repeated semantic claim passed. |
 | How stable are the training and behavior claims? | [Six retrospective checks](results/acl_validation/audits/) | Separate the 17/23 joint geometry count from the 19/23 marginal counts. Report all 11 behavior models. |
 | Can StarCoder be separated from StackExchange? | [Four-arm HPC test](experiments/acl_validation/SOURCE.md) · [sampling](experiments/acl_validation/SOURCE_DATA.md) | [20 runs verified](results/acl_validation/sources/). The primary difference in β was +.02585 [−.01190, .06360]. Source attribution remains inconclusive. |
+| Do geometry edits shift copying toward higher numbers? | [Problem 3](results/acl_validation/next/) | Geometry moved at all four checkpoints. The predicted direction failed at all four. |
+| Does restoring early suffix states recover counting preferences? | [Problem 4](results/acl_validation/next/) | Three checkpoints passed. The 1B code exception prevents a four-checkpoint replication claim. |
+| Does spacing transfer to max/min comparisons? | [Problem 6](results/acl_validation/next/) | None of 16 strata met the plain competence rule. The formatting effect remains unestimated. |
 
 ## One measurement convention
 

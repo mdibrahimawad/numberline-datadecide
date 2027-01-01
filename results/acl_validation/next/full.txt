@@ -1,0 +1,24 @@
+300M_no_code warp 29.15 seconds 1.53 GiB
+joint_rule_failed {'calibration': True, 'copying': True, 'direction': False, 'dose': True, 'geometry': True, 'letter_retention': True, 'letters': True, 'panel_calibration': True, 'small_edit': True}
+300M_no_code ordering 1.33 seconds 1.53 GiB
+{'3-max': {'accuracy': {'plain': [0.625, 0.6510416666666666]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 3.472294346096783e-07}, 'n': 192}, '3-min': {'accuracy': {'plain': [0.359375, 0.375]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 4.894045531447336e-07}, 'n': 192}, '4-max': {'accuracy': {'plain': [0.2604166666666667, 0.71875]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 1.1958614849389973e-06}, 'n': 192}, '4-min': {'accuracy': {'plain': [0.6510416666666666, 0.3854166666666667]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 2.3037988154539935e-06}, 'n': 192}}
+300M_no_code mechanism 18.38 seconds 1.64 GiB
+{'accuracy': [0.9833333333333333, 1.0], 'eligible': True, 'mean_mass': [0.011250978073902898, 0.01798526957135231, 0.07861475558563709], 'unsaturated': [1.0, 0.9833333333333333, 0.8416666666666667]} None True
+300M_code warp 28.24 seconds 1.53 GiB
+joint_rule_failed {'calibration': True, 'copying': True, 'direction': False, 'dose': True, 'geometry': True, 'letter_retention': True, 'letters': True, 'panel_calibration': True, 'small_edit': True}
+300M_code ordering 1.35 seconds 1.53 GiB
+{'3-max': {'accuracy': {'plain': [0.5677083333333334, 0.7708333333333334]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 1.1462430179254534e-06}, 'n': 192}, '3-min': {'accuracy': {'plain': [0.40625, 0.22395833333333334]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 1.0084728203411646e-06}, 'n': 192}, '4-max': {'accuracy': {'plain': [0.2552083333333333, 0.6510416666666666]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 3.6137364741944866e-06}, 'n': 192}, '4-min': {'accuracy': {'plain': [0.7552083333333334, 0.359375]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 3.0409701775329695e-06}, 'n': 192}}
+300M_code mechanism 18.2 seconds 1.64 GiB
+{'accuracy': [1.0, 1.0], 'eligible': True, 'mean_mass': [0.004412670544773383, 0.010108177071680654, 0.0450352388422892], 'unsaturated': [0.9916666666666667, 1.0, 0.9083333333333333]} None True
+1B_code warp 50.7 seconds 4.97 GiB
+joint_rule_failed {'calibration': True, 'copying': True, 'direction': False, 'dose': False, 'geometry': True, 'letter_retention': True, 'letters': True, 'panel_calibration': True, 'small_edit': True}
+1B_code ordering 2.7 seconds 4.91 GiB
+{'3-max': {'accuracy': {'plain': [0.7447916666666666, 0.578125]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 1.6762739965594964e-06}, 'n': 192}, '3-min': {'accuracy': {'plain': [0.20833333333333334, 0.5]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 5.970057017231675e-06}, 'n': 192}, '4-max': {'accuracy': {'plain': [0.609375, 0.375]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 6.336836537717493e-06}, 'n': 192}, '4-min': {'accuracy': {'plain': [0.3125, 0.6875]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 1.6454495018047425e-05}, 'n': 192}}
+1B_code mechanism 20.12 seconds 5.04 GiB
+{'accuracy': [1.0, 1.0], 'eligible': True, 'mean_mass': [0.030783265446854745, 0.05882849068013961, 0.11987094462315229], 'unsaturated': [0.9833333333333333, 0.975, 0.75]} residual joint rule failed False
+1B_no_code warp 50.43 seconds 4.97 GiB
+joint_rule_failed {'calibration': True, 'copying': True, 'direction': False, 'dose': True, 'geometry': True, 'letter_retention': True, 'letters': True, 'panel_calibration': True, 'small_edit': True}
+1B_no_code ordering 2.71 seconds 4.91 GiB
+{'3-max': {'accuracy': {'plain': [0.4479166666666667, 0.4739583333333333]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 0.0002816944977643639}, 'n': 192}, '3-min': {'accuracy': {'plain': [0.7708333333333334, 0.390625]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 0.00015343705747192728}, 'n': 192}, '4-max': {'accuracy': {'plain': [0.71875, 0.34375]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 0.00033010320878689635}, 'n': 192}, '4-min': {'accuracy': {'plain': [0.53125, 0.5208333333333334]}, 'adjusted_sign_p': 1.0, 'eligible': False, 'mean_mass': {'plain': 0.00020012216847882538}, 'n': 192}}
+1B_no_code mechanism 54.93 seconds 5.07 GiB
+{'accuracy': [1.0, 1.0], 'eligible': True, 'mean_mass': [0.08946853623397813, 0.06736866531796334, 0.2142460666094029], 'unsaturated': [0.9916666666666667, 1.0, 0.6083333333333333]} None True

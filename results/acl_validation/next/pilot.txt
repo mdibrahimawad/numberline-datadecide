@@ -1,0 +1,12 @@
+300M_no_code warp 1.61 seconds 1.5 GiB
+300M_no_code ordering 0.09 seconds 1.53 GiB
+300M_no_code mechanism 1.99 seconds 1.64 GiB
+300M_code warp 0.84 seconds 1.5 GiB
+300M_code ordering 0.09 seconds 1.53 GiB
+300M_code mechanism 1.85 seconds 1.64 GiB
+1B_code warp 1.44 seconds 4.89 GiB
+1B_code ordering 0.17 seconds 4.91 GiB
+1B_code mechanism 5.45 seconds 5.07 GiB
+1B_no_code warp 1.46 seconds 4.89 GiB
+1B_no_code ordering 0.17 seconds 4.91 GiB
+1B_no_code mechanism 5.45 seconds 5.07 GiB

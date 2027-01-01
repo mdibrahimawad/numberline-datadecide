@@ -1,5 +1,7 @@
 # Number-line experiments and audit • January 2027
 
+**Results update.** The [full evaluation and replay](../results/acl_validation/next/) and [H1 study](../results/acl_validation/sources/) are complete. The planning notes below describe the earlier audit checkpoint.
+
 Research checkpoint based on `ca1b916` on `acl-2027-final`. This is an interim audit. No manuscript files, historical outputs or HPC configuration were changed. No H1 output was supplied or inferred. No paid jobs ran.
 
 ## Decision map

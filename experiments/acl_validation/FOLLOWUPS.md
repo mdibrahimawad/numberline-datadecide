@@ -1,5 +1,7 @@
 # ACL follow-ups · results and reproduction
 
+[Final RunPod results and replay](../../results/acl_validation/next/) · [H1 source results](../../results/acl_validation/sources/). These supersede earlier pending statuses.
+
 [Five-study batch](../../results/acl_validation/five/) · [Ten tasks and B1–B2](../../results/acl_validation/ten/) · [Six audits](../../results/acl_validation/audits/) · [Five-page evidence record](../../paper/acl/validated/evidence.pdf)
 
 ## Evidence in order
