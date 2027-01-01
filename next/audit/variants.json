@@ -1,0 +1,67 @@
+{
+  "b2_changed": {
+    "control_s0": [
+      0.3924040565040271,
+      0.38488145002999596
+    ],
+    "code_s0": [
+      0.5037735205274824,
+      0.5324178699930943
+    ],
+    "code_resample_s0": [
+      0.6670252593524435,
+      0.6895107861111206
+    ],
+    "text_shuffle_s0": [
+      0.4803411891548963,
+      0.4837673979858735
+    ]
+  },
+  "historical_then_later": [
+    {
+      "e_code": 0.1054459583258825,
+      "alpha_test": {
+        "rho_ols": 0.23636363636363633,
+        "p_ols": 0.5108853175152002,
+        "rho_mle": 0.23636363636363633,
+        "p_mle": 0.5108853175152002,
+        "text_codemix_reproduces": false,
+        "alpha_explains": false
+      }
+    },
+    {
+      "e_code": 0.12352943629570401,
+      "alpha_test": {
+        "rho_ols": 0.24848484848484845,
+        "p_ols": 0.48877630451924314,
+        "rho_mle": 0.22424242424242422,
+        "p_mle": 0.5334005612725947,
+        "text_codemix_reproduces": false,
+        "alpha_explains": false
+      }
+    }
+  ],
+  "layer_count": 3723,
+  "fit_differences": [
+    {
+      "path": "aaai_stage/results_rebuttal/paper/fine/bigcode_starcoderbase-7b/arrays.npz",
+      "seed": "45",
+      "layer": "28",
+      "beta": "0.0024787521766663585",
+      "original_beta": "403.4261914314",
+      "r2": "0.3137623549874049",
+      "beta_means": [
+        1.6811488514601802,
+        1.4531945195441869,
+        1.6539397098681912
+      ],
+      "beta_median": 1.6539397098681912,
+      "original_beta_means": [
+        25.411955479649755,
+        1.4531945195447153,
+        1.65393970986851
+      ],
+      "original_beta_median": 1.65393970986851
+    }
+  ]
+}

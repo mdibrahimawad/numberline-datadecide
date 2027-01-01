@@ -27,3 +27,17 @@ def test_analysis_reproduces_committed_verdicts():
     assert res["alpha_test"]["alpha_explains"] is False
     assert res["e_code"] == pytest.approx(0.1055, abs=1e-3)
     json.dumps(res)  # the saved file must be plain JSON
+
+
+def test_e18_archive_and_later_inputs_are_distinct():
+    original = json.loads((b2.RES / "b2_final.json").read_text())
+    replay = b2.analyse()
+    later = b2.analyse(json.loads((b2.RES / "b_report.json").read_text()))
+    for name, row in original["arms"].items():
+        for key in ("e_eq", "d_alpha_ols", "d_alpha_mle"):
+            assert replay["arms"][name][key] == pytest.approx(row[key], abs=1e-12, rel=0)
+        assert replay["arms"][name]["verdict"] == later["arms"][name]["verdict"] == row["verdict"]
+    assert later["alpha_test"]["rho_ols"] == pytest.approx(0.24848484848484845)
+    assert later["e_code"] != pytest.approx(original["e_code"])
+    for seed, value in enumerate(original["control_beta_eq"]):
+        assert replay["control_trajectory"][f"s{seed}"][-1] == value

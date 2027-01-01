@@ -1,6 +1,8 @@
 """E18 Stage B2: final analysis of the 9 data arms x 2 seeds (plus the pilot's code and control runs).
 
-Reads only committed results (results/e18/b_report.json, results/e18/b/data_*.json), so it runs on a laptop:
+Default replay uses the historical E18 report and its four differing seed-zero sidecars.
+Other sidecars were unchanged at consolidation. Pass the later report explicitly
+to analyse(report) to use current-path sidecars for a separate sensitivity check.
 
     python -m src.e18_b2_analysis            # -> results/e18/b2_final.json + results/e18/figures/fig_b2_*.png
 
@@ -55,17 +57,30 @@ def _final(run: dict, fmt: str) -> float:
 def analyse(report: dict | None = None) -> dict:
     from scipy.stats import spearmanr
 
-    report = report or json.loads((RES / "b_report.json").read_text())
+    historical = report is None
+    archive = ROOT / "archive/branch-variants/E18/results/e18"
+    if historical:
+        import hashlib
+        raw = (archive / "b_report.json").read_bytes()
+        if hashlib.sha256(raw).hexdigest() != "eaf247ba726816c521601643b9653c1adf00be62f0f713c6f815a8f8197e7e16":
+            raise ValueError("Historical E18 B2 report changed")
+        report = json.loads(raw)
+
+    def mixture(arm, seed):
+        changed = seed == 0 and arm in {"control", "code", "code_resample", "text_shuffle"}
+        folder = archive if historical and changed else RES
+        return json.loads((folder / "b" / f"data_{arm}_s{seed}.json").read_text())["alpha_mix"]
+
     runs = report["runs"]
     ctrl = {s: runs[f"control_s{s}"] for s in SEEDS}
-    alpha = {s: json.loads((RES / "b" / f"data_control_s{s}.json").read_text())["alpha_mix"] for s in SEEDS}
+    alpha = {s: mixture("control", s) for s in SEEDS}
     rows = {}
     for arm in ARMS:
         e_eq = [_final(runs[f"{arm}_s{s}"], "eq") - _final(ctrl[s], "eq") for s in SEEDS]
         e_pr = [_final(runs[f"{arm}_s{s}"], "prose") - _final(ctrl[s], "prose") for s in SEEDS]
         d_ols, d_mle = [], []
         for s in SEEDS:
-            a = json.loads((RES / "b" / f"data_{arm}_s{s}.json").read_text())["alpha_mix"]
+            a = mixture(arm, s)
             d_ols.append(a["alpha_ols"] - alpha[s]["alpha_ols"])
             d_mle.append(a["alpha_mle"] - alpha[s]["alpha_mle"])
         traj = {f"s{s}": {t: runs[f"{arm}_s{s}"]["evals"][t]["eq"] for t in TAGS} for s in SEEDS}
@@ -94,7 +109,8 @@ def analyse(report: dict | None = None) -> dict:
     alpha_test["alpha_explains"] = bool(max(alpha_test["rho_ols"], alpha_test["rho_mle"]) >= 0.6
                                         and alpha_test["text_codemix_reproduces"])
     seed_noise = float(abs(_final(ctrl[0], "eq") - _final(ctrl[1], "eq")))
-    return {"e_code": e_code, "bars": {"reproduces": 0.5 * e_code, "removes": 0.25 * e_code},
+    trajectories = {f"s{s}": [ctrl[s]["evals"][t]["eq"] for t in TAGS] for s in SEEDS}
+    return {"control_trajectory": trajectories, "e_code": e_code, "bars": {"reproduces": 0.5 * e_code, "removes": 0.25 * e_code},
             "control_beta_eq": [_final(ctrl[s], "eq") for s in SEEDS],
             "control_seed_difference": seed_noise, "arms": rows, "alpha_test": alpha_test}
 
@@ -167,10 +183,9 @@ def figures(res: dict) -> list[Path]:
     x = [0, 1 / 3, 2 / 3, 1]
     arms = sorted(ARMS, key=lambda a: -res["arms"][a]["e_eq_mean"])
     fig, axes = plt.subplots(2, 5, figsize=(12, 5), sharex=True, sharey=True)
-    report = json.loads((RES / "b_report.json").read_text())["runs"]
     for ax, a in zip(axes.flat, arms):
         for s in SEEDS:
-            c = [report[f"control_s{s}"]["evals"][t]["eq"] for t in TAGS]
+            c = res["control_trajectory"][f"s{s}"]
             ax.plot(x, c, color=GREY, lw=1.5, ls="-" if s == 0 else "--")
             y = [res["arms"][a]["beta_eq_trajectory"][f"s{s}"][t] for t in TAGS]
             ax.plot(x, y, color=BLUE, lw=2, ls="-" if s == 0 else "--", marker="o", ms=3)

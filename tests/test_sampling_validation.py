@@ -218,7 +218,7 @@ def test_gz_units_partition_the_file():
     assert sum(u["docs"] for u in res["units"].values()) == len(docs)
     # an early stop reads only a prefix and returns complete leading units
     part = sva.count_gz_stream(io.BytesIO(blob), len(blob), unit_bytes, [1, 3])
-    assert set(part["units"]) <= {"1", "3"} and part["compressed_bytes_read"] < len(blob)
+    assert set(part["units"]) == {"1", "3"} and part["compressed_bytes_read"] < len(blob)
     for k in part["units"]:
         assert part["units"][k] == res["units"][k]
 

@@ -89,12 +89,14 @@ def score_bundle_layers(bundle) -> tuple[dict, dict]:
 
 
 def select_joint_layer(per_seed_direct: list[dict]) -> dict:
-    """argmax_layer median_seed sqrt(EV * |rho|), finite layers only."""
+    """argmax_layer>0 median_seed sqrt(EV * |rho|), finite layers only."""
     import numpy as np
 
     layers = set.intersection(*(set(run) for run in per_seed_direct))
     scores: dict[int, dict] = {}
-    for layer in sorted(layers):
+    # DataDecide h0 at a fixed final "=" has no contextual information.
+    # Roundoff after centering identical rows can give spurious EV=1.
+    for layer in sorted(layers - {0}):
         q = [
             float(np.sqrt(run[layer].explained_variance * abs(run[layer].monotonicity)))
             if run[layer].explained_variance >= 0 else float("nan")
@@ -251,7 +253,7 @@ def run_datadecide_model(
         "tokenization_diagnostics": diagnostics,
         "final_token_is_equals": final_token_is_equals,
         "selection": {
-            "criterion": "argmax_layer median_seed sqrt(EV * |rho|) (PCA, 1 component)",
+            "criterion": "argmax_layer>0 median_seed sqrt(EV * |rho|) (PCA, 1 component)",
             **selection,
             "mean_joint_layer": _best_joint_layer(summary_direct),
             "per_seed": per_seed_out,

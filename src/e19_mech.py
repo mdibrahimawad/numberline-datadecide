@@ -116,6 +116,17 @@ def leak_one(model, tok, dev, fmt: str, batch: int = 256) -> dict:
     return {k: float(np.median([r[k] for r in rows])) for k in rows[0]}
 
 
+def transfer_metrics(predicted, observed):
+    """Legacy r2_transfer is squared correlation. Predictive R² also checks calibration."""
+    observed = np.asarray(observed, dtype=float)
+    predicted = np.asarray(predicted, dtype=float)
+    if observed.shape != predicted.shape or not np.ptp(observed):
+        raise ValueError("Transfer needs aligned, varying targets")
+    corr2 = float(np.corrcoef(predicted, observed)[0, 1] ** 2)
+    r2 = 1 - np.sum((predicted - observed)**2) / np.sum((observed - observed.mean())**2)
+    return {"r2_transfer": corr2, "transfer_corr_squared": corr2, "transfer_predictive_r2": float(r2)}
+
+
 def fixeddir_one(model, tok, dev, fmt: str = "eq", ref: str = "prose", batch: int = 256) -> dict:
     from sklearn.linear_model import RidgeCV
 
@@ -132,7 +143,7 @@ def fixeddir_one(model, tok, dev, fmt: str = "eq", ref: str = "prose", batch: in
             probe = RidgeCV(alphas=np.logspace(-1, 4, 12)).fit((xr - mu) / sd, np.log10(nr))
             proj = probe.predict((xe - mu) / sd)
             per.append({"beta_fixed": fit_continuous(np.log10(ne) - 1, proj)[0],
-                        "r2_transfer": float(np.corrcoef(proj, np.log10(ne))[0, 1] ** 2),
+                        **transfer_metrics(proj, np.log10(ne)),
                         "beta_pc1": fit_continuous(np.log10(ne) - 1, _pc1(xe, np.log10(ne)))[0]})
         out.append({k: float(np.mean([p[k] for p in per])) for k in per[0]})
     return {**{k: float(np.median([r[k] for r in out])) for k in out[0]}, "per_seed": out, "seeds": list(SEEDS)}

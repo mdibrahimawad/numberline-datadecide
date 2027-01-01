@@ -127,14 +127,17 @@ def _open_parquet(repo: str, path: str, size: int):
 class _CountingReader(io.RawIOBase):
     """Counts compressed bytes consumed by the gzip decoder."""
 
-    def __init__(self, raw):
+    def __init__(self, raw, unit_bytes):
         self.raw, self.count = raw, 0
+        # Gzip may otherwise read 128 KiB before emitting its first line,
+        # skipping whole small sampling units. Preserve large-unit read sizes.
+        self.read_limit = max(1, unit_bytes // 4)
 
     def readable(self):
         return True
 
     def readinto(self, buffer):
-        data = self.raw.read(len(buffer))
+        data = self.raw.read(min(len(buffer), self.read_limit))
         buffer[: len(data)] = data
         self.count += len(data)
         return len(data)
@@ -202,7 +205,7 @@ def count_gz_stream(raw, size: int, unit_bytes: int, parts) -> dict:
 
     parts = set(parts)
     max_part = max(parts)
-    counter = _CountingReader(raw)
+    counter = _CountingReader(raw, unit_bytes)
     reader = gzip.GzipFile(fileobj=counter)  # gzip reads 128 KB at a time
     n_units = -(-size // unit_bytes)
     units: dict[int, dict] = {}
@@ -289,7 +292,7 @@ def count_gz_units(task: dict, unit_bytes: int, parts: list[int]) -> dict:
         finally:
             response.close()
 
-    key = f"gz_units::{task['source']}::{task['oid']}::{unit_bytes}::{sorted(parts)}"
+    key = f"gz_units_v2::{task['source']}::{task['oid']}::{unit_bytes}::{sorted(parts)}"
     return {"source": task["source"], **_cached(key, compute)}
 
 
